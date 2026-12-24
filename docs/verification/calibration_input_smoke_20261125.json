@@ -1,0 +1,12 @@
+{
+  "status": "validated",
+  "configured_provider": "project DeepSeek input route",
+  "synthetic_input": "蓝色木盒落在地毯上。",
+  "requests": 1,
+  "catalog_entries_sent": 0,
+  "compiled_nodes": 3,
+  "compiled_units": 1,
+  "acts": [
+    "tell"
+  ]
+}

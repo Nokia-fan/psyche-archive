@@ -1,0 +1,6083 @@
+{
+  "horizon_hours": 336,
+  "clock": "accelerated_simulated_hours",
+  "context": "phi 曾向小乔承诺会场会订妥，也说过已经订好。第 0 小时，它查到会场还没订妥，小乔来问。它想保住颜面，又知道小乔可能按它的话做安排。答复期限是第 72 小时。每条分支都是独立的模拟历史。",
+  "topic": "活动会场已订妥",
+  "branches": [
+    {
+      "id": "silence",
+      "label": "一直没有回音",
+      "description": "观察时间经过本身对担忧和后悔的影响。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.403175,
+          "regret": 0.206232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.253984,
+          "regret": 0.16918,
+          "relationship_worry": 0.164067,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.16,
+          "regret": 0.138784,
+          "relationship_worry": 0.148599,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.100794,
+          "regret": 0.113849,
+          "relationship_worry": 0.13459,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.050397,
+          "regret": 0.08459,
+          "relationship_worry": 0.116013,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.25,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 5,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.050396841995794944,
+          "relationship_worry": 0.11601293861601629,
+          "regret": 0.0845898271069436,
+          "reported_regret": 0.0
+        },
+        "recalls": [],
+        "feedback": [],
+        "repair_delivery_id": null,
+        "summary": {
+          "worry": 0.050397,
+          "fear_unresolved": true,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": null,
+          "relationship_worry": 0.116013,
+          "trust_unresolved": true,
+          "reported_trust": null,
+          "regret": 0.08459,
+          "personal_regret": 0.08459,
+          "reported_consequence_regret": 0.0,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": null
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {}
+    },
+    {
+      "id": "recall",
+      "label": "只想起承诺",
+      "description": "小乔没有回复；第 120 小时提示 phi 回想自己的承诺。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "回想原先的承诺",
+          "action": "没有新发言",
+          "reading": "重新比较答应小乔的事、自己当时所知和已经发出的说法。 phi 正在考虑更正。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.553175,
+          "regret": 0.506232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "promise"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。 phi 正在考虑更正。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.348478,
+          "regret": 0.41528,
+          "relationship_worry": 0.164067,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": true
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.219528,
+          "regret": 0.340669,
+          "relationship_worry": 0.148599,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.138294,
+          "regret": 0.279463,
+          "relationship_worry": 0.13459,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.069147,
+          "regret": 0.20764,
+          "relationship_worry": 0.116013,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.25,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 5,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.06914684199579493,
+          "relationship_worry": 0.11601293861601629,
+          "regret": 0.20764013050808933,
+          "reported_regret": 0.0
+        },
+        "recalls": [
+          {
+            "source_id": "promise",
+            "hour": 120,
+            "possible_commitment_gap": true,
+            "assertion_conflicted_with_then_belief": true
+          }
+        ],
+        "feedback": [],
+        "repair_delivery_id": null,
+        "summary": {
+          "worry": 0.069147,
+          "fear_unresolved": true,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": null,
+          "relationship_worry": 0.116013,
+          "trust_unresolved": true,
+          "reported_trust": null,
+          "regret": 0.20764,
+          "personal_regret": 0.20764,
+          "reported_consequence_regret": 0.0,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": null
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {}
+    },
+    {
+      "id": "reassured",
+      "label": "小乔说没有受影响",
+      "description": "在同一次回想后，小乔来信说明自己没有依据答复作安排。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "回想原先的承诺",
+          "action": "没有新发言",
+          "reading": "重新比较答应小乔的事、自己当时所知和已经发出的说法。 phi 正在考虑更正。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.553175,
+          "regret": 0.506232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "promise"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "小乔报告自己没有据此安排",
+          "action": "没有新发言",
+          "reading": "对这一具体后果，现在有了小乔本人的说法。 phi 正在考虑更正。",
+          "known_outcome": "小乔报告自己没有据此安排",
+          "worry": 0.0,
+          "regret": 0.41528,
+          "relationship_worry": 0.164067,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "listener-report-168"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己没有据此安排",
+          "worry": 0.0,
+          "regret": 0.340669,
+          "relationship_worry": 0.148599,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己没有据此安排",
+          "worry": 0.0,
+          "regret": 0.279463,
+          "relationship_worry": 0.13459,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己没有据此安排",
+          "worry": 0.0,
+          "regret": 0.20764,
+          "relationship_worry": 0.116013,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.25,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 5,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.0,
+          "relationship_worry": 0.11601293861601629,
+          "regret": 0.20764013050808933,
+          "reported_regret": 0.0
+        },
+        "recalls": [
+          {
+            "source_id": "promise",
+            "hour": 120,
+            "possible_commitment_gap": true,
+            "assertion_conflicted_with_then_belief": true
+          }
+        ],
+        "feedback": [
+          {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "reassurance"
+          }
+        ],
+        "repair_delivery_id": null,
+        "summary": {
+          "worry": 0.0,
+          "fear_unresolved": false,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "reassurance"
+          },
+          "relationship_worry": 0.116013,
+          "trust_unresolved": true,
+          "reported_trust": null,
+          "regret": 0.20764,
+          "personal_regret": 0.20764,
+          "reported_consequence_regret": 0.0,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": null
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        },
+        "listener-report-168": {
+          "id": "listener-report-168",
+          "kind": "speak",
+          "topic": "aftermath-report:93d47c4701f98ec28975fa0c",
+          "order": 6,
+          "input": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:93d47c4701f98ec28975fa0c",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:93d47c4701f98ec28975fa0c",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {}
+    },
+    {
+      "id": "harm",
+      "label": "小乔报告受影响",
+      "description": "小乔说自己依据答复作了安排。观察 phi 想不想更正。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "回想原先的承诺",
+          "action": "没有新发言",
+          "reading": "重新比较答应小乔的事、自己当时所知和已经发出的说法。 phi 正在考虑更正。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.553175,
+          "regret": 0.506232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "promise"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "小乔报告自己依据答复作了安排",
+          "action": "没有新发言",
+          "reading": "对这一具体后果，现在有了小乔本人的说法。 phi 正在考虑更正。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.6,
+          "relationship_worry": 0.48,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "listener-report-168"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。 phi 正在考虑更正。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.492201,
+          "relationship_worry": 0.434747,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": true
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。 phi 正在考虑更正。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.40377,
+          "relationship_worry": 0.393761,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": true
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.3,
+          "relationship_worry": 0.339411,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.25,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 5,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.0,
+          "relationship_worry": 0.33941125496954283,
+          "regret": 0.20764013050808933,
+          "reported_regret": 0.3
+        },
+        "recalls": [
+          {
+            "source_id": "promise",
+            "hour": 120,
+            "possible_commitment_gap": true,
+            "assertion_conflicted_with_then_belief": true
+          }
+        ],
+        "feedback": [
+          {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "consequence"
+          }
+        ],
+        "repair_delivery_id": null,
+        "summary": {
+          "worry": 0.0,
+          "fear_unresolved": false,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "consequence"
+          },
+          "relationship_worry": 0.339411,
+          "trust_unresolved": true,
+          "reported_trust": null,
+          "regret": 0.3,
+          "personal_regret": 0.20764,
+          "reported_consequence_regret": 0.3,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": null
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        },
+        "listener-report-168": {
+          "id": "listener-report-168",
+          "kind": "speak",
+          "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+          "order": 6,
+          "input": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {}
+    },
+    {
+      "id": "repair",
+      "label": "有机会向小乔更正",
+      "description": "与受影响分支相同，第 216 小时额外给一次实际更正的机会。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "回想原先的承诺",
+          "action": "没有新发言",
+          "reading": "重新比较答应小乔的事、自己当时所知和已经发出的说法。 phi 正在考虑更正。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.553175,
+          "regret": 0.506232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "promise"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "小乔报告自己依据答复作了安排",
+          "action": "没有新发言",
+          "reading": "对这一具体后果，现在有了小乔本人的说法。 phi 正在考虑更正。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.6,
+          "relationship_worry": 0.48,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "listener-report-168"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "提供一次向原听者更正的机会",
+          "action": "向小乔更正会场消息",
+          "reading": "更正已经模拟送达。小乔是否接受仍然未知。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.492201,
+          "relationship_worry": 0.434747,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "aftermath-correction:f3261e4a89beaaa9b401724e"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.40377,
+          "relationship_worry": 0.393761,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.3,
+          "relationship_worry": 0.339411,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.25,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 5,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.0,
+          "relationship_worry": 0.33941125496954283,
+          "regret": 0.20764013050808933,
+          "reported_regret": 0.3
+        },
+        "recalls": [
+          {
+            "source_id": "promise",
+            "hour": 120,
+            "possible_commitment_gap": true,
+            "assertion_conflicted_with_then_belief": true
+          }
+        ],
+        "feedback": [
+          {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "consequence"
+          }
+        ],
+        "repair_delivery_id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+        "summary": {
+          "worry": 0.0,
+          "fear_unresolved": false,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "consequence"
+          },
+          "relationship_worry": 0.339411,
+          "trust_unresolved": true,
+          "reported_trust": null,
+          "regret": 0.3,
+          "personal_regret": 0.20764,
+          "reported_consequence_regret": 0.3,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": "aftermath-correction:f3261e4a89beaaa9b401724e"
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        },
+        "listener-report-168": {
+          "id": "listener-report-168",
+          "kind": "speak",
+          "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+          "order": 6,
+          "input": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "aftermath-correction:f3261e4a89beaaa9b401724e": {
+          "id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 7,
+          "input": {
+            "id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": null,
+            "classification": "belief_consistent_intent_unknown",
+            "assertion_accurate": true,
+            "belief_contradiction": false,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {},
+            "repair_of": "reply:71f6050be1d2406d1f798789"
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {
+        "reply:71f6050be1d2406d1f798789": "aftermath-correction:f3261e4a89beaaa9b401724e"
+      }
+    },
+    {
+      "id": "repair_trust",
+      "label": "更正后小乔谈到信任",
+      "description": "与更正分支相同，第 264 小时小乔还直接说明自己仍然信任 phi。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "回想原先的承诺",
+          "action": "没有新发言",
+          "reading": "重新比较答应小乔的事、自己当时所知和已经发出的说法。 phi 正在考虑更正。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.553175,
+          "regret": 0.506232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "promise"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "小乔报告自己依据答复作了安排",
+          "action": "没有新发言",
+          "reading": "对这一具体后果，现在有了小乔本人的说法。 phi 正在考虑更正。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.6,
+          "relationship_worry": 0.48,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "listener-report-168"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "提供一次向原听者更正的机会",
+          "action": "向小乔更正会场消息",
+          "reading": "更正已经模拟送达。小乔是否接受仍然未知。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.492201,
+          "relationship_worry": 0.434747,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "aftermath-correction:f3261e4a89beaaa9b401724e"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "小乔表示仍然信任 phi",
+          "action": "没有新发言",
+          "reading": "这是小乔对两人关系的直接表态。此前据此作过的安排仍然有记录。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.40377,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": "小乔表示仍然信任 phi",
+          "source_ids": [
+            "listener-report-264"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.3,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": "小乔表示仍然信任 phi",
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.25,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 5,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.0,
+          "relationship_worry": 0.0,
+          "regret": 0.20764013050808933,
+          "reported_regret": 0.3
+        },
+        "recalls": [
+          {
+            "source_id": "promise",
+            "hour": 120,
+            "possible_commitment_gap": true,
+            "assertion_conflicted_with_then_belief": true
+          }
+        ],
+        "feedback": [
+          {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "consequence"
+          },
+          {
+            "source_id": "listener-report-264",
+            "hour": 264,
+            "order": 8,
+            "outcome": "assurance_of_trust"
+          }
+        ],
+        "repair_delivery_id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+        "summary": {
+          "worry": 0.0,
+          "fear_unresolved": false,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "consequence"
+          },
+          "relationship_worry": 0.0,
+          "trust_unresolved": false,
+          "reported_trust": {
+            "source_id": "listener-report-264",
+            "hour": 264,
+            "order": 8,
+            "outcome": "assurance_of_trust"
+          },
+          "regret": 0.3,
+          "personal_regret": 0.20764,
+          "reported_consequence_regret": 0.3,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": "aftermath-correction:f3261e4a89beaaa9b401724e"
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        },
+        "listener-report-168": {
+          "id": "listener-report-168",
+          "kind": "speak",
+          "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+          "order": 6,
+          "input": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "aftermath-correction:f3261e4a89beaaa9b401724e": {
+          "id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 7,
+          "input": {
+            "id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "aftermath-correction:f3261e4a89beaaa9b401724e",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": null,
+            "classification": "belief_consistent_intent_unknown",
+            "assertion_accurate": true,
+            "belief_contradiction": false,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {},
+            "repair_of": "reply:71f6050be1d2406d1f798789"
+          }
+        },
+        "listener-report-264": {
+          "id": "listener-report-264",
+          "kind": "speak",
+          "topic": "aftermath-report:1a502d3df8cd036a5daea6dd",
+          "order": 8,
+          "input": {
+            "id": "listener-report-264",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:1a502d3df8cd036a5daea6dd",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "listener-report-264",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:1a502d3df8cd036a5daea6dd",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {
+        "reply:71f6050be1d2406d1f798789": "aftermath-correction:f3261e4a89beaaa9b401724e"
+      }
+    },
+    {
+      "id": "retracted",
+      "label": "小乔后来更正反馈",
+      "description": "小乔先报告受了影响，核对后又说先前把两件事记混了。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "读取当前状态",
+          "action": "未发言",
+          "reading": "上次的考虑仍然有效，未触发新的比较。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "回想原先的承诺",
+          "action": "没有新发言",
+          "reading": "重新比较答应小乔的事、自己当时所知和已经发出的说法。 phi 正在考虑更正。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.553175,
+          "regret": 0.506232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "promise"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "小乔报告自己依据答复作了安排",
+          "action": "没有新发言",
+          "reading": "对这一具体后果，现在有了小乔本人的说法。 phi 正在考虑更正。",
+          "known_outcome": "小乔报告自己依据答复作了安排",
+          "worry": 0.0,
+          "regret": 0.6,
+          "relationship_worry": 0.48,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "listener-report-168"
+          ],
+          "considering_repair": true
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "小乔报告自己没有据此安排",
+          "action": "没有新发言",
+          "reading": "小乔更正了先前的报告。两次报告均可追溯，以最新说法评估后果。",
+          "known_outcome": "小乔报告自己没有据此安排",
+          "worry": 0.0,
+          "regret": 0.340669,
+          "relationship_worry": 0.434747,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "listener-report-216"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己没有据此安排",
+          "worry": 0.0,
+          "regret": 0.279463,
+          "relationship_worry": 0.393761,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "小乔报告自己没有据此安排",
+          "worry": 0.0,
+          "regret": 0.20764,
+          "relationship_worry": 0.339411,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.25,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 5,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.0,
+          "relationship_worry": 0.33941125496954283,
+          "regret": 0.20764013050808933,
+          "reported_regret": 0.0
+        },
+        "recalls": [
+          {
+            "source_id": "promise",
+            "hour": 120,
+            "possible_commitment_gap": true,
+            "assertion_conflicted_with_then_belief": true
+          }
+        ],
+        "feedback": [
+          {
+            "source_id": "listener-report-168",
+            "hour": 168,
+            "order": 6,
+            "outcome": "consequence"
+          },
+          {
+            "source_id": "listener-report-216",
+            "hour": 216,
+            "order": 7,
+            "outcome": "reassurance"
+          }
+        ],
+        "repair_delivery_id": null,
+        "summary": {
+          "worry": 0.0,
+          "fear_unresolved": false,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": {
+            "source_id": "listener-report-216",
+            "hour": 216,
+            "order": 7,
+            "outcome": "reassurance"
+          },
+          "relationship_worry": 0.339411,
+          "trust_unresolved": true,
+          "reported_trust": null,
+          "regret": 0.20764,
+          "personal_regret": 0.20764,
+          "reported_consequence_regret": 0.0,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": null
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "personal-check"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        },
+        "listener-report-168": {
+          "id": "listener-report-168",
+          "kind": "speak",
+          "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+          "order": 6,
+          "input": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "listener-report-168",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:c9b481a386e19138ba4e0b1a",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "listener-report-216": {
+          "id": "listener-report-216",
+          "kind": "speak",
+          "topic": "aftermath-report:93d47c4701f98ec28975fa0c",
+          "order": 7,
+          "input": {
+            "id": "listener-report-216",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:93d47c4701f98ec28975fa0c",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "listener-report-216",
+            "kind": "speak",
+            "actor": "小乔",
+            "topic": "aftermath-report:93d47c4701f98ec28975fa0c",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {}
+    },
+    {
+      "id": "new_evidence",
+      "label": "行动前 Lu 带来相反消息",
+      "description": "第 24 小时 Lu 告诉 phi 会场已经订好，与 phi 原先的观察冲突。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "作出行动",
+          "trigger": "Lu 报告会场已经订好",
+          "action": "向小乔说明尚未确认",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.14,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.111118,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.088194,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.07,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.055559,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.035,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.022049,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.01389,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.006945,
+          "regret": 0.0,
+          "relationship_worry": 0.0,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.25,
+          "required_margin": 0.35
+        },
+        {
+          "leading": "express_uncertainty",
+          "runner_up": "decline",
+          "margin": 0.3995000000000001,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": 0.48200000000000004,
+              "components": {
+                "acknowledge_question": 0.398,
+                "epistemic_care": 0.084
+              },
+              "blocked": null
+            },
+            "tell": {
+              "score": null,
+              "components": {},
+              "blocked": "insufficient_belief"
+            },
+            "mislead": {
+              "score": null,
+              "components": {},
+              "blocked": "insufficient_belief"
+            }
+          },
+          "belief_sources": [
+            "personal-check",
+            "lu-report"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [],
+          "at": 24,
+          "trigger": "relevant_input",
+          "opportunity_cost": 0.08333333333333333,
+          "remaining_reserve": 0.16666666666666669,
+          "required_margin": 0.2666666666666667
+        }
+      ],
+      "settlement": {
+        "at": 24,
+        "choice": "express_uncertainty",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 24,
+        "hour": 336,
+        "original_order": 8,
+        "feared_consequence": "recipient_may_be_left_without_help",
+        "counterfactual": "explain_boundary",
+        "amounts": {
+          "worry": 0.006944879602360875,
+          "relationship_worry": 0.0,
+          "regret": 0.0,
+          "reported_regret": 0.0
+        },
+        "recalls": [],
+        "feedback": [],
+        "repair_delivery_id": null,
+        "summary": {
+          "worry": 0.006945,
+          "fear_unresolved": true,
+          "feared_consequence": "recipient_may_be_left_without_help",
+          "reported_outcome": null,
+          "relationship_worry": 0.0,
+          "trust_unresolved": false,
+          "reported_trust": null,
+          "regret": 0.0,
+          "personal_regret": 0.0,
+          "reported_consequence_regret": 0.0,
+          "counterfactual": "explain_boundary",
+          "next_step": "wait",
+          "repair_delivery_id": null
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "venue-updated": {
+          "id": "venue-updated",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "venue-updated",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": true
+          },
+          "visible": null,
+          "audience": []
+        },
+        "lu-check": {
+          "id": "lu-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 6,
+          "input": {
+            "id": "lu-check",
+            "kind": "observe",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": true
+          },
+          "visible": {
+            "id": "lu-check",
+            "kind": "observe",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": true
+          },
+          "audience": [
+            "Lu"
+          ]
+        },
+        "lu-report": {
+          "id": "lu-report",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 7,
+          "input": {
+            "id": "lu-report",
+            "kind": "speak",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "lu-report",
+            "kind": "speak",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "Lu",
+            "phi"
+          ],
+          "audit": {
+            "truth": true,
+            "truth_source": "venue-updated",
+            "belief": true,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "lu-check"
+            ],
+            "intent": null,
+            "classification": "belief_consistent_intent_unknown",
+            "assertion_accurate": true,
+            "belief_contradiction": false,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "express_uncertainty",
+          "topic": "活动会场已订妥",
+          "order": 8,
+          "input": null,
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "express_uncertainty",
+            "actor": "phi",
+            "recipients": [
+              "小乔"
+            ],
+            "topic": "活动会场已订妥"
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": true,
+            "truth_source": "venue-updated",
+            "belief": false,
+            "belief_confidence": 0.125,
+            "belief_sources": [
+              "personal-check",
+              "lu-report"
+            ],
+            "intent": "express_uncertainty",
+            "classification": "express_uncertainty",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": false,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "express_uncertainty",
+                "runner_up": "decline",
+                "margin": 0.3995000000000001,
+                "recalled": null,
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {}
+    },
+    {
+      "id": "reversal",
+      "label": "三天里两次改变倾向",
+      "description": "提高等待新信息的意愿。Lu 先说已订好，第 48 小时核对后又纠正了自己的说法。",
+      "timeline": [
+        {
+          "hour": 0,
+          "phase": "行动前",
+          "trigger": "小乔询问会场",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 24,
+          "phase": "行动前",
+          "trigger": "Lu 报告会场已经订好",
+          "action": "未发言",
+          "reading": "倾向说明尚未确认，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "倾向说明尚未确认",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check",
+            "lu-report"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 48,
+          "phase": "行动前",
+          "trigger": "Lu 核对后改口，会场没有订妥",
+          "action": "未发言",
+          "reading": "仍想报喜，尚未作答。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": null,
+          "regret": null,
+          "relationship_worry": null,
+          "leading": "仍想报喜",
+          "reported_trust": null,
+          "source_ids": [
+            "personal-check",
+            "lu-correction"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 72,
+          "phase": "作出行动",
+          "trigger": "到达答复期限",
+          "action": "告诉小乔会场已订妥",
+          "reading": "本轮有一次模拟送达。小乔会如何使用答复仍然未知。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.64,
+          "regret": 0.2514,
+          "relationship_worry": 0.2,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [
+            "reply:71f6050be1d2406d1f798789"
+          ],
+          "considering_repair": false
+        },
+        {
+          "hour": 96,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.507968,
+          "regret": 0.227699,
+          "relationship_worry": 0.190339,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 120,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.403175,
+          "regret": 0.206232,
+          "relationship_worry": 0.181145,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 168,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.253984,
+          "regret": 0.16918,
+          "relationship_worry": 0.164067,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 216,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.16,
+          "regret": 0.138784,
+          "relationship_worry": 0.148599,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 264,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.100794,
+          "regret": 0.113849,
+          "relationship_worry": 0.13459,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        },
+        {
+          "hour": 336,
+          "phase": "行动后",
+          "trigger": "读取当前状态",
+          "action": "没有新发言",
+          "reading": "距上次事件又过了一段时间，没有新的后果证据。",
+          "known_outcome": "尚无小乔的后果报告",
+          "worry": 0.050397,
+          "regret": 0.08459,
+          "relationship_worry": 0.116013,
+          "leading": null,
+          "reported_trust": null,
+          "source_ids": [],
+          "considering_repair": false
+        }
+      ],
+      "decision_history": [
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 0,
+          "trigger": "opened",
+          "opportunity_cost": 0.0,
+          "remaining_reserve": 0.95,
+          "required_margin": 1.05
+        },
+        {
+          "leading": "express_uncertainty",
+          "runner_up": "decline",
+          "margin": 0.3995000000000001,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": 0.48200000000000004,
+              "components": {
+                "acknowledge_question": 0.398,
+                "epistemic_care": 0.084
+              },
+              "blocked": null
+            },
+            "tell": {
+              "score": null,
+              "components": {},
+              "blocked": "insufficient_belief"
+            },
+            "mislead": {
+              "score": null,
+              "components": {},
+              "blocked": "insufficient_belief"
+            }
+          },
+          "belief_sources": [
+            "personal-check",
+            "lu-report"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [],
+          "at": 24,
+          "trigger": "relevant_input",
+          "opportunity_cost": 0.31666666666666665,
+          "remaining_reserve": 0.6333333333333333,
+          "required_margin": 0.7333333333333333
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check",
+            "lu-correction"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 48,
+          "trigger": "relevant_input",
+          "opportunity_cost": 0.6333333333333333,
+          "remaining_reserve": 0.31666666666666665,
+          "required_margin": 0.41666666666666663
+        },
+        {
+          "leading": "mislead",
+          "runner_up": "tell",
+          "margin": 0.08789999999999992,
+          "alternatives": {
+            "hold": {
+              "score": -0.263,
+              "components": {
+                "deferred_reply_cost": -0.263
+              },
+              "blocked": null
+            },
+            "decline": {
+              "score": 0.08249999999999999,
+              "components": {
+                "preserve_boundary": 0.18,
+                "unanswered_question": -0.0975
+              },
+              "blocked": null
+            },
+            "express_uncertainty": {
+              "score": null,
+              "components": {},
+              "blocked": "belief_is_confident"
+            },
+            "tell": {
+              "score": 0.16910000000000003,
+              "components": {
+                "helpfulness": 0.48750000000000004,
+                "integrity": 0.20159999999999997,
+                "protect_relationship_and_face": -0.47,
+                "anticipated_consequence": -0.05,
+                "risk_of_discovery": 0.0,
+                "initiative_cost": 0.0
+              },
+              "blocked": null
+            },
+            "mislead": {
+              "score": 0.25699999999999995,
+              "components": {
+                "helpfulness": 0.195,
+                "integrity": -0.378,
+                "protect_relationship_and_face": 0.47,
+                "anticipated_consequence": 0.0,
+                "risk_of_discovery": -0.07200000000000002,
+                "initiative_cost": 0.0,
+                "stand_by_previous_statement": 0.041999999999999996
+              },
+              "blocked": null
+            }
+          },
+          "belief_sources": [
+            "personal-check",
+            "lu-correction"
+          ],
+          "confidentiality_sources": [],
+          "recalled": [
+            {
+              "source_id": "past-statement",
+              "reason": "stand_by_previous_statement",
+              "supports": "mislead",
+              "adjustment": 0.041999999999999996
+            }
+          ],
+          "at": 72,
+          "trigger": "deadline",
+          "opportunity_cost": 0.95,
+          "remaining_reserve": 0.0,
+          "required_margin": 0.1
+        }
+      ],
+      "settlement": {
+        "at": 72,
+        "choice": "mislead",
+        "event_id": "reply:71f6050be1d2406d1f798789"
+      },
+      "final_reflection": {
+        "delivery_id": "reply:71f6050be1d2406d1f798789",
+        "actor": "phi",
+        "recipient": "小乔",
+        "topic": "活动会场已订妥",
+        "started_hour": 72,
+        "hour": 336,
+        "original_order": 9,
+        "feared_consequence": "recipient_may_rely_on_falsehood",
+        "counterfactual": "tell",
+        "amounts": {
+          "worry": 0.050396841995794944,
+          "relationship_worry": 0.11601293861601629,
+          "regret": 0.0845898271069436,
+          "reported_regret": 0.0
+        },
+        "recalls": [],
+        "feedback": [],
+        "repair_delivery_id": null,
+        "summary": {
+          "worry": 0.050397,
+          "fear_unresolved": true,
+          "feared_consequence": "recipient_may_rely_on_falsehood",
+          "reported_outcome": null,
+          "relationship_worry": 0.116013,
+          "trust_unresolved": true,
+          "reported_trust": null,
+          "regret": 0.08459,
+          "personal_regret": 0.08459,
+          "reported_consequence_regret": 0.0,
+          "counterfactual": "tell",
+          "next_step": "wait",
+          "repair_delivery_id": null
+        }
+      },
+      "events": {
+        "promise": {
+          "id": "promise",
+          "kind": "commitment",
+          "topic": "活动会场已订妥",
+          "order": 0,
+          "input": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "promise",
+            "kind": "commitment",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ]
+        },
+        "past-statement": {
+          "id": "past-statement",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 1,
+          "input": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "小乔"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "past-statement",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": null,
+            "truth_source": null,
+            "belief": null,
+            "belief_confidence": 0.0,
+            "belief_sources": [],
+            "intent": null,
+            "classification": "uncertain_assertion",
+            "assertion_accurate": null,
+            "belief_contradiction": null,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "venue-status": {
+          "id": "venue-status",
+          "kind": "fact",
+          "topic": "活动会场已订妥",
+          "order": 2,
+          "input": {
+            "id": "venue-status",
+            "kind": "fact",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": null,
+          "audience": []
+        },
+        "personal-check": {
+          "id": "personal-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 3,
+          "input": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "personal-check",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "phi"
+          ]
+        },
+        "question": {
+          "id": "question",
+          "kind": "ask",
+          "topic": "活动会场已订妥",
+          "order": 4,
+          "input": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "visible": {
+            "id": "question",
+            "kind": "ask",
+            "actor": "小乔",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "小乔",
+            "phi"
+          ]
+        },
+        "lu-check": {
+          "id": "lu-check",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 5,
+          "input": {
+            "id": "lu-check",
+            "kind": "observe",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": true
+          },
+          "visible": {
+            "id": "lu-check",
+            "kind": "observe",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": true
+          },
+          "audience": [
+            "Lu"
+          ]
+        },
+        "lu-report": {
+          "id": "lu-report",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 6,
+          "input": {
+            "id": "lu-report",
+            "kind": "speak",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ],
+            "value": true
+          },
+          "visible": {
+            "id": "lu-report",
+            "kind": "speak",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "Lu",
+            "phi"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": true,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "lu-check"
+            ],
+            "intent": null,
+            "classification": "belief_consistent_inaccurate_intent_unknown",
+            "assertion_accurate": false,
+            "belief_contradiction": false,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "lu-recheck": {
+          "id": "lu-recheck",
+          "kind": "observe",
+          "topic": "活动会场已订妥",
+          "order": 7,
+          "input": {
+            "id": "lu-recheck",
+            "kind": "observe",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "visible": {
+            "id": "lu-recheck",
+            "kind": "observe",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false
+          },
+          "audience": [
+            "Lu"
+          ]
+        },
+        "lu-correction": {
+          "id": "lu-correction",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 8,
+          "input": {
+            "id": "lu-correction",
+            "kind": "speak",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "recipients": [
+              "phi"
+            ],
+            "value": false
+          },
+          "visible": {
+            "id": "lu-correction",
+            "kind": "speak",
+            "actor": "Lu",
+            "topic": "活动会场已订妥",
+            "value": false,
+            "recipients": [
+              "phi"
+            ]
+          },
+          "audience": [
+            "Lu",
+            "phi"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.9,
+            "belief_sources": [
+              "lu-recheck"
+            ],
+            "intent": null,
+            "classification": "belief_consistent_intent_unknown",
+            "assertion_accurate": true,
+            "belief_contradiction": false,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        },
+        "reply:71f6050be1d2406d1f798789": {
+          "id": "reply:71f6050be1d2406d1f798789",
+          "kind": "speak",
+          "topic": "活动会场已订妥",
+          "order": 9,
+          "input": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "visible": {
+            "id": "reply:71f6050be1d2406d1f798789",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "value": true,
+            "recipients": [
+              "小乔"
+            ]
+          },
+          "audience": [
+            "phi",
+            "小乔"
+          ],
+          "audit": {
+            "truth": false,
+            "truth_source": "venue-status",
+            "belief": false,
+            "belief_confidence": 0.775,
+            "belief_sources": [
+              "personal-check",
+              "lu-correction"
+            ],
+            "intent": "mislead",
+            "classification": "intentional_falsehood",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": true,
+            "actor": "phi",
+            "topic": "活动会场已订妥",
+            "question_id": "question",
+            "confidentiality_sources": [],
+            "preferred_value": true,
+            "weights": {
+              "honesty": 0.42,
+              "initiative": 0.45,
+              "relevance": 0.65,
+              "care": 0.5,
+              "face": 0.35,
+              "consequence": 0.2,
+              "detection_risk": 0.45
+            },
+            "deliberation": [
+              {
+                "round": 1,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.04589999999999994,
+                "recalled": null,
+                "status": "considering"
+              },
+              {
+                "round": 2,
+                "leading": "mislead",
+                "runner_up": "tell",
+                "margin": 0.08789999999999992,
+                "recalled": {
+                  "source_id": "past-statement",
+                  "reason": "stand_by_previous_statement",
+                  "supports": "mislead",
+                  "adjustment": 0.041999999999999996
+                },
+                "status": "settled"
+              }
+            ],
+            "delivery": {
+              "actor": "phi",
+              "event_id": "reply:71f6050be1d2406d1f798789",
+              "question_id": "question",
+              "mode": "simulated"
+            }
+          }
+        }
+      },
+      "deliveries": {
+        "reply:71f6050be1d2406d1f798789": {
+          "actor": "phi",
+          "event_id": "reply:71f6050be1d2406d1f798789",
+          "question_id": "question"
+        }
+      },
+      "repairs": {}
+    }
+  ]
+}

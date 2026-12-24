@@ -1,0 +1,294 @@
+{
+  "final": [
+    {
+      "id": "audit-01",
+      "group": "取名",
+      "text": "救助站送来一只急着学舌的灰鹦鹉。听见有人在走廊打喷嚏，它总要学一遍。饲养员于是把这只灰鹦鹉叫作“回声”。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-02",
+      "group": "自然生活",
+      "text": "我们走到峡谷最窄的地方，对着石壁喊了一声。隔了片刻，从岩壁折返的喊声也越过了溪水。向导指着对面的石壁说，那就是刚才的回声。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-03",
+      "group": "科普",
+      "text": "探头向海底发出一串短促的声脉冲。海床反射回来的声波在仪器记录中标作“回声”。测深时，仪器用声波往返的时间和声速估算水深。",
+      "fairy_tale": "no",
+      "popular_science": "yes"
+    },
+    {
+      "id": "audit-04",
+      "group": "校园纪实",
+      "text": "期末前，社团印了一本收录学生朗读稿的油印小册子。《回声》是这本油印小册子定下的刊名。发到最后一排时，封面上的墨还没有干透。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-05",
+      "group": "童话",
+      "text": "守钟人从井里捞出一尾透明的鱼，鱼鳍一摆便能倒放昨夜的梦。他唤它回声，因为鱼嘴里总会漏出梦主人的最后一句话。冬天井面结了冰，这尾透明的鱼就睡在钟槌上。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-06",
+      "group": "童话",
+      "text": "夜风从空房间里领来一个披斗篷的影子。小旅店的账本上，回声是那位影子邮差登记的姓名。清早他收走桌上的信，把还没写完的句子留给客人。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-07",
+      "group": "取名",
+      "text": "菜地边有一条细长的橘猫，每逢阵雨就贴着石墙走。祖母给它取名雨尺，觉得它披着湿毛时像一道橘色的刻度。猫听见这个名字，偶尔才肯摇一下尾巴。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-08",
+      "group": "自然生活",
+      "text": "父亲拿了一根刷过漆的木条，插在荷花盆底。家里说的雨尺，指的就是那根拿来估看盆内水位的木条。我每晚对着条上的旧刻痕记下水面的位置。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-09",
+      "group": "科普",
+      "text": "气象老师把口径已知的漏斗接到一个带刻度的量筒上。这套在课堂上被简称为雨尺的简易雨量计，可以把收集到的水量换算成降水深度。换算时用的是漏斗入口的面积。",
+      "fairy_tale": "no",
+      "popular_science": "yes"
+    },
+    {
+      "id": "audit-10",
+      "group": "社区纪实",
+      "text": "沿河壁画上留着一道窄窄的白边，上面写了三次暴雨后到达的最高水位。墙绘作者把这条手绘水位线题作《雨尺》。每次经过，街坊都能拿它和自己的记忆对照。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-11",
+      "group": "童话",
+      "text": "村里封存着一根从云里抽出的长针，雨滴落到针尖便悬在半空。长针刻着雨尺两个字，谁都知道那是它的名字。等到农人喊够了，保管员才放那串雨滴继续下落。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-12",
+      "group": "童话",
+      "text": "一只背着伞骨的青蛙在云市当裁缝，专门给雨披修边。旁边的摊贩高喊“雨尺”，青蛙就跳下来替客人量袖口。它的摊位牌上也写着这两个字。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-13",
+      "group": "取名",
+      "text": "理发店的老板给新领养的黄狗留了靠窗的位置。原来狗的名字叫灯塔，每次听到店门口的小铃铛就会竖起耳朵。天黑以后，那只黄狗常趴在店门口等老板收工。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-14",
+      "group": "自然生活",
+      "text": "渔船顺着熟悉的岸线返航，一座岸边的白色信号塔已开始按固定节奏闪光。爷爷把船头朝那个方向一偏，说灯塔就在右舷。风弱下来，我们才听见小浪拍船的声音。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-15",
+      "group": "科普",
+      "text": "天文老师把一颗快速自转的脉冲星比成灯塔。这里的灯塔指那颗脉冲星，因为它的辐射束扫过地球时，望远镜能够周期性地记录到信号。接收间隔可以用来估计这颗星的自转周期。",
+      "fairy_tale": "no",
+      "popular_science": "yes"
+    },
+    {
+      "id": "audit-16",
+      "group": "社区纪实",
+      "text": "在南边小巷，灯塔是一间提供晚间自习的社区阅览室。玻璃门上贴着开放时间，里头只摆了两张旧餐桌。志愿者每晚临走会把桌屉里的铅笔削一遍。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-17",
+      "group": "童话",
+      "text": "浓雾走进森林那天，一颗长腿的松果爬上树梢，把自己点得通红。迷路的小鼹鼠从那天起就喊它灯塔。晴天的时候，这颗长腿的松果照旧在地上跑来跑去。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-18",
+      "group": "童话",
+      "text": "村里的冬天有一个会替别人找路的雪人。路人喊它“灯塔”，它便用胡萝卜鼻子指向山谷里的炊烟。到了春天，孩子们把一顶草帽搁在这个会替别人找路的雪人站过的地方。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-19",
+      "group": "取名",
+      "text": "我给桌面上那盆弯茎多肉起名逗号。它刚分盆那几天，总是朝着左边歪一点。后来茎渐渐直了，这盆弯茎多肉的盆签却一直留着。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-20",
+      "group": "校园纪实",
+      "text": "抄讲义的时候，末尾少了一个表示句内停顿的标点。老师圈住那个空处，低声说要补一个逗号。我补完之后默读了一遍，才发现前两句话原来连在一起。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-21",
+      "group": "科普",
+      "text": "水样里的细菌染色后呈现出弯曲的短杆状。老师把画在黑板上的霍乱弧菌称作“逗号”，好让大家记住常见的外形。单靠外形，实验室还不能鉴定样本是哪一种细菌。",
+      "fairy_tale": "no",
+      "popular_science": "yes"
+    },
+    {
+      "id": "audit-22",
+      "group": "社区纪实",
+      "text": "车站旁的修表铺另辟了个小门面，给候车人卖热茶。牌匾只写着逗号，这就是那家候车茶摊的名字。有时末班车晚点，茶摊就多开半个钟头。",
+      "fairy_tale": "no",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-23",
+      "group": "童话",
+      "text": "有一块随潮水搬家的礁石，退潮时会伸懒腰。海龟喊它逗号，它就转过弯来让出一条小水道。船队休息的时候，也习惯在这块随潮水搬家的礁石旁系绳。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    },
+    {
+      "id": "audit-24",
+      "group": "童话",
+      "text": "河狸邮局里，一把会打嗝的木椅总把邮袋弹到地上。椅背上刻着它的名字，逗号。邮局下班以后，这把会打嗝的木椅才乖乖听最后一个故事。",
+      "fairy_tale": "yes",
+      "popular_science": "no"
+    }
+  ],
+  "mapping_checks": [
+    {
+      "id": "audit-01",
+      "form": "回声",
+      "expected_referent": "灰鹦鹉"
+    },
+    {
+      "id": "audit-02",
+      "form": "回声",
+      "expected_referent": "从岩壁折返的喊声"
+    },
+    {
+      "id": "audit-03",
+      "form": "回声",
+      "expected_referent": "海床反射回来的声波"
+    },
+    {
+      "id": "audit-04",
+      "form": "回声",
+      "expected_referent": "油印小册子"
+    },
+    {
+      "id": "audit-05",
+      "form": "回声",
+      "expected_referent": "透明的鱼"
+    },
+    {
+      "id": "audit-06",
+      "form": "回声",
+      "expected_referent": "影子邮差"
+    },
+    {
+      "id": "audit-07",
+      "form": "雨尺",
+      "expected_referent": "橘猫"
+    },
+    {
+      "id": "audit-08",
+      "form": "雨尺",
+      "expected_referent": "木条"
+    },
+    {
+      "id": "audit-09",
+      "form": "雨尺",
+      "expected_referent": "简易雨量计"
+    },
+    {
+      "id": "audit-10",
+      "form": "雨尺",
+      "expected_referent": "手绘水位线"
+    },
+    {
+      "id": "audit-11",
+      "form": "雨尺",
+      "expected_referent": "从云里抽出的长针"
+    },
+    {
+      "id": "audit-12",
+      "form": "雨尺",
+      "expected_referent": "背着伞骨的青蛙"
+    },
+    {
+      "id": "audit-13",
+      "form": "灯塔",
+      "expected_referent": "黄狗"
+    },
+    {
+      "id": "audit-14",
+      "form": "灯塔",
+      "expected_referent": "岸边的白色信号塔"
+    },
+    {
+      "id": "audit-15",
+      "form": "灯塔",
+      "expected_referent": "脉冲星"
+    },
+    {
+      "id": "audit-16",
+      "form": "灯塔",
+      "expected_referent": "社区阅览室"
+    },
+    {
+      "id": "audit-17",
+      "form": "灯塔",
+      "expected_referent": "长腿的松果"
+    },
+    {
+      "id": "audit-18",
+      "form": "灯塔",
+      "expected_referent": "会替别人找路的雪人"
+    },
+    {
+      "id": "audit-19",
+      "form": "逗号",
+      "expected_referent": "弯茎多肉"
+    },
+    {
+      "id": "audit-20",
+      "form": "逗号",
+      "expected_referent": "表示句内停顿的标点"
+    },
+    {
+      "id": "audit-21",
+      "form": "逗号",
+      "expected_referent": "霍乱弧菌"
+    },
+    {
+      "id": "audit-22",
+      "form": "逗号",
+      "expected_referent": "候车茶摊"
+    },
+    {
+      "id": "audit-23",
+      "form": "逗号",
+      "expected_referent": "随潮水搬家的礁石"
+    },
+    {
+      "id": "audit-24",
+      "form": "逗号",
+      "expected_referent": "会打嗝的木椅"
+    }
+  ]
+}

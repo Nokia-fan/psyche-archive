@@ -1,0 +1,4583 @@
+{
+  "split": "final",
+  "teaching_articles": 96,
+  "holdout_articles": 20,
+  "training_sha256": "26586e5d4b81ba2dee33957679a5f2a5ad013bd2bb4b1310e829c4a1816287d0",
+  "holdout_sha256": "d8edb590c074ae7bc1b286debee2c3ee1a5b86843f18ab95c31424c2933fcefc",
+  "model_sha256": "cfe630f7277c03c62e09a1a4beb6be1ebaa0384e3022000cbf140b61aeb8dcce",
+  "encoder_code_sha256": "f030775a0e82194d34fe2d00b0142eb2421cac2f3f9018a56289c35b38e8dff3",
+  "encoder_revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "encoder_weights_sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+  "fresh_interpreter_replay": true,
+  "stages": [
+    {
+      "lesson": 0,
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 2,
+          "confusion": {
+            "yes": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 8
+            },
+            "no": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 10
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 0,
+          "confusion": {
+            "yes": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 8
+            },
+            "no": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 12
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 0
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 16,
+          "confusion": {
+            "yes": {
+              "yes": 6,
+              "no": 1,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 0,
+              "no": 9,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 18,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 10,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 2
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 16,
+          "confusion": {
+            "yes": {
+              "yes": 6,
+              "no": 1,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 0,
+              "no": 9,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 18,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 10,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 2
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 17,
+          "confusion": {
+            "yes": {
+              "yes": 7,
+              "no": 1,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 9,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 19,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 11,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 3
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 17,
+          "confusion": {
+            "yes": {
+              "yes": 7,
+              "no": 1,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 9,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 19,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 11,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 3
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 19,
+          "confusion": {
+            "yes": {
+              "yes": 7,
+              "no": 1,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 10,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 19,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 11,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 3
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 17,
+          "confusion": {
+            "yes": {
+              "yes": 7,
+              "no": 0,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 0,
+              "no": 10,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 19,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 11,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 3
+        }
+      }
+    }
+  ],
+  "shuffled_label_control": {
+    "fairy_tale": {
+      "n": 20,
+      "correct": 9,
+      "confusion": {
+        "yes": {
+          "yes": 4,
+          "no": 4,
+          "unknown": 0
+        },
+        "no": {
+          "yes": 5,
+          "no": 3,
+          "unknown": 2
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 2
+        }
+      }
+    },
+    "popular_science": {
+      "n": 20,
+      "correct": 8,
+      "confusion": {
+        "yes": {
+          "yes": 3,
+          "no": 0,
+          "unknown": 5
+        },
+        "no": {
+          "yes": 2,
+          "no": 5,
+          "unknown": 5
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "both_positive": {
+      "n": 4,
+      "correct": 0
+    }
+  },
+  "after_reopen_identical": true,
+  "gates": {
+    "fairy_all_at_least_80_percent": true,
+    "fairy_yes_and_no_recall_at_least_75_percent": true,
+    "ambiguous_fairy_abstains_majority": false,
+    "science_tales_recognized_on_both_facets_majority": true
+  },
+  "rows": [
+    {
+      "id": "R01",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.030259,
+          "evidence": [
+            {
+              "feature": "realistic_relationship",
+              "text": "爷爷",
+              "start": 104,
+              "end": 106,
+              "contribution": 0.101834,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "story_sequence",
+              "text": "第二天",
+              "start": 164,
+              "end": 167,
+              "contribution": 0.044041,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_goal",
+              "text": "打算",
+              "start": 136,
+              "end": 138,
+              "contribution": 0.043012,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "emotion",
+              "text": "笑了",
+              "start": 194,
+              "end": 196,
+              "contribution": -0.041456,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "子丢了牙却不",
+              "start": 42,
+              "end": 48,
+              "contribution": -0.028993,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 97,
+              "end": 99,
+              "contribution": 0.020986,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 209,
+              "end": 211,
+              "contribution": 0.016798,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "life_episode",
+              "text": "回家",
+              "start": 22,
+              "end": 24,
+              "contribution": 0.015549,
+              "occurrences_in_other_regions": 2
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.571386,
+              "semantic_similarity": 0.566514,
+              "excerpt": "（院子里。儿子正往箱子上缠胶带，母亲把晒衣杆递给他。）儿子：那房子窗台窄，杆子撑不开，我下周买个衣架。母亲：楼下是卖菜的，人家过来借梯子，你帮我递一下。儿子：（走到门口）卖菜的今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.521671,
+              "semantic_similarity": 0.607596,
+              "excerpt": "她旅行回来，把弟弟小时候的旧靴子挂在门边。邻居误以为她在筹备杂货铺，问廊下的镜子卖多少钱。她给镜子倒扣过来，说那是房主留下的，真要拿走，等周日房主来收租再问。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-03-04",
+              "label": true,
+              "similarity": 0.480447,
+              "semantic_similarity": 0.594093,
+              "excerpt": "列车员把一张空车票藏在怀里，拿它可以下到时间走过的地方。她买来一枚枇杷送给七岁时的妹妹。妹妹转手交给街边的大白鹅，鹅咽下果子开口喊姐姐，立刻带她们去找小时候弄丢的门铃。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-01",
+              "label": true,
+              "similarity": 0.475652,
+              "semantic_similarity": 0.592979,
+              "excerpt": "奶奶的顶针是针尖国的王冠。阿拾睡熟后，顶针领来一队蜡烛骑士，求她帮忙找回被纸鱼叼走的国玺。原来纸鱼的小宝宝想拿国玺当枕头。阿拾给小鱼折了个摇篮，垫进一绺软线，纸鱼这才叼着国玺游了回",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-10",
+              "label": true,
+              "similarity": 0.492511,
+              "semantic_similarity": 0.546566,
+              "excerpt": "倒影王子出门时没有光，只好派一只会跑的镜匣去找奶奶。镜匣带他站到烛光前，对墙伸手。手挡住一部分本可直达墙面的光，墙上便有暗区；手靠近小烛焰，挡的方向范围更广，暗区也会变大。王子把灯",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.473973,
+              "semantic_similarity": 0.563757,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.234834,
+            "whole_article_semantics": 0.798356,
+            "lesson_contrast": -0.002931
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.361781,
+          "evidence": [
+            {
+              "feature": "life_episode",
+              "text": "回家",
+              "start": 22,
+              "end": 24,
+              "contribution": -0.10684,
+              "occurrences_in_other_regions": 3
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "爷爷",
+              "start": 104,
+              "end": 106,
+              "contribution": -0.068737,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "story_sequence",
+              "text": "第二天",
+              "start": 164,
+              "end": 167,
+              "contribution": -0.033986,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "emotion",
+              "text": "笑了",
+              "start": 194,
+              "end": 196,
+              "contribution": -0.026663,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_goal",
+              "text": "打算",
+              "start": 136,
+              "end": 138,
+              "contribution": -0.02281,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "子丢了牙却不",
+              "start": 42,
+              "end": 48,
+              "contribution": 0.022398,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:一个",
+              "text": "一个",
+              "start": 39,
+              "end": 41,
+              "contribution": -0.007884,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 209,
+              "end": 211,
+              "contribution": -0.00747,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.571386,
+              "semantic_similarity": 0.566514,
+              "excerpt": "（院子里。儿子正往箱子上缠胶带，母亲把晒衣杆递给他。）儿子：那房子窗台窄，杆子撑不开，我下周买个衣架。母亲：楼下是卖菜的，人家过来借梯子，你帮我递一下。儿子：（走到门口）卖菜的今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.521671,
+              "semantic_similarity": 0.607596,
+              "excerpt": "她旅行回来，把弟弟小时候的旧靴子挂在门边。邻居误以为她在筹备杂货铺，问廊下的镜子卖多少钱。她给镜子倒扣过来，说那是房主留下的，真要拿走，等周日房主来收租再问。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-03-04",
+              "label": false,
+              "similarity": 0.480447,
+              "semantic_similarity": 0.594093,
+              "excerpt": "列车员把一张空车票藏在怀里，拿它可以下到时间走过的地方。她买来一枚枇杷送给七岁时的妹妹。妹妹转手交给街边的大白鹅，鹅咽下果子开口喊姐姐，立刻带她们去找小时候弄丢的门铃。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-01",
+              "label": false,
+              "similarity": 0.475652,
+              "semantic_similarity": 0.592979,
+              "excerpt": "奶奶的顶针是针尖国的王冠。阿拾睡熟后，顶针领来一队蜡烛骑士，求她帮忙找回被纸鱼叼走的国玺。原来纸鱼的小宝宝想拿国玺当枕头。阿拾给小鱼折了个摇篮，垫进一绺软线，纸鱼这才叼着国玺游了回",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-10",
+              "label": true,
+              "similarity": 0.492511,
+              "semantic_similarity": 0.546566,
+              "excerpt": "倒影王子出门时没有光，只好派一只会跑的镜匣去找奶奶。镜匣带他站到烛光前，对墙伸手。手挡住一部分本可直达墙面的光，墙上便有暗区；手靠近小烛焰，挡的方向范围更广，暗区也会变大。王子把灯",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.473973,
+              "semantic_similarity": 0.563757,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.340292,
+            "whole_article_semantics": 0.012118,
+            "lesson_contrast": -0.033607
+          }
+        }
+      }
+    },
+    {
+      "id": "R02",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.174358,
+          "evidence": [
+            {
+              "feature": "inanimate_agency",
+              "text": "红线走进",
+              "start": 86,
+              "end": 90,
+              "contribution": 0.170263,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_opening",
+              "text": "那晚",
+              "start": 58,
+              "end": 60,
+              "contribution": -0.074477,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 39,
+              "end": 41,
+              "contribution": 0.0179,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:影子",
+              "text": "影子",
+              "start": 13,
+              "end": 15,
+              "contribution": 0.006779,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:的影",
+              "text": "的影",
+              "start": 80,
+              "end": 82,
+              "contribution": 0.006303,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-14",
+              "label": true,
+              "similarity": 0.261082,
+              "semantic_similarity": 0.560075,
+              "excerpt": "城门失踪那天，所有钥匙自己排成队，到修伞铺找一个叫早市的孩子。孩子正在试着卖父亲头一把修过的伞。钥匙们说城门出走前借走了三十把伞，可能是去给河对岸那座小岛挡雨。早市扎了只小竹筏过去",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-07",
+              "label": true,
+              "similarity": 0.149961,
+              "semantic_similarity": 0.605073,
+              "excerpt": "喂，给我留半口晚饭！窗台上的影子喊道。安若头一次听说影子也饿，给它剪了半只纸烙饼。影子吃完从墙上跳下来，把自己的黑外衣披到她身上，两人交换了整整一夜，谁也没发现安若溜去看了灯船。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.130581,
+              "semantic_similarity": 0.537977,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-12",
+              "label": false,
+              "similarity": 0.120759,
+              "semantic_similarity": 0.540927,
+              "excerpt": "周姐在搬家公司做了十二年账，离开那天领了一只用过三次的纸箱。她把几个抽屉翻遍，只有一份印反的通讯录要带走。徒弟问留这个做什么，她把电话簿翻到背面，上面是第一年手写的值班顺序，铅笔有",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.111111,
+              "semantic_similarity": 0.552781,
+              "excerpt": "熄灭的灯芯在镇上承包了小烟囱，想给寄住在风里的祖父带去一壶热汤。它向壁炉借火，却见点火后炉口先冒了烟。壁炉把一张薄纸举在炉口旁，等烟道暖了，薄纸便向里面偏。同样压力下热空气密度较小",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-15",
+              "label": true,
+              "similarity": 0.123009,
+              "semantic_similarity": 0.527354,
+              "excerpt": "白兔为祖母买生日蜡烛，走过隧道时听见石门又祝了一遍生日快乐。地底的鼠王解释，喊声遇到石壁会反射，反射声绕回耳朵需要时间；墙近时，反射声挨着原声，难分成两次。白兔想让祖母听得分明，便",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.201289,
+            "whole_article_semantics": 0.957237,
+            "lesson_contrast": 0.015832
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.53976,
+          "evidence": [
+            {
+              "feature": "story_opening",
+              "text": "那晚",
+              "start": 58,
+              "end": 60,
+              "contribution": -0.075989,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "inanimate_agency",
+              "text": "红线走进",
+              "start": 86,
+              "end": 90,
+              "contribution": 0.049726,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:一个",
+              "text": "一个",
+              "start": 50,
+              "end": 52,
+              "contribution": -0.008276,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:每天",
+              "text": "每天",
+              "start": 5,
+              "end": 7,
+              "contribution": -0.005762,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-14",
+              "label": false,
+              "similarity": 0.261082,
+              "semantic_similarity": 0.560075,
+              "excerpt": "城门失踪那天，所有钥匙自己排成队，到修伞铺找一个叫早市的孩子。孩子正在试着卖父亲头一把修过的伞。钥匙们说城门出走前借走了三十把伞，可能是去给河对岸那座小岛挡雨。早市扎了只小竹筏过去",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-07",
+              "label": false,
+              "similarity": 0.149961,
+              "semantic_similarity": 0.605073,
+              "excerpt": "喂，给我留半口晚饭！窗台上的影子喊道。安若头一次听说影子也饿，给它剪了半只纸烙饼。影子吃完从墙上跳下来，把自己的黑外衣披到她身上，两人交换了整整一夜，谁也没发现安若溜去看了灯船。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.130581,
+              "semantic_similarity": 0.537977,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-12",
+              "label": false,
+              "similarity": 0.120759,
+              "semantic_similarity": 0.540927,
+              "excerpt": "周姐在搬家公司做了十二年账，离开那天领了一只用过三次的纸箱。她把几个抽屉翻遍，只有一份印反的通讯录要带走。徒弟问留这个做什么，她把电话簿翻到背面，上面是第一年手写的值班顺序，铅笔有",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.111111,
+              "semantic_similarity": 0.552781,
+              "excerpt": "熄灭的灯芯在镇上承包了小烟囱，想给寄住在风里的祖父带去一壶热汤。它向壁炉借火，却见点火后炉口先冒了烟。壁炉把一张薄纸举在炉口旁，等烟道暖了，薄纸便向里面偏。同样压力下热空气密度较小",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-15",
+              "label": true,
+              "similarity": 0.123009,
+              "semantic_similarity": 0.527354,
+              "excerpt": "白兔为祖母买生日蜡烛，走过隧道时听见石门又祝了一遍生日快乐。地底的鼠王解释，喊声遇到石壁会反射，反射声绕回耳朵需要时间；墙近时，反射声挨着原声，难分成两次。白兔想让祖母听得分明，便",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.084863,
+            "whole_article_semantics": -0.443299,
+            "lesson_contrast": -0.011597
+          }
+        }
+      }
+    },
+    {
+      "id": "R03",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "unknown"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.371493,
+          "evidence": [
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 88,
+              "end": 90,
+              "contribution": 0.018258,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:年的",
+              "text": "年的",
+              "start": 71,
+              "end": 73,
+              "contribution": 0.00982,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:到一",
+              "text": "到一",
+              "start": 5,
+              "end": 7,
+              "contribution": 0.006283,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:来一",
+              "text": "来一",
+              "start": 34,
+              "end": 36,
+              "contribution": 0.005504,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-16",
+              "label": true,
+              "similarity": 0.0192,
+              "semantic_similarity": 0.643193,
+              "excerpt": "外婆寄来的包裹里有颗会数门窗的果核。它逢窗便数二，逢门便数一，数到第七百扇窗才开口说老家要拆了。我用铁勺把它种进院角。第二年这里多了一株槐树，树冠上挂着外婆家的旧窗户，推开仍能听见",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-05",
+              "label": true,
+              "similarity": 0.011369,
+              "semantic_similarity": 0.647755,
+              "excerpt": "木匠每天回家都少一只袜子。他守了一整夜，在床沿看见一个袜脚国来的纸人，攒袜子是为了给全村缝过冬的路。木匠把两只袜子都递给它。第二天床下长出街市，他光脚走下去，当上了村里第一个卖鞋底",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-16",
+              "label": true,
+              "similarity": 0.021067,
+              "semantic_similarity": 0.631079,
+              "excerpt": "书店寄给田野一张抄错地址的贺卡，卡上写的是给最年长的影子。麦垄把信扣下，以为去年第一棵麦苗投下的影子该当收件人。傍晚，一座退役的钟塔拄着檐角找过来，说自己空等生日问候等了十年。麦苗",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-03",
+              "label": true,
+              "similarity": 0.014009,
+              "semantic_similarity": 0.62955,
+              "excerpt": "药柜最下面的抽屉把自己的名字折了三折，藏到一包干花里。谁拉它，闻见花香就忘了要找什么。徒弟替师傅抓药时耽搁了半天，索性坐在柜边问它想要什么。抽屉告诉他，它听腻了师傅叫它三十二号，想",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-16",
+              "label": true,
+              "similarity": 0.012329,
+              "semantic_similarity": 0.628886,
+              "excerpt": "装着春风的木哨从铁匠的袖中滚下来，说自己在麦田边怎么吹也喊不回失散的弟弟。扫路的石碑让它找两根粗细接近的空管，对着开口试吹，再一点点缩短其中一根。气流使管内的空气柱振动，共鸣使某些",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-09",
+              "label": true,
+              "similarity": 0.011449,
+              "semantic_similarity": 0.614979,
+              "excerpt": "月亮把一截会唱歌的绳子借给阿芽，好让她呼唤沉进井底的羊群。阿芽牵住绳头，上下抖了一下，隆起的那一截沿绳子跑向远处，绑在绳上的红结却只上下动。小羊明白了，传到它脚边的是扰动，绳子没有",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.101493,
+            "whole_article_semantics": 1.264529,
+            "lesson_contrast": 0.00547
+          }
+        },
+        "popular_science": {
+          "verdict": "unknown",
+          "reason": "mixed_or_weak_evidence",
+          "score": -0.082997,
+          "evidence": [
+            {
+              "feature": "char:一只",
+              "text": "一只",
+              "start": 35,
+              "end": 37,
+              "contribution": 0.006479,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:走的",
+              "text": "走的",
+              "start": 39,
+              "end": 41,
+              "contribution": -0.005484,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-16",
+              "label": false,
+              "similarity": 0.0192,
+              "semantic_similarity": 0.643193,
+              "excerpt": "外婆寄来的包裹里有颗会数门窗的果核。它逢窗便数二，逢门便数一，数到第七百扇窗才开口说老家要拆了。我用铁勺把它种进院角。第二年这里多了一株槐树，树冠上挂着外婆家的旧窗户，推开仍能听见",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-05",
+              "label": false,
+              "similarity": 0.011369,
+              "semantic_similarity": 0.647755,
+              "excerpt": "木匠每天回家都少一只袜子。他守了一整夜，在床沿看见一个袜脚国来的纸人，攒袜子是为了给全村缝过冬的路。木匠把两只袜子都递给它。第二天床下长出街市，他光脚走下去，当上了村里第一个卖鞋底",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-16",
+              "label": false,
+              "similarity": 0.021067,
+              "semantic_similarity": 0.631079,
+              "excerpt": "书店寄给田野一张抄错地址的贺卡，卡上写的是给最年长的影子。麦垄把信扣下，以为去年第一棵麦苗投下的影子该当收件人。傍晚，一座退役的钟塔拄着檐角找过来，说自己空等生日问候等了十年。麦苗",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-03",
+              "label": false,
+              "similarity": 0.014009,
+              "semantic_similarity": 0.62955,
+              "excerpt": "药柜最下面的抽屉把自己的名字折了三折，藏到一包干花里。谁拉它，闻见花香就忘了要找什么。徒弟替师傅抓药时耽搁了半天，索性坐在柜边问它想要什么。抽屉告诉他，它听腻了师傅叫它三十二号，想",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-16",
+              "label": true,
+              "similarity": 0.012329,
+              "semantic_similarity": 0.628886,
+              "excerpt": "装着春风的木哨从铁匠的袖中滚下来，说自己在麦田边怎么吹也喊不回失散的弟弟。扫路的石碑让它找两根粗细接近的空管，对着开口试吹，再一点点缩短其中一根。气流使管内的空气柱振动，共鸣使某些",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-09",
+              "label": true,
+              "similarity": 0.011449,
+              "semantic_similarity": 0.614979,
+              "excerpt": "月亮把一截会唱歌的绳子借给阿芽，好让她呼唤沉进井底的羊群。阿芽牵住绳头，上下抖了一下，隆起的那一截沿绳子跑向远处，绑在绳上的红结却只上下动。小羊明白了，传到它脚边的是扰动，绳子没有",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.071145,
+            "whole_article_semantics": -0.008051,
+            "lesson_contrast": -0.003801
+          }
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.522194,
+          "evidence": [
+            {
+              "feature": "story_sequence",
+              "text": "后来",
+              "start": 61,
+              "end": 63,
+              "contribution": 0.050616,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_goal",
+              "text": "只好",
+              "start": 45,
+              "end": 47,
+              "contribution": 0.049433,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 21,
+              "end": 23,
+              "contribution": -0.008117,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:回去",
+              "text": "回去",
+              "start": 108,
+              "end": 110,
+              "contribution": 0.005523,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-09",
+              "label": true,
+              "similarity": 0.235448,
+              "semantic_similarity": 0.537493,
+              "excerpt": "下晚班的灯泡拐进巷口时，踩到了一个落单的句号。小东西见人就坐下，以为每条路都在它脚边结束，后面的行人跟着停在雨里。灯泡把它领到餐馆，答应替它找一句真正需要结尾的话。老板试着读出半张",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-14",
+              "label": true,
+              "similarity": 0.115533,
+              "semantic_similarity": 0.61002,
+              "excerpt": "城门失踪那天，所有钥匙自己排成队，到修伞铺找一个叫早市的孩子。孩子正在试着卖父亲头一把修过的伞。钥匙们说城门出走前借走了三十把伞，可能是去给河对岸那座小岛挡雨。早市扎了只小竹筏过去",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-02",
+              "label": false,
+              "similarity": 0.1528,
+              "semantic_similarity": 0.529261,
+              "excerpt": "全队回城那晚，修车铺还营业。小林把装满泥的水壶交给师傅，才认出那个替他们拉回断轴车的人是师傅的女儿。四个人站在卷帘门下商量结账，商量到最后决定明早各带一份早餐来碰面。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-04-04",
+              "label": true,
+              "similarity": 0.111111,
+              "semantic_similarity": 0.587054,
+              "excerpt": "守枕头的花妖有封急信要送给树顶的朋友，人却太小够不到挂篮。吊铃婆摘下裙上的轮子，把绳子绕过轮缘，一端接上篮子。往下拉另一头，篮子就向上升，固定在原处的滑轮主要改变施力方向。花妖终于",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-05",
+              "label": true,
+              "similarity": 0.116796,
+              "semantic_similarity": 0.571837,
+              "excerpt": "木匠每天回家都少一只袜子。他守了一整夜，在床沿看见一个袜脚国来的纸人，攒袜子是为了给全村缝过冬的路。木匠把两只袜子都递给它。第二天床下长出街市，他光脚走下去，当上了村里第一个卖鞋底",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-06",
+              "label": true,
+              "similarity": 0.117305,
+              "semantic_similarity": 0.570851,
+              "excerpt": "蜡笔每天在白纸上画一个家，自己却只能睡在纸盒里。小伞妖想了个法子，让它给自己画一扇门，趁风把纸吹立时跳进去。后来人们打开纸盒，只看见桌上一排白纸，每张都等着有人来画客人。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": 0.153831,
+            "whole_article_semantics": 1.358464,
+            "lesson_contrast": 0.009899
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.401503,
+          "evidence": [
+            {
+              "feature": "story_sequence",
+              "text": "后来",
+              "start": 61,
+              "end": 63,
+              "contribution": -0.03906,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_goal",
+              "text": "只好",
+              "start": 45,
+              "end": 47,
+              "contribution": -0.026216,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 21,
+              "end": 23,
+              "contribution": -0.009049,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:井底",
+              "text": "井底",
+              "start": 5,
+              "end": 7,
+              "contribution": 0.006433,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-09",
+              "label": false,
+              "similarity": 0.235448,
+              "semantic_similarity": 0.537493,
+              "excerpt": "下晚班的灯泡拐进巷口时，踩到了一个落单的句号。小东西见人就坐下，以为每条路都在它脚边结束，后面的行人跟着停在雨里。灯泡把它领到餐馆，答应替它找一句真正需要结尾的话。老板试着读出半张",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-14",
+              "label": false,
+              "similarity": 0.115533,
+              "semantic_similarity": 0.61002,
+              "excerpt": "城门失踪那天，所有钥匙自己排成队，到修伞铺找一个叫早市的孩子。孩子正在试着卖父亲头一把修过的伞。钥匙们说城门出走前借走了三十把伞，可能是去给河对岸那座小岛挡雨。早市扎了只小竹筏过去",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-02",
+              "label": false,
+              "similarity": 0.1528,
+              "semantic_similarity": 0.529261,
+              "excerpt": "全队回城那晚，修车铺还营业。小林把装满泥的水壶交给师傅，才认出那个替他们拉回断轴车的人是师傅的女儿。四个人站在卷帘门下商量结账，商量到最后决定明早各带一份早餐来碰面。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-04-04",
+              "label": true,
+              "similarity": 0.111111,
+              "semantic_similarity": 0.587054,
+              "excerpt": "守枕头的花妖有封急信要送给树顶的朋友，人却太小够不到挂篮。吊铃婆摘下裙上的轮子，把绳子绕过轮缘，一端接上篮子。往下拉另一头，篮子就向上升，固定在原处的滑轮主要改变施力方向。花妖终于",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-05",
+              "label": false,
+              "similarity": 0.116796,
+              "semantic_similarity": 0.571837,
+              "excerpt": "木匠每天回家都少一只袜子。他守了一整夜，在床沿看见一个袜脚国来的纸人，攒袜子是为了给全村缝过冬的路。木匠把两只袜子都递给它。第二天床下长出街市，他光脚走下去，当上了村里第一个卖鞋底",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-06",
+              "label": false,
+              "similarity": 0.117305,
+              "semantic_similarity": 0.570851,
+              "excerpt": "蜡笔每天在白纸上画一个家，自己却只能睡在纸盒里。小伞妖想了个法子，让它给自己画一扇门，趁风把纸吹立时跳进去。后来人们打开纸盒，只看见桌上一排白纸，每张都等着有人来画客人。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": -0.139833,
+            "whole_article_semantics": -0.253014,
+            "lesson_contrast": -0.008655
+          }
+        }
+      }
+    },
+    {
+      "id": "R05",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -1.199813,
+          "evidence": [
+            {
+              "feature": "grounded_scenes_without_fantasy",
+              "text": "值班",
+              "start": 27,
+              "end": 29,
+              "contribution": -0.17746,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "routine_task",
+              "text": "编号",
+              "start": 110,
+              "end": 112,
+              "contribution": -0.096768,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "civil_procedure",
+              "text": "值班",
+              "start": 114,
+              "end": 116,
+              "contribution": -0.081079,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "embedded_art",
+              "text": "台上",
+              "start": 64,
+              "end": 66,
+              "contribution": -0.04618,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 75,
+              "end": 77,
+              "contribution": 0.018232,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.643131,
+              "semantic_similarity": 0.571053,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.523189,
+              "semantic_similarity": 0.636891,
+              "excerpt": "午后楼里的火警铃响了不到一分钟。保安让住户先从西楼梯出去，谁也不能回头拿东西。阿梅出门时还捏着一张水费单，下了楼才发现鞋穿反了。她在墙脚坐了片刻，把单子翻过来记下了物业留下的电话号",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.518796,
+              "semantic_similarity": 0.604801,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.457502,
+              "semantic_similarity": 0.656608,
+              "excerpt": "周二，工人拆掉了操场边的老电话亭。班里的小柯去借板车，说亭子旁的一块铜牌是他外公刻的。负责人查了旧档案，把铜牌编号交学校保管。小柯用铅笔拓了一张字样，折进了给外公的信里。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-03-08",
+              "label": false,
+              "similarity": 0.461947,
+              "semantic_similarity": 0.554444,
+              "excerpt": "运营记录记着，二月第一周旧冷库里只剩三袋糖。采购员先到隔壁面包店借了一袋，怕忘了还，就在每天最早一班的送货单上打星号。月底对账时老板认出来了，自掏腰包把剩下的几包都买走，说要招待小",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-10",
+              "label": false,
+              "similarity": 0.397778,
+              "semantic_similarity": 0.563762,
+              "excerpt": "答记者问时，修桥队长把损坏的旧闸门叫作“啃吃船票的铁鹤”。当地报纸第二天只在照片下用了这几个字。报道还列出临时渡轮的启用时间，注明这两趟车可以用上月买的通勤票。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": -0.422915,
+            "whole_article_semantics": -0.717199,
+            "lesson_contrast": -0.059699
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.76945,
+          "evidence": [
+            {
+              "feature": "civil_procedure",
+              "text": "值班",
+              "start": 27,
+              "end": 29,
+              "contribution": -0.087765,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "routine_task",
+              "text": "编号",
+              "start": 110,
+              "end": 112,
+              "contribution": -0.069709,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "embedded_art",
+              "text": "台上",
+              "start": 64,
+              "end": 66,
+              "contribution": -0.047471,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "grounded_scenes_without_fantasy",
+              "text": "值班",
+              "start": 114,
+              "end": 116,
+              "contribution": 0.011031,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:看见",
+              "text": "看见",
+              "start": 123,
+              "end": 125,
+              "contribution": -0.008799,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:钥匙",
+              "text": "钥匙",
+              "start": 10,
+              "end": 12,
+              "contribution": -0.007249,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:已经",
+              "text": "已经",
+              "start": 44,
+              "end": 46,
+              "contribution": -0.005429,
+              "occurrences_in_other_regions": 1
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.643131,
+              "semantic_similarity": 0.571053,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.523189,
+              "semantic_similarity": 0.636891,
+              "excerpt": "午后楼里的火警铃响了不到一分钟。保安让住户先从西楼梯出去，谁也不能回头拿东西。阿梅出门时还捏着一张水费单，下了楼才发现鞋穿反了。她在墙脚坐了片刻，把单子翻过来记下了物业留下的电话号",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.518796,
+              "semantic_similarity": 0.604801,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.457502,
+              "semantic_similarity": 0.656608,
+              "excerpt": "周二，工人拆掉了操场边的老电话亭。班里的小柯去借板车，说亭子旁的一块铜牌是他外公刻的。负责人查了旧档案，把铜牌编号交学校保管。小柯用铅笔拓了一张字样，折进了给外公的信里。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-03-08",
+              "label": false,
+              "similarity": 0.461947,
+              "semantic_similarity": 0.554444,
+              "excerpt": "运营记录记着，二月第一周旧冷库里只剩三袋糖。采购员先到隔壁面包店借了一袋，怕忘了还，就在每天最早一班的送货单上打星号。月底对账时老板认出来了，自掏腰包把剩下的几包都买走，说要招待小",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-10",
+              "label": false,
+              "similarity": 0.397778,
+              "semantic_similarity": 0.563762,
+              "excerpt": "答记者问时，修桥队长把损坏的旧闸门叫作“啃吃船票的铁鹤”。当地报纸第二天只在照片下用了这几个字。报道还列出临时渡轮的启用时间，注明这两趟车可以用上月买的通勤票。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": -0.336491,
+            "whole_article_semantics": -0.345534,
+            "lesson_contrast": -0.087425
+          }
+        }
+      }
+    },
+    {
+      "id": "R06",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.198149,
+          "evidence": [
+            {
+              "feature": "story_opening",
+              "text": "那天",
+              "start": 59,
+              "end": 61,
+              "contribution": -0.074477,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "外婆",
+              "start": 0,
+              "end": 2,
+              "contribution": 0.071365,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "embedded_art",
+              "text": "书",
+              "start": 77,
+              "end": 78,
+              "contribution": -0.058187,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_sequence",
+              "text": "后来",
+              "start": 207,
+              "end": 209,
+              "contribution": 0.050616,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 194,
+              "end": 196,
+              "contribution": 0.017282,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:原来",
+              "text": "原来",
+              "start": 81,
+              "end": 83,
+              "contribution": 0.006344,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-03",
+              "label": true,
+              "similarity": 0.489705,
+              "semantic_similarity": 0.626368,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-01",
+              "label": false,
+              "similarity": 0.34387,
+              "semantic_similarity": 0.56932,
+              "excerpt": "区里的渡口撤并后，一块写着“鲤鱼借船”的木匾送进了文化站。有人想把它放在大厅，说明老街曾怎样迎接外乡人。做过船工的赵姨认出那是从前戏班带来的道具，她翻出一张后台照片，木匾就横在两个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-09",
+              "label": true,
+              "similarity": 0.360213,
+              "semantic_similarity": 0.516056,
+              "excerpt": "戏开场前，演布景的山脊要求和主角换一个位置。它站在台后看了二十年冒险，想自己走到故事末尾。没人同意，它只得从幕布缝里爬出去，把一段从未建成的台阶借给舞台管理员。台阶把整个戏院送到上",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-16",
+              "label": true,
+              "similarity": 0.269175,
+              "semantic_similarity": 0.653478,
+              "excerpt": "外婆寄来的包裹里有颗会数门窗的果核。它逢窗便数二，逢门便数一，数到第七百扇窗才开口说老家要拆了。我用铁勺把它种进院角。第二年这里多了一株槐树，树冠上挂着外婆家的旧窗户，推开仍能听见",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-13",
+              "label": false,
+              "similarity": 0.326052,
+              "semantic_similarity": 0.54804,
+              "excerpt": "我最喜欢书里那句“兔子把夜晚装进围巾”。朗读剧删去了它，只让演员披一块黑布站到前排。第三场的灯光却很合适，台下能看见布的纹路开开合合，像已经看得很熟的一页插图。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-05",
+              "label": false,
+              "similarity": 0.307807,
+              "semantic_similarity": 0.556135,
+              "excerpt": "社团做宣传图时，有人把食堂旁边的梧桐画成一头坐着歇气的象。画发出去那天，校门口来了两位手拿剪报的校友，说他们记得从前这地方是小卖部，树是后来栽的。做图的女生带他们绕到后窗，找出老照",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.074569,
+            "whole_article_semantics": -0.281988,
+            "lesson_contrast": 0.00927
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.698528,
+          "evidence": [
+            {
+              "feature": "story_opening",
+              "text": "那天",
+              "start": 59,
+              "end": 61,
+              "contribution": -0.075989,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "embedded_art",
+              "text": "书",
+              "start": 77,
+              "end": 78,
+              "contribution": -0.059813,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "外婆",
+              "start": 0,
+              "end": 2,
+              "contribution": -0.04817,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_sequence",
+              "text": "后来",
+              "start": 207,
+              "end": 209,
+              "contribution": -0.03906,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 194,
+              "end": 196,
+              "contribution": -0.007686,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:看见",
+              "text": "看见",
+              "start": 146,
+              "end": 148,
+              "contribution": -0.006512,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:有一",
+              "text": "有一",
+              "start": 104,
+              "end": 106,
+              "contribution": -0.005885,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-03",
+              "label": false,
+              "similarity": 0.489705,
+              "semantic_similarity": 0.626368,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-01",
+              "label": false,
+              "similarity": 0.34387,
+              "semantic_similarity": 0.56932,
+              "excerpt": "区里的渡口撤并后，一块写着“鲤鱼借船”的木匾送进了文化站。有人想把它放在大厅，说明老街曾怎样迎接外乡人。做过船工的赵姨认出那是从前戏班带来的道具，她翻出一张后台照片，木匾就横在两个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-09",
+              "label": false,
+              "similarity": 0.360213,
+              "semantic_similarity": 0.516056,
+              "excerpt": "戏开场前，演布景的山脊要求和主角换一个位置。它站在台后看了二十年冒险，想自己走到故事末尾。没人同意，它只得从幕布缝里爬出去，把一段从未建成的台阶借给舞台管理员。台阶把整个戏院送到上",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-16",
+              "label": false,
+              "similarity": 0.269175,
+              "semantic_similarity": 0.653478,
+              "excerpt": "外婆寄来的包裹里有颗会数门窗的果核。它逢窗便数二，逢门便数一，数到第七百扇窗才开口说老家要拆了。我用铁勺把它种进院角。第二年这里多了一株槐树，树冠上挂着外婆家的旧窗户，推开仍能听见",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-13",
+              "label": false,
+              "similarity": 0.326052,
+              "semantic_similarity": 0.54804,
+              "excerpt": "我最喜欢书里那句“兔子把夜晚装进围巾”。朗读剧删去了它，只让演员披一块黑布站到前排。第三场的灯光却很合适，台下能看见布的纹路开开合合，像已经看得很熟的一页插图。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-05",
+              "label": false,
+              "similarity": 0.307807,
+              "semantic_similarity": 0.556135,
+              "excerpt": "社团做宣传图时，有人把食堂旁边的梧桐画成一头坐着歇气的象。画发出去那天，校门口来了两位手拿剪报的校友，说他们记得从前这地方是小卖部，树是后来栽的。做图的女生带他们绕到后窗，找出老照",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.322902,
+            "whole_article_semantics": -0.344603,
+            "lesson_contrast": -0.031023
+          }
+        }
+      }
+    },
+    {
+      "id": "R07",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.653019,
+          "evidence": [
+            {
+              "feature": "embedded_art",
+              "text": "演出",
+              "start": 2,
+              "end": 4,
+              "contribution": -0.04618,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "instructions",
+              "text": "工作人员",
+              "start": 68,
+              "end": 72,
+              "contribution": 0.025258,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 20,
+              "end": 22,
+              "contribution": -0.008117,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-13",
+              "label": false,
+              "similarity": 0.24,
+              "semantic_similarity": 0.524645,
+              "excerpt": "我最喜欢书里那句“兔子把夜晚装进围巾”。朗读剧删去了它，只让演员披一块黑布站到前排。第三场的灯光却很合适，台下能看见布的纹路开开合合，像已经看得很熟的一页插图。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-16",
+              "label": true,
+              "similarity": 0.226436,
+              "semantic_similarity": 0.508517,
+              "excerpt": "书店寄给田野一张抄错地址的贺卡，卡上写的是给最年长的影子。麦垄把信扣下，以为去年第一棵麦苗投下的影子该当收件人。傍晚，一座退役的钟塔拄着檐角找过来，说自己空等生日问候等了十年。麦苗",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-09",
+              "label": true,
+              "similarity": 0.190598,
+              "semantic_similarity": 0.540725,
+              "excerpt": "戏开场前，演布景的山脊要求和主角换一个位置。它站在台后看了二十年冒险，想自己走到故事末尾。没人同意，它只得从幕布缝里爬出去，把一段从未建成的台阶借给舞台管理员。台阶把整个戏院送到上",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-09",
+              "label": false,
+              "similarity": 0.153333,
+              "semantic_similarity": 0.573168,
+              "excerpt": "评委在同一面留言墙写了两句意见，一句是“豆子在舞台上称王”，另一句是“写不清楚人物在害怕什么”。她为这组孩子保留了下一轮的排练场。她改了几次开放时段，直到其他参赛队都能在开门后的半",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.158821,
+              "semantic_similarity": 0.5638,
+              "excerpt": "停业两年的戏院周日试营业，入口只开了朝河的一扇门。修鞋的许叔排在我前面，进场后却没有找座位，站在最后一排听完了整场。散场时他指着左边的楼梯，说从前有人在这里卖橘子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.124063,
+              "semantic_similarity": 0.617974,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.003742,
+            "whole_article_semantics": -0.655704,
+            "lesson_contrast": -0.001057
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.797512,
+          "evidence": [
+            {
+              "feature": "embedded_art",
+              "text": "演出",
+              "start": 2,
+              "end": 4,
+              "contribution": -0.047471,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "instructions",
+              "text": "工作人员",
+              "start": 68,
+              "end": 72,
+              "contribution": -0.031288,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:第一",
+              "text": "第一",
+              "start": 59,
+              "end": 61,
+              "contribution": -0.011825,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 20,
+              "end": 22,
+              "contribution": -0.009049,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-13",
+              "label": false,
+              "similarity": 0.24,
+              "semantic_similarity": 0.524645,
+              "excerpt": "我最喜欢书里那句“兔子把夜晚装进围巾”。朗读剧删去了它，只让演员披一块黑布站到前排。第三场的灯光却很合适，台下能看见布的纹路开开合合，像已经看得很熟的一页插图。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-16",
+              "label": false,
+              "similarity": 0.226436,
+              "semantic_similarity": 0.508517,
+              "excerpt": "书店寄给田野一张抄错地址的贺卡，卡上写的是给最年长的影子。麦垄把信扣下，以为去年第一棵麦苗投下的影子该当收件人。傍晚，一座退役的钟塔拄着檐角找过来，说自己空等生日问候等了十年。麦苗",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-09",
+              "label": false,
+              "similarity": 0.190598,
+              "semantic_similarity": 0.540725,
+              "excerpt": "戏开场前，演布景的山脊要求和主角换一个位置。它站在台后看了二十年冒险，想自己走到故事末尾。没人同意，它只得从幕布缝里爬出去，把一段从未建成的台阶借给舞台管理员。台阶把整个戏院送到上",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-09",
+              "label": false,
+              "similarity": 0.153333,
+              "semantic_similarity": 0.573168,
+              "excerpt": "评委在同一面留言墙写了两句意见，一句是“豆子在舞台上称王”，另一句是“写不清楚人物在害怕什么”。她为这组孩子保留了下一轮的排练场。她改了几次开放时段，直到其他参赛队都能在开门后的半",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.158821,
+              "semantic_similarity": 0.5638,
+              "excerpt": "停业两年的戏院周日试营业，入口只开了朝河的一扇门。修鞋的许叔排在我前面，进场后却没有找座位，站在最后一排听完了整场。散场时他指着左边的楼梯，说从前有人在这里卖橘子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.124063,
+              "semantic_similarity": 0.617974,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.171095,
+            "whole_article_semantics": -0.600671,
+            "lesson_contrast": -0.025746
+          }
+        }
+      }
+    },
+    {
+      "id": "R08",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.245299,
+          "evidence": [
+            {
+              "feature": "story_goal",
+              "text": "只好",
+              "start": 75,
+              "end": 77,
+              "contribution": 0.049433,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "life_episode",
+              "text": "父亲",
+              "start": 10,
+              "end": 12,
+              "contribution": 0.007838,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-06",
+              "label": true,
+              "similarity": 0.242113,
+              "semantic_similarity": 0.591448,
+              "excerpt": "候车亭早上照旧报站，只是今天最晚的一班开往没人记得的星期八。值班员拿着检修本走进车门，车里站着一排积攒了五十年的迟到者。他们请她给家里捎个消息，说自己当年也确实在赶路。值班员想了个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.179027,
+              "semantic_similarity": 0.683575,
+              "excerpt": "（院子里。儿子正往箱子上缠胶带，母亲把晒衣杆递给他。）儿子：那房子窗台窄，杆子撑不开，我下周买个衣架。母亲：楼下是卖菜的，人家过来借梯子，你帮我递一下。儿子：（走到门口）卖菜的今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-01",
+              "label": true,
+              "similarity": 0.222222,
+              "semantic_similarity": 0.549243,
+              "excerpt": "奶奶的顶针是针尖国的王冠。阿拾睡熟后，顶针领来一队蜡烛骑士，求她帮忙找回被纸鱼叼走的国玺。原来纸鱼的小宝宝想拿国玺当枕头。阿拾给小鱼折了个摇篮，垫进一绺软线，纸鱼这才叼着国玺游了回",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-06",
+              "label": false,
+              "similarity": 0.17798,
+              "semantic_similarity": 0.606314,
+              "excerpt": "女儿：刚才去楼上敲门，王姨已经搬走了。父亲：（把长凳挪回墙边）她托我收两封信，收到就打电话。女儿：昨天为什么没请她到家里坐一会儿？父亲：我想她还会再来借凳子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.165337,
+              "semantic_similarity": 0.59759,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-02",
+              "label": false,
+              "similarity": 0.14,
+              "semantic_similarity": 0.633242,
+              "excerpt": "全队回城那晚，修车铺还营业。小林把装满泥的水壶交给师傅，才认出那个替他们拉回断轴车的人是师傅的女儿。四个人站在卷帘门下商量结账，商量到最后决定明早各带一份早餐来碰面。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": 0.10606,
+            "whole_article_semantics": -0.350634,
+            "lesson_contrast": -0.000724
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.834326,
+          "evidence": [
+            {
+              "feature": "life_episode",
+              "text": "父亲",
+              "start": 10,
+              "end": 12,
+              "contribution": -0.053856,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_goal",
+              "text": "只好",
+              "start": 75,
+              "end": 77,
+              "contribution": -0.026216,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-06",
+              "label": false,
+              "similarity": 0.242113,
+              "semantic_similarity": 0.591448,
+              "excerpt": "候车亭早上照旧报站，只是今天最晚的一班开往没人记得的星期八。值班员拿着检修本走进车门，车里站着一排积攒了五十年的迟到者。他们请她给家里捎个消息，说自己当年也确实在赶路。值班员想了个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.179027,
+              "semantic_similarity": 0.683575,
+              "excerpt": "（院子里。儿子正往箱子上缠胶带，母亲把晒衣杆递给他。）儿子：那房子窗台窄，杆子撑不开，我下周买个衣架。母亲：楼下是卖菜的，人家过来借梯子，你帮我递一下。儿子：（走到门口）卖菜的今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-01",
+              "label": false,
+              "similarity": 0.222222,
+              "semantic_similarity": 0.549243,
+              "excerpt": "奶奶的顶针是针尖国的王冠。阿拾睡熟后，顶针领来一队蜡烛骑士，求她帮忙找回被纸鱼叼走的国玺。原来纸鱼的小宝宝想拿国玺当枕头。阿拾给小鱼折了个摇篮，垫进一绺软线，纸鱼这才叼着国玺游了回",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-06",
+              "label": false,
+              "similarity": 0.17798,
+              "semantic_similarity": 0.606314,
+              "excerpt": "女儿：刚才去楼上敲门，王姨已经搬走了。父亲：（把长凳挪回墙边）她托我收两封信，收到就打电话。女儿：昨天为什么没请她到家里坐一会儿？父亲：我想她还会再来借凳子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.165337,
+              "semantic_similarity": 0.59759,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-02",
+              "label": false,
+              "similarity": 0.14,
+              "semantic_similarity": 0.633242,
+              "excerpt": "全队回城那晚，修车铺还营业。小林把装满泥的水壶交给师傅，才认出那个替他们拉回断轴车的人是师傅的女儿。四个人站在卷帘门下商量结账，商量到最后决定明早各带一份早餐来碰面。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": -0.141579,
+            "whole_article_semantics": -0.670023,
+            "lesson_contrast": -0.022724
+          }
+        }
+      }
+    },
+    {
+      "id": "R09",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -1.04705,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "物业",
+              "start": 66,
+              "end": 68,
+              "contribution": -0.096768,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "life_episode",
+              "text": "下班",
+              "start": 55,
+              "end": 57,
+              "contribution": 0.007838,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.30538,
+              "semantic_similarity": 0.602817,
+              "excerpt": "（院子里。儿子正往箱子上缠胶带，母亲把晒衣杆递给他。）儿子：那房子窗台窄，杆子撑不开，我下周买个衣架。母亲：楼下是卖菜的，人家过来借梯子，你帮我递一下。儿子：（走到门口）卖菜的今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-06",
+              "label": false,
+              "similarity": 0.285927,
+              "semantic_similarity": 0.579263,
+              "excerpt": "女儿：刚才去楼上敲门，王姨已经搬走了。父亲：（把长凳挪回墙边）她托我收两封信，收到就打电话。女儿：昨天为什么没请她到家里坐一会儿？父亲：我想她还会再来借凳子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-06",
+              "label": true,
+              "similarity": 0.294094,
+              "semantic_similarity": 0.545231,
+              "excerpt": "候车亭早上照旧报站，只是今天最晚的一班开往没人记得的星期八。值班员拿着检修本走进车门，车里站着一排积攒了五十年的迟到者。他们请她给家里捎个消息，说自己当年也确实在赶路。值班员想了个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.222222,
+              "semantic_similarity": 0.604443,
+              "excerpt": "她旅行回来，把弟弟小时候的旧靴子挂在门边。邻居误以为她在筹备杂货铺，问廊下的镜子卖多少钱。她给镜子倒扣过来，说那是房主留下的，真要拿走，等周日房主来收租再问。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.24,
+              "semantic_similarity": 0.572278,
+              "excerpt": "午后楼里的火警铃响了不到一分钟。保安让住户先从西楼梯出去，谁也不能回头拿东西。阿梅出门时还捏着一张水费单，下了楼才发现鞋穿反了。她在墙脚坐了片刻，把单子翻过来记下了物业留下的电话号",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.216472,
+              "semantic_similarity": 0.556884,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": -0.058591,
+            "whole_article_semantics": -0.968119,
+            "lesson_contrast": -0.02034
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.698223,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "物业",
+              "start": 66,
+              "end": 68,
+              "contribution": -0.069709,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "life_episode",
+              "text": "下班",
+              "start": 55,
+              "end": 57,
+              "contribution": -0.053856,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:一次",
+              "text": "一次",
+              "start": 70,
+              "end": 72,
+              "contribution": -0.006211,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.30538,
+              "semantic_similarity": 0.602817,
+              "excerpt": "（院子里。儿子正往箱子上缠胶带，母亲把晒衣杆递给他。）儿子：那房子窗台窄，杆子撑不开，我下周买个衣架。母亲：楼下是卖菜的，人家过来借梯子，你帮我递一下。儿子：（走到门口）卖菜的今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-06",
+              "label": false,
+              "similarity": 0.285927,
+              "semantic_similarity": 0.579263,
+              "excerpt": "女儿：刚才去楼上敲门，王姨已经搬走了。父亲：（把长凳挪回墙边）她托我收两封信，收到就打电话。女儿：昨天为什么没请她到家里坐一会儿？父亲：我想她还会再来借凳子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-06",
+              "label": false,
+              "similarity": 0.294094,
+              "semantic_similarity": 0.545231,
+              "excerpt": "候车亭早上照旧报站，只是今天最晚的一班开往没人记得的星期八。值班员拿着检修本走进车门，车里站着一排积攒了五十年的迟到者。他们请她给家里捎个消息，说自己当年也确实在赶路。值班员想了个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.222222,
+              "semantic_similarity": 0.604443,
+              "excerpt": "她旅行回来，把弟弟小时候的旧靴子挂在门边。邻居误以为她在筹备杂货铺，问廊下的镜子卖多少钱。她给镜子倒扣过来，说那是房主留下的，真要拿走，等周日房主来收租再问。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.24,
+              "semantic_similarity": 0.572278,
+              "excerpt": "午后楼里的火警铃响了不到一分钟。保安让住户先从西楼梯出去，谁也不能回头拿东西。阿梅出门时还捏着一张水费单，下了楼才发现鞋穿反了。她在墙脚坐了片刻，把单子翻过来记下了物业留下的电话号",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.216472,
+              "semantic_similarity": 0.556884,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            }
+          ],
+          "score_components": {
+            "article_features": -0.202133,
+            "whole_article_semantics": -0.455006,
+            "lesson_contrast": -0.041084
+          }
+        }
+      }
+    },
+    {
+      "id": "R10",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.598207,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "保安",
+              "start": 33,
+              "end": 35,
+              "contribution": -0.096768,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "embedded_art",
+              "text": "台上",
+              "start": 1,
+              "end": 3,
+              "contribution": -0.04618,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "比分更",
+              "start": 11,
+              "end": 14,
+              "contribution": -0.033321,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.468618,
+              "semantic_similarity": 0.629122,
+              "excerpt": "停业两年的戏院周日试营业，入口只开了朝河的一扇门。修鞋的许叔排在我前面，进场后却没有找座位，站在最后一排听完了整场。散场时他指着左边的楼梯，说从前有人在这里卖橘子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.356472,
+              "semantic_similarity": 0.548674,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.258142,
+              "semantic_similarity": 0.667602,
+              "excerpt": "午后楼里的火警铃响了不到一分钟。保安让住户先从西楼梯出去，谁也不能回头拿东西。阿梅出门时还捏着一张水费单，下了楼才发现鞋穿反了。她在墙脚坐了片刻，把单子翻过来记下了物业留下的电话号",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-13",
+              "label": false,
+              "similarity": 0.2464,
+              "semantic_similarity": 0.589354,
+              "excerpt": "我最喜欢书里那句“兔子把夜晚装进围巾”。朗读剧删去了它，只让演员披一块黑布站到前排。第三场的灯光却很合适，台下能看见布的纹路开开合合，像已经看得很熟的一页插图。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-13",
+              "label": false,
+              "similarity": 0.221677,
+              "semantic_similarity": 0.554128,
+              "excerpt": "“我在车站捡到一把能打开海的钥匙”是展厅里印得最大的一句诗。策展人把它放在最后，前一面墙全是诗人亲手画的车站平面图。我更愿意先看图，那些站台的长度有涂改痕迹，像写诗时几次改动的停顿",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-11",
+              "label": false,
+              "similarity": 0.222222,
+              "semantic_similarity": 0.52708,
+              "excerpt": "市里的旧排水沟一夜之间吞下三场雨，这是编辑为版面定的标题。正文提到，路口封闭了六小时，积水退去后公交恢复原线。摄影师想拍一张孩子跨过水洼的照片，等到天黑，只拍到一个把裤腿卷得很高的",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.127473,
+            "whole_article_semantics": -0.433548,
+            "lesson_contrast": -0.037186
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.804246,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "保安",
+              "start": 33,
+              "end": 35,
+              "contribution": -0.069709,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "embedded_art",
+              "text": "台上",
+              "start": 1,
+              "end": 3,
+              "contribution": -0.047471,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "比分更",
+              "start": 11,
+              "end": 14,
+              "contribution": 0.025742,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:最后",
+              "text": "最后",
+              "start": 3,
+              "end": 5,
+              "contribution": -0.006088,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:钥匙",
+              "text": "钥匙",
+              "start": 39,
+              "end": 41,
+              "contribution": -0.005584,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.468618,
+              "semantic_similarity": 0.629122,
+              "excerpt": "停业两年的戏院周日试营业，入口只开了朝河的一扇门。修鞋的许叔排在我前面，进场后却没有找座位，站在最后一排听完了整场。散场时他指着左边的楼梯，说从前有人在这里卖橘子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.356472,
+              "semantic_similarity": 0.548674,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.258142,
+              "semantic_similarity": 0.667602,
+              "excerpt": "午后楼里的火警铃响了不到一分钟。保安让住户先从西楼梯出去，谁也不能回头拿东西。阿梅出门时还捏着一张水费单，下了楼才发现鞋穿反了。她在墙脚坐了片刻，把单子翻过来记下了物业留下的电话号",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-13",
+              "label": false,
+              "similarity": 0.2464,
+              "semantic_similarity": 0.589354,
+              "excerpt": "我最喜欢书里那句“兔子把夜晚装进围巾”。朗读剧删去了它，只让演员披一块黑布站到前排。第三场的灯光却很合适，台下能看见布的纹路开开合合，像已经看得很熟的一页插图。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-02-13",
+              "label": false,
+              "similarity": 0.221677,
+              "semantic_similarity": 0.554128,
+              "excerpt": "“我在车站捡到一把能打开海的钥匙”是展厅里印得最大的一句诗。策展人把它放在最后，前一面墙全是诗人亲手画的车站平面图。我更愿意先看图，那些站台的长度有涂改痕迹，像写诗时几次改动的停顿",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-11",
+              "label": false,
+              "similarity": 0.222222,
+              "semantic_similarity": 0.52708,
+              "excerpt": "市里的旧排水沟一夜之间吞下三场雨，这是编辑为版面定的标题。正文提到，路口封闭了六小时，积水退去后公交恢复原线。摄影师想拍一张孩子跨过水洼的照片，等到天黑，只拍到一个把裤腿卷得很高的",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.181172,
+            "whole_article_semantics": -0.576648,
+            "lesson_contrast": -0.046427
+          }
+        }
+      }
+    },
+    {
+      "id": "R11",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -1.238291,
+          "evidence": [
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "液态",
+              "start": 17,
+              "end": 19,
+              "contribution": -0.139878,
+              "occurrences_in_other_regions": 7
+            },
+            {
+              "feature": "scientific_process",
+              "text": "表面",
+              "start": 22,
+              "end": 24,
+              "contribution": -0.080526,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "generic_observation",
+              "text": "往往比",
+              "start": 90,
+              "end": 93,
+              "contribution": -0.050521,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "technical_contrast",
+              "text": "同样大小",
+              "start": 121,
+              "end": 125,
+              "contribution": -0.034489,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "同一处",
+              "start": 130,
+              "end": 133,
+              "contribution": -0.024163,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-15",
+              "label": false,
+              "similarity": 0.901699,
+              "semantic_similarity": 0.626787,
+              "excerpt": "离海不远的地方，午后可能吹来从海面指向陆地的风。日晒下陆面升温通常比海面快，陆地附近的空气受热后密度减小，更容易上升。近地面上，较凉的海上空气补过去；高处则可以有向海的回流。夜里陆",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-03",
+              "label": false,
+              "similarity": 0.89204,
+              "semantic_similarity": 0.560555,
+              "excerpt": "从放大的照片看，不同植物叶片表面的气孔大小和分布并不相同。叶片能通过气孔进行气体交换，吸收光合作用所需的二氧化碳，也会通过这里散失水蒸气。许多植物在缺水时会缩小气孔开度，减少水分蒸",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.852076,
+              "semantic_similarity": 0.524863,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.8467,
+              "semantic_similarity": 0.48647,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.74429,
+              "semantic_similarity": 0.590811,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-02",
+              "label": false,
+              "similarity": 0.714868,
+              "semantic_similarity": 0.622439,
+              "excerpt": "下过雨的仓房里，瓦罐外侧有时会挂满水珠。水珠可能来自空气，并非罐子漏了。温暖潮湿的空气接触冷罐壁后降温，原先混在空气里的部分水蒸气凝结成了液态水。把罐子擦干，再放到暖一些的地方，可",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.308472,
+            "whole_article_semantics": -0.857799,
+            "lesson_contrast": -0.07202
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.309131,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "液态",
+              "start": 17,
+              "end": 19,
+              "contribution": 0.267372,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "同一处",
+              "start": 130,
+              "end": 133,
+              "contribution": 0.046493,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "表面",
+              "start": 22,
+              "end": 24,
+              "contribution": 0.038989,
+              "occurrences_in_other_regions": 6
+            },
+            {
+              "feature": "material_relationship",
+              "text": "蒸发成",
+              "start": 24,
+              "end": 27,
+              "contribution": 0.024598,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "比露在外面的边缘干得慢",
+              "start": 92,
+              "end": 103,
+              "contribution": 0.021142,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "technical_contrast",
+              "text": "同样大小",
+              "start": 121,
+              "end": 125,
+              "contribution": 0.018493,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:空气",
+              "text": "空气",
+              "start": 45,
+              "end": 47,
+              "contribution": 0.007207,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:一块",
+              "text": "一块",
+              "start": 134,
+              "end": 136,
+              "contribution": 0.006282,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-15",
+              "label": true,
+              "similarity": 0.901699,
+              "semantic_similarity": 0.626787,
+              "excerpt": "离海不远的地方，午后可能吹来从海面指向陆地的风。日晒下陆面升温通常比海面快，陆地附近的空气受热后密度减小，更容易上升。近地面上，较凉的海上空气补过去；高处则可以有向海的回流。夜里陆",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-03",
+              "label": true,
+              "similarity": 0.89204,
+              "semantic_similarity": 0.560555,
+              "excerpt": "从放大的照片看，不同植物叶片表面的气孔大小和分布并不相同。叶片能通过气孔进行气体交换，吸收光合作用所需的二氧化碳，也会通过这里散失水蒸气。许多植物在缺水时会缩小气孔开度，减少水分蒸",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.852076,
+              "semantic_similarity": 0.524863,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.8467,
+              "semantic_similarity": 0.48647,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.74429,
+              "semantic_similarity": 0.590811,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-02",
+              "label": true,
+              "similarity": 0.714868,
+              "semantic_similarity": 0.622439,
+              "excerpt": "下过雨的仓房里，瓦罐外侧有时会挂满水珠。水珠可能来自空气，并非罐子漏了。温暖潮湿的空气接触冷罐壁后降温，原先混在空气里的部分水蒸气凝结成了液态水。把罐子擦干，再放到暖一些的地方，可",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.392009,
+            "whole_article_semantics": 0.75362,
+            "lesson_contrast": 0.163502
+          }
+        }
+      }
+    },
+    {
+      "id": "R12",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.70688,
+          "evidence": [
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "分解",
+              "start": 70,
+              "end": 72,
+              "contribution": -0.11354,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "同一棵树下面",
+              "start": 89,
+              "end": 95,
+              "contribution": -0.02942,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "causal_link",
+              "text": "因为",
+              "start": 117,
+              "end": 119,
+              "contribution": 0.022164,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:有时",
+              "text": "有时",
+              "start": 96,
+              "end": 98,
+              "contribution": -0.006507,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:到一",
+              "text": "到一",
+              "start": 101,
+              "end": 103,
+              "contribution": 0.005729,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.652954,
+              "semantic_similarity": 0.442226,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-13",
+              "label": false,
+              "similarity": 0.525705,
+              "semantic_similarity": 0.573932,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-03",
+              "label": false,
+              "similarity": 0.536916,
+              "semantic_similarity": 0.553686,
+              "excerpt": "从放大的照片看，不同植物叶片表面的气孔大小和分布并不相同。叶片能通过气孔进行气体交换，吸收光合作用所需的二氧化碳，也会通过这里散失水蒸气。许多植物在缺水时会缩小气孔开度，减少水分蒸",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.615537,
+              "semantic_similarity": 0.378876,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.597476,
+              "semantic_similarity": 0.319997,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-16",
+              "label": false,
+              "similarity": 0.450736,
+              "semantic_similarity": 0.516799,
+              "excerpt": "午后的雨过后，叶尖有大水珠，远处天空还有浅色的一道弧。太阳光照进许多小水滴，经过折射和内部反射后射出，不同颜色的出射方向略有差异。观察主虹时，通常是太阳在背后，雨滴在前方。换一个位",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.144288,
+            "whole_article_semantics": -0.523146,
+            "lesson_contrast": -0.039446
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.915772,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "分解",
+              "start": 70,
+              "end": 72,
+              "contribution": 0.171337,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "同一棵树下面",
+              "start": 89,
+              "end": 95,
+              "contribution": 0.056608,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "同时留着绿色和黄色",
+              "start": 107,
+              "end": 116,
+              "contribution": 0.031647,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "causal_link",
+              "text": "因为",
+              "start": 117,
+              "end": 119,
+              "contribution": 0.025489,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.652954,
+              "semantic_similarity": 0.442226,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-13",
+              "label": true,
+              "similarity": 0.525705,
+              "semantic_similarity": 0.573932,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-03",
+              "label": true,
+              "similarity": 0.536916,
+              "semantic_similarity": 0.553686,
+              "excerpt": "从放大的照片看，不同植物叶片表面的气孔大小和分布并不相同。叶片能通过气孔进行气体交换，吸收光合作用所需的二氧化碳，也会通过这里散失水蒸气。许多植物在缺水时会缩小气孔开度，减少水分蒸",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.615537,
+              "semantic_similarity": 0.378876,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.597476,
+              "semantic_similarity": 0.319997,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-16",
+              "label": true,
+              "similarity": 0.450736,
+              "semantic_similarity": 0.516799,
+              "excerpt": "午后的雨过后，叶尖有大水珠，远处天空还有浅色的一道弧。太阳光照进许多小水滴，经过折射和内部反射后射出，不同颜色的出射方向略有差异。观察主虹时，通常是太阳在背后，雨滴在前方。换一个位",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.224727,
+            "whole_article_semantics": 0.595094,
+            "lesson_contrast": 0.095952
+          }
+        }
+      }
+    },
+    {
+      "id": "R13",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.858834,
+          "evidence": [
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "同一块肥皂拿到不同地方用",
+              "start": 1,
+              "end": 13,
+              "contribution": -0.137765,
+              "occurrences_in_other_regions": 8
+            },
+            {
+              "feature": "scientific_process",
+              "text": "物质",
+              "start": 81,
+              "end": 83,
+              "contribution": -0.07931,
+              "occurrences_in_other_regions": 3
+            },
+            {
+              "feature": "generic_observation",
+              "text": "有时会",
+              "start": 14,
+              "end": 17,
+              "contribution": -0.049757,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "process_chain",
+              "text": "蒸发以后",
+              "start": 146,
+              "end": 150,
+              "contribution": -0.032573,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "换一种清洁剂",
+              "start": 117,
+              "end": 123,
+              "contribution": -0.026064,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "definition",
+              "text": "称为",
+              "start": 52,
+              "end": 54,
+              "contribution": -0.021846,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "causal_link",
+              "text": "所以",
+              "start": 115,
+              "end": 117,
+              "contribution": 0.017929,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.82983,
+              "semantic_similarity": 0.564703,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-02",
+              "label": false,
+              "similarity": 0.784828,
+              "semantic_similarity": 0.584897,
+              "excerpt": "下过雨的仓房里，瓦罐外侧有时会挂满水珠。水珠可能来自空气，并非罐子漏了。温暖潮湿的空气接触冷罐壁后降温，原先混在空气里的部分水蒸气凝结成了液态水。把罐子擦干，再放到暖一些的地方，可",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-03",
+              "label": false,
+              "similarity": 0.770459,
+              "semantic_similarity": 0.561038,
+              "excerpt": "从放大的照片看，不同植物叶片表面的气孔大小和分布并不相同。叶片能通过气孔进行气体交换，吸收光合作用所需的二氧化碳，也会通过这里散失水蒸气。许多植物在缺水时会缩小气孔开度，减少水分蒸",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.749163,
+              "semantic_similarity": 0.572018,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-13",
+              "label": false,
+              "similarity": 0.766918,
+              "semantic_similarity": 0.53647,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.749924,
+              "semantic_similarity": 0.512474,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.305066,
+            "whole_article_semantics": -0.496571,
+            "lesson_contrast": -0.057196
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.492243,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "物质",
+              "start": 81,
+              "end": 83,
+              "contribution": 0.263333,
+              "occurrences_in_other_regions": 3
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "同一块肥皂拿到不同地方用",
+              "start": 1,
+              "end": 13,
+              "contribution": 0.050152,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "有时会",
+              "start": 14,
+              "end": 17,
+              "contribution": 0.0384,
+              "occurrences_in_other_regions": 7
+            },
+            {
+              "feature": "material_relationship",
+              "text": "减少这类影响",
+              "start": 108,
+              "end": 114,
+              "contribution": 0.024226,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "causal_link",
+              "text": "所以",
+              "start": 115,
+              "end": 117,
+              "contribution": 0.020618,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "process_chain",
+              "text": "蒸发以后",
+              "start": 146,
+              "end": 150,
+              "contribution": 0.00832,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "definition",
+              "text": "称为",
+              "start": 52,
+              "end": 54,
+              "contribution": 0.005997,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.82983,
+              "semantic_similarity": 0.564703,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-02",
+              "label": true,
+              "similarity": 0.784828,
+              "semantic_similarity": 0.584897,
+              "excerpt": "下过雨的仓房里，瓦罐外侧有时会挂满水珠。水珠可能来自空气，并非罐子漏了。温暖潮湿的空气接触冷罐壁后降温，原先混在空气里的部分水蒸气凝结成了液态水。把罐子擦干，再放到暖一些的地方，可",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-03",
+              "label": true,
+              "similarity": 0.770459,
+              "semantic_similarity": 0.561038,
+              "excerpt": "从放大的照片看，不同植物叶片表面的气孔大小和分布并不相同。叶片能通过气孔进行气体交换，吸收光合作用所需的二氧化碳，也会通过这里散失水蒸气。许多植物在缺水时会缩小气孔开度，减少水分蒸",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.749163,
+              "semantic_similarity": 0.572018,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-13",
+              "label": true,
+              "similarity": 0.766918,
+              "semantic_similarity": 0.53647,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.749924,
+              "semantic_similarity": 0.512474,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.38211,
+            "whole_article_semantics": 0.961711,
+            "lesson_contrast": 0.148422
+          }
+        }
+      }
+    },
+    {
+      "id": "R14",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.322175,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "反射",
+              "start": 36,
+              "end": 38,
+              "contribution": -0.051603,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:有时",
+              "text": "有时",
+              "start": 9,
+              "end": 11,
+              "contribution": -0.007136,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-05",
+              "label": false,
+              "similarity": 0.255205,
+              "semantic_similarity": 0.578994,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-10",
+              "label": false,
+              "similarity": 0.253164,
+              "semantic_similarity": 0.576157,
+              "excerpt": "山坡上刚积雪时，脚踩下去可能发出清脆的响声，融雪后再结冰的地面踩上去又是另一种声音。松雪中许多冰晶接触在一起，受到压力会彼此摩擦，突出的尖角也可能折断，引起短促的振动。雪较暖时，冰",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.263095,
+              "semantic_similarity": 0.502196,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.219199,
+              "semantic_similarity": 0.525965,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-14",
+              "label": false,
+              "similarity": 0.246897,
+              "semantic_similarity": 0.476829,
+              "excerpt": "鸟卵即使外壳完整也需要和空气交换气体。许多细小的孔允许氧气扩散进入，二氧化碳和水蒸气可以散出。外面的湿度影响卵中水分散失的多少；这也是孵化时除了温度，还要留意空气湿度的一项原因。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-13",
+              "label": false,
+              "similarity": 0.24698,
+              "semantic_similarity": 0.471582,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.003197,
+            "whole_article_semantics": -0.300189,
+            "lesson_contrast": -0.018789
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.782234,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "反射",
+              "start": 36,
+              "end": 38,
+              "contribution": 0.171337,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:空气",
+              "text": "空气",
+              "start": 83,
+              "end": 85,
+              "contribution": 0.008053,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-05",
+              "label": true,
+              "similarity": 0.255205,
+              "semantic_similarity": 0.578994,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-10",
+              "label": true,
+              "similarity": 0.253164,
+              "semantic_similarity": 0.576157,
+              "excerpt": "山坡上刚积雪时，脚踩下去可能发出清脆的响声，融雪后再结冰的地面踩上去又是另一种声音。松雪中许多冰晶接触在一起，受到压力会彼此摩擦，突出的尖角也可能折断，引起短促的振动。雪较暖时，冰",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.263095,
+              "semantic_similarity": 0.502196,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.219199,
+              "semantic_similarity": 0.525965,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-14",
+              "label": true,
+              "similarity": 0.246897,
+              "semantic_similarity": 0.476829,
+              "excerpt": "鸟卵即使外壳完整也需要和空气交换气体。许多细小的孔允许氧气扩散进入，二氧化碳和水蒸气可以散出。外面的湿度影响卵中水分散失的多少；这也是孵化时除了温度，还要留意空气湿度的一项原因。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-06-13",
+              "label": true,
+              "similarity": 0.24698,
+              "semantic_similarity": 0.471582,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.117547,
+            "whole_article_semantics": 0.612362,
+            "lesson_contrast": 0.052325
+          }
+        }
+      }
+    },
+    {
+      "id": "R15",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.190557,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "蒸发",
+              "start": 148,
+              "end": 150,
+              "contribution": -0.098045,
+              "occurrences_in_other_regions": 3
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 210,
+              "end": 212,
+              "contribution": 0.018513,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:裁缝",
+              "text": "裁缝",
+              "start": 6,
+              "end": 8,
+              "contribution": 0.006879,
+              "occurrences_in_other_regions": 2
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-14",
+              "label": false,
+              "similarity": 0.477339,
+              "semantic_similarity": 0.528345,
+              "excerpt": "鸟卵即使外壳完整也需要和空气交换气体。许多细小的孔允许氧气扩散进入，二氧化碳和水蒸气可以散出。外面的湿度影响卵中水分散失的多少；这也是孵化时除了温度，还要留意空气湿度的一项原因。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-05",
+              "label": false,
+              "similarity": 0.474892,
+              "semantic_similarity": 0.505004,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.491269,
+              "semantic_similarity": 0.459599,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-13",
+              "label": false,
+              "similarity": 0.463296,
+              "semantic_similarity": 0.46341,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-10",
+              "label": false,
+              "similarity": 0.459875,
+              "semantic_similarity": 0.438813,
+              "excerpt": "山坡上刚积雪时，脚踩下去可能发出清脆的响声，融雪后再结冰的地面踩上去又是另一种声音。松雪中许多冰晶接触在一起，受到压力会彼此摩擦，突出的尖角也可能折断，引起短促的振动。雪较暖时，冰",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-11",
+              "label": true,
+              "similarity": 0.399669,
+              "semantic_similarity": 0.520798,
+              "excerpt": "鱼爷爷在邮桶底下开了一家盐铺，一场暴雨后盆里只剩咸水。他让帮工鱼把咸水分装进几只浅盘，等日头晒去水分。盐留在盘里；随着水继续蒸发，盐水浓到容不下更多溶解的盐，就会有盐晶体析出。帮工",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.020947,
+            "whole_article_semantics": 0.226367,
+            "lesson_contrast": -0.014863
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.878461,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "蒸发",
+              "start": 148,
+              "end": 150,
+              "contribution": 0.325541,
+              "occurrences_in_other_regions": 3
+            },
+            {
+              "feature": "char:空气",
+              "text": "空气",
+              "start": 57,
+              "end": 59,
+              "contribution": 0.010202,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 210,
+              "end": 212,
+              "contribution": -0.008233,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:一个",
+              "text": "一个",
+              "start": 157,
+              "end": 159,
+              "contribution": -0.006684,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:的方",
+              "text": "的方",
+              "start": 16,
+              "end": 18,
+              "contribution": 0.006131,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:也没",
+              "text": "也没",
+              "start": 81,
+              "end": 83,
+              "contribution": -0.005732,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:一块",
+              "text": "一块",
+              "start": 12,
+              "end": 14,
+              "contribution": 0.005558,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-14",
+              "label": true,
+              "similarity": 0.477339,
+              "semantic_similarity": 0.528345,
+              "excerpt": "鸟卵即使外壳完整也需要和空气交换气体。许多细小的孔允许氧气扩散进入，二氧化碳和水蒸气可以散出。外面的湿度影响卵中水分散失的多少；这也是孵化时除了温度，还要留意空气湿度的一项原因。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-05",
+              "label": true,
+              "similarity": 0.474892,
+              "semantic_similarity": 0.505004,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.491269,
+              "semantic_similarity": 0.459599,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-13",
+              "label": true,
+              "similarity": 0.463296,
+              "semantic_similarity": 0.46341,
+              "excerpt": "越过一片林地，有时会看到两种长相不同的蘑菇挨着冒出地面。看见的部分常是释放孢子的子实体，延伸在土壤或朽木中的细丝叫菌丝。许多真菌用菌丝向周围分泌酶，把较大的有机物分解成可吸收的小分",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-10",
+              "label": true,
+              "similarity": 0.459875,
+              "semantic_similarity": 0.438813,
+              "excerpt": "山坡上刚积雪时，脚踩下去可能发出清脆的响声，融雪后再结冰的地面踩上去又是另一种声音。松雪中许多冰晶接触在一起，受到压力会彼此摩擦，突出的尖角也可能折断，引起短促的振动。雪较暖时，冰",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-03-11",
+              "label": true,
+              "similarity": 0.399669,
+              "semantic_similarity": 0.520798,
+              "excerpt": "鱼爷爷在邮桶底下开了一家盐铺，一场暴雨后盆里只剩咸水。他让帮工鱼把咸水分装进几只浅盘，等日头晒去水分。盐留在盘里；随着水继续蒸发，盐水浓到容不下更多溶解的盐，就会有盐晶体析出。帮工",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.277339,
+            "whole_article_semantics": 0.52203,
+            "lesson_contrast": 0.079092
+          }
+        }
+      }
+    },
+    {
+      "id": "R16",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.550329,
+          "evidence": [
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 60,
+              "end": 62,
+              "contribution": 0.026357,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "另一端一踩",
+              "start": 69,
+              "end": 74,
+              "contribution": -0.023349,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 7,
+              "end": 9,
+              "contribution": 0.015831,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-07",
+              "label": true,
+              "similarity": 0.132839,
+              "semantic_similarity": 0.592204,
+              "excerpt": "卖冰糖的鼠精答应雨姑娘，给她做一颗能含一整天的糖。它把同一种糖分成一整块和一小堆碎粒，分别放进同样温度的水里。碎糖接触水的总表面积更大，通常溶得更快。鼠精挑了块尽可能完整的大冰糖，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-04",
+              "label": true,
+              "similarity": 0.131375,
+              "semantic_similarity": 0.585603,
+              "excerpt": "守枕头的花妖有封急信要送给树顶的朋友，人却太小够不到挂篮。吊铃婆摘下裙上的轮子，把绳子绕过轮缘，一端接上篮子。往下拉另一头，篮子就向上升，固定在原处的滑轮主要改变施力方向。花妖终于",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-06",
+              "label": true,
+              "similarity": 0.127395,
+              "semantic_similarity": 0.588536,
+              "excerpt": "图书馆的书梯把自己缩成两条腿，逃出去报名参加冰上舞会。它套着原先在木地板上用的平底脚垫，刚起步就一路滑到墙边。冰灯精用同一块冰面比了两次，一次让脚垫接触冰，另一次让带尖头的鞋钉咬入",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-03",
+              "label": true,
+              "similarity": 0.121599,
+              "semantic_similarity": 0.594599,
+              "excerpt": "棉帽小妖替雪人守城，竟给城门挂了一件湿斗篷。雪人拉开斗篷，指给它看另一块挂在阴凉处的湿布：布也干了，水没有消失，是从液态变成水蒸气，混入空气。小妖赶快摘下斗篷，改用不会越晾越轻的铜",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-07",
+              "label": true,
+              "similarity": 0.131075,
+              "semantic_similarity": 0.547425,
+              "excerpt": "云雀的铜饭盒被偷到月光车上，追车的稻草人迈着同样的步子却一直落后。兔子司机让它数每一息经过的石砖；同样时间走过的路程更长，速度就更大。稻草人改坐坡下往同一方向开的快车，中途补了票，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-16",
+              "label": true,
+              "similarity": 0.137125,
+              "semantic_similarity": 0.504155,
+              "excerpt": "装着春风的木哨从铁匠的袖中滚下来，说自己在麦田边怎么吹也喊不回失散的弟弟。扫路的石碑让它找两根粗细接近的空管，对着开口试吹，再一点点缩短其中一根。气流使管内的空气柱振动，共鸣使某些",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.081189,
+            "whole_article_semantics": 1.45435,
+            "lesson_contrast": 0.01479
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.676856,
+          "evidence": [
+            {
+              "feature": "procedural_comparison",
+              "text": "另一端一踩",
+              "start": 69,
+              "end": 74,
+              "contribution": 0.044927,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 60,
+              "end": 62,
+              "contribution": -0.011722,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:石头",
+              "text": "石头",
+              "start": 34,
+              "end": 36,
+              "contribution": 0.010857,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:同样",
+              "text": "同样",
+              "start": 108,
+              "end": 110,
+              "contribution": 0.006116,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-07",
+              "label": true,
+              "similarity": 0.132839,
+              "semantic_similarity": 0.592204,
+              "excerpt": "卖冰糖的鼠精答应雨姑娘，给她做一颗能含一整天的糖。它把同一种糖分成一整块和一小堆碎粒，分别放进同样温度的水里。碎糖接触水的总表面积更大，通常溶得更快。鼠精挑了块尽可能完整的大冰糖，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-04",
+              "label": true,
+              "similarity": 0.131375,
+              "semantic_similarity": 0.585603,
+              "excerpt": "守枕头的花妖有封急信要送给树顶的朋友，人却太小够不到挂篮。吊铃婆摘下裙上的轮子，把绳子绕过轮缘，一端接上篮子。往下拉另一头，篮子就向上升，固定在原处的滑轮主要改变施力方向。花妖终于",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-06",
+              "label": true,
+              "similarity": 0.127395,
+              "semantic_similarity": 0.588536,
+              "excerpt": "图书馆的书梯把自己缩成两条腿，逃出去报名参加冰上舞会。它套着原先在木地板上用的平底脚垫，刚起步就一路滑到墙边。冰灯精用同一块冰面比了两次，一次让脚垫接触冰，另一次让带尖头的鞋钉咬入",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-03",
+              "label": true,
+              "similarity": 0.121599,
+              "semantic_similarity": 0.594599,
+              "excerpt": "棉帽小妖替雪人守城，竟给城门挂了一件湿斗篷。雪人拉开斗篷，指给它看另一块挂在阴凉处的湿布：布也干了，水没有消失，是从液态变成水蒸气，混入空气。小妖赶快摘下斗篷，改用不会越晾越轻的铜",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-07",
+              "label": true,
+              "similarity": 0.131075,
+              "semantic_similarity": 0.547425,
+              "excerpt": "云雀的铜饭盒被偷到月光车上，追车的稻草人迈着同样的步子却一直落后。兔子司机让它数每一息经过的石砖；同样时间走过的路程更长，速度就更大。稻草人改坐坡下往同一方向开的快车，中途补了票，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-16",
+              "label": true,
+              "similarity": 0.137125,
+              "semantic_similarity": 0.504155,
+              "excerpt": "装着春风的木哨从铁匠的袖中滚下来，说自己在麦田边怎么吹也喊不回失散的弟弟。扫路的石碑让它找两根粗细接近的空管，对着开口试吹，再一点点缩短其中一根。气流使管内的空气柱振动，共鸣使某些",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.016262,
+            "whole_article_semantics": 0.677849,
+            "lesson_contrast": 0.015269
+          }
+        }
+      }
+    },
+    {
+      "id": "R17",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.792182,
+          "evidence": [
+            {
+              "feature": "inanimate_agency",
+              "text": "石桥开口",
+              "start": 69,
+              "end": 73,
+              "contribution": 0.170263,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "impossible_premise",
+              "text": "精灵",
+              "start": 2,
+              "end": 4,
+              "contribution": 0.162028,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "story_resolution",
+              "text": "终于",
+              "start": 170,
+              "end": 172,
+              "contribution": 0.102874,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "scientific_process",
+              "text": "折射",
+              "start": 106,
+              "end": 108,
+              "contribution": -0.071212,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "story_goal",
+              "text": "好让",
+              "start": 78,
+              "end": 80,
+              "contribution": 0.049433,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 27,
+              "end": 29,
+              "contribution": 0.017008,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-10",
+              "label": true,
+              "similarity": 0.624355,
+              "semantic_similarity": 0.547496,
+              "excerpt": "种子精搬进石匠鼻尖上的红痣后，惦记屋顶能不能长出一小丛苔藓。石匠说苔藓可以靠孢子繁殖，孢子很细小，能随风散开；落到合适的潮湿环境里才容易萌发。种子精想了半天，终于选了溪边一块湿润的",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-04",
+              "label": true,
+              "similarity": 0.595655,
+              "semantic_similarity": 0.554014,
+              "excerpt": "守枕头的花妖有封急信要送给树顶的朋友，人却太小够不到挂篮。吊铃婆摘下裙上的轮子，把绳子绕过轮缘，一端接上篮子。往下拉另一头，篮子就向上升，固定在原处的滑轮主要改变施力方向。花妖终于",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.548074,
+              "semantic_similarity": 0.50489,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-08",
+              "label": true,
+              "similarity": 0.484148,
+              "semantic_similarity": 0.603074,
+              "excerpt": "蝉的铜鞋总是送不到邻村，路上有一条没人能看见的河。织网婆婆教它做一只纸船，用吸管轻轻吹，船就动了。空气流动形成风，能对帆施力，吹在帆背上就把船往前推。蝉给鞋盒装上一面布帆，这才把新",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-07",
+              "label": true,
+              "similarity": 0.474705,
+              "semantic_similarity": 0.542969,
+              "excerpt": "云雀的铜饭盒被偷到月光车上，追车的稻草人迈着同样的步子却一直落后。兔子司机让它数每一息经过的石砖；同样时间走过的路程更长，速度就更大。稻草人改坐坡下往同一方向开的快车，中途补了票，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-14",
+              "label": true,
+              "similarity": 0.397008,
+              "semantic_similarity": 0.66559,
+              "excerpt": "海港的小魔女把虹装进玻璃吊坠，想送给从没见过彩虹的鼹鼠。她打开吊坠，地板上只有一块白光。卖棱镜的龙让她把吊坠转了半圈。几种颜色的光在玻璃中偏折程度不同，白色的光束就被分开了。鼹鼠收",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.536396,
+            "whole_article_semantics": 1.206869,
+            "lesson_contrast": 0.048916
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.424313,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "折射",
+              "start": 106,
+              "end": 108,
+              "contribution": 0.236445,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "impossible_premise",
+              "text": "精灵",
+              "start": 2,
+              "end": 4,
+              "contribution": 0.098363,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "inanimate_agency",
+              "text": "石桥开口",
+              "start": 69,
+              "end": 73,
+              "contribution": 0.049726,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_sequence",
+              "text": "终于",
+              "start": 170,
+              "end": 172,
+              "contribution": -0.03906,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_goal",
+              "text": "好让",
+              "start": 78,
+              "end": 80,
+              "contribution": -0.026216,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:第一",
+              "text": "第一",
+              "start": 30,
+              "end": 32,
+              "contribution": -0.008602,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 27,
+              "end": 29,
+              "contribution": -0.007564,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:水滴",
+              "text": "水滴",
+              "start": 86,
+              "end": 88,
+              "contribution": 0.007036,
+              "occurrences_in_other_regions": 1
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-10",
+              "label": true,
+              "similarity": 0.624355,
+              "semantic_similarity": 0.547496,
+              "excerpt": "种子精搬进石匠鼻尖上的红痣后，惦记屋顶能不能长出一小丛苔藓。石匠说苔藓可以靠孢子繁殖，孢子很细小，能随风散开；落到合适的潮湿环境里才容易萌发。种子精想了半天，终于选了溪边一块湿润的",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-04",
+              "label": true,
+              "similarity": 0.595655,
+              "semantic_similarity": 0.554014,
+              "excerpt": "守枕头的花妖有封急信要送给树顶的朋友，人却太小够不到挂篮。吊铃婆摘下裙上的轮子，把绳子绕过轮缘，一端接上篮子。往下拉另一头，篮子就向上升，固定在原处的滑轮主要改变施力方向。花妖终于",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.548074,
+              "semantic_similarity": 0.50489,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-08",
+              "label": true,
+              "similarity": 0.484148,
+              "semantic_similarity": 0.603074,
+              "excerpt": "蝉的铜鞋总是送不到邻村，路上有一条没人能看见的河。织网婆婆教它做一只纸船，用吸管轻轻吹，船就动了。空气流动形成风，能对帆施力，吹在帆背上就把船往前推。蝉给鞋盒装上一面布帆，这才把新",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-07",
+              "label": true,
+              "similarity": 0.474705,
+              "semantic_similarity": 0.542969,
+              "excerpt": "云雀的铜饭盒被偷到月光车上，追车的稻草人迈着同样的步子却一直落后。兔子司机让它数每一息经过的石砖；同样时间走过的路程更长，速度就更大。稻草人改坐坡下往同一方向开的快车，中途补了票，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-14",
+              "label": true,
+              "similarity": 0.397008,
+              "semantic_similarity": 0.66559,
+              "excerpt": "海港的小魔女把虹装进玻璃吊坠，想送给从没见过彩虹的鼹鼠。她打开吊坠，地板上只有一块白光。卖棱镜的龙让她把吊坠转了半圈。几种颜色的光在玻璃中偏折程度不同，白色的光束就被分开了。鼹鼠收",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.281373,
+            "whole_article_semantics": 1.086964,
+            "lesson_contrast": 0.055976
+          }
+        }
+      }
+    },
+    {
+      "id": "R18",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "unknown",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "unknown",
+          "reason": "mixed_or_weak_evidence",
+          "score": -0.078319,
+          "evidence": [
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "振动",
+              "start": 110,
+              "end": 112,
+              "contribution": -0.11354,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "scientific_process",
+              "text": "振动",
+              "start": 118,
+              "end": 120,
+              "contribution": -0.078436,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "比空杯时更低。它请火龙慢",
+              "start": 141,
+              "end": 153,
+              "contribution": -0.033321,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "同一只杯子里添水",
+              "start": 155,
+              "end": 163,
+              "contribution": -0.023349,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 82,
+              "end": 84,
+              "contribution": 0.01358,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "轻轻",
+              "start": 64,
+              "end": 66,
+              "contribution": -0.009424,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:给它",
+              "text": "给它",
+              "start": 21,
+              "end": 23,
+              "contribution": 0.007293,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.818042,
+              "semantic_similarity": 0.52724,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-05",
+              "label": false,
+              "similarity": 0.681307,
+              "semantic_similarity": 0.579876,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.702009,
+              "semantic_similarity": 0.502207,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-01",
+              "label": false,
+              "similarity": 0.685217,
+              "semantic_similarity": 0.493911,
+              "excerpt": "不动的陀螺很难站稳，转得快时却能直立一阵。旋转带来的角动量使它的转轴方向不容易被迅速改变。重力对斜着的陀螺施加力矩，轴会绕竖直方向慢慢转圈。地面摩擦消耗转动的能量，等陀螺慢下来，它",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.637095,
+              "semantic_similarity": 0.573767,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-04",
+              "label": false,
+              "similarity": 0.716263,
+              "semantic_similarity": 0.431492,
+              "excerpt": "地形图用等高线把高度画到平面上。沿同一条等高线走，位置会变，所对应的海拔保持不变；海拔差相同的相邻两条线越靠近，说明两处的水平距离越短，坡面也越陡。峰顶在图上常被一圈圈闭合线围住，",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.199763,
+            "whole_article_semantics": 0.17013,
+            "lesson_contrast": -0.048686
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.186295,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "振动",
+              "start": 110,
+              "end": 112,
+              "contribution": 0.260432,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "同一只杯子里添水",
+              "start": 155,
+              "end": 163,
+              "contribution": 0.044927,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "轻轻",
+              "start": 64,
+              "end": 66,
+              "contribution": 0.041493,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "振动",
+              "start": 118,
+              "end": 120,
+              "contribution": 0.031647,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "比空杯时更低。它请火龙慢",
+              "start": 141,
+              "end": 153,
+              "contribution": 0.025742,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:一只",
+              "text": "一只",
+              "start": 51,
+              "end": 53,
+              "contribution": 0.006265,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.818042,
+              "semantic_similarity": 0.52724,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-05",
+              "label": true,
+              "similarity": 0.681307,
+              "semantic_similarity": 0.579876,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.702009,
+              "semantic_similarity": 0.502207,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-01",
+              "label": true,
+              "similarity": 0.685217,
+              "semantic_similarity": 0.493911,
+              "excerpt": "不动的陀螺很难站稳，转得快时却能直立一阵。旋转带来的角动量使它的转轴方向不容易被迅速改变。重力对斜着的陀螺施加力矩，轴会绕竖直方向慢慢转圈。地面摩擦消耗转动的能量，等陀螺慢下来，它",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.637095,
+              "semantic_similarity": 0.573767,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-04",
+              "label": true,
+              "similarity": 0.716263,
+              "semantic_similarity": 0.431492,
+              "excerpt": "地形图用等高线把高度画到平面上。沿同一条等高线走，位置会变，所对应的海拔保持不变；海拔差相同的相邻两条线越靠近，说明两处的水平距离越短，坡面也越陡。峰顶在图上常被一圈圈闭合线围住，",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.353149,
+            "whole_article_semantics": 0.717165,
+            "lesson_contrast": 0.115981
+          }
+        }
+      }
+    },
+    {
+      "id": "R19",
+      "expected": {
+        "fairy_tale": "unknown",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.476863,
+          "evidence": [],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-02",
+              "label": false,
+              "similarity": 0.0,
+              "semantic_similarity": 0.526879,
+              "excerpt": "开票两个月后，去海边的人还在用同一张长椅等车。蒲宁负责把交接单送给新一班司机，发现第一行的终点早换了三个叫法。她问坐在最外面的老人等哪一班，老人掏出小孩子买的来回票，印的却是次日。",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.0,
+              "semantic_similarity": 0.516946,
+              "excerpt": "她旅行回来，把弟弟小时候的旧靴子挂在门边。邻居误以为她在筹备杂货铺，问廊下的镜子卖多少钱。她给镜子倒扣过来，说那是房主留下的，真要拿走，等周日房主来收租再问。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-06",
+              "label": false,
+              "similarity": 0.00623,
+              "semantic_similarity": 0.505133,
+              "excerpt": "女儿：刚才去楼上敲门，王姨已经搬走了。父亲：（把长凳挪回墙边）她托我收两封信，收到就打电话。女儿：昨天为什么没请她到家里坐一会儿？父亲：我想她还会再来借凳子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-06",
+              "label": true,
+              "similarity": 0.004199,
+              "semantic_similarity": 0.486091,
+              "excerpt": "候车亭早上照旧报站，只是今天最晚的一班开往没人记得的星期八。值班员拿着检修本走进车门，车里站着一排积攒了五十年的迟到者。他们请她给家里捎个消息，说自己当年也确实在赶路。值班员想了个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-12",
+              "label": false,
+              "similarity": 0.012835,
+              "semantic_similarity": 0.470095,
+              "excerpt": "周姐在搬家公司做了十二年账，离开那天领了一只用过三次的纸箱。她把几个抽屉翻遍，只有一份印反的通讯录要带走。徒弟问留这个做什么，她把电话簿翻到背面，上面是第一年手写的值班顺序，铅笔有",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-01",
+              "label": false,
+              "similarity": 0.0,
+              "semantic_similarity": 0.490329,
+              "excerpt": "区里的渡口撤并后，一块写着“鲤鱼借船”的木匾送进了文化站。有人想把它放在大厅，说明老街曾怎样迎接外乡人。做过船工的赵姨认出那是从前戏班带来的道具，她翻出一张后台照片，木匾就横在两个",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.033259,
+            "whole_article_semantics": -0.50628,
+            "lesson_contrast": -0.003841
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.685561,
+          "evidence": [
+            {
+              "feature": "char:有一",
+              "text": "有一",
+              "start": 17,
+              "end": 19,
+              "contribution": -0.007963,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-02",
+              "label": false,
+              "similarity": 0.0,
+              "semantic_similarity": 0.526879,
+              "excerpt": "开票两个月后，去海边的人还在用同一张长椅等车。蒲宁负责把交接单送给新一班司机，发现第一行的终点早换了三个叫法。她问坐在最外面的老人等哪一班，老人掏出小孩子买的来回票，印的却是次日。",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.0,
+              "semantic_similarity": 0.516946,
+              "excerpt": "她旅行回来，把弟弟小时候的旧靴子挂在门边。邻居误以为她在筹备杂货铺，问廊下的镜子卖多少钱。她给镜子倒扣过来，说那是房主留下的，真要拿走，等周日房主来收租再问。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-06",
+              "label": false,
+              "similarity": 0.00623,
+              "semantic_similarity": 0.505133,
+              "excerpt": "女儿：刚才去楼上敲门，王姨已经搬走了。父亲：（把长凳挪回墙边）她托我收两封信，收到就打电话。女儿：昨天为什么没请她到家里坐一会儿？父亲：我想她还会再来借凳子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-06",
+              "label": false,
+              "similarity": 0.004199,
+              "semantic_similarity": 0.486091,
+              "excerpt": "候车亭早上照旧报站，只是今天最晚的一班开往没人记得的星期八。值班员拿着检修本走进车门，车里站着一排积攒了五十年的迟到者。他们请她给家里捎个消息，说自己当年也确实在赶路。值班员想了个",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-12",
+              "label": false,
+              "similarity": 0.012835,
+              "semantic_similarity": 0.470095,
+              "excerpt": "周姐在搬家公司做了十二年账，离开那天领了一只用过三次的纸箱。她把几个抽屉翻遍，只有一份印反的通讯录要带走。徒弟问留这个做什么，她把电话簿翻到背面，上面是第一年手写的值班顺序，铅笔有",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-01",
+              "label": false,
+              "similarity": 0.0,
+              "semantic_similarity": 0.490329,
+              "excerpt": "区里的渡口撤并后，一块写着“鲤鱼借船”的木匾送进了文化站。有人想把它放在大厅，说明老街曾怎样迎接外乡人。做过船工的赵姨认出那是从前戏班带来的道具，她翻出一张后台照片，木匾就横在两个",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.078024,
+            "whole_article_semantics": -0.599535,
+            "lesson_contrast": -0.008002
+          }
+        }
+      }
+    },
+    {
+      "id": "R20",
+      "expected": {
+        "fairy_tale": "unknown",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.148409,
+          "evidence": [
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 10,
+              "end": 12,
+              "contribution": 0.018258,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 37,
+              "end": 39,
+              "contribution": -0.008117,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:它一",
+              "text": "它一",
+              "start": 29,
+              "end": 31,
+              "contribution": 0.006894,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.010976,
+              "semantic_similarity": 0.585509,
+              "excerpt": "停业两年的戏院周日试营业，入口只开了朝河的一扇门。修鞋的许叔排在我前面，进场后却没有找座位，站在最后一排听完了整场。散场时他指着左边的楼梯，说从前有人在这里卖橘子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-10",
+              "label": true,
+              "similarity": 0.005099,
+              "semantic_similarity": 0.581928,
+              "excerpt": "卖伞人有一把不开花的伞，举起来会长出一户人家。她从不在屋里撑它，直到海水夺走了小驿站的屋顶。那晚街灯熄灭之前，一家旅店在伞骨间亮起来，丢了家的驿差敲门，掌柜递给他一把刻着自己名字的",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.012952,
+              "semantic_similarity": 0.559028,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.007275,
+              "semantic_similarity": 0.562782,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-08",
+              "label": true,
+              "similarity": 0.0,
+              "semantic_similarity": 0.569496,
+              "excerpt": "喜欢换衣服的石狮把旧铜钥匙挂到门外，没几天就发现原先亮的地方发暗了。它以为门外的另一尊石狮偷偷在钥匙上涂漆，拿来一卷布要扣住对方的爪子。锁匠见了，从库房找出干燥柜里的备用钥匙，又指",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-03",
+              "label": true,
+              "similarity": 0.012871,
+              "semantic_similarity": 0.546308,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.075879,
+            "whole_article_semantics": -0.224515,
+            "lesson_contrast": 0.000228
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.656399,
+          "evidence": [
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 37,
+              "end": 39,
+              "contribution": -0.009049,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.010976,
+              "semantic_similarity": 0.585509,
+              "excerpt": "停业两年的戏院周日试营业，入口只开了朝河的一扇门。修鞋的许叔排在我前面，进场后却没有找座位，站在最后一排听完了整场。散场时他指着左边的楼梯，说从前有人在这里卖橘子。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-01-10",
+              "label": false,
+              "similarity": 0.005099,
+              "semantic_similarity": 0.581928,
+              "excerpt": "卖伞人有一把不开花的伞，举起来会长出一户人家。她从不在屋里撑它，直到海水夺走了小驿站的屋顶。那晚街灯熄灭之前，一家旅店在伞骨间亮起来，丢了家的驿差敲门，掌柜递给他一把刻着自己名字的",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.012952,
+              "semantic_similarity": 0.559028,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-12",
+              "label": false,
+              "similarity": 0.007275,
+              "semantic_similarity": 0.562782,
+              "excerpt": "管理员说，关门后把烟囱的那张照片也卸下来，周末有人来借框。张鹏劝他再挂两个星期，照片中站在最右边的人上夜班，今天过来没有看到自己的父亲。管理员留了张便条，把画框拿到值班室给下一班人",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-08",
+              "label": true,
+              "similarity": 0.0,
+              "semantic_similarity": 0.569496,
+              "excerpt": "喜欢换衣服的石狮把旧铜钥匙挂到门外，没几天就发现原先亮的地方发暗了。它以为门外的另一尊石狮偷偷在钥匙上涂漆，拿来一卷布要扣住对方的爪子。锁匠见了，从库房找出干燥柜里的备用钥匙，又指",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-03",
+              "label": false,
+              "similarity": 0.012871,
+              "semantic_similarity": 0.546308,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.075409,
+            "whole_article_semantics": -0.57738,
+            "lesson_contrast": -0.003611
+          }
+        }
+      }
+    }
+  ]
+}

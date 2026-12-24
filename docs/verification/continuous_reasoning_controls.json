@@ -1,0 +1,62 @@
+[
+  {
+    "history": "independent",
+    "hours": 72,
+    "before": 0.1463014339951632,
+    "after": 0.1463014339951632,
+    "verdict": "unknown",
+    "sources": [
+      "observation"
+    ],
+    "proposals": []
+  },
+  {
+    "history": "associated",
+    "hours": 72,
+    "before": 0.1463014339951632,
+    "after": 0.3963014339951632,
+    "verdict": "supported",
+    "sources": [
+      "observation"
+    ],
+    "proposals": [
+      {
+        "head": "+6ca219732df97a80a4fa7b2a94533e0a",
+        "proof": [
+          "1f084d24460491ecc3b4bb3848a4aca6"
+        ],
+        "sources": [
+          "observation"
+        ],
+        "quote": "甲亮",
+        "inferred": false,
+        "asked": true
+      }
+    ]
+  },
+  {
+    "history": "repeated",
+    "hours": 72,
+    "before": 0.1463014339951632,
+    "after": 1.1463014339951632,
+    "verdict": "supported",
+    "sources": [
+      "observation",
+      "later_encounter"
+    ],
+    "proposals": [
+      {
+        "head": "+6ca219732df97a80a4fa7b2a94533e0a",
+        "proof": [
+          "1f084d24460491ecc3b4bb3848a4aca6"
+        ],
+        "sources": [
+          "later_encounter"
+        ],
+        "quote": "甲亮",
+        "inferred": false,
+        "asked": true
+      }
+    ]
+  }
+]

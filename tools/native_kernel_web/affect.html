@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>关系体验 · Psyche</title><link rel="stylesheet" href="/style.css"><script defer src="/affect.js"></script>
+<style>
+.affect .word { color:var(--muted); font-size:.9rem; }
+.affect .encounter-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:10px; }
+.affect .encounter-fields .word { grid-column:1/-1; }
+.affect .encounter-fields select,.affect #clarification select { display:block; width:100%; margin-top:4px; }
+.affect .followups + .kind-hint { margin-top:7px; }
+.affect #comparison-table td { white-space:normal; overflow-wrap:anywhere; }
+.affect #comparison-table th { vertical-align:top; }
+.affect #comparison-table th:first-child { width:5rem; white-space:normal; }
+@media(max-width:450px) {
+  .affect .bar { align-items:flex-start; flex-direction:column; gap:2px; padding-top:10px; }
+  .affect .bar nav { width:100%; justify-content:space-between; gap:6px; }
+  .affect nav a { padding:9px 0; }
+}
+</style></head>
+<body class="language affect">
+<header class="top"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Psyche</div><nav aria-label="主导航"><a href="/affect.html" aria-current="page">关系体验</a><a href="/language.html">词汇组句</a><a href="/">数值实验</a><a href="/guide.html">内核详解</a></nav></div></header>
+<main class="wrap">
+  <div class="heading"><div><h1>关系体验</h1><p>观察人物、关系、语境和人格参数怎样改变同一句话引起的反应。</p><p><a href="/dyad.html">运行双主体误判实验</a> · <a href="/triad.html">三人表达实验</a></p></div><button class="quiet" id="fresh" disabled>新建关系实验</button></div>
+  <div id="notice" role="status"></div>
+  <div class="lang-bench">
+    <section class="controls composer"><h2>提交一段关系体验</h2>
+      <form id="event">
+        <fieldset>
+          <legend>事件输入</legend>
+          <p class="kind-hint">文本保留在记录中。请手动标注事件类型和语境，计算读取的是结构化标注。</p>
+          <div class="word"><label for="text">对方说的话或发生的事</label><input id="text" maxlength="1000" required value="你还真厉害。"></div>
+          <div class="pair encounter-fields">
+            <div class="word"><label for="person-role">实验对象<select id="person-role"><option value="custom">自定义人物</option><option value="owner">Lu · 主人（实验角色）</option></select></label><p id="owner-role-note" class="kind-hint" hidden>预设为亲近对象，主体对其有仰慕倾向。这个选择只作用于本页实验。</p></div>
+            <div class="word" id="custom-person"><label for="person">人物</label><input id="person" maxlength="60" required value="小林"></div>
+            <label>事件类型<select id="signal"><option value="approach">接近</option><option value="praise" selected>称赞</option><option value="criticism">批评</option><option value="withdrawal">疏远</option><option value="repair">修复关系</option><option value="clarification">核对原意</option></select></label>
+            <label>语境<select id="context"><option value="direct">直接说</option><option value="playful">玩笑</option><option value="quoted">转述／引用</option><option value="ambiguous">语境不明确</option><option value="repeated">再次经历</option></select></label>
+            <label>场合<select id="audience"><option value="">未说明</option><option value="private">私下</option><option value="public">公开</option></select></label>
+            <label>回应空间<select id="response_space"><option value="">未说明</option><option value="offered">可以稍后回答</option><option value="pressured">要求立刻回答</option></select></label>
+          </div>
+        </fieldset>
+        <fieldset id="relationship-box"><legend>该人物的关系初始值</legend><p class="kind-hint" id="relationship-note">首次出现时使用，−1 表示疏远，0 表示中性，1 表示亲近。</p><input id="relationship" aria-label="关系初始值" type="number" min="-1" max="1" step="any" required value="0.6"></fieldset>
+        <fieldset id="clarification" hidden><legend>核对哪次经历</legend>
+          <div class="pair"><label>先前事件<select id="clarifies"></select></label><label>对方确认的意思<select id="meaning"><option value="sincere">是认真的</option><option value="playful">是玩笑</option><option value="quoted">是在引用</option></select></label></div>
+        </fieldset>
+        <fieldset id="profile">
+          <legend>人格参数</legend><p class="kind-hint" id="profile-note">数值越大，该因素在评估中的作用越强。这是实验参数。</p>
+          <div class="pair"><label>重视认可<input id="recognition" type="number" min="0" max="1" step="any" value="0.6" required></label>
+          <label>重视亲近<input id="closeness" type="number" min="0" max="1" step="any" value="0.6" required></label>
+          <label>重视自主<input id="autonomy" type="number" min="0" max="1" step="any" value="0.6" required></label>
+          <label>谨慎程度<input id="caution" type="number" min="0" max="1" step="any" value="0.6" required></label></div>
+        </fieldset>
+        <button type="submit" id="submit" class="run" disabled>记录并评估</button>
+      </form>
+      <details class="examples"><summary>试试「Lu · 主人」</summary><p>两组接近示例使用同一句玩笑。要比较场合或回应空间的单独影响，可先保存对照，再新建实验，保持其他条件一致。</p>
+        <div class="examples-row"><button class="quiet" type="button" data-example="owner-affirmation">主人私下认可</button><button class="quiet" type="button" data-example="owner-offered">私下玩笑 · 可以等等</button><button class="quiet" type="button" data-example="owner-pressured">公开玩笑 · 要求立答</button></div>
+      </details>
+      <details class="examples" open><summary>对照「我喜欢你」</summary>
+        <p>先后提交亲近和反感对象的表达，两条可以共用同一个人格配置。把反感对象的记录设为对照，再手动新建实验，提交高自主版本。高自主版本只改变自主参数。</p>
+        <p>含混表达先提交，随后填入澄清并核对那条记录。示例按钮只填写表单。</p>
+        <div class="examples-row"><button class="quiet" type="button" data-example="close-affection">亲近对象 · +0.8</button><button class="quiet" type="button" data-example="disliked-affection">反感对象 · −0.8</button><button class="quiet" type="button" data-example="autonomous-affection">反感对象 · 高自主</button><button class="quiet" type="button" data-example="ambiguous-affection">语境含混</button><button class="quiet" type="button" data-example="quote-correction">澄清为念台词</button></div>
+      </details>
+      <details class="examples"><summary>再试一句称赞</summary><p>先提交熟人的称赞，再试陌生人、引用或核对。比较单一参数时，分别新建实验，让其余输入和经历顺序一致。</p>
+        <div class="examples-row"><button class="quiet" type="button" data-example="familiar">熟人直接称赞</button><button class="quiet" type="button" data-example="stranger">陌生人说同一句</button><button class="quiet" type="button" data-example="quoted">熟人引用同一句</button><button class="quiet" type="button" data-example="check">熟人确认原意</button></div>
+      </details>
+    </section>
+    <section class="output">
+      <div class="section-head"><h2>内核反馈</h2><label class="round">回看记录<select id="history" disabled><option>暂无记录</option></select></label></div>
+      <div class="reading" aria-live="polite"><div id="choice" class="outcome">等待输入</div><h3 id="result-text">还没有关系体验</h3><p id="result-note">提交后可查看内核的情感计算、解释与应对选择。</p></div>
+      <section class="notebook" id="comparison-box" hidden>
+        <div class="section-head"><h3>跨实验对照</h3><button id="clear-baseline" class="quiet" type="button">清除对照</button></div>
+        <p class="kind-hint">对照保存在此浏览器。右列跟随当前查看的记录。</p>
+        <div class="table-scroll"><table id="comparison-table"><thead><tr><th scope="col">项目</th><th scope="col">已保存的对照</th><th scope="col">当前记录</th></tr></thead><tbody id="comparison-rows"></tbody></table></div>
+      </section>
+      <section id="details" hidden>
+        <h3>情感与判断</h3><p class="kind-hint">表内数值是实验模型的内部输出，单位为 0 到 1。应对选择只在实验台记录。</p>
+        <div class="table-scroll"><table><thead><tr><th>愉悦</th><th>不适</th><th>唤醒</th><th>解释不确定性</th></tr></thead><tbody><tr><td id="pleasure"></td><td id="discomfort"></td><td id="arousal"></td><td id="uncertainty"></td></tr></tbody></table></div>
+        <section class="notebook"><h3>本次结果的依据</h3><ul id="evidence" class="sources"></ul></section>
+        <div class="followups"><button id="save-baseline" class="quiet" type="button">设为对照</button><button id="replay" class="quiet" type="button">重投这条记录</button></div><p class="kind-hint">重投模拟同一事件重复送达。新的经历可从左侧提交。</p><details class="raw"><summary>查看原始记录</summary><pre id="json" tabindex="0"></pre></details>
+      </section>
+    </section>
+  </div>
+</main></body></html>

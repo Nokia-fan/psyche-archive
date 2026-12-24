@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双主体误判 · Psyche</title><link rel="stylesheet" href="/style.css"><script defer src="/dyad.js"></script></head>
+<body class="language affect">
+<header class="top"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Psyche</div><nav aria-label="主导航"><a href="/affect.html">关系体验</a><a href="/dyad.html" aria-current="page">双主体误判</a><a href="/">数值实验</a></nav></div></header>
+<main class="wrap">
+  <div class="heading"><div><h1>双主体误判</h1><p><a href="/triad.html">三人表达实验</a></p><p>Lu 退开是想给 phi 留空间，还是自己想拉开距离？两位参与者轮流行动，Lu 的动机由本次模拟生成。</p></div></div>
+  <div id="notice" role="status"></div>
+  <div class="lang-bench">
+    <section class="controls composer"><h2>模拟参数</h2>
+      <form id="dyad-form">
+        <p class="kind-hint">各倾向取值 0 到 1。运行一次后，可以保存它，再调整一个参数进行对照。</p>
+        <fieldset><legend>Lu</legend>
+          <div class="pair"><label>给对方空间<input id="lu-care" type="number" min="0" max="1" step="any" value="0.85" required></label>
+          <label>自己需要距离<input id="lu-guard" type="number" min="0" max="1" step="any" value="0.2" required></label>
+          <label>靠近对方<input id="lu-contact" type="number" min="0" max="1" step="any" value="0.55" required></label></div>
+        </fieldset>
+        <fieldset><legend>phi</legend>
+          <div class="pair"><label>给对方空间<input id="phi-care" type="number" min="0" max="1" step="any" value="0.25" required></label>
+          <label>自己需要距离<input id="phi-guard" type="number" min="0" max="1" step="any" value="0.50" required></label>
+          <label>靠近对方<input id="phi-contact" type="number" min="0" max="1" step="any" value="0.58" required></label></div>
+        </fieldset>
+        <fieldset><legend>运行条件</legend>
+          <div class="pair"><label>开口核对的代价<input id="check-cost" type="number" min="0" max="1" step="any" value="0.15" required></label>
+          <label>轮数<input id="rounds" type="number" min="2" max="12" step="1" value="6" required></label></div>
+          <div class="followups"><button class="quiet" type="button" data-cost="0.15">核对代价低</button><button class="quiet" type="button" data-cost="0.85">核对代价高</button></div>
+        </fieldset>
+        <button id="run" class="run" type="submit">运行模拟</button>
+      </form>
+    </section>
+    <section class="output">
+      <div class="section-head"><h2>互动轨迹</h2><button id="save-run" type="button" class="quiet" disabled>设为对照</button></div>
+      <p class="kind-hint">参与者只能看到动作和对方的自述。实验者可以展开私有动机，核对双方读法。</p>
+      <div id="trace" aria-live="polite"></div>
+      <section class="notebook" id="comparison" hidden>
+        <div class="section-head"><h3>本页对照</h3><button id="clear-run" type="button" class="quiet">清除对照</button></div>
+        <p class="kind-hint" id="summary"></p>
+        <div id="baseline"></div>
+      </section>
+    </section>
+  </div>
+</main></body></html>

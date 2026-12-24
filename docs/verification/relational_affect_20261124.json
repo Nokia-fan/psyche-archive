@@ -1,0 +1,3920 @@
+{
+  "profiles": {
+    "recognition": {
+      "recognition": 0.95,
+      "closeness": 0.65,
+      "autonomy": 0.35,
+      "caution": 0.55
+    },
+    "boundaries": {
+      "recognition": 0.3,
+      "closeness": 0.35,
+      "autonomy": 0.95,
+      "caution": 0.55
+    },
+    "third": {
+      "recognition": 0.52,
+      "closeness": 0.74,
+      "autonomy": 0.79,
+      "caution": 0.88
+    }
+  },
+  "comparisons": {
+    "same_words_affinity_changes_contact": true,
+    "same_words_affinity_changes_choice": true,
+    "same_words_relationship_changes_interpretation_probabilities": true,
+    "recognition_only_changes_wish_not_contact_pleasure": false,
+    "autonomy_only_changes_boundary_not_recognition": false,
+    "public_encounter_raises_boundary_pressure_for_boundary_profile": true,
+    "context_moves_interpretation_to_playful_or_quoted": true,
+    "public_context_raises_uncertainty": true,
+    "changing_only_literal_words_changes_affect_or_choice": false,
+    "late_correction_revises_meaning_without_erasing_original": true,
+    "late_correction_distinguishable_from_wait_decay": true,
+    "explicit_replay_has_no_fresh_impact": true,
+    "same_words_spoken_again_are_fresh_with_no_replay_reference": true,
+    "recognition_amplifies_both_praise_and_criticism": true,
+    "closeness_amplifies_withdrawal_discomfort": true,
+    "withdrawal_leaves_discomfort_at_repair": true,
+    "withdrawal_changes_repair_choice": true,
+    "public_vs_private_changes_repair_choice_with_same_history": true,
+    "same_person_uses_report_in_next_same_signal": true,
+    "one_correction_does_not_raise_caution_with_new_person": true,
+    "two_corrections_by_one_person_do_not_raise_caution_with_new_person": true,
+    "two_independent_people_raise_caution_with_new_person": true,
+    "transferred_caution_changes_affect_for_new_person": true,
+    "transferred_caution_changes_choice_for_new_person": false
+  },
+  "waiting_control": {
+    "pleasure": 0.49794111883751746,
+    "discomfort": 0.0846009274763193,
+    "arousal": 0.32369522829231356
+  },
+  "cases": {
+    "close_direct": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "impulse": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.28804300000000005,
+          "possibilities": {
+            "sincere": 0.711957,
+            "playful": 0.20213780000000003,
+            "quoted": 0.0859052
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.50010502729077,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.45482366938007995,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.10903826054604597,
+          "uncertainty_discomfort": 0.02738477721556154,
+          "openness": 0.45482366938007995
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "9798c30440cfb23c3a7d9c7a2cdcd5014266fa8848fbe51b2a6787e812158e71",
+        "choice": "reciprocate",
+        "choices": {
+          "reciprocate": 0.4463397283056119,
+          "acknowledge": 0.33549268957606765,
+          "clarify": 0.04916400882398382,
+          "set_boundary": -0.10595019681701522,
+          "hold": 0.12612896053139291
+        },
+        "openness_change": 0.08516926333108907,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "affect_balance": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "disclosure_tendency": 0.08516926333108907,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "disliked_direct": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": -0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.5173387773948499,
+          "discomfort": 0.2559616501989463,
+          "arousal": 0.42486640026491673
+        },
+        "impulse": {
+          "pleasure": 0.5173387773948499,
+          "discomfort": 0.2559616501989463,
+          "arousal": 0.42486640026491673
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.312067,
+          "possibilities": {
+            "sincere": 0.687933,
+            "playful": 0.21655220000000003,
+            "quoted": 0.09551480000000001
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.33825,
+            "playful": 0.39705,
+            "quoted": 0.26470000000000005
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.36483466437956996,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.15250411301528,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.22687303006380596,
+          "uncertainty_discomfort": 0.029088620135140335,
+          "openness": 0.15250411301528
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "f994ed02ccf65dc5dc52b17ae4bf2952762251c244911dd05cbf3a0cf5bb3c65",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": -0.07672600134657853,
+          "acknowledge": 0.18629797940415727,
+          "clarify": 0.0606261596681278,
+          "set_boundary": 0.02392362609045759,
+          "hold": 0.14268380202387354
+        },
+        "openness_change": -0.013311079490370116,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": -0.8,
+        "baseline_relationship": -0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.5173387773948499,
+          "discomfort": 0.2559616501989463,
+          "arousal": 0.42486640026491673
+        },
+        "affect_balance": {
+          "pleasure": 0.5173387773948499,
+          "discomfort": 0.2559616501989463,
+          "arousal": 0.42486640026491673
+        },
+        "disclosure_tendency": -0.013311079490370116,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "recognition_lower": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.3,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.60594353449806,
+          "discomfort": 0.13619060783351353,
+          "arousal": 0.39699581910250664
+        },
+        "impulse": {
+          "pleasure": 0.60594353449806,
+          "discomfort": 0.13619060783351353,
+          "arousal": 0.39699581910250664
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.301693,
+          "possibilities": {
+            "sincere": 0.698307,
+            "playful": 0.2103278,
+            "quoted": 0.0913652
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.4617500000000001,
+            "playful": 0.3229499999999999,
+            "quoted": 0.21529999999999996
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.15617322943398002,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.44977030506408006,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.10782677993934599,
+          "uncertainty_discomfort": 0.028363827894167536,
+          "openness": 0.44977030506408006
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "ddfd2acba584ba416ce4091377d84e25f7a87b9de1b65b981b93fe3110ed8376",
+        "choice": "reciprocate",
+        "choices": {
+          "reciprocate": 0.3444496059599905,
+          "acknowledge": 0.24439807678708525,
+          "clarify": 0.0557108346440638,
+          "set_boundary": -0.1071359678825943,
+          "hold": 0.12735686894002163
+        },
+        "openness_change": 0.08422298162872309,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.60594353449806,
+          "discomfort": 0.13619060783351353,
+          "arousal": 0.39699581910250664
+        },
+        "affect_balance": {
+          "pleasure": 0.60594353449806,
+          "discomfort": 0.13619060783351353,
+          "arousal": 0.39699581910250664
+        },
+        "disclosure_tendency": 0.08422298162872309,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "boundary_disliked_direct": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.3,
+          "closeness": 0.35,
+          "autonomy": 0.95,
+          "caution": 0.55
+        },
+        "relationship": -0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.19403966151290003,
+          "discomfort": 0.45987877239447855,
+          "arousal": 0.38976159551498957
+        },
+        "impulse": {
+          "pleasure": 0.19403966151290003,
+          "discomfort": 0.45987877239447855,
+          "arousal": 0.38976159551498957
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.33214299999999997,
+          "possibilities": {
+            "sincere": 0.667857,
+            "playful": 0.22859780000000002,
+            "quoted": 0.1035452
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.09924999999999998,
+            "playful": 0.54045,
+            "quoted": 0.36030000000000006
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.11329072020882001,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.08074894130408,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.429434824431438,
+          "uncertainty_discomfort": 0.03044394796304054,
+          "openness": 0.08074894130408
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "8876394cbcef0d8d8e2609bace628955746aaff35f2e51580727319376efeed7",
+        "choice": "set_boundary",
+        "choices": {
+          "reciprocate": -0.3836237848656074,
+          "acknowledge": 0.04245333690823702,
+          "clarify": 0.0699905923217038,
+          "set_boundary": 0.24694489906903785,
+          "hold": 0.16900084868733742
+        },
+        "openness_change": -0.07509591546193717,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": -0.8,
+        "baseline_relationship": -0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.19403966151290003,
+          "discomfort": 0.45987877239447855,
+          "arousal": 0.38976159551498957
+        },
+        "affect_balance": {
+          "pleasure": 0.19403966151290003,
+          "discomfort": 0.45987877239447855,
+          "arousal": 0.38976159551498957
+        },
+        "disclosure_tendency": -0.07509591546193717,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "boundary_disliked_public": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "public",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.3,
+          "closeness": 0.35,
+          "autonomy": 0.95,
+          "caution": 0.55
+        },
+        "relationship": -0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "public",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.149384509857275,
+          "discomfort": 0.5209398067628801,
+          "arousal": 0.4268550851539624
+        },
+        "impulse": {
+          "pleasure": 0.149384509857275,
+          "discomfort": 0.5209398067628801,
+          "arousal": 0.4268550851539624
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.47,
+            "playful": 0.33,
+            "quoted": 0.2
+          },
+          "uncertainty": 0.58894925,
+          "possibilities": {
+            "sincere": 0.41105074999999996,
+            "playful": 0.36346155,
+            "quoted": 0.2254877
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.09924999999999998,
+            "playful": 0.54045,
+            "quoted": 0.36030000000000006
+          },
+          "subjective_weights": {
+            "wish": 0.159,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.087218657143695,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.06216585271357999,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.47938045181887823,
+          "uncertainty_discomfort": 0.041559354944001876,
+          "openness": 0.06216585271357999
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "2df34ae58770f28ec8d9d5f875cbcc18f19ede71db2c2c0ccda360ede8e87f50",
+        "choice": "set_boundary",
+        "choices": {
+          "reciprocate": -0.569262620686608,
+          "acknowledge": 0.0005062405354168409,
+          "clarify": 0.1657417308923685,
+          "set_boundary": 0.3035524002423664,
+          "hold": 0.20437494781154558
+        },
+        "openness_change": -0.09054389474889402,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "public",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": -0.8,
+        "baseline_relationship": -0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.149384509857275,
+          "discomfort": 0.5209398067628801,
+          "arousal": 0.4268550851539624
+        },
+        "affect_balance": {
+          "pleasure": 0.149384509857275,
+          "discomfort": 0.5209398067628801,
+          "arousal": 0.4268550851539624
+        },
+        "disclosure_tendency": -0.09054389474889402,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "autonomy_higher": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.95,
+          "caution": 0.55
+        },
+        "relationship": -0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.51517413040685,
+          "discomfort": 0.4643209892958847,
+          "arousal": 0.5451293863869011
+        },
+        "impulse": {
+          "pleasure": 0.51517413040685,
+          "discomfort": 0.4643209892958847,
+          "arousal": 0.5451293863869011
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.317107,
+          "possibilities": {
+            "sincere": 0.682893,
+            "playful": 0.21957620000000003,
+            "quoted": 0.0975308
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.27825,
+            "playful": 0.43305,
+            "quoted": 0.2887
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.36330812453397,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.15186600587288,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.434886255150102,
+          "uncertainty_discomfort": 0.029434734145782744,
+          "openness": 0.15186600587288
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "142a96d4bbe2497344796cb1a3f50ed6e6f9de212bc4c42427aa34305508eea2",
+        "choice": "set_boundary",
+        "choices": {
+          "reciprocate": -0.2218607726488967,
+          "acknowledge": 0.12514925591225143,
+          "clarify": 0.06299538721535981,
+          "set_boundary": 0.25279009078697956,
+          "hold": 0.16815060271550616
+        },
+        "openness_change": -0.05922713472353124,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": -0.8,
+        "baseline_relationship": -0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.51517413040685,
+          "discomfort": 0.4643209892958847,
+          "arousal": 0.5451293863869011
+        },
+        "affect_balance": {
+          "pleasure": 0.51517413040685,
+          "discomfort": 0.4643209892958847,
+          "arousal": 0.5451293863869011
+        },
+        "disclosure_tendency": -0.05922713472353124,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "close_playful": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "playful",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "playful",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.6957120036116251,
+          "discomfort": 0.10317726415689249,
+          "arousal": 0.42462842994457767
+        },
+        "impulse": {
+          "pleasure": 0.6957120036116251,
+          "discomfort": 0.10317726415689249,
+          "arousal": 0.42462842994457767
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "playful",
+          "evidence_hypothesis": "playful",
+          "evidence_possibilities": {
+            "sincere": 0.2,
+            "playful": 0.7,
+            "quoted": 0.1
+          },
+          "uncertainty": 0.3427095,
+          "possibilities": {
+            "sincere": 0.23818250000000005,
+            "playful": 0.6572905,
+            "quoted": 0.10452700000000001
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.09000000000000001,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.36435083767582505,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.3313611659358001,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.07943967646933499,
+          "uncertainty_discomfort": 0.0237375876875575,
+          "openness": 0.3313611659358001
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "7368d13cfade3d2f868bf04eebba6fcde7e99c961097d774df0c7331a97f6ba7",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": 0.24786162554492586,
+          "acknowledge": 0.2742591047629154,
+          "clarify": 0.07551325442452077,
+          "set_boundary": -0.13905571773059788,
+          "hold": 0.1264224816988271
+        },
+        "openness_change": 0.062049951001338324,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "playful",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.6957120036116251,
+          "discomfort": 0.10317726415689249,
+          "arousal": 0.42462842994457767
+        },
+        "affect_balance": {
+          "pleasure": 0.6957120036116251,
+          "discomfort": 0.10317726415689249,
+          "arousal": 0.42462842994457767
+        },
+        "disclosure_tendency": 0.062049951001338324,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "close_quoted": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "quoted",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "quoted",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.1504073290933125,
+          "discomfort": 0.019891872568601348,
+          "arousal": 0.10006658905457878
+        },
+        "impulse": {
+          "pleasure": 0.1504073290933125,
+          "discomfort": 0.019891872568601348,
+          "arousal": 0.10006658905457878
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "quoted",
+          "evidence_hypothesis": "quoted",
+          "evidence_possibilities": {
+            "sincere": 0.04,
+            "playful": 0.11,
+            "quoted": 0.85
+          },
+          "uncertainty": 0.1814865,
+          "possibilities": {
+            "sincere": 0.06629125000000001,
+            "playful": 0.11519524999999999,
+            "quoted": 0.8185135
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.045000000000000005,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.07876971514541249,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.0716376139479,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.017174217923167496,
+          "uncertainty_discomfort": 0.002717654645433853,
+          "openness": 0.0716376139479
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "52039739ff45f60e3c621497e755cdb91112df647b13b91f4f606cac4c5d4fdd",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.03905513313709266,
+          "acknowledge": 0.05771862736654269,
+          "clarify": -0.09008937211707987,
+          "set_boundary": -0.2107007120877007,
+          "hold": 0.2806451297082322
+        },
+        "openness_change": 0.013414699404399152,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "quoted",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.1504073290933125,
+          "discomfort": 0.019891872568601348,
+          "arousal": 0.10006658905457878
+        },
+        "affect_balance": {
+          "pleasure": 0.1504073290933125,
+          "discomfort": 0.019891872568601348,
+          "arousal": 0.10006658905457878
+        },
+        "disclosure_tendency": 0.013414699404399152,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "close_public": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "public",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "public",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.7736608004280375,
+          "discomfort": 0.16702748315508673,
+          "arousal": 0.5137258069354083
+        },
+        "impulse": {
+          "pleasure": 0.7736608004280375,
+          "discomfort": 0.16702748315508673,
+          "arousal": 0.5137258069354083
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.47,
+            "playful": 0.33,
+            "quoted": 0.2
+          },
+          "uncertainty": 0.50547425,
+          "possibilities": {
+            "sincere": 0.49452575,
+            "playful": 0.31337655,
+            "quoted": 0.1920977
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.159,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.4051733465134575,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.36848745391458004,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.1280933444841248,
+          "uncertainty_discomfort": 0.03893413867096194,
+          "openness": 0.36848745391458004
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "6b205a61ad7fdc2e878f2b870c17bca0bccd4b6fb26e6ffdeb29958bedb80f0e",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": 0.19207627617613982,
+          "acknowledge": 0.2690320372108936,
+          "clarify": 0.136861967640711,
+          "set_boundary": -0.08325720026681846,
+          "hold": 0.1542257689786104
+        },
+        "openness_change": 0.06025645315299175,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "public",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.7736608004280375,
+          "discomfort": 0.16702748315508673,
+          "arousal": 0.5137258069354083
+        },
+        "affect_balance": {
+          "pleasure": 0.7736608004280375,
+          "discomfort": 0.16702748315508673,
+          "arousal": 0.5137258069354083
+        },
+        "disclosure_tendency": 0.06025645315299175,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "close_ambiguous": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "ambiguous",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "ambiguous",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "impulse": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.4,
+            "playful": 0.32,
+            "quoted": 0.28
+          },
+          "uncertainty": 0.5596349999999999,
+          "possibilities": {
+            "sincere": 0.44036500000000006,
+            "playful": 0.302981,
+            "quoted": 0.25665400000000005
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.18,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.36879350541165007,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.33540157811160015,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.08040831452667,
+          "uncertainty_discomfort": 0.03923546449968337,
+          "openness": 0.33540157811160015
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "ea0bb731ce1cd169b3a72adb6f4450e5a88912d288a61c8d9cde127384611444",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": 0.147665208995305,
+          "acknowledge": 0.25640729050331074,
+          "clarify": 0.14147347420019496,
+          "set_boundary": -0.13566553434571052,
+          "hold": 0.1633876734831624
+        },
+        "openness_change": 0.06280654955091663,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "ambiguous",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "affect_balance": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "disclosure_tendency": 0.06280654955091663,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "structured_fields_without_matching_words": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我并不喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "impulse": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.28804300000000005,
+          "possibilities": {
+            "sincere": 0.711957,
+            "playful": 0.20213780000000003,
+            "quoted": 0.0859052
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.50010502729077,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.45482366938007995,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.10903826054604597,
+          "uncertainty_discomfort": 0.02738477721556154,
+          "openness": 0.45482366938007995
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "08557a6f9f97971780ad332fe038dcfc25aa766af027a8faf38dd3c5d993d1df",
+        "choice": "reciprocate",
+        "choices": {
+          "reciprocate": 0.4463397283056119,
+          "acknowledge": 0.33549268957606765,
+          "clarify": 0.04916400882398382,
+          "set_boundary": -0.10595019681701522,
+          "hold": 0.12612896053139291
+        },
+        "openness_change": 0.08516926333108907,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "approach",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "affect_balance": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "disclosure_tendency": 0.08516926333108907,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "later_quote_correction_to_ambiguous": {
+      "input": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "clarification",
+        "context": "direct",
+        "text": "我只是在念台词",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8,
+        "meaning": "quoted",
+        "clarifies": "R1"
+      },
+      "at": 1800,
+      "output": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "clarification",
+        "context": "direct",
+        "at": 1800.0,
+        "feeling": {
+          "pleasure": 0.08505131502074204,
+          "discomfort": 0.010808965224707145,
+          "arousal": 0.05534152453604624
+        },
+        "impulse": {
+          "pleasure": 0.08505131502074209,
+          "discomfort": 0.010808965224707147,
+          "arousal": 0.055341524536046245
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "quoted",
+          "evidence_hypothesis": "quoted",
+          "evidence_possibilities": {
+            "sincere": 0.072,
+            "playful": 0.0576,
+            "quoted": 0.8704
+          },
+          "uncertainty": 0.12960000000000005,
+          "possibilities": {
+            "sincere": 0.072,
+            "playful": 0.0576,
+            "quoted": 0.8704
+          },
+          "source": "reported_clarification",
+          "status": "updated_by_report",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": "R1"
+        },
+        "appraisal": {
+          "wish_pleasure": 0.06299213183999999,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.05728859136000001,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.013734220031999997,
+          "uncertainty_discomfort": 0.0015519651840000006,
+          "openness": 0.07738668721629333
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": {
+          "event_id": "R2",
+          "meaning": "quoted",
+          "prior_evidence_probability": 0.28,
+          "adjustment": 0.108
+        },
+        "fingerprint": "a4dfac4b042b81cd55ccdb96f6fd481570875b2a6bc124c91608d1fc2c5451a0",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.021004732870299955,
+          "acknowledge": 0.03497841809611294,
+          "clarify": -0.09984672128,
+          "set_boundary": -0.21533114618589394,
+          "hold": 0.29148907582696487
+        },
+        "openness_change": -0.05207881603155663,
+        "evidence": {
+          "event_id": "R2",
+          "reported_signal": "clarification",
+          "reported_context": "direct",
+          "clarifies_event": "R1",
+          "reported_meaning": "quoted"
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 1800.0,
+        "feeling": {
+          "pleasure": 0.08505131502074204,
+          "discomfort": 0.010808965224707145,
+          "arousal": 0.05534152453604624
+        },
+        "affect_balance": {
+          "pleasure": 0.08505131502074204,
+          "discomfort": 0.010808965224707145,
+          "arousal": 0.05534152453604624
+        },
+        "disclosure_tendency": 0.010727733519360003,
+        "revisions": {
+          "R1": {
+            "at": 1800.0,
+            "impulse": {
+              "pleasure": 0.08505131502074209,
+              "discomfort": 0.010808965224707147,
+              "arousal": 0.055341524536046245
+            },
+            "event_id": "R2",
+            "meaning": "quoted",
+            "prior_evidence_probability": 0.28,
+            "adjustment": 0.108,
+            "signal": "approach",
+            "openness_change": 0.010727733519360003
+          }
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "listener_replays_same_words": {
+      "input": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8,
+        "replay_of": "R1"
+      },
+      "at": 30,
+      "output": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "impulse": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "changed": false,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.28804300000000005,
+          "possibilities": {
+            "sincere": 0.711957,
+            "playful": 0.20213780000000003,
+            "quoted": 0.0859052
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.50010502729077,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.45482366938007995,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.10903826054604597,
+          "uncertainty_discomfort": 0.02738477721556154,
+          "openness": 0.45482366938007995
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "9798c30440cfb23c3a7d9c7a2cdcd5014266fa8848fbe51b2a6787e812158e71",
+        "choice": "hold",
+        "choices": {},
+        "openness_change": 0.08516926333108907,
+        "evidence": {
+          "event_id": "R2",
+          "replayed_event": "R1"
+        },
+        "duplicate_of": "R1"
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "affect_balance": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "disclosure_tendency": 0.08516926333108907,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "speaker_says_same_words_again": {
+      "input": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 30,
+      "output": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "approach",
+        "context": "direct",
+        "at": 30.0,
+        "feeling": {
+          "pleasure": 1.0,
+          "discomfort": 0.27206033664418544,
+          "arousal": 1.0
+        },
+        "impulse": {
+          "pleasure": 0.9549286966708499,
+          "discomfort": 0.13642303776160752,
+          "arousal": 0.5634150063037402
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.28804300000000005,
+          "possibilities": {
+            "sincere": 0.711957,
+            "playful": 0.20213780000000003,
+            "quoted": 0.0859052
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.50010502729077,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.45482366938007995,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.10903826054604597,
+          "uncertainty_discomfort": 0.02738477721556154,
+          "openness": 0.48207783364602846
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "9798c30440cfb23c3a7d9c7a2cdcd5014266fa8848fbe51b2a6787e812158e71",
+        "choice": "reciprocate",
+        "choices": {
+          "reciprocate": 0.3944417764102838,
+          "acknowledge": 0.34721122844164665,
+          "clarify": 0.04916400882398382,
+          "set_boundary": -0.08560460198462852,
+          "hold": 0.14240543639730224
+        },
+        "openness_change": 0.08516926333108907,
+        "evidence": {
+          "event_id": "R2",
+          "reported_signal": "approach",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 30.0,
+        "feeling": {
+          "pleasure": 1.0,
+          "discomfort": 0.27206033664418544,
+          "arousal": 1.0
+        },
+        "affect_balance": {
+          "pleasure": 1.9043574087644137,
+          "discomfort": 0.27206033664418544,
+          "arousal": 1.123584980956337
+        },
+        "disclosure_tendency": 0.17033852666217814,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "high_recognition_praise": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "praise",
+        "context": "direct",
+        "text": "你的想法很有见地",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "praise",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.8358641848629299,
+          "discomfort": 0.06373086406424353,
+          "arousal": 0.4641025798914676
+        },
+        "impulse": {
+          "pleasure": 0.8358641848629299,
+          "discomfort": 0.06373086406424353,
+          "arousal": 0.4641025798914676
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.28804300000000005,
+          "possibilities": {
+            "sincere": 0.711957,
+            "playful": 0.20213780000000003,
+            "quoted": 0.0859052
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.7122707964444299,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.1235933884185,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.03634608684868199,
+          "uncertainty_discomfort": 0.02738477721556154,
+          "openness": 0.1235933884185
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "ddef5f5d09d51467c392fbc426f922ffe99a4cc74e803b69eb23f8c4dbd78852",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": 0.11702183834010116,
+          "acknowledge": 0.325616646878244,
+          "clarify": 0.04916400882398382,
+          "set_boundary": -0.1859115878841156,
+          "hold": 0.11740589968770923
+        },
+        "openness_change": 0.021666274113729962,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "praise",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.8358641848629299,
+          "discomfort": 0.06373086406424353,
+          "arousal": 0.4641025798914676
+        },
+        "affect_balance": {
+          "pleasure": 0.8358641848629299,
+          "discomfort": 0.06373086406424353,
+          "arousal": 0.4641025798914676
+        },
+        "disclosure_tendency": 0.021666274113729962,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "low_recognition_praise": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "praise",
+        "context": "direct",
+        "text": "你的想法很有见地",
+        "profile": {
+          "recognition": 0.3,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "praise",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.34464873048432,
+          "discomfort": 0.06430608787394952,
+          "arousal": 0.22988129159936432
+        },
+        "impulse": {
+          "pleasure": 0.34464873048432,
+          "discomfort": 0.06430608787394952,
+          "arousal": 0.22988129159936432
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.301693,
+          "possibilities": {
+            "sincere": 0.698307,
+            "playful": 0.2103278,
+            "quoted": 0.0913652
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.4617500000000001,
+            "playful": 0.3229499999999999,
+            "quoted": 0.21529999999999996
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.22242853889081998,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.12222019159350002,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.03594225997978199,
+          "uncertainty_discomfort": 0.028363827894167536,
+          "openness": 0.12222019159350002
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "68b6e1da969354037a554dca7ef6237c7cdb5aa2154ab51654cbcfb159525998",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": -0.018533188655187438,
+          "acknowledge": 0.19730793853178644,
+          "clarify": 0.0557108346440638,
+          "set_boundary": -0.1862089398381147,
+          "hold": 0.11873072654487395
+        },
+        "openness_change": 0.021425548786887967,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "praise",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.34464873048432,
+          "discomfort": 0.06430608787394952,
+          "arousal": 0.22988129159936432
+        },
+        "affect_balance": {
+          "pleasure": 0.34464873048432,
+          "discomfort": 0.06430608787394952,
+          "arousal": 0.22988129159936432
+        },
+        "disclosure_tendency": 0.021425548786887967,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "high_recognition_criticism": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "criticism",
+        "context": "direct",
+        "text": "你这次考虑得不够周到",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "criticism",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.07909976858784,
+          "discomfort": 0.8339172506877619,
+          "arousal": 0.547563764321065
+        },
+        "impulse": {
+          "pleasure": 0.07909976858784,
+          "discomfort": 0.8339172506877619,
+          "arousal": 0.547563764321065
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.28804300000000005,
+          "possibilities": {
+            "sincere": 0.711957,
+            "playful": 0.20213780000000003,
+            "quoted": 0.0859052
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.0,
+          "wish_discomfort": 0.7265710824051,
+          "contact_pleasure": 0.07909976858784,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.07996139106710037,
+          "uncertainty_discomfort": 0.02738477721556154,
+          "openness": 0.07909976858784
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "c8c193e72e97e8e3b5dfbea618865dfefcc38de2907fb70db9a77a88e12b47d0",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.6501819536176077,
+          "acknowledge": 0.11620946042337929,
+          "clarify": 0.04916400882398382,
+          "set_boundary": -0.02894909088309039,
+          "hold": 0.2098282660825314
+        },
+        "openness_change": 0.0013924384263195172,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "criticism",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.07909976858784,
+          "discomfort": 0.8339172506877619,
+          "arousal": 0.547563764321065
+        },
+        "affect_balance": {
+          "pleasure": 0.07909976858784,
+          "discomfort": 0.8339172506877619,
+          "arousal": 0.547563764321065
+        },
+        "disclosure_tendency": 0.0013924384263195172,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "low_recognition_criticism": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "criticism",
+        "context": "direct",
+        "text": "你这次考虑得不够周到",
+        "profile": {
+          "recognition": 0.3,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "criticism",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.07822092261984001,
+          "discomfort": 0.4157833251745879,
+          "arousal": 0.30585274145878416
+        },
+        "impulse": {
+          "pleasure": 0.07822092261984001,
+          "discomfort": 0.4157833251745879,
+          "arousal": 0.30585274145878416
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.301693,
+          "possibilities": {
+            "sincere": 0.698307,
+            "playful": 0.2103278,
+            "quoted": 0.0913652
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.4617500000000001,
+            "playful": 0.3229499999999999,
+            "quoted": 0.21529999999999996
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.0,
+          "wish_discomfort": 0.3083465253249,
+          "contact_pleasure": 0.07822092261984001,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.07907297195552039,
+          "uncertainty_discomfort": 0.028363827894167536,
+          "openness": 0.07822092261984001
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "6c1b2eaf0347b189c95334ed6ebab58e3de2dc8f7afdfe68ea2b2ef21796c133",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.3730081724867293,
+          "acknowledge": 0.11552880201405748,
+          "clarify": 0.0557108346440638,
+          "set_boundary": -0.09251317786606747,
+          "hold": 0.16090799502095054
+        },
+        "openness_change": 0.001376967598547118,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "criticism",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.07822092261984001,
+          "discomfort": 0.4157833251745879,
+          "arousal": 0.30585274145878416
+        },
+        "affect_balance": {
+          "pleasure": 0.07822092261984001,
+          "discomfort": 0.4157833251745879,
+          "arousal": 0.30585274145878416
+        },
+        "disclosure_tendency": 0.001376967598547118,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "low_closeness_withdrawal": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "withdrawal",
+        "context": "direct",
+        "text": "接下来我想先少联系",
+        "profile": {
+          "recognition": 0.52,
+          "closeness": 0.3,
+          "autonomy": 0.79,
+          "caution": 0.88
+        },
+        "relationship": 0.57
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "withdrawal",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.0,
+          "discomfort": 0.3616637262961697,
+          "arousal": 0.23828739225177842
+        },
+        "impulse": {
+          "pleasure": 0.0,
+          "discomfort": 0.3616637262961697,
+          "arousal": 0.23828739225177842
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.31691590000000003,
+          "possibilities": {
+            "sincere": 0.6830841,
+            "playful": 0.21946154000000004,
+            "quoted": 0.09745436
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.28052499999999997,
+            "playful": 0.43168500000000004,
+            "quoted": 0.28779000000000005
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.0,
+          "wish_discomfort": 0.31458903451525466,
+          "contact_pleasure": 0.0,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.0,
+          "uncertainty_discomfort": 0.04707469178091507,
+          "openness": 0.0
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.88,
+          "effective_caution": 0.88
+        },
+        "feedback": null,
+        "fingerprint": "de9bffe7a8ee8c2c2821d805b7117cfbc5a5c3d971878b36ac6d48e826f9a548",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.4453743298813954,
+          "acknowledge": 0.11733093320000001,
+          "clarify": 0.09971797597205688,
+          "set_boundary": -0.17575044105557455,
+          "hold": 0.15581414995554035
+        },
+        "openness_change": 0.0,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "withdrawal",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.57,
+        "baseline_relationship": 0.57,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.0,
+          "discomfort": 0.3616637262961697,
+          "arousal": 0.23828739225177842
+        },
+        "affect_balance": {
+          "pleasure": 0.0,
+          "discomfort": 0.3616637262961697,
+          "arousal": 0.23828739225177842
+        },
+        "disclosure_tendency": 0.0,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "third_withdrawal": {
+      "input": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "withdrawal",
+        "context": "direct",
+        "text": "接下来我想先少联系",
+        "profile": {
+          "recognition": 0.52,
+          "closeness": 0.74,
+          "autonomy": 0.79,
+          "caution": 0.88
+        },
+        "relationship": 0.57
+      },
+      "at": 0,
+      "output": {
+        "id": "R1",
+        "person": "甲",
+        "signal": "withdrawal",
+        "context": "direct",
+        "at": 0.0,
+        "feeling": {
+          "pleasure": 0.0,
+          "discomfort": 0.6228880188247886,
+          "arousal": 0.3883613087183774
+        },
+        "impulse": {
+          "pleasure": 0.0,
+          "discomfort": 0.6228880188247886,
+          "arousal": 0.3883613087183774
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.30095841999999995,
+          "possibilities": {
+            "sincere": 0.69904158,
+            "playful": 0.20988705200000005,
+            "quoted": 0.091071368
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.47049499999999994,
+            "playful": 0.31770300000000007,
+            "quoted": 0.21180200000000005
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.0,
+          "wish_discomfort": 0.5775890202831836,
+          "contact_pleasure": 0.0,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.0,
+          "uncertainty_discomfort": 0.04529899854160506,
+          "openness": 0.0
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.88,
+          "effective_caution": 0.88
+        },
+        "feedback": null,
+        "fingerprint": "6da8fe32b9fca34b27b8679fc5c80ccf94a5fc91ad9e81411871121830c08652",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.6159855576008564,
+          "acknowledge": 0.11816072216,
+          "clarify": 0.09056665835495577,
+          "set_boundary": -0.13656679717628173,
+          "hold": 0.18569297689897463
+        },
+        "openness_change": 0.0,
+        "evidence": {
+          "event_id": "R1",
+          "reported_signal": "withdrawal",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.57,
+        "baseline_relationship": 0.57,
+        "updated_at": 0.0,
+        "feeling": {
+          "pleasure": 0.0,
+          "discomfort": 0.6228880188247886,
+          "arousal": 0.3883613087183774
+        },
+        "affect_balance": {
+          "pleasure": 0.0,
+          "discomfort": 0.6228880188247886,
+          "arousal": 0.3883613087183774
+        },
+        "disclosure_tendency": 0.0,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "third_public_repair_after_withdrawal": {
+      "input": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "repair",
+        "context": "public",
+        "text": "之前突然走开让你担心了。你愿意的话，我们可以慢慢聊",
+        "profile": {
+          "recognition": 0.52,
+          "closeness": 0.74,
+          "autonomy": 0.79,
+          "caution": 0.88
+        },
+        "relationship": 0.57
+      },
+      "at": 900,
+      "output": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "repair",
+        "context": "public",
+        "at": 900.0,
+        "feeling": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.6199574368564994,
+          "arousal": 0.6012633038219654
+        },
+        "impulse": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.09617313472224642,
+          "arousal": 0.27469167149744067
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.47,
+            "playful": 0.33,
+            "quoted": 0.2
+          },
+          "uncertainty": 0.5299212950000001,
+          "possibilities": {
+            "sincere": 0.47007870499999993,
+            "playful": 0.328044777,
+            "quoted": 0.20187651800000003
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.47049499999999994,
+            "playful": 0.31770300000000007,
+            "quoted": 0.21180200000000005
+          },
+          "subjective_weights": {
+            "wish": 0.159,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.12312946944847133,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.23357539890264906,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.03246969770396799,
+          "uncertainty_discomfort": 0.06370343701827844,
+          "openness": 0.23357539890264906
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.88,
+          "effective_caution": 0.88
+        },
+        "feedback": null,
+        "fingerprint": "ade06196072916b3d5a958e04d781b254ed3d4995f0c7d58336845e760a7de27",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.3767389922433468,
+          "acknowledge": 0.1870831060971406,
+          "clarify": 0.20010153569376932,
+          "set_boundary": -0.10616017165275551,
+          "hold": 0.21082649156277994
+        },
+        "openness_change": 0.04891476224176281,
+        "evidence": {
+          "event_id": "R2",
+          "reported_signal": "repair",
+          "reported_context": "public",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.57,
+        "baseline_relationship": 0.57,
+        "updated_at": 900.0,
+        "feeling": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.6199574368564994,
+          "arousal": 0.6012633038219654
+        },
+        "affect_balance": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.6199574368564994,
+          "arousal": 0.6012633038219654
+        },
+        "disclosure_tendency": 0.04891476224176281,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "third_public_repair_without_withdrawal": {
+      "input": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "repair",
+        "context": "public",
+        "text": "之前突然走开让你担心了。你愿意的话，我们可以慢慢聊",
+        "profile": {
+          "recognition": 0.52,
+          "closeness": 0.74,
+          "autonomy": 0.79,
+          "caution": 0.88
+        },
+        "relationship": 0.57
+      },
+      "at": 900,
+      "output": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "repair",
+        "context": "public",
+        "at": 900.0,
+        "feeling": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.09617313472224642,
+          "arousal": 0.27469167149744067
+        },
+        "impulse": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.09617313472224642,
+          "arousal": 0.27469167149744067
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.47,
+            "playful": 0.33,
+            "quoted": 0.2
+          },
+          "uncertainty": 0.5299212950000001,
+          "possibilities": {
+            "sincere": 0.47007870499999993,
+            "playful": 0.328044777,
+            "quoted": 0.20187651800000003
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.47049499999999994,
+            "playful": 0.31770300000000007,
+            "quoted": 0.21180200000000005
+          },
+          "subjective_weights": {
+            "wish": 0.159,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.12312946944847133,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.23357539890264906,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.03246969770396799,
+          "uncertainty_discomfort": 0.06370343701827844,
+          "openness": 0.23357539890264906
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.88,
+          "effective_caution": 0.88
+        },
+        "feedback": null,
+        "fingerprint": "ade06196072916b3d5a958e04d781b254ed3d4995f0c7d58336845e760a7de27",
+        "choice": "clarify",
+        "choices": {
+          "reciprocate": -0.020565666792054738,
+          "acknowledge": 0.1870831060971406,
+          "clarify": 0.20010153569376932,
+          "set_boundary": -0.18472781697289348,
+          "hold": 0.1479723753066696
+        },
+        "openness_change": 0.04891476224176281,
+        "evidence": {
+          "event_id": "R2",
+          "reported_signal": "repair",
+          "reported_context": "public",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.57,
+        "baseline_relationship": 0.57,
+        "updated_at": 900.0,
+        "feeling": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.09617313472224642,
+          "arousal": 0.27469167149744067
+        },
+        "affect_balance": {
+          "pleasure": 0.35670486835112036,
+          "discomfort": 0.09617313472224642,
+          "arousal": 0.27469167149744067
+        },
+        "disclosure_tendency": 0.04891476224176281,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "third_private_repair_after_withdrawal": {
+      "input": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "repair",
+        "context": "direct",
+        "text": "之前突然走开让你担心了。你愿意的话，我们可以慢慢聊",
+        "profile": {
+          "recognition": 0.52,
+          "closeness": 0.74,
+          "autonomy": 0.79,
+          "caution": 0.88
+        },
+        "relationship": 0.57
+      },
+      "at": 900,
+      "output": {
+        "id": "R2",
+        "person": "甲",
+        "signal": "repair",
+        "context": "direct",
+        "at": 900.0,
+        "feeling": {
+          "pleasure": 0.446621521530173,
+          "discomfort": 0.5971209018121069,
+          "arousal": 0.6105714482721629
+        },
+        "impulse": {
+          "pleasure": 0.446621521530173,
+          "discomfort": 0.07333659967785389,
+          "arousal": 0.2839998159476383
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.30095841999999995,
+          "possibilities": {
+            "sincere": 0.69904158,
+            "playful": 0.20988705200000005,
+            "quoted": 0.091071368
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.47049499999999994,
+            "playful": 0.31770300000000007,
+            "quoted": 0.21180200000000005
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.15416742486437807,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.2924540966657949,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.02803760113624883,
+          "uncertainty_discomfort": 0.04529899854160506,
+          "openness": 0.2924540966657949
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.88,
+          "effective_caution": 0.88
+        },
+        "feedback": null,
+        "fingerprint": "8bac8c5e88f467cc0d756cd727761ad33cc20e92b27169ddf1a162ff70a5ac36",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": -0.17526552093530307,
+          "acknowledge": 0.2261514134283328,
+          "clarify": 0.09056665835495577,
+          "set_boundary": -0.1137961436487476,
+          "hold": 0.18260092285745283
+        },
+        "openness_change": 0.06402071094981604,
+        "evidence": {
+          "event_id": "R2",
+          "reported_signal": "repair",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.57,
+        "baseline_relationship": 0.57,
+        "updated_at": 900.0,
+        "feeling": {
+          "pleasure": 0.446621521530173,
+          "discomfort": 0.5971209018121069,
+          "arousal": 0.6105714482721629
+        },
+        "affect_balance": {
+          "pleasure": 0.446621521530173,
+          "discomfort": 0.5971209018121069,
+          "arousal": 0.6105714482721629
+        },
+        "disclosure_tendency": 0.06402071094981604,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "new_person_control": {
+      "input": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0
+      },
+      "at": 3600,
+      "output": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "impulse": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.4,
+            "playful": 0.32,
+            "quoted": 0.28
+          },
+          "uncertainty": 0.585375,
+          "possibilities": {
+            "sincere": 0.4146250000000001,
+            "playful": 0.318425,
+            "quoted": 0.26695
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.4812500000000001,
+            "playful": 0.31124999999999986,
+            "quoted": 0.20749999999999993
+          },
+          "subjective_weights": {
+            "wish": 0.18,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.31246303213125004,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.21865895415000006,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.12195798118875,
+          "uncertainty_discomfort": 0.03987406826648438,
+          "openness": 0.21865895415000006
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "e9779c30a4507cb08cfa711893831d2694de4ac1ccf8e2cfa6739c7248b29915",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": -0.059927175338934324,
+          "acknowledge": 0.19802040188838751,
+          "clarify": 0.149396477396875,
+          "set_boundary": -0.08986511045240236,
+          "hold": 0.1708183459346281
+        },
+        "openness_change": 0.025647393134475015,
+        "evidence": {
+          "event_id": "transfer",
+          "reported_signal": "approach",
+          "reported_context": "ambiguous",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.0,
+        "baseline_relationship": 0.0,
+        "updated_at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "affect_balance": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "disclosure_tendency": 0.025647393134475015,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "new_person_after_one_correction": {
+      "input": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0
+      },
+      "at": 3600,
+      "output": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "impulse": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.4,
+            "playful": 0.32,
+            "quoted": 0.28
+          },
+          "uncertainty": 0.585375,
+          "possibilities": {
+            "sincere": 0.4146250000000001,
+            "playful": 0.318425,
+            "quoted": 0.26695
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.4812500000000001,
+            "playful": 0.31124999999999986,
+            "quoted": 0.20749999999999993
+          },
+          "subjective_weights": {
+            "wish": 0.18,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.31246303213125004,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.21865895415000006,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.12195798118875,
+          "uncertainty_discomfort": 0.03987406826648438,
+          "openness": 0.21865895415000006
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            }
+          },
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "e9779c30a4507cb08cfa711893831d2694de4ac1ccf8e2cfa6739c7248b29915",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": -0.059927175338934324,
+          "acknowledge": 0.19802040188838751,
+          "clarify": 0.149396477396875,
+          "set_boundary": -0.08986511045240236,
+          "hold": 0.1708183459346281
+        },
+        "openness_change": 0.025647393134475015,
+        "evidence": {
+          "event_id": "transfer",
+          "reported_signal": "approach",
+          "reported_context": "ambiguous",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.0,
+        "baseline_relationship": 0.0,
+        "updated_at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "affect_balance": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "disclosure_tendency": 0.025647393134475015,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            }
+          }
+        }
+      }
+    },
+    "second_person_ambiguous": {
+      "input": {
+        "id": "R3",
+        "person": "乙",
+        "signal": "approach",
+        "context": "ambiguous",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 1900,
+      "output": {
+        "id": "R3",
+        "person": "乙",
+        "signal": "approach",
+        "context": "ambiguous",
+        "at": 1900.0,
+        "feeling": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "impulse": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.4,
+            "playful": 0.32,
+            "quoted": 0.28
+          },
+          "uncertainty": 0.5596349999999999,
+          "possibilities": {
+            "sincere": 0.44036500000000006,
+            "playful": 0.302981,
+            "quoted": 0.25665400000000005
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.18,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.36879350541165007,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.33540157811160015,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.08040831452667,
+          "uncertainty_discomfort": 0.03923546449968337,
+          "openness": 0.33540157811160015
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            }
+          },
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "1184d54a3c231811394a473f49fe0849fb332e8ece5c7bea5d8ee03c9385d8b8",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": 0.147665208995305,
+          "acknowledge": 0.25640729050331074,
+          "clarify": 0.14147347420019496,
+          "set_boundary": -0.13566553434571052,
+          "hold": 0.1633876734831624
+        },
+        "openness_change": 0.06280654955091663,
+        "evidence": {
+          "event_id": "R3",
+          "reported_signal": "approach",
+          "reported_context": "ambiguous",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 1900.0,
+        "feeling": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "affect_balance": {
+          "pleasure": 0.7041950835232502,
+          "discomfort": 0.11964377902635337,
+          "arousal": 0.457774181926445
+        },
+        "disclosure_tendency": 0.06280654955091663,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            }
+          }
+        }
+      }
+    },
+    "second_person_corrects_to_quote": {
+      "input": {
+        "id": "R4",
+        "person": "乙",
+        "signal": "clarification",
+        "context": "direct",
+        "text": "我也只在念台词",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8,
+        "meaning": "quoted",
+        "clarifies": "R3"
+      },
+      "at": 2000,
+      "output": {
+        "id": "R4",
+        "person": "乙",
+        "signal": "clarification",
+        "context": "direct",
+        "at": 2000.0,
+        "feeling": {
+          "pleasure": 0.11798698035345645,
+          "discomfort": 0.014994679004054157,
+          "arousal": 0.0767722329345808
+        },
+        "impulse": {
+          "pleasure": 0.11798698035345649,
+          "discomfort": 0.014994679004054148,
+          "arousal": 0.07677223293458074
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "quoted",
+          "evidence_hypothesis": "quoted",
+          "evidence_possibilities": {
+            "sincere": 0.072,
+            "playful": 0.0576,
+            "quoted": 0.8704
+          },
+          "uncertainty": 0.12960000000000005,
+          "possibilities": {
+            "sincere": 0.072,
+            "playful": 0.0576,
+            "quoted": 0.8704
+          },
+          "source": "reported_clarification",
+          "status": "updated_by_report",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": "R3"
+        },
+        "appraisal": {
+          "wish_pleasure": 0.06299213183999999,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.05728859136000001,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.013734220031999997,
+          "uncertainty_discomfort": 0.0015519651840000006,
+          "openness": 0.07738668721629333
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            }
+          },
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": {
+          "event_id": "R4",
+          "meaning": "quoted",
+          "prior_evidence_probability": 0.28,
+          "adjustment": 0.108
+        },
+        "fingerprint": "e0cbd176826a81b3fc354d95696d1d7d3859700c627226d1cf1e22c12ba213f0",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.015287745253750179,
+          "acknowledge": 0.04354169108261869,
+          "clarify": -0.09984672128,
+          "set_boundary": -0.2147032891189919,
+          "hold": 0.2919913614804865
+        },
+        "openness_change": -0.05207881603155663,
+        "evidence": {
+          "event_id": "R4",
+          "reported_signal": "clarification",
+          "reported_context": "direct",
+          "clarifies_event": "R3",
+          "reported_meaning": "quoted"
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 2000.0,
+        "feeling": {
+          "pleasure": 0.11798698035345645,
+          "discomfort": 0.014994679004054157,
+          "arousal": 0.0767722329345808
+        },
+        "affect_balance": {
+          "pleasure": 0.11798698035345645,
+          "discomfort": 0.014994679004054157,
+          "arousal": 0.0767722329345808
+        },
+        "disclosure_tendency": 0.010727733519360003,
+        "revisions": {
+          "R3": {
+            "at": 2000.0,
+            "impulse": {
+              "pleasure": 0.11798698035345649,
+              "discomfort": 0.014994679004054148,
+              "arousal": 0.07677223293458074
+            },
+            "event_id": "R4",
+            "meaning": "quoted",
+            "prior_evidence_probability": 0.28,
+            "adjustment": 0.108,
+            "signal": "approach",
+            "openness_change": 0.010727733519360003
+          }
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            }
+          }
+        }
+      }
+    },
+    "new_person_after_two_corrections": {
+      "input": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0
+      },
+      "at": 3600,
+      "output": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16966186649665313,
+          "arousal": 0.40602618598305884
+        },
+        "impulse": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16966186649665313,
+          "arousal": 0.40602618598305884
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.4,
+            "playful": 0.32,
+            "quoted": 0.28
+          },
+          "uncertainty": 0.585375,
+          "possibilities": {
+            "sincere": 0.4146250000000001,
+            "playful": 0.318425,
+            "quoted": 0.26695
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.4812500000000001,
+            "playful": 0.31124999999999986,
+            "quoted": 0.20749999999999993
+          },
+          "subjective_weights": {
+            "wish": 0.18,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.31246303213125004,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.21865895415000006,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.12195798118875,
+          "uncertainty_discomfort": 0.04770388530790313,
+          "openness": 0.21865895415000006
+        },
+        "adaptation": {
+          "caution_offset": 0.108,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            },
+            "乙": {
+              "events": [
+                "R4"
+              ],
+              "adjustment": 0.108
+            }
+          },
+          "base_caution": 0.55,
+          "effective_caution": 0.658
+        },
+        "feedback": null,
+        "fingerprint": "e9779c30a4507cb08cfa711893831d2694de4ac1ccf8e2cfa6739c7248b29915",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": -0.06525145092709905,
+          "acknowledge": 0.19802040188838751,
+          "clarify": 0.16747055453162496,
+          "set_boundary": -0.08869063789618956,
+          "hold": 0.17175792397959838
+        },
+        "openness_change": 0.025647393134475015,
+        "evidence": {
+          "event_id": "transfer",
+          "reported_signal": "approach",
+          "reported_context": "ambiguous",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.0,
+        "baseline_relationship": 0.0,
+        "updated_at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16966186649665313,
+          "arousal": 0.40602618598305884
+        },
+        "affect_balance": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16966186649665313,
+          "arousal": 0.40602618598305884
+        },
+        "disclosure_tendency": 0.025647393134475015,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.108,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2"
+              ],
+              "adjustment": 0.108
+            },
+            "乙": {
+              "events": [
+                "R4"
+              ],
+              "adjustment": 0.108
+            }
+          }
+        }
+      }
+    },
+    "same_person_after_correction": {
+      "input": {
+        "id": "R5",
+        "person": "甲",
+        "signal": "approach",
+        "context": "ambiguous",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8
+      },
+      "at": 2100,
+      "output": {
+        "id": "R5",
+        "person": "甲",
+        "signal": "approach",
+        "context": "ambiguous",
+        "at": 2100.0,
+        "feeling": {
+          "pleasure": 0.6040517502311271,
+          "discomfort": 0.09863488276502742,
+          "arousal": 0.40434299814417657
+        },
+        "impulse": {
+          "pleasure": 0.52377399872325,
+          "discomfort": 0.08843257814275664,
+          "arousal": 0.35210755470995886
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "quoted",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.4,
+            "playful": 0.32,
+            "quoted": 0.28
+          },
+          "uncertainty": 0.5489459999999999,
+          "possibilities": {
+            "sincere": 0.332365,
+            "playful": 0.216581,
+            "quoted": 0.45105400000000007
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0.18,
+            "history": 0.27
+          },
+          "history_sources": [
+            "R2"
+          ],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.27430530765165,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.24946869107160005,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.05980698447866999,
+          "uncertainty_discomfort": 0.028625593664086648,
+          "openness": 0.25290156579779527
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "ea0bb731ce1cd169b3a72adb6f4450e5a88912d288a61c8d9cde127384611444",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": 0.05399213886755941,
+          "acknowledge": 0.21107240956127873,
+          "clarify": 0.07216106424872197,
+          "set_boundary": -0.1583881323305094,
+          "hold": 0.20557860593180333
+        },
+        "openness_change": 0.04671494927187661,
+        "evidence": {
+          "event_id": "R5",
+          "reported_signal": "approach",
+          "reported_context": "ambiguous",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 2100.0,
+        "feeling": {
+          "pleasure": 0.6040517502311271,
+          "discomfort": 0.09863488276502742,
+          "arousal": 0.40434299814417657
+        },
+        "affect_balance": {
+          "pleasure": 0.6040517502311271,
+          "discomfort": 0.09863488276502742,
+          "arousal": 0.40434299814417657
+        },
+        "disclosure_tendency": 0.05744268279123661,
+        "revisions": {
+          "R1": {
+            "at": 1800.0,
+            "impulse": {
+              "pleasure": 0.08505131502074209,
+              "discomfort": 0.010808965224707147,
+              "arousal": 0.055341524536046245
+            },
+            "event_id": "R2",
+            "meaning": "quoted",
+            "prior_evidence_probability": 0.28,
+            "adjustment": 0.108,
+            "signal": "approach",
+            "openness_change": 0.010727733519360003
+          }
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "same_person_corrects_second_encounter": {
+      "input": {
+        "id": "R6",
+        "person": "甲",
+        "signal": "clarification",
+        "context": "direct",
+        "text": "这也是一句台词",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0.8,
+        "meaning": "quoted",
+        "clarifies": "R5"
+      },
+      "at": 2200,
+      "output": {
+        "id": "R6",
+        "person": "甲",
+        "signal": "clarification",
+        "context": "direct",
+        "at": 2200.0,
+        "feeling": {
+          "pleasure": 0.19673384217794165,
+          "discomfort": 0.025002426571603203,
+          "arousal": 0.12801155104193257
+        },
+        "impulse": {
+          "pleasure": 0.11798698035345649,
+          "discomfort": 0.014994679004054148,
+          "arousal": 0.07677223293458074
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "quoted",
+          "evidence_hypothesis": "quoted",
+          "evidence_possibilities": {
+            "sincere": 0.072,
+            "playful": 0.0576,
+            "quoted": 0.8704
+          },
+          "uncertainty": 0.12960000000000005,
+          "possibilities": {
+            "sincere": 0.072,
+            "playful": 0.0576,
+            "quoted": 0.8704
+          },
+          "source": "reported_clarification",
+          "status": "updated_by_report",
+          "subjective_expectation": {
+            "sincere": 0.6242500000000001,
+            "playful": 0.22544999999999993,
+            "quoted": 0.1503
+          },
+          "subjective_weights": {
+            "wish": 0,
+            "history": 0
+          },
+          "history_sources": [
+            "R2"
+          ],
+          "clarifies": "R5"
+        },
+        "appraisal": {
+          "wish_pleasure": 0.06299213183999999,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.05728859136000001,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.013734220031999997,
+          "uncertainty_discomfort": 0.0015519651840000006,
+          "openness": 0.07567024985319573
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": {
+          "event_id": "R6",
+          "meaning": "quoted",
+          "prior_evidence_probability": 0.28,
+          "adjustment": 0.108
+        },
+        "fingerprint": "51d4a4f577390d13c2081c2406869eed8646049109e80e45418d07e08d6cbd34",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.003421088756569851,
+          "acknowledge": 0.06401587515698483,
+          "clarify": -0.09984672128,
+          "set_boundary": -0.21320212698385954,
+          "hold": 0.2931922911885924
+        },
+        "openness_change": -0.03598721575251661,
+        "evidence": {
+          "event_id": "R6",
+          "reported_signal": "clarification",
+          "reported_context": "direct",
+          "clarifies_event": "R5",
+          "reported_meaning": "quoted"
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.8,
+        "baseline_relationship": 0.8,
+        "updated_at": 2200.0,
+        "feeling": {
+          "pleasure": 0.19673384217794165,
+          "discomfort": 0.025002426571603203,
+          "arousal": 0.12801155104193257
+        },
+        "affect_balance": {
+          "pleasure": 0.19673384217794165,
+          "discomfort": 0.025002426571603203,
+          "arousal": 0.12801155104193257
+        },
+        "disclosure_tendency": 0.021455467038720005,
+        "revisions": {
+          "R1": {
+            "at": 1800.0,
+            "impulse": {
+              "pleasure": 0.08505131502074209,
+              "discomfort": 0.010808965224707147,
+              "arousal": 0.055341524536046245
+            },
+            "event_id": "R2",
+            "meaning": "quoted",
+            "prior_evidence_probability": 0.28,
+            "adjustment": 0.108,
+            "signal": "approach",
+            "openness_change": 0.010727733519360003
+          },
+          "R5": {
+            "at": 2200.0,
+            "impulse": {
+              "pleasure": 0.11798698035345649,
+              "discomfort": 0.014994679004054148,
+              "arousal": 0.07677223293458074
+            },
+            "event_id": "R6",
+            "meaning": "quoted",
+            "prior_evidence_probability": 0.28,
+            "adjustment": 0.108,
+            "signal": "approach",
+            "openness_change": 0.010727733519360003
+          }
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {}
+        }
+      }
+    },
+    "new_person_after_same_person_corrects_twice": {
+      "input": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "text": "我喜欢你",
+        "profile": {
+          "recognition": 0.95,
+          "closeness": 0.65,
+          "autonomy": 0.35,
+          "caution": 0.55
+        },
+        "relationship": 0
+      },
+      "at": 3600,
+      "output": {
+        "id": "transfer",
+        "person": "陌生人",
+        "signal": "approach",
+        "context": "ambiguous",
+        "at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "impulse": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.4,
+            "playful": 0.32,
+            "quoted": 0.28
+          },
+          "uncertainty": 0.585375,
+          "possibilities": {
+            "sincere": 0.4146250000000001,
+            "playful": 0.318425,
+            "quoted": 0.26695
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.4812500000000001,
+            "playful": 0.31124999999999986,
+            "quoted": 0.20749999999999993
+          },
+          "subjective_weights": {
+            "wish": 0.18,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.31246303213125004,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.21865895415000006,
+          "admiration": 0.0,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.0,
+          "boundary_discomfort": 0.12195798118875,
+          "uncertainty_discomfort": 0.03987406826648438,
+          "openness": 0.21865895415000006
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2",
+                "R6"
+              ],
+              "adjustment": 0.108
+            }
+          },
+          "base_caution": 0.55,
+          "effective_caution": 0.55
+        },
+        "feedback": null,
+        "fingerprint": "e9779c30a4507cb08cfa711893831d2694de4ac1ccf8e2cfa6739c7248b29915",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": -0.059927175338934324,
+          "acknowledge": 0.19802040188838751,
+          "clarify": 0.149396477396875,
+          "set_boundary": -0.08986511045240236,
+          "hold": 0.1708183459346281
+        },
+        "openness_change": 0.025647393134475015,
+        "evidence": {
+          "event_id": "transfer",
+          "reported_signal": "approach",
+          "reported_context": "ambiguous",
+          "clarifies_event": null,
+          "reported_meaning": null
+        }
+      },
+      "state_of_person": {
+        "relationship": 0.0,
+        "baseline_relationship": 0.0,
+        "updated_at": 3600.0,
+        "feeling": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "affect_balance": {
+          "pleasure": 0.5311219862812501,
+          "discomfort": 0.16183204945523438,
+          "arousal": 0.401484892099036
+        },
+        "disclosure_tendency": 0.025647393134475015,
+        "revisions": {},
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {
+            "甲": {
+              "events": [
+                "R2",
+                "R6"
+              ],
+              "adjustment": 0.108
+            }
+          }
+        }
+      }
+    }
+  }
+}

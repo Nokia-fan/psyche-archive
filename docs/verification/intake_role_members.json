@@ -1,0 +1,372 @@
+[
+  {
+    "source": "transfer",
+    "material": "小岑把苇签交给了阿遥。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 7.55,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_8d83250fd69c4ef395c81c1740d778aa",
+      "input_tokens": 846,
+      "output_tokens": 519,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_41ce60b7409949b6a0943de746d8fc88",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "transfer",
+        "origin": "external",
+        "speaker_id": "visitor",
+        "world": "everyday"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "person",
+          "n4": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2",
+              "recipient": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            3,
+            5
+          ],
+          "n3": [
+            8,
+            10
+          ],
+          "n4": [
+            5,
+            8
+          ],
+          "p1": [
+            0,
+            11
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_8d83250fd69c4ef395c81c1740d778aa",
+        "input_json": "{\"fragment\": \"小岑把苇签交给了阿遥。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"person\",\"quote\":\"小岑\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"苇签\"},{\"id\":\"n3\",\"kind\":\"person\",\"quote\":\"阿遥\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"交给了\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"小岑把苇签交给了阿遥。\",\"predicate\":\"n4\",\"roles\":{\"agent\":\"n1\",\"patient\":\"n2\",\"recipient\":\"n3\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "reported_transfer": true,
+      "bound_transfer_roles": true,
+      "polarity": true
+    }
+  },
+  {
+    "source": "passive",
+    "material": "苇签被小岑交给了阿遥。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 8.06,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_a036c4734f104f6990b651112461f433",
+      "input_tokens": 846,
+      "output_tokens": 573,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_892db7463f2a4745a0b97550901c1ef0",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "passive",
+        "origin": "external",
+        "speaker_id": "visitor",
+        "world": "everyday"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "object",
+          "n2": "person",
+          "n3": "person",
+          "n4": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n2",
+              "patient": "n1",
+              "recipient": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            3,
+            5
+          ],
+          "n3": [
+            8,
+            10
+          ],
+          "n4": [
+            5,
+            8
+          ],
+          "p1": [
+            0,
+            11
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_a036c4734f104f6990b651112461f433",
+        "input_json": "{\"fragment\": \"苇签被小岑交给了阿遥。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"苇签\"},{\"id\":\"n2\",\"kind\":\"person\",\"quote\":\"小岑\"},{\"id\":\"n3\",\"kind\":\"person\",\"quote\":\"阿遥\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"交给了\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"苇签被小岑交给了阿遥。\",\"predicate\":\"n4\",\"roles\":{\"agent\":\"n2\",\"patient\":\"n1\",\"recipient\":\"n3\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "reported_transfer": true,
+      "bound_transfer_roles": true,
+      "polarity": true
+    }
+  },
+  {
+    "source": "reversed",
+    "material": "阿遥没把苇签交给小岑。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 6.05,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_203bb3c92c6646f8b995a7fb74d67580",
+      "input_tokens": 847,
+      "output_tokens": 342,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_37480fe149e6471a8e8fd4ff2c78c014",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "reversed",
+        "origin": "external",
+        "speaker_id": "visitor",
+        "world": "everyday"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "person",
+          "n4": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "negative",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2",
+              "recipient": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            4,
+            6
+          ],
+          "n3": [
+            8,
+            10
+          ],
+          "n4": [
+            6,
+            8
+          ],
+          "p1": [
+            0,
+            11
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_203bb3c92c6646f8b995a7fb74d67580",
+        "input_json": "{\"fragment\": \"阿遥没把苇签交给小岑。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"person\",\"quote\":\"阿遥\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"苇签\"},{\"id\":\"n3\",\"kind\":\"person\",\"quote\":\"小岑\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"交给\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"negative\",\"quote\":\"阿遥没把苇签交给小岑。\",\"predicate\":\"n4\",\"roles\":{\"agent\":\"n1\",\"patient\":\"n2\",\"recipient\":\"n3\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "reported_transfer": true,
+      "bound_transfer_roles": true,
+      "polarity": true
+    }
+  },
+  {
+    "source": "ambiguous",
+    "material": "阿遥和小岑都到了。她把苇签收起来了。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 17.84,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_28524fdd46a94002add9972da9bb245d",
+      "input_tokens": 850,
+      "output_tokens": 2350,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_0ead906e041c497f969341b3905ce3f1",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "ambiguous",
+        "origin": "external",
+        "speaker_id": "visitor",
+        "world": "everyday"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "person",
+          "n3": "group",
+          "n4": "object",
+          "n5": "concept",
+          "n6": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n5",
+            "roles": {
+              "agent": "n3"
+            },
+            "links": {}
+          },
+          "p2": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n6",
+            "roles": {
+              "agent": "@unknown",
+              "patient": "n4"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            3,
+            5
+          ],
+          "n3": [
+            0,
+            5
+          ],
+          "n4": [
+            11,
+            13
+          ],
+          "n5": [
+            6,
+            8
+          ],
+          "n6": [
+            13,
+            17
+          ],
+          "p1": [
+            0,
+            8
+          ],
+          "p2": [
+            9,
+            17
+          ]
+        },
+        "members": {
+          "n3": [
+            "n1",
+            "n2"
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_28524fdd46a94002add9972da9bb245d",
+        "input_json": "{\"fragment\": \"阿遥和小岑都到了。她把苇签收起来了。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"person\",\"quote\":\"阿遥\"},{\"id\":\"n2\",\"kind\":\"person\",\"quote\":\"小岑\"},{\"id\":\"n3\",\"kind\":\"group\",\"quote\":\"阿遥和小岑\",\"members\":[\"n1\",\"n2\"]},{\"id\":\"n4\",\"kind\":\"object\",\"quote\":\"苇签\"},{\"id\":\"n5\",\"kind\":\"concept\",\"quote\":\"到了\"},{\"id\":\"n6\",\"kind\":\"concept\",\"quote\":\"收起来了\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"阿遥和小岑都到了\",\"predicate\":\"n5\",\"roles\":{\"agent\":\"n3\"},\"links\":{}},{\"id\":\"p2\",\"act\":\"tell\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"她把苇签收起来了\",\"predicate\":\"n6\",\"roles\":{\"agent\":\"@unknown\",\"patient\":\"n4\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "sourced_action": true,
+      "two_arrivals_grounded": true,
+      "unresolved_actor_explicit": true
+    }
+  }
+]

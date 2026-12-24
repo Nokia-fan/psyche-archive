@@ -1,0 +1,142 @@
+{
+  "cards": [
+    {
+      "id": "geo1",
+      "batch": 1,
+      "topic": "地图投影",
+      "title": "地球怎样画在平面上",
+      "source_title": "Map projections",
+      "url": "https://www.usgs.gov/publications/map-projections",
+      "units": [
+        {
+          "subject": "地图投影",
+          "predicate": "把",
+          "object": "全部或部分地球表面映到平面上",
+          "text": "地图投影把全部或部分地球表面映到平面上。"
+        },
+        {
+          "subject": "从球面到平面的投影",
+          "predicate": "会引入",
+          "object": "某些几何失真",
+          "text": "从球面到平面的投影会引入某些几何失真。"
+        }
+      ]
+    },
+    {
+      "id": "time1",
+      "batch": 1,
+      "topic": "时间计量",
+      "title": "怎样数出一秒",
+      "source_title": "Timekeeping and clocks FAQs",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "units": [
+        {
+          "subject": "石英钟",
+          "predicate": "利用",
+          "object": "晶体在电路里的周期振动",
+          "text": "石英钟利用晶体在电路里的周期振动。"
+        },
+        {
+          "subject": "资料示例中的石英钟",
+          "predicate": "采用",
+          "object": "32768赫兹的晶振",
+          "text": "资料示例中的石英钟采用32768赫兹的晶振。"
+        }
+      ]
+    },
+    {
+      "id": "geo2",
+      "batch": 2,
+      "topic": "地图投影",
+      "title": "直线航向与陆地面积",
+      "source_title": "How are different map projections used?",
+      "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+      "units": [
+        {
+          "subject": "常规墨卡托投影",
+          "predicate": "把",
+          "object": "等航向线画成直线",
+          "text": "常规墨卡托投影把等航向线画成直线。"
+        },
+        {
+          "subject": "常规墨卡托世界地图",
+          "predicate": "夸大",
+          "object": "接近极区的面积",
+          "text": "常规墨卡托世界地图夸大接近极区的面积。"
+        }
+      ]
+    },
+    {
+      "id": "time2",
+      "batch": 2,
+      "topic": "时间计量",
+      "title": "从振动到表针",
+      "source_title": "Timekeeping and clocks FAQs",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "units": [
+        {
+          "subject": "资料示例中的石英钟",
+          "predicate": "经32768分频可产生",
+          "object": "每秒一次的计时脉冲",
+          "text": "如果资料示例中的石英钟采用32768赫兹的晶振，那么资料示例中的石英钟经32768分频可产生每秒一次的计时脉冲。",
+          "condition": {
+            "subject": "资料示例中的石英钟",
+            "predicate": "采用",
+            "object": "32768赫兹的晶振",
+            "text": "资料示例中的石英钟采用32768赫兹的晶振。"
+          }
+        },
+        {
+          "subject": "每秒一次的计时脉冲",
+          "predicate": "推动",
+          "object": "秒数递增",
+          "text": "每秒一次的计时脉冲推动秒数递增。"
+        }
+      ]
+    },
+    {
+      "id": "geo3",
+      "batch": 3,
+      "topic": "地图投影",
+      "title": "等距地图量哪段路",
+      "source_title": "How are different map projections used?",
+      "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+      "units": [
+        {
+          "subject": "等距投影",
+          "predicate": "只沿特定线保留",
+          "object": "真实距离",
+          "text": "等距投影只沿特定线保留真实距离。"
+        },
+        {
+          "subject": "以单点为中心的方位等距投影",
+          "predicate": "保留",
+          "object": "中心到其他点的距离",
+          "text": "以单点为中心的方位等距投影保留中心到其他点的距离。"
+        }
+      ]
+    },
+    {
+      "id": "time3",
+      "batch": 3,
+      "topic": "时间计量",
+      "title": "秒的原子基准",
+      "source_title": "SI Units – Time",
+      "url": "https://www.nist.gov/pml/owm/si-units-time",
+      "units": [
+        {
+          "subject": "国际单位制中秒的定义",
+          "predicate": "采用",
+          "object": "铯133原子未受扰动的基态超精细跃迁频率",
+          "text": "国际单位制中秒的定义采用铯133原子未受扰动的基态超精细跃迁频率。"
+        },
+        {
+          "subject": "这个跃迁频率以赫兹为单位的数值",
+          "predicate": "被固定为",
+          "object": "9192631770",
+          "text": "这个跃迁频率以赫兹为单位的数值被固定为9192631770。"
+        }
+      ]
+    }
+  ]
+}

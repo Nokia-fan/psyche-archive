@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>词汇组句 · Psyche</title><link rel="stylesheet" href="/style.css"><script defer src="/language.js"></script></head>
+<body class="language">
+<header class="top"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Psyche</div><nav aria-label="主导航"><a href="/language.html" aria-current="page">词汇组句</a><a href="/">数值实验</a><a href="/affect.html">关系体验</a><a href="/guide.html">内核详解</a></nav></div></header>
+<main class="wrap">
+  <div class="heading"><div><h1>词汇组句</h1><p>选对象和状态，把一句观察、规则或问题交给内核。</p></div><button class="quiet" id="fresh" disabled>新建词汇实验</button></div>
+  <div id="notice" role="status"></div>
+  <div class="lang-bench">
+    <section class="controls composer"><h2>组一句话</h2>
+      <form id="statement">
+        <fieldset class="modes"><legend>这句话用来做什么？</legend>
+          <label><input type="radio" name="kind" value="observation" checked>记观察</label>
+          <label><input type="radio" name="kind" value="rule">定规则</label>
+          <label><input type="radio" name="kind" value="question">提问题</label>
+        </fieldset>
+        <p class="kind-hint" id="kind-hint"></p>
+        <div id="conditions" hidden><div id="condition-one"></div>
+          <label class="op-label">条件组合 <select id="operator"><option value="one">仅一个条件</option><option value="all">并且 · 两个都成立</option><option value="any">或者 · 至少一个成立</option></select></label>
+          <div id="condition-two" hidden></div>
+        </div>
+        <div id="head"></div>
+        <div class="preview"><h3>将要提交的句子</h3><p id="preview" aria-live="polite"></p></div>
+        <button class="run" type="submit" id="submit" disabled>交给内核</button>
+      </form>
+      <details class="examples" open><summary>试一组光照实验</summary><p>依次填入并提交这三句话，观察同一个判断怎样得到依据。</p>
+        <div class="examples-row"><button type="button" class="quiet" data-example="rule">填入条件规则</button><button type="button" class="quiet" data-example="observation">填入探头观察</button><button type="button" class="quiet" data-example="question">填入指示灯问题</button></div>
+      </details>
+    </section>
+    <section class="output"><div class="section-head"><h2>内核反馈</h2><label class="round">回看记录 <select id="history" disabled><option>暂无记录</option></select></label></div>
+      <div class="reading" aria-live="polite"><div id="outcome" class="outcome">等待输入</div><h3 id="reading-title">还没有提交句子</h3><p id="reading-note">提交后，这里会显示内核读到了什么，以及哪些材料支持或反对这句话。</p></div>
+      <section id="evidence-box" hidden><h3>本次判断的依据</h3><ul id="evidence" class="sources"></ul><p class="kind-hint" id="evidence-note"></p><div class="followups" id="followups"></div></section>
+      <details class="raw" id="raw" hidden><summary>查看原始记录</summary><p class="kind-hint">statement 是提交的句子成分，status 是对目标命题的判断，proof_sources 可与材料编号核对。</p><pre id="json" tabindex="0"></pre></details>
+      <section class="notebook"><h3>已提交的句子</h3><p id="no-history">同一实验里，后面的句子可以引用前面的词。</p><ol id="log"></ol></section>
+    </section>
+  </div>
+</main></body></html>

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "requirements": [
+    {
+      "requirement_id": "REQ-01",
+      "description": "无即时命令的持续活动与合理安静",
+      "case_ids": [
+        "AV2-S01",
+        "AV2-S02",
+        "AV2-S03",
+        "AV2-S04",
+        "AV2-H01",
+        "AV2-H02"
+      ]
+    },
+    {
+      "requirement_id": "REQ-02",
+      "description": "真实记忆的低成本联想",
+      "case_ids": [
+        "AV2-M01",
+        "AV2-S01",
+        "AV2-D01"
+      ]
+    },
+    {
+      "requirement_id": "REQ-03",
+      "description": "已学规则的本地推演与后继联想",
+      "case_ids": [
+        "AV2-M02",
+        "AV2-M04"
+      ]
+    },
+    {
+      "requirement_id": "REQ-04",
+      "description": "真实模型判断、未知与进展",
+      "case_ids": [
+        "AV2-D03",
+        "AV2-F01",
+        "AV2-F03",
+        "AV2-A02"
+      ]
+    },
+    {
+      "requirement_id": "REQ-05",
+      "description": "自主选择脚本和工具实践",
+      "case_ids": [
+        "AV2-A01",
+        "AV2-A02",
+        "AV2-A03",
+        "AV2-A04",
+        "AV2-R01",
+        "AV2-R02"
+      ]
+    },
+    {
+      "requirement_id": "REQ-06",
+      "description": "真实互联网探索与动态下一站",
+      "case_ids": [
+        "AV2-W01",
+        "AV2-W02",
+        "AV2-W03",
+        "AV2-W04"
+      ]
+    },
+    {
+      "requirement_id": "REQ-07",
+      "description": "实际结果形成经验并再次使用",
+      "case_ids": [
+        "AV2-L01",
+        "AV2-L02",
+        "AV2-M03",
+        "AV2-M04"
+      ]
+    },
+    {
+      "requirement_id": "REQ-08",
+      "description": "模型自选休息、刺激唤醒与恢复",
+      "case_ids": [
+        "AV2-T01",
+        "AV2-T02",
+        "AV2-T03"
+      ]
+    },
+    {
+      "requirement_id": "REQ-09",
+      "description": "QQ主动/被动/沉默与明确表达工具意图",
+      "case_ids": [
+        "AV2-X01",
+        "AV2-X02",
+        "AV2-X03",
+        "AV2-X04"
+      ]
+    },
+    {
+      "requirement_id": "REQ-10",
+      "description": "空间草稿、独立授权和真实发布",
+      "case_ids": [
+        "AV2-Q01",
+        "AV2-Q02"
+      ]
+    },
+    {
+      "requirement_id": "REQ-11",
+      "description": "连续身份、来源迁移与作用域",
+      "case_ids": [
+        "AV2-D01",
+        "AV2-D02",
+        "AV2-D03",
+        "AV2-O01",
+        "AV2-O02"
+      ]
+    },
+    {
+      "requirement_id": "REQ-12",
+      "description": "模型无响应、预算与重启恢复",
+      "case_ids": [
+        "AV2-F01",
+        "AV2-F02",
+        "AV2-F03",
+        "AV2-L02",
+        "AV2-R02"
+      ]
+    },
+    {
+      "requirement_id": "REQ-13",
+      "description": "真实效果与可追溯命令行证据",
+      "case_ids": [
+        "AV2-O01",
+        "AV2-O02",
+        "AV2-A01",
+        "AV2-A02",
+        "AV2-W02",
+        "AV2-X02",
+        "AV2-Q02"
+      ]
+    },
+    {
+      "requirement_id": "REQ-14",
+      "description": "长期资源、成本与无重复效果",
+      "case_ids": [
+        "AV2-H01",
+        "AV2-H02",
+        "AV2-S04",
+        "AV2-R01",
+        "AV2-R02"
+      ]
+    }
+  ]
+}

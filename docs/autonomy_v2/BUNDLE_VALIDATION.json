@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-11-11T14:41:39.156979+00:00",
+  "plan_validation": {
+    "status": "PLAN_VALID",
+    "case_count": 39,
+    "errors": [],
+    "implementation_status": "NOT_CERTIFIED"
+  },
+  "helper_selftests": {
+    "count": 15,
+    "status": "PASS",
+    "log": "bundle-selftest.txt"
+  },
+  "local_markdown_links": {
+    "checked": 19,
+    "missing": 0
+  },
+  "sample_run": {
+    "path": "G:\\本我，自我，超我\\test_data\\autonomy_v2\\sample-av2-1.0",
+    "status": "INCOMPLETE",
+    "business_pass_count": 0,
+    "not_run_obligations": 62,
+    "exit_code": 4
+  },
+  "current_v2_preflight": {
+    "status": "NOT_IMPLEMENTED",
+    "expected_gate_exit_code": 4,
+    "captured_baseline": "../../test_data/autonomy_v2/sample-20261111-core/baseline.json"
+  },
+  "scope": "Document/support-tool verification only; AV2 business implementation and acceptance NOT_RUN",
+  "sha256": {
+    "PSYCHE_长期自主活动实施与命令行验收总册.md": "d98cb6d28fab6f7edc7347b13519de475b16f5ef39e24d05839f3f5309c658ee",
+    "docs/autonomy_v2/IMPLEMENTATION.md": "fd6a59bc2b84cf1452e6667444baf86ba4db833b099278fd2755f3b43f233cc8",
+    "docs/autonomy_v2/ACCEPTANCE.md": "556824fe907d942281c4ebe1098bd40ad92029ccc25445003c9b7358fb57bc2f",
+    "docs/autonomy_v2/cases.json": "276b5166ef5343581f9b7e534fb94f3403c3d2176967d6914f45bf61d303e8f0",
+    "docs/autonomy_v2/requirements.json": "4a6e9a1e1647197fa8d1c49f1a254489a757b422108dd191d2ef80f723062d1e",
+    "docs/autonomy_v2/profile.json": "f242130eff66ed0fa24f761c760d47a7aaf0cafa8c498a95bd420ddf547509b2",
+    "tools/autonomy_acceptance.py": "c0a9cbd8db5f618932ea1f8373b7511ee90d848a6cf5de05da11367c1ce35f6d",
+    "tests/test_autonomy_acceptance_bundle.py": "eebbdb24ce48d9abdee70374d5539cb9de681c393a49166c5009d70ba581f471"
+  }
+}

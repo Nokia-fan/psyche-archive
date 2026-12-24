@@ -1,0 +1,136 @@
+{
+  "cards": [
+    {
+      "id": "nature-moon-light",
+      "batch": 1,
+      "topic": "天文学",
+      "title": "月光从哪里来",
+      "source_title": "NASA Science — Moonlight",
+      "url": "https://science.nasa.gov/moon/moonlight/",
+      "units": [
+        {
+          "subject": "月面",
+          "predicate": "反射",
+          "object": "照到它表面的太阳光",
+          "text": "月面反射照到它表面的太阳光。"
+        },
+        {
+          "subject": "月球反射回太空的阳光",
+          "predicate": "约占",
+          "object": "入射太阳光的十分之一",
+          "text": "月球反射回太空的阳光约占入射太阳光的十分之一。"
+        }
+      ]
+    },
+    {
+      "id": "nature-seed-needs",
+      "batch": 1,
+      "topic": "植物",
+      "title": "种子萌发的条件",
+      "source_title": "NC State Extension — Seed and Seed Quality",
+      "url": "https://content.ces.ncsu.edu/seed-and-seed-quality",
+      "units": [
+        {
+          "subject": "种子萌发",
+          "predicate": "需要",
+          "object": "适量水分、合适的温度和充足的氧气",
+          "text": "种子萌发需要适量水分、合适的温度和充足的氧气。"
+        },
+        {
+          "subject": "有些休眠的种子",
+          "predicate": "需要",
+          "object": "一段低温才能解除休眠",
+          "text": "有些休眠的种子需要一段低温才能解除休眠。"
+        }
+      ]
+    },
+    {
+      "id": "nature-moon-phases",
+      "batch": 2,
+      "topic": "天文学",
+      "title": "月相为什么变化",
+      "source_title": "NASA Science — Moon Phases",
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "units": [
+        {
+          "subject": "月球绕地球运行",
+          "predicate": "会改变",
+          "object": "地球观察者能看到的月面受光比例",
+          "text": "月球绕地球运行会改变地球观察者能看到的月面受光比例。"
+        },
+        {
+          "subject": "月相",
+          "predicate": "大约每29.5天完成",
+          "object": "一个周期",
+          "text": "月相大约每29.5天完成一个周期。"
+        }
+      ]
+    },
+    {
+      "id": "nature-seed-uptake",
+      "batch": 2,
+      "topic": "植物",
+      "title": "萌发过程中种子怎样吸水",
+      "source_title": "UF/IFAS — Germination",
+      "url": "https://propg.ifas.ufl.edu/04-seeds/03-germination/04-seedsgermination-germination.html",
+      "units": [
+        {
+          "subject": "萌发初期的种子",
+          "predicate": "会迅速吸收",
+          "object": "水分",
+          "text": "萌发初期的种子会迅速吸收水分。"
+        },
+        {
+          "subject": "种子萌发后期的再次吸水",
+          "predicate": "推动",
+          "object": "胚根从种子中伸出",
+          "text": "种子萌发后期的再次吸水推动胚根从种子中伸出。"
+        }
+      ]
+    },
+    {
+      "id": "nature-moon-eclipse",
+      "batch": 3,
+      "topic": "天文学",
+      "title": "月全食时的橙红色月面",
+      "source_title": "NASA Earth Observatory — By the Warm Light of the Moon",
+      "url": "https://science.nasa.gov/earth/earth-observatory/by-the-warm-light-of-the-moon-154814/",
+      "units": [
+        {
+          "subject": "2025年9月7日的月全食",
+          "predicate": "使",
+          "object": "满月短暂呈现橙红色",
+          "text": "2025年9月7日的月全食使满月短暂呈现橙红色。"
+        },
+        {
+          "subject": "月全食时穿过地球大气的部分红光和橙光",
+          "predicate": "仍能照到",
+          "object": "月面",
+          "text": "月全食时穿过地球大气的部分红光和橙光仍能照到月面。"
+        }
+      ]
+    },
+    {
+      "id": "nature-seed-light",
+      "batch": 3,
+      "topic": "植物",
+      "title": "种子对光照的不同要求",
+      "source_title": "University of Minnesota Extension — Starting seeds indoors",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "units": [
+        {
+          "subject": "有些种子",
+          "predicate": "需要",
+          "object": "光照才能萌发",
+          "text": "有些种子需要光照才能萌发。"
+        },
+        {
+          "subject": "另一些种子",
+          "predicate": "需要",
+          "object": "黑暗条件才能萌发",
+          "text": "另一些种子需要黑暗条件才能萌发。"
+        }
+      ]
+    }
+  ]
+}

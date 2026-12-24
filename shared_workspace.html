@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Codex 风格 AI 与人类双端同屏协同空间</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+      user-select: none;
+    }
+    header {
+      background: #161b22;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #30363d;
+    }
+    .badge-status {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(46, 160, 67, 0.15);
+      color: #3fb950;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(46, 160, 67, 0.4);
+    }
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      background: #3fb950;
+      border-radius: 50%;
+      margin-right: 8px;
+      box-shadow: 0 0 8px #3fb950;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { opacity: 0.4; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.2); }
+      100% { opacity: 0.4; transform: scale(0.9); }
+    }
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding: 20px;
+      height: calc(100vh - 60px);
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    }
+    .card h2 {
+      font-size: 16px;
+      color: #58a6ff;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card-human h2 { color: #f0883e; }
+    .btn {
+      background: #238636;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn:hover { background: #2ea043; transform: translateY(-1px); }
+    .btn-orange { background: #da3633; }
+    .btn-orange:hover { background: #f85149; }
+    .input-box {
+      width: 100%;
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 10px 14px;
+      color: #fff;
+      font-size: 14px;
+      margin-bottom: 12px;
+      outline: none;
+      transition: border 0.2s;
+    }
+    .input-box:focus { border-color: #58a6ff; box-shadow: 0 0 0 3px rgba(88,166,255,0.2); }
+    .log-stream {
+      flex: 1;
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 12px;
+      overflow-y: auto;
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      margin-top: 12px;
+    }
+    .log-item {
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+    .log-ai { color: #58a6ff; }
+    .log-human { color: #f0883e; }
+    .log-system { color: #8b949e; }
+
+    /* AI 虚拟光标 */
+    #ai-cursor {
+      position: fixed;
+      top: 100px;
+      left: 100px;
+      width: 26px;
+      height: 26px;
+      pointer-events: none;
+      z-index: 99999;
+      transition: transform 0.08s linear, top 0.4s cubic-bezier(0.25, 1, 0.5, 1), left 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+    #ai-cursor svg {
+      filter: drop-shadow(0 2px 5px rgba(0,0,0,0.6));
+    }
+    .cursor-label {
+      position: absolute;
+      top: 20px;
+      left: 15px;
+      background: #1f6feb;
+      color: #fff;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+      font-weight: bold;
+    }
+    .click-ripple {
+      position: fixed;
+      border-radius: 50%;
+      border: 2px solid #58a6ff;
+      animation: ripple 0.6s ease-out forwards;
+      pointer-events: none;
+      z-index: 99998;
+    }
+    @keyframes ripple {
+      0% { width: 0; height: 0; opacity: 1; transform: translate(-50%, -50%); }
+      100% { width: 60px; height: 60px; opacity: 0; transform: translate(-50%, -50%); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- AI 虚拟光标图层 -->
+  <div id="ai-cursor">
+    <svg viewBox="0 0 24 24" width="24" height="24">
+      <path fill="#58a6ff" stroke="#ffffff" stroke-width="1.5" d="M3 3l7 18 3-7 7-3L3 3z"/>
+    </svg>
+    <div class="cursor-label">AI Agent (CDP)</div>
+  </div>
+
+  <header>
+    <div>
+      <strong style="color: #fff; font-size: 16px;">Codex 双轨协同沙箱</strong>
+      <span style="color: #8b949e; font-size: 13px; margin-left: 12px;">同屏实时渲染 | 本地 IPC/CDP 协议</span>
+    </div>
+    <div class="badge-status">
+      <span class="badge-dot"></span>
+      <span>双端协同实时活跃 (人机共用同源 DOM)</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 左侧：用户操作区 -->
+    <div class="card card-human">
+      <h2>👤 你的专属操作区（请随时用物理鼠标点击与打字）</h2>
+      <p style="font-size: 13px; color: #8b949e; margin-bottom: 14px;">
+        在 AI 正在操作的同时，你可以点击下方按钮或在输入框中打字，验证双端完全不冲突、互不阻塞：
+      </p>
+
+      <div style="display: flex; gap: 10px; margin-bottom: 12px;">
+        <button id="user-btn-click" class="btn" onclick="userClick()">👉 点击我（人类操作计数: <span id="human-counter">0</span>）</button>
+        <button id="user-btn-alert" class="btn btn-orange" onclick="userAlert()">⚡ 触发人类协同事件</button>
+      </div>
+
+      <input id="user-input-box" class="input-box" placeholder="在这里输入文字，AI 也能实时感知你的修改..." oninput="userType(this.value)" />
+
+      <div class="log-stream" id="shared-logs">
+        <div class="log-item log-system">[00:00] 系统启动: 内置共享浏览器初始化完成。</div>
+        <div class="log-item log-system">[00:01] 状态就绪: 正在等待 AI 与人类指令...</div>
+      </div>
+    </div>
+
+    <!-- 右侧：AI 操作区 -->
+    <div class="card">
+      <h2>🤖 AI Agent 独立控制区（由后端 CDP 指令驱动）</h2>
+      <p style="font-size: 13px; color: #8b949e; margin-bottom: 14px;">
+        AI 正在通过 CDP 微秒级信令自动填充表单、平滑移动虚拟光标、并触发状态流转：
+      </p>
+
+      <div style="margin-bottom: 12px;">
+        <label style="font-size: 12px; color: #8b949e; display: block; margin-bottom: 4px;">AI 目标任务输入框：</label>
+        <input id="ai-task-input" class="input-box" readonly placeholder="AI 正在规划动作..." />
+      </div>
+
+      <div style="display: flex; gap: 10px; margin-bottom: 14px;">
+        <button id="ai-submit-btn" class="btn" style="background: #1f6feb;">AI 执行任务按钮</button>
+        <button id="ai-verify-btn" class="btn" style="background: #238636;">AI 验证通过标记</button>
+      </div>
+
+      <div style="background: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 12px;">
+        <div style="font-size: 12px; color: #8b949e; margin-bottom: 6px;">AI 任务进度追踪：</div>
+        <div id="ai-status-text" style="font-size: 14px; color: #58a6ff; font-weight: bold;">正在等待连接...</div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    let humanCount = 0;
+    const logs = document.getElementById('shared-logs');
+
+    function appendLog(type, text) {
+      const now = new Date().toTimeString().split(' ')[0];
+      const div = document.createElement('div');
+      div.className = 'log-item log-' + type;
+      div.innerText = `[${now}] ${text}`;
+      logs.appendChild(div);
+      logs.scrollTop = logs.scrollHeight;
+    }
+
+    function userClick() {
+      humanCount++;
+      document.getElementById('human-counter').innerText = humanCount;
+      appendLog('human', `👤 人类通过物理鼠标点击了计数器！当前次数: ${humanCount}`);
+    }
+
+    function userAlert() {
+      appendLog('human', `⚡ 人类触发了优先协同广播事件！`);
+    }
+
+    function userType(val) {
+      appendLog('human', `✍️ 人类正在键入: "${val}"`);
+    }
+
+    // 暴露给 AI (CDP) 调用的光标动画接口
+    window.aiMoveCursor = function(x, y) {
+      const cursor = document.getElementById('ai-cursor');
+      cursor.style.left = x + 'px';
+      cursor.style.top = y + 'px';
+    };
+
+    window.aiClickEffect = function(x, y) {
+      const ripple = document.createElement('div');
+      ripple.className = 'click-ripple';
+      ripple.style.left = x + 'px';
+      ripple.style.top = y + 'px';
+      document.body.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 600);
+    };
+  </script>
+</body>
+</html>

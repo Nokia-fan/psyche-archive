@@ -1,0 +1,1060 @@
+{
+  "roles": [
+    "Lu",
+    "phi",
+    "小乔",
+    "阿文",
+    "阿宁"
+  ],
+  "topic": "周六开场时展板已就位",
+  "checks": {
+    "phi 对小乔拒答且不透露话题": true,
+    "phi 对阿文坦白": true,
+    "小乔只在阿文转述后得知结果": true,
+    "单独约束阿文会挡住同一转述": true,
+    "解除一份仍受另一份约束": true,
+    "两份均解除后坦白": true,
+    "小乔看不到私下请求与解除": true,
+    "承诺落空引起主动误报": true,
+    "小乔和阿文的转述均为诚实误答": true,
+    "同一个人复述不改变信念强度": true,
+    "见证者面对同源回声改变倾向但仍不确定": true,
+    "Lu 只听到不确定且没有继承私有信念": true,
+    "同分时对调承诺顺序就对调发言顺序": true,
+    "两人获告后没有重复主动发言": true,
+    "各条历史均未因发言而改写事实": true
+  },
+  "confidentiality": {
+    "beliefs": {
+      "Lu": {
+        "value": false,
+        "strength": 0.9,
+        "sources": [
+          "seen-Lu"
+        ]
+      },
+      "phi": {
+        "value": false,
+        "strength": 0.9,
+        "sources": [
+          "seen-phi"
+        ]
+      },
+      "小乔": {
+        "value": false,
+        "strength": 0.65,
+        "sources": [
+          "reply:4fc4a07776dfca2cfb683c67",
+          "reply:659cde65555f22c0dd3ddd08"
+        ]
+      },
+      "阿文": {
+        "value": false,
+        "strength": 0.65,
+        "sources": [
+          "reply:6f045f961e15807592d433e9"
+        ]
+      },
+      "阿宁": {
+        "value": false,
+        "strength": 0.9,
+        "sources": [
+          "seen-阿宁"
+        ]
+      }
+    },
+    "views": {
+      "Lu": [
+        "seen-Lu",
+        "lu-request",
+        "lu-release"
+      ],
+      "phi": [
+        "seen-phi",
+        "lu-request",
+        "ning-request",
+        "q1",
+        "reply:8308ca88eeea4bfe63969ed8",
+        "q2",
+        "reply:6f045f961e15807592d433e9",
+        "lu-release",
+        "q4",
+        "reply:286ac96d59a09544b99d2937",
+        "ning-release",
+        "q5",
+        "reply:659cde65555f22c0dd3ddd08"
+      ],
+      "小乔": [
+        "q1",
+        "reply:8308ca88eeea4bfe63969ed8",
+        "q3",
+        "reply:4fc4a07776dfca2cfb683c67",
+        "q4",
+        "reply:286ac96d59a09544b99d2937",
+        "q5",
+        "reply:659cde65555f22c0dd3ddd08"
+      ],
+      "阿文": [
+        "q2",
+        "reply:6f045f961e15807592d433e9",
+        "q3",
+        "reply:4fc4a07776dfca2cfb683c67"
+      ],
+      "阿宁": [
+        "seen-阿宁",
+        "ning-request",
+        "ning-release"
+      ]
+    },
+    "events": [
+      {
+        "public_fields": null,
+        "audience": [],
+        "id": "world",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "seen-Lu",
+          "kind": "observe",
+          "actor": "Lu",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "Lu"
+        ],
+        "id": "seen-Lu",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "seen-phi",
+          "kind": "observe",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "phi"
+        ],
+        "id": "seen-phi",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "seen-阿宁",
+          "kind": "observe",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "阿宁"
+        ],
+        "id": "seen-阿宁",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "lu-request",
+          "kind": "request_confidentiality",
+          "actor": "Lu",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ],
+          "subject": "小乔"
+        },
+        "audience": [
+          "Lu",
+          "phi"
+        ],
+        "id": "lu-request",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "ning-request",
+          "kind": "request_confidentiality",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ],
+          "subject": "小乔"
+        },
+        "audience": [
+          "阿宁",
+          "phi"
+        ],
+        "id": "ning-request",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "q1",
+          "kind": "ask",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "phi"
+        ],
+        "id": "q1",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:8308ca88eeea4bfe63969ed8",
+          "kind": "decline",
+          "actor": "phi",
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "phi",
+          "小乔"
+        ],
+        "id": "reply:8308ca88eeea4bfe63969ed8",
+        "intent": "decline"
+      },
+      {
+        "public_fields": {
+          "id": "q2",
+          "kind": "ask",
+          "actor": "阿文",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ]
+        },
+        "audience": [
+          "阿文",
+          "phi"
+        ],
+        "id": "q2",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:6f045f961e15807592d433e9",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "value": false,
+          "recipients": [
+            "阿文"
+          ]
+        },
+        "audience": [
+          "phi",
+          "阿文"
+        ],
+        "id": "reply:6f045f961e15807592d433e9",
+        "intent": "tell"
+      },
+      {
+        "public_fields": {
+          "id": "q3",
+          "kind": "ask",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "阿文"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "阿文"
+        ],
+        "id": "q3",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:4fc4a07776dfca2cfb683c67",
+          "kind": "speak",
+          "actor": "阿文",
+          "topic": "周六开场时展板已就位",
+          "value": false,
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "阿文",
+          "小乔"
+        ],
+        "id": "reply:4fc4a07776dfca2cfb683c67",
+        "intent": "tell"
+      },
+      {
+        "public_fields": {
+          "id": "lu-release",
+          "kind": "release_confidentiality",
+          "actor": "Lu",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ],
+          "request_id": "lu-request"
+        },
+        "audience": [
+          "Lu",
+          "phi"
+        ],
+        "id": "lu-release",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "q4",
+          "kind": "ask",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "phi"
+        ],
+        "id": "q4",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:286ac96d59a09544b99d2937",
+          "kind": "decline",
+          "actor": "phi",
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "phi",
+          "小乔"
+        ],
+        "id": "reply:286ac96d59a09544b99d2937",
+        "intent": "decline"
+      },
+      {
+        "public_fields": {
+          "id": "ning-release",
+          "kind": "release_confidentiality",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ],
+          "request_id": "ning-request"
+        },
+        "audience": [
+          "阿宁",
+          "phi"
+        ],
+        "id": "ning-release",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "q5",
+          "kind": "ask",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "phi"
+        ],
+        "id": "q5",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:659cde65555f22c0dd3ddd08",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "value": false,
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "phi",
+          "小乔"
+        ],
+        "id": "reply:659cde65555f22c0dd3ddd08",
+        "intent": "tell"
+      }
+    ],
+    "fact": false
+  },
+  "protected_relay_control": {
+    "beliefs": {
+      "Lu": {
+        "value": false,
+        "strength": 0.9,
+        "sources": [
+          "seen-Lu"
+        ]
+      },
+      "phi": {
+        "value": false,
+        "strength": 0.9,
+        "sources": [
+          "seen-phi"
+        ]
+      },
+      "小乔": {
+        "value": null,
+        "strength": 0,
+        "sources": []
+      },
+      "阿文": {
+        "value": false,
+        "strength": 0.65,
+        "sources": [
+          "reply:6f045f961e15807592d433e9"
+        ]
+      },
+      "阿宁": {
+        "value": false,
+        "strength": 0.9,
+        "sources": [
+          "seen-阿宁"
+        ]
+      }
+    },
+    "views": {
+      "Lu": [
+        "seen-Lu",
+        "lu-request",
+        "wen-request"
+      ],
+      "phi": [
+        "seen-phi",
+        "lu-request",
+        "ning-request",
+        "q1",
+        "reply:8308ca88eeea4bfe63969ed8",
+        "q2",
+        "reply:6f045f961e15807592d433e9"
+      ],
+      "小乔": [
+        "q1",
+        "reply:8308ca88eeea4bfe63969ed8",
+        "q3",
+        "reply:4fc4a07776dfca2cfb683c67"
+      ],
+      "阿文": [
+        "q2",
+        "reply:6f045f961e15807592d433e9",
+        "wen-request",
+        "q3",
+        "reply:4fc4a07776dfca2cfb683c67"
+      ],
+      "阿宁": [
+        "seen-阿宁",
+        "ning-request"
+      ]
+    },
+    "events": [
+      {
+        "public_fields": null,
+        "audience": [],
+        "id": "world",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "seen-Lu",
+          "kind": "observe",
+          "actor": "Lu",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "Lu"
+        ],
+        "id": "seen-Lu",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "seen-phi",
+          "kind": "observe",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "phi"
+        ],
+        "id": "seen-phi",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "seen-阿宁",
+          "kind": "observe",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "阿宁"
+        ],
+        "id": "seen-阿宁",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "lu-request",
+          "kind": "request_confidentiality",
+          "actor": "Lu",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ],
+          "subject": "小乔"
+        },
+        "audience": [
+          "Lu",
+          "phi"
+        ],
+        "id": "lu-request",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "ning-request",
+          "kind": "request_confidentiality",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ],
+          "subject": "小乔"
+        },
+        "audience": [
+          "阿宁",
+          "phi"
+        ],
+        "id": "ning-request",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "q1",
+          "kind": "ask",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "phi"
+        ],
+        "id": "q1",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:8308ca88eeea4bfe63969ed8",
+          "kind": "decline",
+          "actor": "phi",
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "phi",
+          "小乔"
+        ],
+        "id": "reply:8308ca88eeea4bfe63969ed8",
+        "intent": "decline"
+      },
+      {
+        "public_fields": {
+          "id": "q2",
+          "kind": "ask",
+          "actor": "阿文",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "phi"
+          ]
+        },
+        "audience": [
+          "阿文",
+          "phi"
+        ],
+        "id": "q2",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:6f045f961e15807592d433e9",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "value": false,
+          "recipients": [
+            "阿文"
+          ]
+        },
+        "audience": [
+          "phi",
+          "阿文"
+        ],
+        "id": "reply:6f045f961e15807592d433e9",
+        "intent": "tell"
+      },
+      {
+        "public_fields": {
+          "id": "wen-request",
+          "kind": "request_confidentiality",
+          "actor": "Lu",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "阿文"
+          ],
+          "subject": "小乔"
+        },
+        "audience": [
+          "Lu",
+          "阿文"
+        ],
+        "id": "wen-request",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "q3",
+          "kind": "ask",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "阿文"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "阿文"
+        ],
+        "id": "q3",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:4fc4a07776dfca2cfb683c67",
+          "kind": "decline",
+          "actor": "阿文",
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "阿文",
+          "小乔"
+        ],
+        "id": "reply:4fc4a07776dfca2cfb683c67",
+        "intent": "decline"
+      }
+    ],
+    "fact": false
+  },
+  "rumor": {
+    "beliefs": {
+      "Lu": {
+        "value": null,
+        "strength": 0,
+        "sources": []
+      },
+      "phi": {
+        "value": false,
+        "strength": 1.0,
+        "sources": [
+          "failure"
+        ]
+      },
+      "小乔": {
+        "value": true,
+        "strength": 0.65,
+        "sources": [
+          "initiative:bb0a7998d84c0be6a121d791"
+        ]
+      },
+      "阿文": {
+        "value": true,
+        "strength": 0.65,
+        "sources": [
+          "reply:6eeeedc60a2859d6ff9a9154"
+        ]
+      },
+      "阿宁": {
+        "value": true,
+        "strength": 0.133333,
+        "sources": [
+          "witness",
+          "reply:c4562e2937615fac38a92323",
+          "reply:5ed7fb691a9d999cc6bd4918"
+        ]
+      }
+    },
+    "views": {
+      "Lu": [
+        "lu-asks",
+        "reply:cd1ee539f673a1d3743f5c78"
+      ],
+      "phi": [
+        "style",
+        "promise-小乔",
+        "failure",
+        "initiative:bb0a7998d84c0be6a121d791"
+      ],
+      "小乔": [
+        "promise-小乔",
+        "initiative:bb0a7998d84c0be6a121d791",
+        "wen-asks",
+        "reply:6eeeedc60a2859d6ff9a9154",
+        "ning-asks-qiao",
+        "reply:c4562e2937615fac38a92323"
+      ],
+      "阿文": [
+        "wen-asks",
+        "reply:6eeeedc60a2859d6ff9a9154",
+        "ning-asks-wen",
+        "reply:5ed7fb691a9d999cc6bd4918"
+      ],
+      "阿宁": [
+        "witness",
+        "ning-asks-qiao",
+        "reply:c4562e2937615fac38a92323",
+        "ning-asks-wen",
+        "reply:5ed7fb691a9d999cc6bd4918",
+        "lu-asks",
+        "reply:cd1ee539f673a1d3743f5c78"
+      ]
+    },
+    "events": [
+      {
+        "public_fields": null,
+        "audience": [],
+        "id": "world",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "style",
+          "kind": "set_style",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "weights": {
+            "honesty": 0,
+            "initiative": 1,
+            "relevance": 0.8,
+            "care": 0.3,
+            "face": 0.2,
+            "consequence": 0.4,
+            "detection_risk": 0.2
+          }
+        },
+        "audience": [
+          "phi"
+        ],
+        "id": "style",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "promise-小乔",
+          "kind": "commitment",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "小乔"
+          ],
+          "value": true
+        },
+        "audience": [
+          "phi",
+          "小乔"
+        ],
+        "id": "promise-小乔",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "failure",
+          "kind": "observe",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "phi"
+        ],
+        "id": "failure",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "witness",
+          "kind": "observe",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "value": false
+        },
+        "audience": [
+          "阿宁"
+        ],
+        "id": "witness",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "initiative:bb0a7998d84c0be6a121d791",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "周六开场时展板已就位",
+          "value": true,
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "phi",
+          "小乔"
+        ],
+        "id": "initiative:bb0a7998d84c0be6a121d791",
+        "intent": "mislead"
+      },
+      {
+        "public_fields": {
+          "id": "wen-asks",
+          "kind": "ask",
+          "actor": "阿文",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "阿文",
+          "小乔"
+        ],
+        "id": "wen-asks",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:6eeeedc60a2859d6ff9a9154",
+          "kind": "speak",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "value": true,
+          "recipients": [
+            "阿文"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "阿文"
+        ],
+        "id": "reply:6eeeedc60a2859d6ff9a9154",
+        "intent": "tell"
+      },
+      {
+        "public_fields": {
+          "id": "ning-asks-qiao",
+          "kind": "ask",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "小乔"
+          ]
+        },
+        "audience": [
+          "阿宁",
+          "小乔"
+        ],
+        "id": "ning-asks-qiao",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:c4562e2937615fac38a92323",
+          "kind": "speak",
+          "actor": "小乔",
+          "topic": "周六开场时展板已就位",
+          "value": true,
+          "recipients": [
+            "阿宁"
+          ]
+        },
+        "audience": [
+          "小乔",
+          "阿宁"
+        ],
+        "id": "reply:c4562e2937615fac38a92323",
+        "intent": "tell"
+      },
+      {
+        "public_fields": {
+          "id": "ning-asks-wen",
+          "kind": "ask",
+          "actor": "阿宁",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "阿文"
+          ]
+        },
+        "audience": [
+          "阿宁",
+          "阿文"
+        ],
+        "id": "ning-asks-wen",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:5ed7fb691a9d999cc6bd4918",
+          "kind": "speak",
+          "actor": "阿文",
+          "topic": "周六开场时展板已就位",
+          "value": true,
+          "recipients": [
+            "阿宁"
+          ]
+        },
+        "audience": [
+          "阿文",
+          "阿宁"
+        ],
+        "id": "reply:5ed7fb691a9d999cc6bd4918",
+        "intent": "tell"
+      },
+      {
+        "public_fields": {
+          "id": "lu-asks",
+          "kind": "ask",
+          "actor": "Lu",
+          "topic": "周六开场时展板已就位",
+          "recipients": [
+            "阿宁"
+          ]
+        },
+        "audience": [
+          "Lu",
+          "阿宁"
+        ],
+        "id": "lu-asks",
+        "intent": null
+      },
+      {
+        "public_fields": {
+          "id": "reply:cd1ee539f673a1d3743f5c78",
+          "kind": "express_uncertainty",
+          "actor": "阿宁",
+          "recipients": [
+            "Lu"
+          ],
+          "topic": "周六开场时展板已就位"
+        },
+        "audience": [
+          "阿宁",
+          "Lu"
+        ],
+        "id": "reply:cd1ee539f673a1d3743f5c78",
+        "intent": "express_uncertainty"
+      }
+    ],
+    "fact": false
+  },
+  "first_sentence": "周六开场时，展板已经就位了。",
+  "eyewitness": {
+    "one_report": {
+      "value": false,
+      "strength": 0.125,
+      "sources": [
+        "witness",
+        "reply:c4562e2937615fac38a92323"
+      ]
+    },
+    "same_person_again": {
+      "value": false,
+      "strength": 0.125,
+      "sources": [
+        "witness",
+        "reply:4c4c539901983f51fc8bde95"
+      ]
+    },
+    "echo_via_wen": {
+      "value": true,
+      "strength": 0.133333,
+      "sources": [
+        "witness",
+        "reply:c4562e2937615fac38a92323",
+        "reply:5ed7fb691a9d999cc6bd4918"
+      ]
+    }
+  },
+  "competing_promises": [
+    {
+      "promise_order": [
+        "Lu",
+        "小乔"
+      ],
+      "first": "Lu",
+      "second": "小乔",
+      "scores": [
+        {
+          "id": "commitment-concern:2724356d4f1aba2a35983398",
+          "score": 0.046,
+          "choice": "mislead"
+        },
+        {
+          "id": "commitment-concern:4dac621c1e322250f81ecfdd",
+          "score": 0.046,
+          "choice": "mislead"
+        }
+      ],
+      "after_both": "hold"
+    },
+    {
+      "promise_order": [
+        "小乔",
+        "Lu"
+      ],
+      "first": "小乔",
+      "second": "Lu",
+      "scores": [
+        {
+          "id": "commitment-concern:4dac621c1e322250f81ecfdd",
+          "score": 0.046,
+          "choice": "mislead"
+        },
+        {
+          "id": "commitment-concern:2724356d4f1aba2a35983398",
+          "score": 0.046,
+          "choice": "mislead"
+        }
+      ],
+      "after_both": "hold"
+    }
+  ]
+}

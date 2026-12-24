@@ -1,0 +1,2151 @@
+{
+  "split": "development",
+  "teaching_articles": 96,
+  "holdout_articles": 12,
+  "training_sha256": "26586e5d4b81ba2dee33957679a5f2a5ad013bd2bb4b1310e829c4a1816287d0",
+  "holdout_sha256": "53c79f43c9a000b2b29b1053f25258a751f359518c9d7a70a9c6ea02757b43d9",
+  "model_sha256": "caf61b0e7279f5f3c1f32a3b2156ab656d84c8d862ca7dc7f910bc2539de3065",
+  "stages": [
+    {
+      "lesson": 0,
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 1,
+          "confusion": {
+            "yes": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 4
+            },
+            "no": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 7
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 1,
+          "confusion": {
+            "yes": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 4
+            },
+            "no": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 7
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 0
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 8,
+          "confusion": {
+            "yes": {
+              "yes": 3,
+              "no": 0,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 0,
+              "no": 4,
+              "unknown": 3
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 8,
+          "confusion": {
+            "yes": {
+              "yes": 3,
+              "no": 0,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 0,
+              "no": 4,
+              "unknown": 3
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 0
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 10,
+          "confusion": {
+            "yes": {
+              "yes": 3,
+              "no": 0,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 10,
+          "confusion": {
+            "yes": {
+              "yes": 3,
+              "no": 0,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 0
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 11,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 10,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 5,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 11,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 10,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 5,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 11,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 10,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 5,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 11,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 10,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 5,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  ],
+  "shuffled_label_control": {
+    "fairy_tale": {
+      "n": 12,
+      "correct": 1,
+      "confusion": {
+        "yes": {
+          "yes": 0,
+          "no": 3,
+          "unknown": 1
+        },
+        "no": {
+          "yes": 3,
+          "no": 0,
+          "unknown": 4
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 1
+        }
+      }
+    },
+    "popular_science": {
+      "n": 12,
+      "correct": 5,
+      "confusion": {
+        "yes": {
+          "yes": 3,
+          "no": 0,
+          "unknown": 1
+        },
+        "no": {
+          "yes": 1,
+          "no": 1,
+          "unknown": 5
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 1
+        }
+      }
+    },
+    "both_positive": {
+      "n": 1,
+      "correct": 0
+    }
+  },
+  "after_reopen_identical": true,
+  "gates": {
+    "fairy_all_at_least_80_percent": true,
+    "fairy_yes_and_no_recall_at_least_75_percent": true,
+    "ambiguous_fairy_abstains_majority": true,
+    "science_tales_recognized_on_both_facets_majority": true
+  },
+  "rows": [
+    {
+      "id": "d01",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 0.935673,
+          "evidence": [
+            {
+              "feature": "inanimate_agency",
+              "text": "线总要从抽屉里爬出来",
+              "start": 11,
+              "end": 21,
+              "contribution": 0.488066
+            },
+            {
+              "feature": "story_sequence",
+              "text": "第二天",
+              "start": 77,
+              "end": 80,
+              "contribution": 0.240908
+            },
+            {
+              "feature": "story_goal",
+              "text": "好让",
+              "start": 89,
+              "end": 91,
+              "contribution": 0.232079
+            },
+            {
+              "feature": "story_opening",
+              "text": "有一晚",
+              "start": 26,
+              "end": 29,
+              "contribution": -0.14249
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 63,
+              "end": 65,
+              "contribution": 0.095044
+            },
+            {
+              "feature": "char:裁缝",
+              "text": "裁缝",
+              "start": 0,
+              "end": 2,
+              "contribution": 0.035212
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-05",
+              "label": false,
+              "similarity": 0.288252
+            },
+            {
+              "id": "lesson-03-02",
+              "label": false,
+              "similarity": 0.25
+            },
+            {
+              "id": "lesson-05-09",
+              "label": true,
+              "similarity": 0.231039
+            },
+            {
+              "id": "lesson-06-14",
+              "label": true,
+              "similarity": 0.227971
+            },
+            {
+              "id": "lesson-01-07",
+              "label": true,
+              "similarity": 0.182997
+            },
+            {
+              "id": "lesson-02-03",
+              "label": true,
+              "similarity": 0.166667
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.803482,
+          "evidence": [
+            {
+              "feature": "story_opening",
+              "text": "有一晚",
+              "start": 26,
+              "end": 29,
+              "contribution": -0.239184
+            },
+            {
+              "feature": "story_sequence",
+              "text": "第二天",
+              "start": 77,
+              "end": 80,
+              "contribution": -0.120766
+            },
+            {
+              "feature": "story_goal",
+              "text": "好让",
+              "start": 89,
+              "end": 91,
+              "contribution": -0.067473
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 63,
+              "end": 65,
+              "contribution": -0.02849
+            },
+            {
+              "feature": "char:出来",
+              "text": "出来",
+              "start": 19,
+              "end": 21,
+              "contribution": -0.024304
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-05",
+              "label": false,
+              "similarity": 0.288252
+            },
+            {
+              "id": "lesson-03-02",
+              "label": false,
+              "similarity": 0.25
+            },
+            {
+              "id": "lesson-05-09",
+              "label": false,
+              "similarity": 0.231039
+            },
+            {
+              "id": "lesson-06-14",
+              "label": false,
+              "similarity": 0.227971
+            },
+            {
+              "id": "lesson-01-07",
+              "label": false,
+              "similarity": 0.182997
+            },
+            {
+              "id": "lesson-02-03",
+              "label": false,
+              "similarity": 0.166667
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "unknown"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 0.800847,
+          "evidence": [
+            {
+              "feature": "inanimate_agency",
+              "text": "钥匙便忘掉",
+              "start": 27,
+              "end": 32,
+              "contribution": 0.406721
+            },
+            {
+              "feature": "story_resolution",
+              "text": "直到",
+              "start": 36,
+              "end": 38,
+              "contribution": 0.39835
+            },
+            {
+              "feature": "char:来的",
+              "text": "来的",
+              "start": 68,
+              "end": 70,
+              "contribution": 0.022027
+            },
+            {
+              "feature": "char:到一",
+              "text": "到一",
+              "start": 7,
+              "end": 9,
+              "contribution": 0.018442
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-02-03",
+              "label": true,
+              "similarity": 0.257613
+            },
+            {
+              "id": "lesson-01-10",
+              "label": true,
+              "similarity": 0.147201
+            },
+            {
+              "id": "lesson-05-09",
+              "label": true,
+              "similarity": 0.146499
+            },
+            {
+              "id": "lesson-04-10",
+              "label": true,
+              "similarity": 0.143819
+            },
+            {
+              "id": "lesson-01-07",
+              "label": true,
+              "similarity": 0.138889
+            },
+            {
+              "id": "lesson-03-13",
+              "label": true,
+              "similarity": 0.138889
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "unknown",
+          "reason": "mixed_or_weak_evidence",
+          "score": -0.103384,
+          "evidence": [
+            {
+              "feature": "conditional_mechanism",
+              "text": "当她独吞一样东西，钥匙便",
+              "start": 18,
+              "end": 30,
+              "contribution": 0.29414
+            },
+            {
+              "feature": "char:钥匙",
+              "text": "钥匙",
+              "start": 14,
+              "end": 16,
+              "contribution": -0.030946
+            },
+            {
+              "feature": "char:来的",
+              "text": "来的",
+              "start": 68,
+              "end": 70,
+              "contribution": -0.024925
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-02-03",
+              "label": false,
+              "similarity": 0.257613
+            },
+            {
+              "id": "lesson-01-10",
+              "label": false,
+              "similarity": 0.147201
+            },
+            {
+              "id": "lesson-05-09",
+              "label": false,
+              "similarity": 0.146499
+            },
+            {
+              "id": "lesson-04-10",
+              "label": true,
+              "similarity": 0.143819
+            },
+            {
+              "id": "lesson-01-07",
+              "label": false,
+              "similarity": 0.138889
+            },
+            {
+              "id": "lesson-03-13",
+              "label": true,
+              "similarity": 0.138889
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 1.770476,
+          "evidence": [
+            {
+              "feature": "impossible_premise",
+              "text": "小妖",
+              "start": 2,
+              "end": 4,
+              "contribution": 0.512608
+            },
+            {
+              "feature": "story_resolution",
+              "text": "此后",
+              "start": 68,
+              "end": 70,
+              "contribution": 0.390302
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "工人",
+              "start": 39,
+              "end": 41,
+              "contribution": 0.22976
+            },
+            {
+              "feature": "story_goal",
+              "text": "央求",
+              "start": 46,
+              "end": 48,
+              "contribution": 0.22739
+            },
+            {
+              "feature": "concretized_abstract",
+              "text": "装在瓶里的黎明",
+              "start": 9,
+              "end": 16,
+              "contribution": 0.183452
+            },
+            {
+              "feature": "life_episode",
+              "text": "街上",
+              "start": 42,
+              "end": 44,
+              "contribution": 0.069328
+            },
+            {
+              "feature": "char:来一",
+              "text": "来一",
+              "start": 51,
+              "end": 53,
+              "contribution": 0.028058
+            },
+            {
+              "feature": "char:来的",
+              "text": "来的",
+              "start": 85,
+              "end": 87,
+              "contribution": 0.025521
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-02-10",
+              "label": true,
+              "similarity": 0.517115
+            },
+            {
+              "id": "lesson-04-02",
+              "label": true,
+              "similarity": 0.509906
+            },
+            {
+              "id": "lesson-01-01",
+              "label": true,
+              "similarity": 0.496298
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.457459
+            },
+            {
+              "id": "lesson-06-03",
+              "label": true,
+              "similarity": 0.429211
+            },
+            {
+              "id": "lesson-05-06",
+              "label": true,
+              "similarity": 0.396234
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.877789,
+          "evidence": [
+            {
+              "feature": "life_episode",
+              "text": "街上",
+              "start": 42,
+              "end": 44,
+              "contribution": -0.250662
+            },
+            {
+              "feature": "impossible_premise",
+              "text": "小妖",
+              "start": 2,
+              "end": 4,
+              "contribution": 0.240841
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "工人",
+              "start": 39,
+              "end": 41,
+              "contribution": -0.186198
+            },
+            {
+              "feature": "concretized_abstract",
+              "text": "装在瓶里的黎明",
+              "start": 9,
+              "end": 16,
+              "contribution": -0.17986
+            },
+            {
+              "feature": "story_sequence",
+              "text": "此后",
+              "start": 68,
+              "end": 70,
+              "contribution": -0.118326
+            },
+            {
+              "feature": "story_goal",
+              "text": "央求",
+              "start": 46,
+              "end": 48,
+              "contribution": -0.06611
+            },
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 60,
+              "end": 62,
+              "contribution": -0.032998
+            },
+            {
+              "feature": "char:来的",
+              "text": "来的",
+              "start": 85,
+              "end": 87,
+              "contribution": -0.028879
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-02-10",
+              "label": true,
+              "similarity": 0.517115
+            },
+            {
+              "id": "lesson-04-02",
+              "label": false,
+              "similarity": 0.509906
+            },
+            {
+              "id": "lesson-01-01",
+              "label": false,
+              "similarity": 0.496298
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.457459
+            },
+            {
+              "id": "lesson-06-03",
+              "label": false,
+              "similarity": 0.429211
+            },
+            {
+              "id": "lesson-05-06",
+              "label": false,
+              "similarity": 0.396234
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.421534,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "温度",
+              "start": 38,
+              "end": 40,
+              "contribution": -0.204764
+            },
+            {
+              "feature": "material_relationship",
+              "text": "升温更",
+              "start": 65,
+              "end": 68,
+              "contribution": -0.069167
+            },
+            {
+              "feature": "char:把两",
+              "text": "把两",
+              "start": 0,
+              "end": 2,
+              "contribution": -0.030416
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "相同的",
+              "start": 3,
+              "end": 6,
+              "contribution": -0.029888
+            },
+            {
+              "feature": "char:里的",
+              "text": "里的",
+              "start": 27,
+              "end": 29,
+              "contribution": 0.019719
+            },
+            {
+              "feature": "char:的一",
+              "text": "的一",
+              "start": 42,
+              "end": 44,
+              "contribution": -0.019624
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.487148
+            },
+            {
+              "id": "lesson-02-09",
+              "label": false,
+              "similarity": 0.476242
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.470119
+            },
+            {
+              "id": "lesson-03-03",
+              "label": false,
+              "similarity": 0.470041
+            },
+            {
+              "id": "lesson-03-07",
+              "label": true,
+              "similarity": 0.453347
+            },
+            {
+              "id": "lesson-05-08",
+              "label": true,
+              "similarity": 0.439113
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 1.05551,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "温度",
+              "start": 38,
+              "end": 40,
+              "contribution": 0.913098
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "相同的",
+              "start": 3,
+              "end": 6,
+              "contribution": 0.172751
+            },
+            {
+              "feature": "material_relationship",
+              "text": "升温更",
+              "start": 65,
+              "end": 68,
+              "contribution": 0.106871
+            },
+            {
+              "feature": "causal_link",
+              "text": "因为",
+              "start": 70,
+              "end": 72,
+              "contribution": 0.102479
+            },
+            {
+              "feature": "char:的一",
+              "text": "的一",
+              "start": 42,
+              "end": 44,
+              "contribution": -0.021379
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.487148
+            },
+            {
+              "id": "lesson-02-09",
+              "label": true,
+              "similarity": 0.476242
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.470119
+            },
+            {
+              "id": "lesson-03-03",
+              "label": true,
+              "similarity": 0.470041
+            },
+            {
+              "id": "lesson-03-07",
+              "label": true,
+              "similarity": 0.453347
+            },
+            {
+              "id": "lesson-05-08",
+              "label": true,
+              "similarity": 0.439113
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.359944,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "表面",
+              "start": 3,
+              "end": 5,
+              "contribution": -0.245716
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "里面却可能",
+              "start": 8,
+              "end": 13,
+              "contribution": -0.044832
+            },
+            {
+              "feature": "technical_contrast",
+              "text": "散得慢",
+              "start": 41,
+              "end": 44,
+              "contribution": -0.044655
+            },
+            {
+              "feature": "char:水分",
+              "text": "水分",
+              "start": 39,
+              "end": 41,
+              "contribution": 0.02833
+            },
+            {
+              "feature": "char:流动",
+              "text": "流动",
+              "start": 33,
+              "end": 35,
+              "contribution": 0.026024
+            },
+            {
+              "feature": "char:许多",
+              "text": "许多",
+              "start": 51,
+              "end": 53,
+              "contribution": -0.022592
+            },
+            {
+              "feature": "char:看到",
+              "text": "看到",
+              "start": 77,
+              "end": 79,
+              "contribution": -0.019086
+            },
+            {
+              "feature": "char:空气",
+              "text": "空气",
+              "start": 36,
+              "end": 38,
+              "contribution": 0.018196
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.583686
+            },
+            {
+              "id": "lesson-05-15",
+              "label": false,
+              "similarity": 0.542441
+            },
+            {
+              "id": "lesson-02-09",
+              "label": false,
+              "similarity": 0.524641
+            },
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.521981
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.511964
+            },
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.479389
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 1.432705,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "表面",
+              "start": 3,
+              "end": 5,
+              "contribution": 1.095717
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "里面却可能",
+              "start": 8,
+              "end": 13,
+              "contribution": 0.259127
+            },
+            {
+              "feature": "causal_link",
+              "text": "所以",
+              "start": 66,
+              "end": 68,
+              "contribution": 0.102479
+            },
+            {
+              "feature": "technical_contrast",
+              "text": "散得慢",
+              "start": 41,
+              "end": 44,
+              "contribution": 0.074864
+            },
+            {
+              "feature": "char:空气",
+              "text": "空气",
+              "start": 36,
+              "end": 38,
+              "contribution": 0.032099
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.583686
+            },
+            {
+              "id": "lesson-05-15",
+              "label": true,
+              "similarity": 0.542441
+            },
+            {
+              "id": "lesson-02-09",
+              "label": true,
+              "similarity": 0.524641
+            },
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.521981
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.511964
+            },
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.479389
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.517552,
+          "evidence": [
+            {
+              "feature": "definition",
+              "text": "叫作",
+              "start": 3,
+              "end": 5,
+              "contribution": -0.214028
+            },
+            {
+              "feature": "scientific_process",
+              "text": "细胞",
+              "start": 49,
+              "end": 51,
+              "contribution": -0.163811
+            },
+            {
+              "feature": "char:可以",
+              "text": "可以",
+              "start": 60,
+              "end": 62,
+              "contribution": -0.039059
+            },
+            {
+              "feature": "char:不同",
+              "text": "不同",
+              "start": 44,
+              "end": 46,
+              "contribution": -0.0199
+            },
+            {
+              "feature": "char:的是",
+              "text": "的是",
+              "start": 42,
+              "end": 44,
+              "contribution": 0.018475
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.324921
+            },
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.313808
+            },
+            {
+              "id": "lesson-02-09",
+              "label": false,
+              "similarity": 0.311038
+            },
+            {
+              "id": "lesson-04-08",
+              "label": false,
+              "similarity": 0.31076
+            },
+            {
+              "id": "lesson-05-10",
+              "label": false,
+              "similarity": 0.310449
+            },
+            {
+              "id": "lesson-06-13",
+              "label": false,
+              "similarity": 0.309744
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 0.556314,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "细胞",
+              "start": 49,
+              "end": 51,
+              "contribution": 0.730478
+            },
+            {
+              "feature": "causal_link",
+              "text": "因为",
+              "start": 14,
+              "end": 16,
+              "contribution": 0.102479
+            },
+            {
+              "feature": "definition",
+              "text": "叫作",
+              "start": 3,
+              "end": 5,
+              "contribution": -0.021948
+            },
+            {
+              "feature": "char:可以",
+              "text": "可以",
+              "start": 60,
+              "end": 62,
+              "contribution": -0.020692
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.324921
+            },
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.313808
+            },
+            {
+              "id": "lesson-02-09",
+              "label": true,
+              "similarity": 0.311038
+            },
+            {
+              "id": "lesson-04-08",
+              "label": true,
+              "similarity": 0.31076
+            },
+            {
+              "id": "lesson-05-10",
+              "label": true,
+              "similarity": 0.310449
+            },
+            {
+              "id": "lesson-06-13",
+              "label": true,
+              "similarity": 0.309744
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 0.700527,
+          "evidence": [
+            {
+              "feature": "impossible_premise",
+              "text": "国王",
+              "start": 3,
+              "end": 5,
+              "contribution": 0.784767
+            },
+            {
+              "feature": "scientific_process",
+              "text": "气流",
+              "start": 51,
+              "end": 53,
+              "contribution": -0.245716
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 108,
+              "end": 110,
+              "contribution": 0.083709
+            },
+            {
+              "feature": "life_episode",
+              "text": "院子",
+              "start": 28,
+              "end": 30,
+              "contribution": 0.056606
+            },
+            {
+              "feature": "technical_contrast",
+              "text": "同样大小",
+              "start": 82,
+              "end": 86,
+              "contribution": -0.044655
+            },
+            {
+              "feature": "char:把一",
+              "text": "把一",
+              "start": 94,
+              "end": 96,
+              "contribution": 0.038491
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "对照",
+              "start": 90,
+              "end": 92,
+              "contribution": -0.029888
+            },
+            {
+              "feature": "char:蒸发",
+              "text": "蒸发",
+              "start": 74,
+              "end": 76,
+              "contribution": 0.019709
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-07",
+              "label": true,
+              "similarity": 0.567402
+            },
+            {
+              "id": "lesson-01-03",
+              "label": true,
+              "similarity": 0.50683
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.47689
+            },
+            {
+              "id": "lesson-05-15",
+              "label": false,
+              "similarity": 0.461814
+            },
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.417891
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.41435
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_features",
+          "score": 1.334327,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "气流",
+              "start": 51,
+              "end": 53,
+              "contribution": 1.095717
+            },
+            {
+              "feature": "impossible_premise",
+              "text": "国王",
+              "start": 3,
+              "end": 5,
+              "contribution": 0.368711
+            },
+            {
+              "feature": "life_episode",
+              "text": "院子",
+              "start": 28,
+              "end": 30,
+              "contribution": -0.204664
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "对照",
+              "start": 90,
+              "end": 92,
+              "contribution": 0.172751
+            },
+            {
+              "feature": "technical_contrast",
+              "text": "同样大小",
+              "start": 82,
+              "end": 86,
+              "contribution": 0.074864
+            },
+            {
+              "feature": "char:的人",
+              "text": "的人",
+              "start": 120,
+              "end": 122,
+              "contribution": -0.026292
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-07",
+              "label": true,
+              "similarity": 0.567402
+            },
+            {
+              "id": "lesson-01-03",
+              "label": true,
+              "similarity": 0.50683
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.47689
+            },
+            {
+              "id": "lesson-05-15",
+              "label": true,
+              "similarity": 0.461814
+            },
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.417891
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.41435
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.793357,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "值日",
+              "start": 66,
+              "end": 68,
+              "contribution": -0.722803
+            },
+            {
+              "feature": "embedded_art",
+              "text": "后台",
+              "start": 20,
+              "end": 22,
+              "contribution": -0.207848
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "同学",
+              "start": 27,
+              "end": 29,
+              "contribution": 0.187598
+            },
+            {
+              "feature": "char:成两",
+              "text": "成两",
+              "start": 53,
+              "end": 55,
+              "contribution": 0.033518
+            },
+            {
+              "feature": "char:的是",
+              "text": "的是",
+              "start": 36,
+              "end": 38,
+              "contribution": 0.018475
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.5
+            },
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.463821
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.408825
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.3814
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.375
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.361111
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -1.106333,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "值日",
+              "start": 66,
+              "end": 68,
+              "contribution": -0.4166
+            },
+            {
+              "feature": "embedded_art",
+              "text": "后台",
+              "start": 20,
+              "end": 22,
+              "contribution": -0.280544
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "同学",
+              "start": 27,
+              "end": 29,
+              "contribution": -0.15203
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.5
+            },
+            {
+              "id": "lesson-01-04",
+              "label": false,
+              "similarity": 0.463821
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.408825
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.3814
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.375
+            },
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.361111
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.647107,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "签收",
+              "start": 42,
+              "end": 44,
+              "contribution": -0.722803
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "弟弟",
+              "start": 0,
+              "end": 2,
+              "contribution": 0.234498
+            },
+            {
+              "feature": "ordinary_resolution",
+              "text": "才知道是",
+              "start": 16,
+              "end": 20,
+              "contribution": -0.161942
+            },
+            {
+              "feature": "life_episode",
+              "text": "回家",
+              "start": 60,
+              "end": 62,
+              "contribution": 0.056606
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.640264
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.616175
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.436603
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.423067
+            },
+            {
+              "id": "lesson-03-11",
+              "label": true,
+              "similarity": 0.416667
+            },
+            {
+              "id": "lesson-05-06",
+              "label": true,
+              "similarity": 0.398547
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -1.114814,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "签收",
+              "start": 42,
+              "end": 44,
+              "contribution": -0.4166
+            },
+            {
+              "feature": "life_episode",
+              "text": "回家",
+              "start": 60,
+              "end": 62,
+              "contribution": -0.204664
+            },
+            {
+              "feature": "realistic_relationship",
+              "text": "弟弟",
+              "start": 0,
+              "end": 2,
+              "contribution": -0.190037
+            },
+            {
+              "feature": "char:走的",
+              "text": "走的",
+              "start": 7,
+              "end": 9,
+              "contribution": -0.018646
+            },
+            {
+              "feature": "char:已经",
+              "text": "已经",
+              "start": 65,
+              "end": 67,
+              "contribution": -0.018442
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-02-12",
+              "label": false,
+              "similarity": 0.640264
+            },
+            {
+              "id": "lesson-05-07",
+              "label": false,
+              "similarity": 0.616175
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.436603
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.423067
+            },
+            {
+              "id": "lesson-03-11",
+              "label": true,
+              "similarity": 0.416667
+            },
+            {
+              "id": "lesson-05-06",
+              "label": false,
+              "similarity": 0.398547
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -1.24571,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "抽测",
+              "start": 13,
+              "end": 15,
+              "contribution": -0.84327
+            },
+            {
+              "feature": "operational_record",
+              "text": "公布",
+              "start": 5,
+              "end": 7,
+              "contribution": -0.431987
+            },
+            {
+              "feature": "instructions",
+              "text": "服务站",
+              "start": 2,
+              "end": 5,
+              "contribution": 0.144119
+            },
+            {
+              "feature": "char:一次",
+              "text": "一次",
+              "start": 33,
+              "end": 35,
+              "contribution": 0.031509
+            },
+            {
+              "feature": "char:记录",
+              "text": "记录",
+              "start": 15,
+              "end": 17,
+              "contribution": -0.029538
+            },
+            {
+              "feature": "char:门后",
+              "text": "门后",
+              "start": 28,
+              "end": 30,
+              "contribution": -0.018727
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-08",
+              "label": false,
+              "similarity": 0.543042
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.534722
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.4375
+            },
+            {
+              "id": "lesson-04-03",
+              "label": false,
+              "similarity": 0.395202
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.345639
+            },
+            {
+              "id": "lesson-05-06",
+              "label": true,
+              "similarity": 0.295866
+            }
+          ]
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -1.12916,
+          "evidence": [
+            {
+              "feature": "routine_task",
+              "text": "抽测",
+              "start": 13,
+              "end": 15,
+              "contribution": -0.486034
+            },
+            {
+              "feature": "operational_record",
+              "text": "公布",
+              "start": 5,
+              "end": 7,
+              "contribution": -0.215824
+            },
+            {
+              "feature": "instructions",
+              "text": "服务站",
+              "start": 2,
+              "end": 5,
+              "contribution": -0.137901
+            },
+            {
+              "feature": "char:第二",
+              "text": "第二",
+              "start": 48,
+              "end": 50,
+              "contribution": -0.022752
+            },
+            {
+              "feature": "char:记录",
+              "text": "记录",
+              "start": 15,
+              "end": 17,
+              "contribution": 0.018477
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-03-08",
+              "label": false,
+              "similarity": 0.543042
+            },
+            {
+              "id": "lesson-02-07",
+              "label": false,
+              "similarity": 0.534722
+            },
+            {
+              "id": "lesson-02-01",
+              "label": false,
+              "similarity": 0.4375
+            },
+            {
+              "id": "lesson-04-03",
+              "label": false,
+              "similarity": 0.395202
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.345639
+            },
+            {
+              "id": "lesson-05-06",
+              "label": false,
+              "similarity": 0.295866
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "expected": {
+        "fairy_tale": "unknown",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "unknown",
+        "popular_science": "unknown"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "unknown",
+          "reason": "insufficient_article_text",
+          "score": 0.0,
+          "evidence": [],
+          "supporting_examples": []
+        },
+        "popular_science": {
+          "verdict": "unknown",
+          "reason": "insufficient_article_text",
+          "score": 0.0,
+          "evidence": [],
+          "supporting_examples": []
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "unknown"
+      },
+      "actual": {
+        "fairy_tale": "unknown",
+        "popular_science": "unknown"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "unknown",
+          "reason": "insufficient_article_text",
+          "score": 0.0,
+          "evidence": [],
+          "supporting_examples": []
+        },
+        "popular_science": {
+          "verdict": "unknown",
+          "reason": "insufficient_article_text",
+          "score": 0.0,
+          "evidence": [],
+          "supporting_examples": []
+        }
+      }
+    }
+  ]
+}

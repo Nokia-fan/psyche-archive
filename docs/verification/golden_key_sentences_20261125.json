@@ -1,0 +1,1350 @@
+{
+  "source": "https://en.wikisource.org/w/index.php?title=Page:Grimm%27s_household_tales,_volume_2_(1884).djvu/373&oldid=7786530",
+  "edition": "Margaret Hunt, 1884, vol. 2, printed p. 359, tale 200",
+  "method": "Original English, offline default intake, then supplied annotations and explicit coreference bindings. No provider or cognitive worker ticks.",
+  "sentences": [
+    {
+      "sentence": 1,
+      "type": "时地背景、人物处境、被迫承担的任务",
+      "sentence_sha256": "5162b86ab38ec436585118046ba8f63ea57158d3bb6e269625ab79f30b296886",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "time",
+          "n2": "object",
+          "n3": "place",
+          "n4": "person",
+          "n5": "object",
+          "n6": "object",
+          "n7": "concept",
+          "n8": "concept",
+          "n9": "concept",
+          "n10": "concept",
+          "n11": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n7",
+            "roles": {
+              "patient": "n2",
+              "location": "n3",
+              "time": "n1"
+            },
+            "links": {}
+          },
+          "p2": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n8",
+            "roles": {
+              "patient": "n4"
+            },
+            "links": {}
+          },
+          "p3": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n9",
+            "roles": {
+              "experiencer": "n4"
+            },
+            "links": {
+              "content": [
+                "p4"
+              ]
+            }
+          },
+          "p4": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n10",
+            "roles": {
+              "agent": "n4",
+              "instrument": "n5"
+            },
+            "links": {
+              "content": [
+                "p5"
+              ]
+            }
+          },
+          "p5": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n11",
+            "roles": {
+              "agent": "n4",
+              "patient": "n6"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            53
+          ],
+          "p2": [
+            54,
+            64
+          ],
+          "p3": [
+            54,
+            112
+          ],
+          "p4": [
+            76,
+            112
+          ],
+          "p5": [
+            98,
+            112
+          ],
+          "n1": [
+            7,
+            13
+          ],
+          "n2": [
+            30,
+            34
+          ],
+          "n3": [
+            46,
+            52
+          ],
+          "n4": [
+            61,
+            64
+          ],
+          "n5": [
+            91,
+            97
+          ],
+          "n6": [
+            107,
+            111
+          ],
+          "n7": [
+            35,
+            38
+          ],
+          "n8": [
+            56,
+            60
+          ],
+          "n9": [
+            69,
+            75
+          ],
+          "n10": [
+            79,
+            81
+          ],
+          "n11": [
+            101,
+            106
+          ]
+        }
+      },
+      "unit_labels": [
+        "snowfall",
+        "poverty",
+        "obligation",
+        "go",
+        "fetch"
+      ],
+      "reasoning_handled": [
+        "p2"
+      ],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 2,
+      "type": "已完成的动作、身体感受、愿望及其内容",
+      "sentence_sha256": "a7c1142bb3798d6f3d0c664ef2c9c7fe6f6a66ed1910849410691f3ea57e261e",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "object",
+          "n4": "place",
+          "n5": "concept",
+          "n6": "concept",
+          "n7": "concept",
+          "n8": "concept",
+          "n9": "concept",
+          "n10": "concept",
+          "n11": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n5",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2"
+            },
+            "links": {
+              "before": [
+                "p3"
+              ]
+            }
+          },
+          "p2": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n6",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2"
+            },
+            "links": {
+              "before": [
+                "p3"
+              ]
+            }
+          },
+          "p3": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n7",
+            "roles": {
+              "experiencer": "n1"
+            },
+            "links": {
+              "content": [
+                "p5",
+                "p6",
+                "p7"
+              ]
+            }
+          },
+          "p4": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n8",
+            "roles": {
+              "experiencer": "n1"
+            },
+            "links": {}
+          },
+          "p5": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "desired",
+            "polarity": "negative",
+            "predicate": "n9",
+            "roles": {
+              "agent": "n1",
+              "target": "n4"
+            },
+            "links": {}
+          },
+          "p6": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "desired",
+            "polarity": "positive",
+            "predicate": "n10",
+            "roles": {
+              "agent": "n1",
+              "patient": "n3"
+            },
+            "links": {}
+          },
+          "p7": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "desired",
+            "polarity": "positive",
+            "predicate": "n11",
+            "roles": {
+              "agent": "n1",
+              "patient": "n1"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            33
+          ],
+          "p2": [
+            34,
+            48
+          ],
+          "p3": [
+            49,
+            161
+          ],
+          "p4": [
+            60,
+            90
+          ],
+          "p5": [
+            91,
+            114
+          ],
+          "p6": [
+            115,
+            134
+          ],
+          "p7": [
+            135,
+            161
+          ],
+          "n1": [
+            5,
+            7
+          ],
+          "n2": [
+            21,
+            23
+          ],
+          "n3": [
+            130,
+            134
+          ],
+          "n4": [
+            101,
+            105
+          ],
+          "n5": [
+            12,
+            20
+          ],
+          "n6": [
+            38,
+            44
+          ],
+          "n7": [
+            52,
+            58
+          ],
+          "n8": [
+            73,
+            79
+          ],
+          "n9": [
+            98,
+            100
+          ],
+          "n10": [
+            122,
+            127
+          ],
+          "n11": [
+            139,
+            143
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565",
+          "n2": "term_b060b477144ee081cdc4f2c45e27dd92"
+        }
+      },
+      "unit_labels": [
+        "gather",
+        "pack",
+        "wish",
+        "cold",
+        "return",
+        "light",
+        "warm"
+      ],
+      "reasoning_handled": [
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 3,
+      "type": "动作及动作中发生的发现",
+      "sentence_sha256": "f56998722082ab5838722f11a7564809a84f72ce7e55ee78adc7af7b24c23607",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "place",
+          "n4": "object",
+          "n5": "concept",
+          "n6": "concept",
+          "n7": "concept",
+          "n8": "concept",
+          "n9": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n5",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2"
+            },
+            "links": {}
+          },
+          "p2": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n6",
+            "roles": {
+              "agent": "n1",
+              "patient": "n3"
+            },
+            "links": {}
+          },
+          "p3": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n7",
+            "roles": {
+              "agent": "n1",
+              "patient": "n4"
+            },
+            "links": {}
+          },
+          "p4": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n8",
+            "roles": {
+              "patient": "n4"
+            },
+            "links": {}
+          },
+          "p5": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n9",
+            "roles": {
+              "patient": "n4"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            28
+          ],
+          "p2": [
+            29,
+            68
+          ],
+          "p3": [
+            69,
+            95
+          ],
+          "p4": [
+            78,
+            95
+          ],
+          "p5": [
+            78,
+            95
+          ],
+          "n1": [
+            3,
+            5
+          ],
+          "n2": [
+            23,
+            27
+          ],
+          "n3": [
+            61,
+            67
+          ],
+          "n4": [
+            91,
+            94
+          ],
+          "n5": [
+            6,
+            13
+          ],
+          "n6": [
+            48,
+            56
+          ],
+          "n7": [
+            72,
+            77
+          ],
+          "n8": [
+            80,
+            84
+          ],
+          "n9": [
+            86,
+            90
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565",
+          "n2": "term_f54e1f27553df07c34af9cbbd160886b",
+          "n3": "term_b5aecf3a5c291f980216da0350d6fae9"
+        }
+      },
+      "unit_labels": [
+        "scrape",
+        "clear",
+        "find",
+        "size",
+        "gold"
+      ],
+      "reasoning_handled": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 4,
+      "type": "人物推断、实际行动、发现",
+      "sentence_sha256": "1c3475a54bdcb8a708dfd2c8a84494fec5a57cd6d402b45fb41fb48562462960",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "object",
+          "n4": "place",
+          "n5": "object",
+          "n6": "concept",
+          "n7": "concept",
+          "n8": "concept",
+          "n9": "concept",
+          "n10": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n6",
+            "roles": {
+              "experiencer": "n1"
+            },
+            "links": {
+              "content": [
+                "p2"
+              ]
+            }
+          },
+          "p2": {
+            "act": "embedded",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n7",
+            "roles": {
+              "patient": "n3",
+              "target": "n2"
+            },
+            "links": {}
+          },
+          "p3": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n8",
+            "roles": {
+              "agent": "n1",
+              "location": "n4"
+            },
+            "links": {
+              "before": [
+                "p4"
+              ]
+            }
+          },
+          "p4": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n9",
+            "roles": {
+              "agent": "n1",
+              "patient": "n5"
+            },
+            "links": {}
+          },
+          "p5": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n10",
+            "roles": {
+              "patient": "n5"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            66
+          ],
+          "p2": [
+            20,
+            66
+          ],
+          "p3": [
+            67,
+            88
+          ],
+          "p4": [
+            89,
+            113
+          ],
+          "p5": [
+            99,
+            113
+          ],
+          "n1": [
+            9,
+            11
+          ],
+          "n2": [
+            35,
+            38
+          ],
+          "n3": [
+            48,
+            52
+          ],
+          "n4": [
+            82,
+            88
+          ],
+          "n5": [
+            107,
+            112
+          ],
+          "n6": [
+            12,
+            19
+          ],
+          "n7": [
+            58,
+            60
+          ],
+          "n8": [
+            71,
+            74
+          ],
+          "n9": [
+            93,
+            98
+          ],
+          "n10": [
+            102,
+            106
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565",
+          "n2": "term_94eee627589540a30d5de15d375915ce",
+          "n4": "term_b5aecf3a5c291f980216da0350d6fae9"
+        },
+        "identity": {
+          "n9": "new"
+        }
+      },
+      "unit_labels": [
+        "infer",
+        "near",
+        "dig",
+        "find",
+        "iron"
+      ],
+      "reasoning_handled": [
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 5,
+      "type": "内心独白、愿望、人物确信的推测",
+      "sentence_sha256": "5aacc01c73b5d886ff981a0e88c20094c6f09f245f56fcc5e92f0162279f1a7b",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "object",
+          "n4": "object",
+          "n5": "concept",
+          "n6": "concept",
+          "n7": "concept",
+          "n8": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n5",
+            "roles": {
+              "experiencer": "n1"
+            },
+            "links": {
+              "content": [
+                "p2",
+                "p3"
+              ]
+            }
+          },
+          "p2": {
+            "act": "embedded",
+            "form": "relation",
+            "mode": "desired",
+            "polarity": "positive",
+            "predicate": "n6",
+            "roles": {
+              "patient": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          "p3": {
+            "act": "embedded",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n7",
+            "roles": {
+              "experiencer": "n1"
+            },
+            "links": {
+              "content": [
+                "p4"
+              ]
+            }
+          },
+          "p4": {
+            "act": "embedded",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n8",
+            "roles": {
+              "patient": "n4",
+              "location": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            98
+          ],
+          "p2": [
+            0,
+            29
+          ],
+          "p3": [
+            42,
+            98
+          ],
+          "p4": [
+            52,
+            98
+          ],
+          "n1": [
+            38,
+            40
+          ],
+          "n2": [
+            8,
+            11
+          ],
+          "n3": [
+            93,
+            96
+          ],
+          "n4": [
+            71,
+            77
+          ],
+          "n5": [
+            30,
+            37
+          ],
+          "n6": [
+            21,
+            24
+          ],
+          "n7": [
+            43,
+            51
+          ],
+          "n8": [
+            58,
+            61
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565",
+          "n2": "term_94eee627589540a30d5de15d375915ce",
+          "n3": "term_d474d9addae0ea3017e1333d2185bc02"
+        }
+      },
+      "unit_labels": [
+        "thought",
+        "hope",
+        "conviction",
+        "belief"
+      ],
+      "reasoning_handled": [],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 6,
+      "type": "寻找、当时未发现的结果",
+      "sentence_sha256": "d772bd21975191ef32af9c87cca8013003fda010e0d0551589905e175c442b6b",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "concept",
+          "n4": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n3",
+            "roles": {
+              "agent": "n1"
+            },
+            "links": {
+              "content": [
+                "p2"
+              ]
+            }
+          },
+          "p2": {
+            "act": "embedded",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "negative",
+            "predicate": "n4",
+            "roles": {
+              "patient": "n2"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            38
+          ],
+          "p2": [
+            13,
+            38
+          ],
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            20,
+            27
+          ],
+          "n3": [
+            3,
+            11
+          ],
+          "n4": [
+            28,
+            31
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565"
+        }
+      },
+      "unit_labels": [
+        "search",
+        "not_found"
+      ],
+      "reasoning_handled": [],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 7,
+      "type": "后续发现、大小与可见性",
+      "sentence_sha256": "449c44ffb951a4c55e0ee4ecdc92310c2602bcc0153a6d0bbeedb2b2f4294a25",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "concept",
+          "n4": "concept",
+          "n5": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n3",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2"
+            },
+            "links": {}
+          },
+          "p2": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "patient": "n2"
+            },
+            "links": {}
+          },
+          "p3": {
+            "act": "tell",
+            "form": "state",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n5",
+            "roles": {
+              "patient": "n2"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            26
+          ],
+          "p2": [
+            27,
+            39
+          ],
+          "p3": [
+            40,
+            67
+          ],
+          "n1": [
+            8,
+            10
+          ],
+          "n2": [
+            22,
+            25
+          ],
+          "n3": [
+            11,
+            21
+          ],
+          "n4": [
+            34,
+            39
+          ],
+          "n5": [
+            52,
+            66
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565",
+          "n2": "term_306bf152cfee7c09d6a476b46fd475dd"
+        }
+      },
+      "unit_labels": [
+        "discover",
+        "size",
+        "visibility"
+      ],
+      "reasoning_handled": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 8,
+      "type": "试验动作、已叙明的匹配结果",
+      "sentence_sha256": "a9a80c1b5bef757275b09aa9e6e3b094d3b47a6794bf5e8d519007ee0e965860",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "object",
+          "n4": "concept",
+          "n5": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2"
+            },
+            "links": {
+              "before": [
+                "p2"
+              ]
+            }
+          },
+          "p2": {
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n5",
+            "roles": {
+              "patient": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            12
+          ],
+          "p2": [
+            13,
+            43
+          ],
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            21,
+            24
+          ],
+          "n3": [
+            32,
+            34
+          ],
+          "n4": [
+            3,
+            8
+          ],
+          "n5": [
+            25,
+            31
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565",
+          "n2": "term_94eee627589540a30d5de15d375915ce",
+          "n3": "term_306bf152cfee7c09d6a476b46fd475dd"
+        }
+      },
+      "unit_labels": [
+        "try",
+        "fit"
+      ],
+      "reasoning_handled": [
+        "p1",
+        "p2"
+      ],
+      "replay_model_calls": 0
+    },
+    {
+      "sentence": 9,
+      "type": "实际动作、叙述者面向读者、未来条件、开放结尾",
+      "sentence_sha256": "6677f402cc71fcf1f2432a6011e61cd5aa152f77d01e6d9c3e757e16b54bd0e7",
+      "verbatim_source_stored": true,
+      "unassisted_status": "model_paused",
+      "supplied_annotation_status": "recorded",
+      "world": "fiction",
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "object",
+          "n4": "object",
+          "n5": "group",
+          "n6": "object",
+          "n7": "value",
+          "n8": "concept",
+          "n9": "concept",
+          "n10": "concept",
+          "n11": "concept",
+          "n12": "concept"
+        },
+        "relative_to": {
+          "n4": "n3"
+        },
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n8",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2",
+              "value": "n7"
+            },
+            "links": {}
+          },
+          "p2": {
+            "act": "tell",
+            "form": "intention",
+            "mode": "intended",
+            "polarity": "positive",
+            "predicate": "n9",
+            "roles": {
+              "agent": "n5"
+            },
+            "links": {
+              "condition": [
+                "p3",
+                "p4"
+              ],
+              "consequence": [
+                "p5"
+              ]
+            }
+          },
+          "p3": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n10",
+            "roles": {
+              "agent": "n1",
+              "patient": "n3"
+            },
+            "links": {}
+          },
+          "p4": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n11",
+            "roles": {
+              "agent": "n1",
+              "patient": "n4"
+            },
+            "links": {}
+          },
+          "p5": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n12",
+            "roles": {
+              "experiencer": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            29
+          ],
+          "p2": [
+            30,
+            171
+          ],
+          "p3": [
+            51,
+            81
+          ],
+          "p4": [
+            82,
+            101
+          ],
+          "p5": [
+            102,
+            171
+          ],
+          "n1": [
+            5,
+            7
+          ],
+          "n2": [
+            15,
+            17
+          ],
+          "n3": [
+            167,
+            170
+          ],
+          "n4": [
+            97,
+            100
+          ],
+          "n5": [
+            38,
+            40
+          ],
+          "n6": [
+            141,
+            147
+          ],
+          "n7": [
+            18,
+            22
+          ],
+          "n8": [
+            8,
+            14
+          ],
+          "n9": [
+            46,
+            50
+          ],
+          "n10": [
+            70,
+            78
+          ],
+          "n11": [
+            86,
+            92
+          ],
+          "n12": [
+            120,
+            125
+          ]
+        },
+        "bindings": {
+          "n1": "term_a29be2f33d6be92073a01342a7ec7565",
+          "n2": "term_94eee627589540a30d5de15d375915ce",
+          "n3": "term_d474d9addae0ea3017e1333d2185bc02"
+        }
+      },
+      "unit_labels": [
+        "turn",
+        "wait",
+        "unlock",
+        "open",
+        "learn"
+      ],
+      "reasoning_handled": [
+        "p1"
+      ],
+      "replay_model_calls": 0
+    }
+  ],
+  "memory_count": 18,
+  "outgoing_messages": 0,
+  "negative_controls": {
+    "invented_diamonds_error": "ungrounded intake quote",
+    "misattributed_treasure_passed_structure_check": true,
+    "misattributed_treasure_entered_fiction_memory_in_separate_control": true
+  }
+}

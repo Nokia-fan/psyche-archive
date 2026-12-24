@@ -1,0 +1,53 @@
+# Python cache & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime state, databases & local logs
+runtime_data/
+runtime_workspace/
+test_data/
+own-work/
+psyche_acceptance/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.npy
+*.log
+*.bak
+
+# Private configs, credentials & identity files
+psyche_config.json
+psyche_live_config.json
+phi_personality_card.json
+psyche/*.personality.json
+psyche/psyche_state.json
+psyche/agy_tasks.json
+psyche/browser_sessions.json
+concern-*.json
+token.txt
+**/token.txt
+.env
+.env.*
+
+# Test temp artifacts
+tests/temp_*
+tests/tool_workspaces/
+
+# Third-party downloads & QQ/NapCat runtime
+downloads/
+browser-use-engine/
+_archive_baseline_*/
+
+# Personal media & IDE files
+avatars/
+*.png
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

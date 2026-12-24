@@ -1,0 +1,164 @@
+{
+  "designations": {
+    "童话": "concept_72d0ac90cb9c49199b8a85e0db74ca33",
+    "fairy tale": "concept_72d0ac90cb9c49199b8a85e0db74ca33",
+    "故事": "concept_ee634d3cc4b04184b0e260064daa9a24",
+    "fairy": "concept_db52ead29d8f419c9b893a816a58f2e5"
+  },
+  "local_alias_example": {
+    "None": "ambiguous",
+    "人物名册": "resolved",
+    "读书会简称": "resolved"
+  },
+  "mentions": [
+    {
+      "form": "河马",
+      "referent": "这枚青铜印章",
+      "object_id": "object_65e12d992c392968d642727835b3dd74"
+    },
+    {
+      "form": "老船长",
+      "referent": "这枚青铜印章",
+      "object_id": "object_65e12d992c392968d642727835b3dd74"
+    },
+    {
+      "form": "老船长",
+      "referent": "这枚青铜印章",
+      "object_id": "object_65e12d992c392968d642727835b3dd74"
+    }
+  ],
+  "paired_readings": [
+    {
+      "case": "p01",
+      "article": "轮到我收拾活动室时，已经快五点了。小岚从窗台拿来玻璃杯，又把硬币和一张卡片递给我。她把卡片盖在杯口，将硬币放在正中，手指往侧面一弹，卡片飞到我脚边，硬币落进杯里，轻轻响了一声。这是她明天上台前的最后一次练习。我帮她把卡片从桌脚下够出来，她盯着杯子等了一会儿，终于在练习表最后一格打了钩。关灯前，我把那三个东西一起放回了她的书包。",
+      "taught": 128,
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "concept_id": "concept_72d0ac90cb9c49199b8a85e0db74ca33",
+          "score": -0.233909,
+          "score_components": {
+            "article_features": 0.177856,
+            "whole_article_semantics": -0.420572,
+            "lesson_contrast": 0.008807,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_semantics"
+        },
+        "popular_science": {
+          "verdict": "no",
+          "concept_id": "concept_7f3b71b0df4f4af6ae6d411078566036",
+          "score": -0.857789,
+          "score_components": {
+            "article_features": -0.145946,
+            "whole_article_semantics": -0.701783,
+            "lesson_contrast": -0.010061,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_semantics"
+        }
+      }
+    },
+    {
+      "case": "p02",
+      "article": "在玻璃杯口盖一张卡片，把硬币放在卡片中央。用手指沿水平方向迅速弹走卡片，硬币通常会落进杯里。卡片带动硬币靠的是摩擦力，弹得快，两者接触的时间很短，硬币获得的水平速度较小。卡片移开后，硬币失去支撑，受重力作用落下。把卡片重新摆好，换成慢慢拉动，硬币就更容易随它移动。两次都用原来的硬币和卡片，并让硬币从杯口中央开始。",
+      "taught": 128,
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "concept_id": "concept_72d0ac90cb9c49199b8a85e0db74ca33",
+          "score": -0.718753,
+          "score_components": {
+            "article_features": -0.295664,
+            "whole_article_semantics": -0.355524,
+            "lesson_contrast": -0.067564,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_semantics"
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "concept_id": "concept_7f3b71b0df4f4af6ae6d411078566036",
+          "score": 1.572202,
+          "score_components": {
+            "article_features": 0.401028,
+            "whole_article_semantics": 1.025173,
+            "lesson_contrast": 0.146001,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_semantics"
+        }
+      }
+    },
+    {
+      "case": "p03",
+      "article": "住在柜里的小硬币想在玻璃杯里听一回自己的回声，可杯沿太高，怎么也爬不上去。一张卡片就弯下身当梯子，等它爬上来，又跳起来盖住杯口。硬币往下喊了一声，杯子说自己已经好多年没开口了。卡片邀硬币站到正中，借窗缝里钻进来的风往旁边一跳，硬币便落进杯里。杯子轻轻响了一声，认出那是自己小时候的笑声。后来柜门每次合上，三个朋友都要互相道一遍晚安。",
+      "taught": 128,
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "concept_id": "concept_72d0ac90cb9c49199b8a85e0db74ca33",
+          "score": 0.834058,
+          "score_components": {
+            "article_features": 0.35831,
+            "whole_article_semantics": 0.435727,
+            "lesson_contrast": 0.040022,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_semantics"
+        },
+        "popular_science": {
+          "verdict": "no",
+          "concept_id": "concept_7f3b71b0df4f4af6ae6d411078566036",
+          "score": -0.135202,
+          "score_components": {
+            "article_features": -0.123077,
+            "whole_article_semantics": -0.001079,
+            "lesson_contrast": -0.011046,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_features"
+        }
+      }
+    },
+    {
+      "case": "p04",
+      "article": "玻璃杯想给小硬币唱一支歌，得先请它到杯里来。会跳舞的卡片趴到杯口，请硬币站在正中。它头一回慢慢往旁边挪，硬币跟着滑向了桌边。卡片把它送回原处，这回沿杯口飞快一跳，硬币径直落了下去。卡片说，摩擦力得有时间才能明显改变硬币的速度，我跳得快，它就来不及跟上；我一离开杯口，托不住它了，重力就把它拉下去。杯子听见当的一声，便用这个音给朋友开了个头。",
+      "taught": 128,
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "concept_id": "concept_72d0ac90cb9c49199b8a85e0db74ca33",
+          "score": 0.676422,
+          "score_components": {
+            "article_features": 0.322103,
+            "whole_article_semantics": 0.32697,
+            "lesson_contrast": 0.027349,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_semantics"
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "concept_id": "concept_7f3b71b0df4f4af6ae6d411078566036",
+          "score": 0.81931,
+          "score_components": {
+            "article_features": 0.282515,
+            "whole_article_semantics": 0.47989,
+            "lesson_contrast": 0.056905,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          },
+          "reason": "learned_article_semantics"
+        }
+      }
+    }
+  ]
+}

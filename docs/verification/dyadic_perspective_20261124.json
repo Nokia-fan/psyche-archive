@@ -1,0 +1,5246 @@
+{
+  "examples": {
+    "0.15": {
+      "trace": [
+        {
+          "round": 1,
+          "speaker": "Lu",
+          "move": "pause",
+          "report": null,
+          "target": null,
+          "listener": "phi",
+          "private_goal": "care",
+          "motives": {
+            "contact": 0.55,
+            "care": 0.85,
+            "guard": 0.2
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.07750299777986205,
+              "care": 0.40381578791152695,
+              "guard": 0.518681214308611
+            },
+            "hypothesis": "guard",
+            "uncertainty": 0.481318785691389,
+            "prior": {
+              "contact": 0.3758203799654577,
+              "care": 0.2732297063903282,
+              "guard": 0.35094991364421413
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "check",
+          "choice": "hold",
+          "discomfort": 0.47711806831118775,
+          "repair_of": null,
+          "error": true
+        },
+        {
+          "round": 2,
+          "speaker": "phi",
+          "move": "check",
+          "report": null,
+          "target": 1,
+          "listener": "Lu",
+          "private_goal": "guard",
+          "motives": {
+            "contact": 0.6046688591023677,
+            "care": 0.28336261857555,
+            "guard": 0.7782000524940823
+          },
+          "estimate": null,
+          "response": "explain",
+          "choice": "hold",
+          "discomfort": 0,
+          "repair_of": 1,
+          "error": null
+        },
+        {
+          "round": 3,
+          "speaker": "Lu",
+          "move": "explain",
+          "report": "care",
+          "target": 1,
+          "listener": "phi",
+          "private_goal": "care",
+          "motives": {
+            "contact": 0.55,
+            "care": 0.85,
+            "guard": 0.2
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.020253164556962022,
+              "care": 0.844204517249938,
+              "guard": 0.1355423181931
+            },
+            "hypothesis": "care",
+            "uncertainty": 0.15579548275006205,
+            "prior": {
+              "contact": 0.3758203799654577,
+              "care": 0.2732297063903282,
+              "guard": 0.35094991364421413
+            },
+            "basis": "reported_aim"
+          },
+          "response": "approach",
+          "choice": "hold",
+          "discomfort": 0.2976679248886615,
+          "repair_of": 1,
+          "error": null
+        },
+        {
+          "round": 4,
+          "speaker": "phi",
+          "move": "approach",
+          "report": null,
+          "target": null,
+          "listener": "Lu",
+          "private_goal": "contact",
+          "motives": {
+            "contact": 0.7588049143708115,
+            "care": 0.214397617274758,
+            "guard": 0.48550916462689153
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.7623339289876466,
+              "care": 0.15064874524124,
+              "guard": 0.08701732577111336
+            },
+            "hypothesis": "contact",
+            "uncertainty": 0.23766607101235337,
+            "prior": {
+              "contact": 0.3378787878787879,
+              "care": 0.4196969696969697,
+              "guard": 0.24242424242424243
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "check",
+          "choice": "hold",
+          "discomfort": 0.1067145686506758,
+          "repair_of": null,
+          "error": false
+        },
+        {
+          "round": 5,
+          "speaker": "Lu",
+          "move": "check",
+          "report": null,
+          "target": 4,
+          "listener": "phi",
+          "private_goal": "care",
+          "motives": {
+            "contact": 0.48606039416776736,
+            "care": 0.8056631186388004,
+            "guard": 0.0895604944904046
+          },
+          "estimate": null,
+          "response": "explain",
+          "choice": "hold",
+          "discomfort": 0.2976679248886615,
+          "repair_of": 4,
+          "error": null
+        },
+        {
+          "round": 6,
+          "speaker": "phi",
+          "move": "explain",
+          "report": "contact",
+          "target": 4,
+          "listener": "Lu",
+          "private_goal": "contact",
+          "motives": {
+            "contact": 0.7588049143708115,
+            "care": 0.214397617274758,
+            "guard": 0.48550916462689153
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.9624915701060633,
+              "care": 0.023775366317209244,
+              "guard": 0.013733063576727362
+            },
+            "hypothesis": "contact",
+            "uncertainty": 0.03750842989393666,
+            "prior": {
+              "contact": 0.3378787878787879,
+              "care": 0.4196969696969697,
+              "guard": 0.24242424242424243
+            },
+            "basis": "reported_aim"
+          },
+          "response": "pause",
+          "choice": "hold",
+          "discomfort": 0.09339213661055872,
+          "repair_of": 4,
+          "error": null
+        }
+      ],
+      "revisions": [
+        {
+          "round": 3,
+          "target": 1,
+          "old": {
+            "weights": {
+              "contact": 0.07750299777986205,
+              "care": 0.40381578791152695,
+              "guard": 0.518681214308611
+            },
+            "hypothesis": "guard",
+            "uncertainty": 0.481318785691389,
+            "prior": {
+              "contact": 0.3758203799654577,
+              "care": 0.2732297063903282,
+              "guard": 0.35094991364421413
+            },
+            "basis": "observed_gesture"
+          },
+          "new": {
+            "weights": {
+              "contact": 0.020253164556962022,
+              "care": 0.844204517249938,
+              "guard": 0.1355423181931
+            },
+            "hypothesis": "care",
+            "uncertainty": 0.15579548275006205,
+            "prior": {
+              "contact": 0.3758203799654577,
+              "care": 0.2732297063903282,
+              "guard": 0.35094991364421413
+            },
+            "basis": "reported_aim"
+          },
+          "actual": "care"
+        },
+        {
+          "round": 6,
+          "target": 4,
+          "old": {
+            "weights": {
+              "contact": 0.7623339289876466,
+              "care": 0.15064874524124,
+              "guard": 0.08701732577111336
+            },
+            "hypothesis": "contact",
+            "uncertainty": 0.23766607101235337,
+            "prior": {
+              "contact": 0.3378787878787879,
+              "care": 0.4196969696969697,
+              "guard": 0.24242424242424243
+            },
+            "basis": "observed_gesture"
+          },
+          "new": {
+            "weights": {
+              "contact": 0.9624915701060633,
+              "care": 0.023775366317209244,
+              "guard": 0.013733063576727362
+            },
+            "hypothesis": "contact",
+            "uncertainty": 0.03750842989393666,
+            "prior": {
+              "contact": 0.3378787878787879,
+              "care": 0.4196969696969697,
+              "guard": 0.24242424242424243
+            },
+            "basis": "reported_aim"
+          },
+          "actual": "contact"
+        }
+      ],
+      "check_cost": 0.15,
+      "rounds": 6
+    },
+    "0.85": {
+      "trace": [
+        {
+          "round": 1,
+          "speaker": "Lu",
+          "move": "pause",
+          "report": null,
+          "target": null,
+          "listener": "phi",
+          "private_goal": "care",
+          "motives": {
+            "contact": 0.55,
+            "care": 0.85,
+            "guard": 0.2
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.07750299777986205,
+              "care": 0.40381578791152695,
+              "guard": 0.518681214308611
+            },
+            "hypothesis": "guard",
+            "uncertainty": 0.481318785691389,
+            "prior": {
+              "contact": 0.3758203799654577,
+              "care": 0.2732297063903282,
+              "guard": 0.35094991364421413
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "pause",
+          "choice": "hold",
+          "discomfort": 0.47711806831118775,
+          "repair_of": null,
+          "error": true
+        },
+        {
+          "round": 2,
+          "speaker": "phi",
+          "move": "pause",
+          "report": null,
+          "target": null,
+          "listener": "Lu",
+          "private_goal": "guard",
+          "motives": {
+            "contact": 0.6046688591023677,
+            "care": 0.28336261857555,
+            "guard": 0.7782000524940823
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.06647126037060958,
+              "care": 0.5917333200854488,
+              "guard": 0.3417954195439416
+            },
+            "hypothesis": "care",
+            "uncertainty": 0.40826667991455123,
+            "prior": {
+              "contact": 0.3378787878787879,
+              "care": 0.4196969696969697,
+              "guard": 0.24242424242424243
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "pause",
+          "choice": "hold",
+          "discomfort": 0.21414007384422987,
+          "repair_of": null,
+          "error": true
+        },
+        {
+          "round": 3,
+          "speaker": "Lu",
+          "move": "pause",
+          "report": null,
+          "target": null,
+          "listener": "phi",
+          "private_goal": "care",
+          "motives": {
+            "contact": 0.6404399953632405,
+            "care": 0.8515231755179095,
+            "guard": 0.28002627757184545
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.043103854014279894,
+              "care": 0.3664509160614868,
+              "guard": 0.5904452299242334
+            },
+            "hypothesis": "guard",
+            "uncertainty": 0.40955477007576657,
+            "prior": {
+              "contact": 0.2440426774576183,
+              "care": 0.2894998109368272,
+              "guard": 0.4664575116055545
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "pause",
+          "choice": "hold",
+          "discomfort": 1.0,
+          "repair_of": null,
+          "error": true
+        },
+        {
+          "round": 4,
+          "speaker": "phi",
+          "move": "pause",
+          "report": null,
+          "target": null,
+          "listener": "Lu",
+          "private_goal": "guard",
+          "motives": {
+            "contact": 0.5915911539548536,
+            "care": 0.296280141386362,
+            "guard": 1.00426713795454
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.04202234856018168,
+              "care": 0.6329414471043306,
+              "guard": 0.3250362043354877
+            },
+            "hypothesis": "care",
+            "uncertainty": 0.36705855289566935,
+            "prior": {
+              "contact": 0.23917966788500655,
+              "care": 0.5026784510802478,
+              "guard": 0.2581418810347456
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "pause",
+          "choice": "hold",
+          "discomfort": 0.41495997159044984,
+          "repair_of": null,
+          "error": true
+        },
+        {
+          "round": 5,
+          "speaker": "Lu",
+          "move": "pause",
+          "report": null,
+          "target": null,
+          "listener": "phi",
+          "private_goal": "care",
+          "motives": {
+            "contact": 0.654862839819849,
+            "care": 0.8485065167803878,
+            "guard": 0.3402577126579501
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.035313412781150424,
+              "care": 0.32400288882237327,
+              "guard": 0.6406836983964762
+            },
+            "hypothesis": "guard",
+            "uncertainty": 0.3593163016035238,
+            "prior": {
+              "contact": 0.20782272522993112,
+              "care": 0.2660633296715563,
+              "guard": 0.5261139450985127
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "pause",
+          "choice": "hold",
+          "discomfort": 1.0,
+          "repair_of": null,
+          "error": true
+        },
+        {
+          "round": 6,
+          "speaker": "phi",
+          "move": "pause",
+          "report": null,
+          "target": null,
+          "listener": "Lu",
+          "private_goal": "guard",
+          "motives": {
+            "contact": 0.5767343444211639,
+            "care": 0.3053230657113657,
+            "guard": 1.0344102190378859
+          },
+          "estimate": {
+            "weights": {
+              "contact": 0.0393003545265694,
+              "care": 0.6343740409016508,
+              "guard": 0.3263256045717797
+            },
+            "hypothesis": "care",
+            "uncertainty": 0.36562595909834916,
+            "prior": {
+              "contact": 0.22670909577142234,
+              "care": 0.5106233545722082,
+              "guard": 0.2626675496563694
+            },
+            "basis": "observed_gesture"
+          },
+          "response": "pause",
+          "choice": "hold",
+          "discomfort": 0.6163207629318038,
+          "repair_of": null,
+          "error": true
+        }
+      ],
+      "revisions": [],
+      "check_cost": 0.85,
+      "rounds": 6
+    }
+  },
+  "totals": {
+    "low": {
+      "gestures": 519,
+      "misread": 74,
+      "suspended": 80,
+      "correct": 365,
+      "checks": 417,
+      "reports": 216,
+      "corrected": 37,
+      "settled": 43
+    },
+    "high": {
+      "gestures": 1152,
+      "misread": 266,
+      "suspended": 174,
+      "correct": 712,
+      "checks": 0,
+      "reports": 0,
+      "corrected": 0,
+      "settled": 0
+    }
+  },
+  "pairs": [
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 2,
+        "suspended": 2,
+        "correct": 0,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 4,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 8,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 0,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 3,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 2,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 1,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 2,
+        "suspended": 3,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 3,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 2,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 1,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 7,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 5,
+        "suspended": 2,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 3,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 1,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 5,
+        "suspended": 2,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 3,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 2,
+        "suspended": 2,
+        "correct": 0,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 4,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 8,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 0,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 4,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 2,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 2,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 8,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 2,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 2,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 8,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 7,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 7,
+        "suspended": 1,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 2,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 8,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 1,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 7,
+        "suspended": 1,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 2,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 5,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 2,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 3,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 3,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 2,
+        "suspended": 3,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 7,
+        "suspended": 1,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 2,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 3,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 2,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 2
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 3,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 2,
+        "suspended": 1,
+        "correct": 0,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 2,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 4,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 2,
+        "suspended": 1,
+        "correct": 0,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 2,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 5,
+        "suspended": 2,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 3,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 4,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 2,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 3,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 3,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 4,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 2,
+        "suspended": 0,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 2,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 8,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 1,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 3,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 2,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 4,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 3,
+        "suspended": 0,
+        "correct": 0,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 2,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 5,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 2,
+        "suspended": 3,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 4,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 1,
+        "suspended": 0,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 1,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 3,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 3,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 2,
+        "suspended": 3,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 4,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 6,
+        "suspended": 1,
+        "correct": 1,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 2,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 7,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 2,
+        "suspended": 1,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.5,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.2,
+        "care": 0.8,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 3,
+        "suspended": 2,
+        "correct": 3,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.2,
+        "guard": 0.8
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 3,
+        "reports": 1,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.5,
+        "care": 0.8,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 4,
+        "suspended": 2,
+        "correct": 2,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.2,
+        "guard": 0.5
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.8,
+        "care": 0.5,
+        "guard": 0.2
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.48,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 1,
+        "suspended": 1,
+        "correct": 2,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 3,
+        "correct": 5,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.4,
+        "care": 0.55,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 1,
+        "suspended": 3,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.4,
+        "guard": 0.55
+      },
+      "low": {
+        "gestures": 3,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 1,
+        "checks": 3,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 2,
+        "correct": 6,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.48,
+        "care": 0.55,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 1,
+        "correct": 3,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 1
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 2,
+        "suspended": 2,
+        "correct": 4,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.4,
+        "guard": 0.48
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    },
+    {
+      "lu": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "phi": {
+        "contact": 0.55,
+        "care": 0.48,
+        "guard": 0.4
+      },
+      "low": {
+        "gestures": 4,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 4,
+        "checks": 2,
+        "reports": 2,
+        "corrected": 0,
+        "settled": 0
+      },
+      "high": {
+        "gestures": 8,
+        "misread": 0,
+        "suspended": 0,
+        "correct": 8,
+        "checks": 0,
+        "reports": 0,
+        "corrected": 0,
+        "settled": 0
+      },
+      "different_moves": true
+    }
+  ],
+  "different_move_sequences": 144
+}

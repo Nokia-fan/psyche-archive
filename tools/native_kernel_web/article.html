@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>文章辨读 · Psyche</title><link rel="stylesheet" href="/style.css"><script defer src="/article.js"></script>
+<style>
+.article-page{max-width:960px;margin:0 auto;padding:22px clamp(15px,4vw,40px) 60px}
+.article-page textarea{display:block;width:100%;box-sizing:border-box;resize:vertical;min-height:14rem;margin:.6rem 0 1rem;padding:1rem;border:1px solid #8594aa;border-radius:.3rem;font:1.03rem/1.8 system-ui}
+.article-page blockquote{margin:.65rem 0;padding:.2rem .85rem;border-left:3px solid #628287;line-height:1.65;overflow-wrap:anywhere}
+.article-page h2{margin:0 0 .8rem}.article-page h3{font-size:1.03rem}.article-page .pair{max-width:none;align-items:start}
+.article-page section,.article-page details{margin-top:1.1rem}.article-page select{display:block;margin:.35rem 0 .9rem}
+.article-page output{display:block;padding:.4rem 0;min-height:1.3rem}.article-page summary{cursor:pointer;font-weight:650}
+.article-page pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:24rem;overflow:auto;background:#f0f3fa;padding:.8rem}
+.article-page .pair>*{min-width:0}.article-page mark{background:#fff0af;color:inherit}
+@media(max-width:640px){.article-page .pair{display:grid;grid-template-columns:1fr}}
+</style></head>
+<body><header class="top"><div class="wrap bar"><div class="brand">Psyche</div><nav><a href="/">内核实验台</a></nav></div></header>
+<main class="article-page"><div class="heading"><div><h1>文章辨读</h1><p>贴入中文正文。phi 会判断它是否用童话讲故事，以及它是否向读者解释科学。两者可以同时成立。</p></div></div>
+<form id="reading"><label for="body">文章正文</label><textarea id="body" required placeholder="从文章的第一段开始粘贴"></textarea>
+<button class="run" type="submit">请 phi 判断</button></form>
+<output id="notice" aria-live="polite"></output>
+<section id="results" class="output" hidden><h2>阅读判断</h2><div class="pair" id="facets"></div>
+<details id="references"><summary>词在这段话里指什么</summary><div id="reference-list"></div></details>
+<p>“科普用途”表示正文在解释一个自然现象。解释是否正确，需要对照事实另行核验。</p>
+<details><summary>查看内核原始输出</summary><pre id="raw"></pre></details></section>
+<details id="feedback"><summary>用这篇文章教 phi</summary>
+<p>只选你想教的方面。同一篇正文可以分次教，也可以修正以前的判断。</p>
+<form id="teaching"><div class="pair">
+<label>采用童话体裁<select id="fairy_tale"><option value="">这次不教</option><option value="yes">是</option><option value="no">否</option></select></label>
+<label>向读者解释科学知识<select id="popular_science"><option value="">这次不教</option><option value="yes">是</option><option value="no">否</option></select></label>
+</div><button type="submit" class="quiet">保存教学</button></form></details>
+<details id="concept-lookup"><summary>查一个称呼指向哪个概念</summary>
+<form id="concept-form">
+<label>称呼 <input id="concept-form-name" required placeholder="例如 fairy tale"></label>
+<label>使用语境（可留空） <input id="concept-context" placeholder="例如 读书会简称"></label>
+<button type="submit">查所指</button>
+<button type="submit" value="ask">用这个称呼问上面的文章</button>
+<details id="name-teaching"><summary>为已有概念增加这个称呼</summary>
+<label>指向的概念<select id="concept-target"></select></label>
+<button type="submit" value="teach-name">保存称呼</button></details>
+</form><output id="concept-result" aria-live="polite"></output></details>
+</main></body></html>

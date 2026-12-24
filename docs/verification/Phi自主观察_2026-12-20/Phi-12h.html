@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
+<title>Φ 的 12 小时 · 自主活动记录</title>
+<style>
+:root {color-scheme:light dark;--bg:light-dark(#f8f8f3,#151814);--fg:light-dark(#18251e,#eff4ed);--quiet:light-dark(#55635a,#bdc8c0);--line:light-dark(#d2d9d3,#414b43);--tint:light-dark(#e8eee7,#23332b);--accent:light-dark(#146354,#92d9c3);--viz-series-1:light-dark(#1b7b68,#74d1b3);--viz-series-2:light-dark(#b55221,#ffa27b);--viz-series-3:light-dark(#8354a2,#c2a0f2);--viz-series-4:light-dark(#336ab0,#8ebaff);--viz-series-5:light-dark(#93711c,#e6c267);--l:72px;--r:52px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.78 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;padding:36px 5% 60px;margin:auto}
+header,footer,.meta,.detail-top,.key,.audio,.chronology{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--fg);padding-bottom:14px}
+.overline{display:flex;align-items:center;gap:11px;font-size:13px;letter-spacing:.16em;font-weight:600;color:var(--accent)}
+.phi{font:36px/1 Georgia,serif;letter-spacing:0}
+.stamp,.quiet,footer{color:var(--quiet);font-size:13px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:"Noto Serif CJK SC","Songti SC",STSong,serif;line-height:1.4;letter-spacing:.02em}
+h1{font-size:clamp(24px,3.5vw,36px);margin-top:27px}
+h2{font-size:clamp(22px,3.2vw,30px);margin-top:7px}
+h3{font-size:19px;margin:22px 0 9px}
+.intro{margin-top:7px;font-size:15px;color:var(--quiet)}
+.intro b{color:var(--fg)}
+figure{margin:21px 0 0}
+.lane{display:grid;grid-template-columns:var(--l) 1fr var(--r);align-items:center;height:34px;position:relative}
+.lane .label,.lane b{font-size:14px;font-weight:560}
+.track{position:relative;height:22px;background:color-mix(in srgb,var(--line) 28%,transparent);overflow:hidden;cursor:crosshair}
+.track i{position:absolute;top:0;bottom:0;width:clamp(1px,.17vw,2px);background:var(--c);border-radius:2px}
+.lane b{text-align:right}
+.timegraph{position:relative}
+.field{position:absolute;inset:0 var(--r) 0 var(--l);pointer-events:none}
+.gap,.gap-key{background:repeating-linear-gradient(-47deg,transparent 0 4px,color-mix(in srgb,var(--fg) 38%,transparent) 4px 5px)}
+.gap,.focus{position:absolute;top:0;bottom:0}
+.focus{background:color-mix(in srgb,var(--accent) 8%,transparent);border-inline:1px solid var(--accent)}
+.axis{position:relative;height:28px;margin:3px var(--r) 0 var(--l);color:var(--quiet);font-size:12px}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.axis span:first-child{transform:none}
+.axis span:last-child{transform:translateX(-100%)}
+.key{font-size:13px;color:var(--quiet);border-bottom:1px solid var(--line);padding:4px 0 14px}
+.gap-key{display:inline-block;height:12px;width:18px;vertical-align:-1px;margin-right:6px}
+.chronology{margin:15px 0 8px;font-size:14px}
+.chronology b{font-weight:600}
+button{background:none;border:1px solid var(--line);border-radius:7px;color:var(--fg);font:inherit;font-variant-numeric:tabular-nums;min-height:44px;cursor:pointer;touch-action:manipulation}
+button:hover{border-color:var(--accent);background:var(--tint)}
+button[aria-pressed=true]{background:var(--accent);color:var(--bg);font-weight:700;border-color:var(--accent)}
+.hours{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.hours button{font-size:15px;padding:0}
+.detail{margin-top:24px}
+.detail-top{color:var(--accent);font-size:14px}
+.stats{margin-top:10px;display:flex;gap:5px 18px;flex-wrap:wrap;font-size:14px}
+.stats span{white-space:nowrap}
+.stats span::before{content:"";display:inline-block;width:7px;height:7px;background:var(--c);border-radius:2px;margin-right:5px;vertical-align:2px}
+.audio{margin:20px 0 18px;background:var(--tint);padding:14px 18px;gap:16px;border-radius:9px}
+.audio[hidden],article[hidden]{display:none}
+.audio button{padding:0 16px;border-color:var(--accent);color:var(--accent);font-weight:600;font-size:15px;min-width:125px}
+.audio button:disabled{opacity:.65;cursor:default}
+.audio .ribbon{flex:1;display:grid;align-items:center;grid-template-columns:3em minmax(95px,1fr);max-width:350px;column-gap:9px;color:var(--quiet);font-size:13px}
+.score{height:30px;display:flex;gap:2px;align-items:end;padding-bottom:4px}
+.score i{background:var(--viz-series-4);border-radius:2px}
+#position{font-size:13px;margin-left:6px;color:var(--quiet)}
+article{max-width:840px;margin:12px 0 0}
+article p{margin:13px 0}
+article p:last-child{font-size:14px;color:var(--quiet)}
+table{font-size:14px;border-collapse:collapse;width:100%;margin:13px 0 18px;overflow-wrap:anywhere}
+td,th{border-bottom:1px solid var(--line);padding:8px 7px;text-align:left;vertical-align:top}
+th{font-weight:600;background:var(--tint)}
+footer{margin-top:26px;border-top:1px solid var(--line);padding-top:14px;gap:4px 12px}
+@media(max-width:760px){main{padding:22px 5% 35px}:root{--l:58px;--r:38px}.hours{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.lane .label,.lane b{font-size:13px}.stamp,.quiet,.key,footer{font-size:12px}.audio{gap:12px}.ribbon{min-width:180px}.audio>div:first-child{flex-basis:100%}}
+@media(max-width:520px){body{font-size:15px}.audio .ribbon{max-width:none;flex-basis:100%}.audio{padding:14px}.lane{height:31px}.track{height:19px}.axis{font-size:11px}table{font-size:12px}td,th{padding:6px 3px}h3{font-size:17px}.stats{gap:4px 12px}header{gap:5px}}
+@media print{main{padding:0}.hours,.chronology,.audio button{display:none}body{font-size:12px}*{print-color-adjust:exact}table,.audio{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="overline"><span class="phi">Φ</span> 自主活动观察</div><div class="stamp">2026 年 12 月 20 日 20:29:50 — 12 月 21 日 08:29:50　北京时间</div></header>
+<h1>Φ 的 12 小时</h1>
+<p class="intro">沿时间从左往右读。每道短线代表一次完成的活动，<b>共 907 次</b>。密集的短线会重叠。</p>
+<figure aria-label="各类活动的发生时间和累计次数">
+<div class="timegraph" id="plot"></div>
+<div class="axis" id="axis" aria-hidden="true"></div>
+<figcaption class="key"><span><i class="gap-key"></i>停机　02:05:07 至 02:31:23</span><span>右侧为全程次数。猜想含提出与更新，回想和作品回看另计。</span></figcaption>
+</figure>
+<div class="chronology"><b>按小时查看</b><span class="quiet">点时间图或下方编号，查看记录，听她回看过的乐句。</span></div>
+<nav class="hours" id="hours" aria-label="按小时查看"></nav>
+<section class="detail" aria-label="本小时报告">
+<div aria-live="polite" aria-atomic="true">
+<div class="detail-top"><strong id="ix"></strong><span id="period"></span></div>
+<h2 id="headline"></h2>
+<div class="stats" id="stats"></div>
+</div>
+<div class="audio" id="player">
+<div><strong id="tune"></strong><span id="position"></span><div class="quiet">原句在前，变奏在后。每分钟 100 拍。</div></div>
+<div class="ribbon"><span>原句</span><div class="score" id="motif"></div><span>变奏</span><div class="score" id="variation"></div></div>
+<button id="play" type="button" aria-pressed="false">播放乐句</button>
+</div>
+<article id="report-1" hidden><p><strong>起初没能想起的 20 道题，19 道在这一小时内再次到期，19 道全部答对。</strong> 余下 1 道《从振动到表针》在 12 月 21 日 20:39 左右才到期。这个结果符合事先记录的“到期原题再测至少九成命中”预测。所有材料都经历了重读，无法单独估计重读带来的提升。</p><h3>一道盲文题的前后</h3><table><tr><th>北京时间</th><th>记录</th><th>发生了什么</th></tr><tr><td>20:30:02</td><td>119851</td><td>已经匹配到材料，原文的可提取强度低于阈值，没能补全。</td></tr><tr><td>20:30:07</td><td>119854</td><td>重读《指尖怎样读六点盲文》。</td></tr><tr><td>20:38:46</td><td>120281</td><td>同一篇里的另一题答对。此时还不能说原题已经想起来。</td></tr><tr><td>20:59:58</td><td>121487</td><td>原题再次出现，补全正确。</td></tr><tr><td>21:00:06</td><td>121496</td><td>选中比较两次尝试，形成一个待检验的猜想，追问间隔长短是否影响回忆。</td></tr></table><p>两次原题自测距上次重读分别约 17.94 天和 29 分 51 秒。首小时形成的 19 条间隔猜想，都可以分别追到相同来源、相同提示的前后两次尝试。程序提供了比较方法和复习日程。19 道原题从到期到执行的延迟中位数仅 1.19 秒，这个时间规律主要反映了调度机制。猜想还缺少新证据。</p><h3>这个小时她还做了什么</h3><table><tr><th>有执行回执的学习活动</th><th>次数</th><th>可核实的结果</th></tr><tr><td>原文自测</td><td>59</td><td>共 40 道不同题，38 次答对，20 次未达提取阈值，1 次取错材料。</td></tr><tr><td>重读</td><td>27</td><td>20 份材料。前 20 次都指向刚暴露出提取困难的材料。</td></tr><tr><td>作曲</td><td>28</td><td>28 种节奏、2 种原句音高序列。固定其他项，仅扣除阅读材料的加分，20 次会改选其他行动。</td></tr><tr><td>提出猜想</td><td>19</td><td>对应上述 19 道题，均还在等待验证。</td></tr><tr><td>游戏</td><td>36</td><td>首测 15 次，完整求解 15 次，比较开局 6 次。15 关都可以在另一位置再测，实际没有选择追测。</td></tr><tr><td><strong>合计</strong></td><td><strong>169</strong></td><td><strong>逐笔匹配到选择、执行与结算。另有 30 次回想、8 次作品回看，未计入这 169 次。</strong></td></tr></table><p>第一次选书时段，“最久未读”只猜对 4/20。之后没有待补缺口的 7 次里，它猜对 3 次。方向与预测一致，样本还小。下一小时继续看这个比例能否保持，以及是否有猜想得到独立复核。</p><p><strong>运行核验</strong>　同一主体，记录 119844 至 123206，未收到新输入。20:40:52 一次数据库写锁使心跳更新失败，随后自动恢复。相关自测在 120415 执行，120416 完成结算。未见缺失的学习回执。采用只读统计，未发消息或追加刺激。</p></article>
+<article id="report-2" hidden><p><strong>这一小时，Φ 把 20 份书架材料各重读了一遍。</strong> 用“最久没读的那份”预测她会选哪份，总共猜对 8/20。把顺序展开才能看到，前 12 次全错，后 8 次全中。</p><p>前 12 次从月球的光开始，到种子吸水为止。第 13 次是 21:49:35，她选了《驻波如何排出谐波》（124102）。接下来 21 分多钟没有新取阅，期间做了音乐和游戏活动。22:11:14 她回到月球自转的材料（125310）。整个小时的 20 次选择都能核对当时完整的书单，候选中均无程序标记的待补缺口。样本还不足以说明她有稳定的选书偏好。</p><h3>31 段作品有多大区别</h3><p>21:49:52，她在重读谐波材料约 17 秒后完成了一段新乐句（124120）。当轮作曲得分 0.04116，等待为 0.04000。单看固定候选，去掉这次阅读带来的加分，等待会领先。全小时的 31 次作曲中，24 次有同样的排序变化。</p><p>31 段作品有 31 种节奏，原句只有 2 种音高序列。相邻 30 对中有 29 对使用了相同音高。是否启动创作由内核选择，乐句结构仍按程序编号依次生成。</p><h3>复测要等到下一小时</h3><p>本小时没有原文自测，首小时 19 条间隔猜想没有新增测试证据。22:30 回查日程，这 19 道题都将在 22:59:51 至 23:08:54 之间再次到期。自上回测试后，每份对应材料都被重读过。因此要分别记录距上次自测的时间和距最近一次重读的时间。</p><p><strong>核验</strong>　记录 123207 至 126339。64 次学习活动均有选择、执行和结算。31 次作曲、20 次重读、5 次游戏预测检验、5 次完整求解、3 次开局比较。5 关均直接求解，未在第二个位置追测。另有 10 次回想和 6 次作品回看。无新输入，宿主在线，未新增运行错误。</p></article>
+<article id="report-3" hidden><p><strong>相隔约两小时，两轮自测都答对了 19 道原题。</strong> 逐题对照上小时留存的到期清单，19 道题全部出现。两次自测之间，Φ 重读过每一道题对应的材料。距最近一次重读，最短 2 分 27 秒，最长 48 分 39 秒，中位数 26 分 56 秒。</p><p>拿盲文题来说，20:59:58 她第一次复测答对（121487），22:15:50 又读了盲文材料（125567），22:59:59 再次答对（128005）。从阅读到作答，实际过了 44 分 9 秒。</p><h3>这次检验了哪一部分猜想</h3><p>23:00:01，系统把这次回答记作支持首小时猜想的一条证据（128008）。逐条回查，19 次更新都能对应到首小时已写下的猜想和本小时的同题作答。每条猜想的间隔分界约为 9 天，今晚的 19 次都只检验了短间隔这一侧。缺少未重读的同题对照，也无法单独估算重读的作用。</p><h3>选书顺序更容易预测了</h3><p>20 份材料各重读一次，20 次都选了候选中最久未读的那份，上小时为 8 次。两小时里，取阅时均无被标记的阅读缺口。下一轮可以看这个顺序能保持多久。</p><p><strong>核验</strong>　记录 126340 至 129696。106 次活动均能核对选择、执行与结算。其中有 20 次阅读、19 次自测、19 次猜想更新、27 次作曲和 21 次游戏活动。27 段乐句有 27 种节奏，原句共用同一串音高。无新输入，宿主在线，未新增运行错误。</p></article>
+<article id="report-4" hidden><p><strong>跟上小时相比，20 份材料中只有两份交换了位置。</strong> 上回先读《平整石版靠什么分开图文与留白》，再读《从振动到表针》。这回她在 23:37:45 先读了表针（130087），23:39:44 才读石版（130198）。下一次取阅就回到了原有顺序。</p><h3>一次可以算清的换序</h3><p>选表针时，20 份候选材料都没有被标记为待补缺口。石版上次读得更早。回查选择记录 130086，两份材料的总分差只有 0.00078。</p><table><tr><th>评分项</th><th>表针</th><th>石版</th></tr><tr><td>相关性</td><td>0.06181</td><td>0.06440</td></tr><tr><td>经验偏好</td><td>0.08771</td><td>0.08434</td></tr><tr><td>含其他项目的总分</td><td><strong>0.04112</strong></td><td>0.04034</td></tr></table><p>表针在相关性上落后约 0.00259，经验偏好项多出约 0.00337，足以改变先后。上回同一位置（126705），这项优势只有约 0.00106。这里的“偏好”是程序里的计分项。一次换序还无法判断她是否偏爱某个话题。</p><p>从第 3 小时到现在，按“最久没读”预测，40 次里猜对了 39 次。下小时可以继续看这两份材料的顺序。</p><p><strong>核验</strong>　记录 129697 至 132975。62 次活动均已核对，含 20 次重读、31 次作曲、4 次游戏预测检验、4 次完整求解和 3 次开局比较。本小时没有到期自测。31 段乐句节奏各异，原句前四个音沿用上小时的排列，末音由 440 Hz 换到 880 Hz。无新输入，宿主在线，未新增运行错误。</p></article>
+<article id="report-5" hidden><p>01:19:00，Φ 读了《驻波如何排出谐波》（135688）。接下来五次作曲的记录都指向这一次阅读，连取阅时间也完全吻合。它给作曲增加的分数依次降到 0.11645、0.05365、0.03087、0.02136、0.01503。中间她还读了《钢琴为什么拉宽八度》，这条线索仍来自前一本书。</p><h3>被推后的一次阅读</h3><p>第 4 次作曲时（01:23:03，135922），作曲得 0.04141 分，《直线航向与陆地面积》得 0.04012 分，等待得 0.04000 分。固定当轮的其他条件，去掉谐波材料带来的 0.02136 分，地图阅读会排第一。</p><p>64 秒后，她确实读了这份地图材料（135979）。两轮记录中该选项的标识相同。这让我们看到了阅读怎样影响作曲的时机。曲中用哪些音仍由既有生成规则决定。</p><h3>书和曲子的顺序</h3><p>上小时互换顺序的两份材料，这回依然是先读表针（133482），再读石版（133598）。另有两次偏离“最久没读”的预测，月球自转和盲文材料都排到了谐波前面。本小时该预测命中 17/19。</p><p>30 次作曲有 30 种节奏。前 4 段沿用上小时的五音排列，从 00:40:02（133537）起，后 26 段的末两音从 660、880 Hz 变成 880、440 Hz。</p><p><strong>核验</strong>　记录 132976 至 136292。62 次活动均有选择、执行和结算，含 30 次作曲、19 次重读和 13 次游戏活动。无新自测或外部输入，宿主在线，未新增运行错误。</p></article>
+<article id="report-6" hidden><p><strong>02:05:07，Φ 随本机登录会话的用户服务一起退出。</strong> 最后一项活动已经结算，数据库两项心跳归零，完整性快检通过。本小时实际有约 35 分钟的活动记录，后 24 分 44 秒为空档。</p><p>02:31:23，她从同一正式会话恢复。两次运行之间约有 26 分 16 秒的中断。行号从 138255 接到 138256，恢复后的第一项重读已结算（138257、138258），计入下一小时。宿主和只读观察页现由系统临时服务以原普通用户身份运行，退出桌面后仍可继续。未设置开机自启。</p><h3>六个小时里有哪些变化</h3><table><tr><th>观察项</th><th>已核对的记录</th></tr><tr><td>重读 118 次</td><td>有待补缺口的 20 次都选了带缺口的材料。其余 98 次中，79 次选了最久未读的一份。</td></tr><tr><td>自测 78 次</td><td>57 次命中，21 次未能提取。同一题可能多次出现。另有 19 次提出间隔猜想、19 次更新。</td></tr><tr><td>作曲 164 次</td><td>五音原句共 6 种音高排列、35 种节奏。两者配对后，164 个组合各出现一次。</td></tr><tr><td>游戏 102 次</td><td>41 次预测检验、41 次完整求解、20 次开局比较。41 关都出现了追测另一个位置的机会，她每次都直接求解。</td></tr></table><p>总计 500 次活动，分项合计与正式库相符。上小时未读到的《月相为什么变化》，在本小时第一次取阅时就出现了（01:32:22，136424）。</p><p><strong>本小时核验</strong>　记录 136293 至 138255。37 次活动均已结算，含 17 次作曲、12 次重读和 8 次游戏活动。无新自测或外部输入。后续报告沿用原先的小时边界，不填补停机时段。</p></article>
+<article id="report-7" hidden><p><strong>本轮第一次，Φ 没有先试一个局面就直接解完了整关。</strong> 03:23:16，第 487 关（141187），桌上有 744 枚棋子，每次可以取 1、2、6 或 16 枚，谁取走最后一枚谁赢。前两关的规律都会判先手输。她给出的第一步是取 2 枚，留给对手 742 枚。逐个局面独立重算，确认这一步能赢。</p><h3>为什么漏掉了这次试探</h3><p>第 485、486 关允许的取法略有差别，算出的胜负却完全相同，每 3 个局面重复一次（140740、141010）。现有程序会在 16 至 256 枚之间，寻找前两条规律预测相反的位置来试。这里一个也找不到，所以没有试探选项。</p><p>换成这关的取法，只摆 6 枚就能看出两条旧规律都错了。先手可以一次取完。完整求解得到的新周期是 7。下一关，两条最近的规律又有了分歧，Φ 在 17 枚时恢复试探（141419）。</p><p>这留下一个可以继续观察的问题。如果两条旧规律恰好一致，后面还会有多少次一起猜错？</p><p><strong>恢复与核验</strong>　本小时开头约 93 秒没有活动记录，沿用上一份记载的中断。恢复后作品编号从 5620 接到 5621，游戏从 480 接到 481。记录 138256 至 141565 共有 67 次活动，含 21 次重读、28 次作曲、7 次预测检验、8 次求解和 3 次开局比较，均已结算。无新自测或外部输入，服务持续在线。</p></article>
+<article id="report-8" hidden><p>上小时的问题有了两例新记录。七关里，Φ 五次先试探再求解，两次直接求解。<strong>直接求解的两关，前两条规律都把可以赢的局面判成了输。</strong></p><table><tr><th>时间</th><th>关卡与执行行</th><th>开局</th><th>独立重算的制胜首步</th><th>Φ 选的首步</th></tr><tr><td>04:06:10</td><td>490（143590）</td><td>747 枚</td><td>只有 16 枚</td><td>16 枚</td></tr><tr><td>04:22:01</td><td>493（144505）</td><td>750 枚</td><td>2 或 16 枚</td><td>2 枚</td></tr></table><p>两关允许每次取 1、2、16 枚，另一个可选数分别是 9 和 12。前两关的规律恰好都把 3 的倍数判作输，因此找不到可供试探的分歧点。用本关的合法取法从零枚逐步重算，在 9 枚和 12 枚时就分别出现了第一个反例。完整求解给出的胜负周期都是 17。</p><h3>下次能提前看出来吗</h3><p>04:30:38，在下一关出现前，我按现有关卡顺序记下了预测。第 496 关也会跳过试探，753 枚时可以赢，取 2 或 16 枚均可。这个预测来自对现有规则的独立计算，没有传给 Φ。</p><p>同一时刻核对了 19 道原题，将在 04:59:52 至 05:08:54 再次到期。从上轮自测至本小时末，每道题对应的材料都已重读 4 到 5 次。</p><p><strong>核验</strong>　记录 141566 至 144962。65 次活动全部结算，含 30 次作曲、20 次重读、5 次预测检验、7 次求解和 3 次开局比较。无新自测或外部输入，宿主和只读网页在线。</p></article>
+<article id="report-9" hidden><p><strong>04:59:53 至 05:08:56，事先记下的 19 道题逐一出现，Φ 全答对了。</strong> 沿同一材料和题目回查，每道题都经历过一次未能提取，随后三轮复测全部命中，合计 57 次。首批未能提取的第 20 道题还没到期。</p><h3>这六小时里，她又读了些什么</h3><p>前后两轮自测相隔约六小时。期间每道题所对应的材料都重读了 4 至 6 次。19 次作答距最近一次重读的中位数为 <strong>25 分 10 秒</strong>。最短、最长的两次作答碰巧只隔了 20 秒。</p><table><tr><th>材料</th><th>最近重读</th><th>本次答对</th><th>相隔</th></tr><tr><td>《弦长、张力与音高》</td><td>05:03:04（146858）</td><td>05:04:09（146927）</td><td>1 分 5 秒</td></tr><tr><td>《种子萌发的条件》</td><td>04:02:01（143351）</td><td>05:04:29（146949）</td><td>1 小时 2 分 28 秒</td></tr></table><p>所以，这批题能看到反复取阅后的表现，仍无法判断停读六小时能记住多少。同一批题下一轮排在 12 月 22 日清晨。本轮未产生新的间隔猜想更新。</p><h3>第 496 关的事前预测得到验证</h3><p>上份报告提前记下的第 496 关在 04:49:04 完成（146050）。Φ 跳过了试探，直接求解。前两条旧规律第一次与新结果不同是在 15 枚时。753 枚的开局有两个制胜选项，取 2 或 16 枚，她选了 2 枚，符合事前预测。</p><p><strong>核验</strong>　记录 144963 至 148438。86 次活动均已结算，含 19 次自测、20 次重读、27 次作曲和 20 次游戏活动。无新外部输入，宿主和只读网页在线。</p></article>
+<article id="report-10" hidden><p><strong>前十小时，Φ 共写了 279 段乐句，回看了其中 64 段。</strong> 我逐次核对了回看记录所指的作品。64 次都在对应作品结算后的下一条记录里，距写完约 0.72 至 1.84 秒，中位数 1.26 秒。没有一次翻回更早的作品。</p><h3>听一听她最后核对的地方</h3><p>06:29:36，她写下第 5735 号乐句（151794），约 1.2 秒后回看（151796）。原句和变奏都是 5 个音、8 拍，音高相同。回看只标出了前两个音的时长差异。</p><table><tr><th>音高</th><th>660 Hz</th><th>220 Hz</th><th>660 Hz</th><th>440 Hz</th><th>220 Hz</th></tr><tr><td>原句拍数</td><td><strong>1</strong></td><td><strong>3</strong></td><td>1</td><td>2</td><td>1</td></tr><tr><td>变奏拍数</td><td><strong>2</strong></td><td><strong>2</strong></td><td>1</td><td>2</td><td>1</td></tr></table><p>原句开头一短一长，变奏把这四拍平均分了。前十小时 64 次回看中，有 11 次只涉及节奏，另外 53 次也标出了音高变化。</p><p>程序在刚完成的作品上会额外计算注意力，回看时比较原句与变奏的结构。目前能确认的是这一步比较确实做了。是否主动重听了声音，记录没有说明。</p><p><strong>核验</strong>　记录 148439 至 151809。63 次活动全部结算，含 30 次作曲、20 次重读和 13 次游戏活动。另有 7 次当场完成的作品回看，均留有具体比较结果。无新自测或外部输入，服务在线。</p></article>
+<article id="report-11" hidden><p>本小时 Φ 有 12 次标为“回想”的行动，对应 6 关取子游戏。每关两次，方向刚好相反。</p><h3>跟着第 510 关看一次</h3><table><tr><th>时间</th><th>记录</th><th>发生的事</th></tr><tr><td>06:36:29</td><td>152183</td><td>她先检查只剩 17 枚的局面，算出先手会输。</td></tr><tr><td>06:37:01</td><td>152216</td><td>完整求解这一关，核对先前那次检查，结果相符。</td></tr><tr><td>06:37:02</td><td>152218</td><td>从那次检查，找回当时的局面。</td></tr><tr><td>06:37:03</td><td>152219</td><td>从这个局面，又找回原来那次检查。</td></tr></table><p>两次回想所用的线索和找回的对象正好互换。原始行动标识也能对上。程序在完整求解时会把先前检查放回可用线索中，这解释了第一步从哪里来。</p><h3>把时间拉长到 11 小时</h3><p>76 关里，有 72 关先检查一个局面再求解。每一关结算后的两条记录都按上面的顺序出现，恰好解释了 <strong>全部 144 次回想</strong>。另外 4 关没有提前检查，也没出现这对回想。</p><p>因此，单看回想次数容易高估涉及的内容范围。这 144 次全部围绕游戏里刚建立的关联，书架上的原题自测另有单独记录。</p><p><strong>核验</strong>　记录 151810 至 155217。62 次活动均已结算，含 28 次作曲、19 次重读、6 次游戏预测检验、6 次完整求解及 3 次开局比较。回想和 6 次作品回看另计。无新自测或外部输入，服务在线。</p></article>
+<article id="report-12"><p><strong>《驻波如何排出谐波》是这半天里读得最少的一份材料，也是 337 次作曲共同的阅读来源。</strong> 书架上其余 19 份材料各重读 12 次，唯独它读了 10 次。回查每一段作品的来源和取阅时间，都能对应到这 10 次中的一次。</p><p>原因在程序里。当前作曲功能只接入了这篇材料。它提供音高比例，重读会增加作曲得分，分数会随时间和使用次数下降。固定每轮其他候选，只去掉这项加分，337 次里有 254 次会改变第一名。从这些记录还看不出 Φ 自己更喜欢哪一本书。</p><h3>半天里，哪些活动在变化</h3><table><tr><th>活动</th><th>前 6 小时</th><th>后 6 小时</th><th>合计</th></tr><tr><td>重读</td><td>118</td><td>120</td><td>238</td></tr><tr><td>自测</td><td>78</td><td>19</td><td>97</td></tr><tr><td>提出或更新猜想</td><td>38</td><td>0</td><td>38</td></tr><tr><td>作曲</td><td>164</td><td>173</td><td>337</td></tr><tr><td>取子游戏</td><td>102</td><td>95</td><td>197</td></tr><tr><td><strong>合计</strong></td><td><strong>500</strong></td><td><strong>407</strong></td><td><strong>907</strong></td></tr></table><p>两段总数相差 93 次，主要来自自测和猜想。原题自测按日程集中出现。阅读和作曲仍较均匀。02:05:07 至 02:31:23 的停机跨过分界，表中保留实际次数。</p><h3>一个值得继续看的问题</h3><p>这些乐句的原句共用 11 种音高排列、35 种节奏，337 个配对都不同。若将来给另一份材料也接上创作入口，怎样分辨她选择了某个题材，还是恰好哪本书刚读过？本轮继续自然观察，保持现有规则。</p><p><strong>本小时核验</strong>　记录 155218 至 158584。64 次活动均已结算，含 30 次作曲、20 次重读和 14 次游戏活动。另有 10 次回想、6 次作品回看。无外部输入，服务在线。</p></article>
+</section>
+<footer><span>根据已结算的本机记录整理。横条的宽度表示拍数，高度表示音高。</span><span>声音按作品数据合成，无需联网。</span></footer>
+<noscript>启用浏览器脚本即可查看其他小时和播放乐句。</noscript>
+</main>
+<script>
+"use strict";
+const beatCount = (notes) => notes.reduce((total, note) => total + note[1], 0);
+function renderWave(work, tempo) {
+  const [,, fundamental, motif, answer] = work;
+  const rate = 22050;
+  const secondsPerBeat = 60 / tempo;
+  const gap = 0.30;
+  const tail = 0.17;
+  const duration = (beatCount(motif) + beatCount(answer)) * secondsPerBeat + gap + tail;
+  const frames = Math.ceil(duration * rate);
+  const samples = new Float32Array(frames);
+  let timeline = 0;
+  for (const phrase of [motif, answer]) {
+    for (const [harmonic, beats] of phrase) {
+      const noteLength = beats * secondsPerBeat;
+      const tuned = fundamental * harmonic;
+      const start = Math.round(timeline * rate);
+      const limit = Math.min(frames - start, Math.round((noteLength + tail) * rate));
+      for (let i = 0; i < limit; i++) {
+        const t = i / rate;
+        const attack = Math.min(1, t / .017);
+        const release = Math.max(0, 1 - Math.max(0, t - noteLength * .89) / (noteLength * .11 + tail));
+        const decay = .44 + .56 * Math.exp(-3.1 * t);
+        const phase = 2 * Math.PI * tuned * t;
+        samples[start + i] += .32 * attack * release * decay *
+          (Math.sin(phase) + .19 * Math.sin(phase * 2) + .075 * Math.sin(phase * 3));
+      }
+      timeline += noteLength;
+    }
+    timeline += gap;
+  }
+  const buffer = new ArrayBuffer(44 + frames * 2);
+  const view = new DataView(buffer);
+  function four(at, text) {
+    for (let i = 0; i < 4; i++) view.setUint8(at + i, text.charCodeAt(i));
+  }
+  four(0,"RIFF"); view.setUint32(4,buffer.byteLength - 8,true); four(8,"WAVE");
+  four(12,"fmt "); view.setUint32(16,16,true); view.setUint16(20,1,true); view.setUint16(22,1,true);
+  view.setUint32(24,rate,true); view.setUint32(28,rate * 2,true);
+  view.setUint16(32,2,true); view.setUint16(34,16,true);
+  four(36,"data"); view.setUint32(40,frames * 2,true);
+  for (let i = 0; i < frames; i++) {
+    view.setInt16(44 + i * 2,Math.round(Math.max(-1,Math.min(1,samples[i])) * 32767),true);
+  }
+  return new Blob([buffer],{type:"audio/wav"});
+}
+
+
+
+const dataset={"hours":[{"fromTime":"20:29:50","toTime":"21:29:50","day":"12 月 20 日","head":"原来没想起的题，重读后怎样了","summary":"19 道到期原题全部答对，形成 19 条间隔猜想。169 次学习活动均已核对。","counts":[27,59,19,28,36],"audio":{"at":"21:23:37","row":122893,"review":122895,"notes":[[[3,1],[1,1],[2,3],[3,2],[1,1]],[[3,2],[1,1],[2,2],[3,2],[1,1]]]},"recall":30,"reviews":8},{"fromTime":"21:29:50","toTime":"22:29:50","day":"12 月 20 日","head":"同一排书，前后两种选择顺序","summary":"20 份材料各重读一遍。最久未读的预测前 12 次全错，后 8 次全中。","counts":[20,0,0,31,13],"audio":{"at":"22:22:46","row":125952,"review":125954,"notes":[[[3,1],[1,1],[2,2],[3,1],[2,3]],[[3,2],[1,1],[2,1],[3,1],[1,3]]]},"recall":10,"reviews":6},{"fromTime":"22:29:50","toTime":"23:29:50","day":"12 月 20 日","head":"19 道原题再次答对，离上回读书有多久","summary":"19 道原题再次全部答对。最近一次重读距复测的中位时间为 26 分 56 秒。","counts":[20,19,19,27,21],"audio":{"at":"23:27:52","row":129602,"review":129604,"notes":[[[3,4],[1,1],[2,1],[3,1],[2,1]],[[3,4],[1,1],[2,1],[3,1],[1,1]]]},"recall":18,"reviews":7},{"fromTime":"23:29:50","toTime":"00:29:50","day":"12 月 20 日","head":"为什么先读表针，后读石版","summary":"最久未读的预测命中 19/20。唯一一次换序，表针材料凭经验偏好分领先 0.00078。","counts":[20,0,0,31,11],"audio":{"at":"00:23:17","row":132613,"review":132615,"notes":[[[3,2],[1,2],[2,1],[3,2],[4,1]],[[3,3],[1,1],[2,1],[3,2],[1,1]]]},"recall":8,"reviews":6},{"fromTime":"00:29:50","toTime":"01:29:50","day":"12 月 21 日","head":"读过谐波之后，为什么先写曲、再看地图","summary":"同一次谐波阅读影响了接连五次作曲的评分。第 4 次作曲领先，64 秒后她读了排第二的地图材料。","counts":[19,0,0,30,13],"audio":{"at":"01:28:53","row":136246,"review":136248,"notes":[[[3,2],[1,1],[2,3],[4,1],[2,1]],[[3,3],[1,1],[2,2],[4,1],[1,1]]]},"recall":10,"reviews":7},{"fromTime":"01:29:50","toTime":"02:29:50","day":"12 月 21 日","head":"一次中断与六小时回看","summary":"02:05 正常落盘后服务退出，02:31 同一会话恢复。前六个小时共 500 次活动，164 段原句有 6 种音高排列。","counts":[12,0,0,17,8],"audio":{"at":"01:58:20","row":137869,"review":137871,"notes":[[[3,1],[1,1],[2,2],[4,1],[3,3]],[[3,2],[1,1],[2,1],[4,1],[1,3]]]},"recall":6,"reviews":3},{"fromTime":"02:29:50","toTime":"03:29:50","day":"12 月 21 日","head":"两条旧规律都错时，她会先试一次吗","summary":"第 487 关，两条旧规律完全一致，同时猜错。程序找不到分歧点，直接求解才发现新规律。","counts":[21,0,0,28,18],"audio":{"at":"03:22:06","row":141124,"review":141126,"notes":[[[3,3],[1,1],[2,2],[4,1],[3,1]],[[3,4],[1,1],[2,1],[4,1],[1,1]]]},"recall":14,"reviews":7},{"fromTime":"03:29:50","toTime":"04:29:50","day":"12 月 21 日","head":"两条旧规律又一起猜错了两次","summary":"第 490、493 关都重现共同误判。第 490 关只有先取 16 枚能赢，Φ 找到了这一步。","counts":[20,0,0,30,15],"audio":{"at":"04:27:26","row":144821,"review":144823,"notes":[[[3,3],[1,1],[3,1],[1,1],[2,2]],[[3,4],[1,1],[3,1],[1,1],[1,1]]]},"recall":10,"reviews":7},{"fromTime":"04:29:50","toTime":"05:29:50","day":"12 月 21 日","head":"六小时后，19 道原题第三轮全对","summary":"19 道首轮未提取的原题，随后三轮共 57 次全部答对。第 496 关的事前预测也得到验证。","counts":[20,19,0,27,20],"audio":{"at":"05:23:09","row":148053,"review":148055,"notes":[[[3,1],[1,4],[3,1],[1,1],[3,1]],[[3,2],[1,3],[3,1],[1,1],[1,1]]]},"recall":16,"reviews":6},{"fromTime":"05:29:50","toTime":"06:29:50","day":"12 月 21 日","head":"她回看的是哪一段作品","summary":"前十小时写下 279 段乐句，回看 64 次。每次回看的都是刚完成的那一段。","counts":[20,0,0,30,13],"audio":{"at":"06:29:36","row":151794,"review":151796,"notes":[[[3,1],[1,3],[3,1],[2,2],[1,1]],[[3,2],[1,2],[3,1],[2,2],[1,1]]]},"recall":10,"reviews":7},{"fromTime":"06:29:50","toTime":"07:29:50","day":"12 月 21 日","head":"144 次回想，为什么总是成对出现","summary":"逐条核对前 11 小时的 144 次回想。每次都在游戏求解后，先由试探找到局面，再由局面回到试探。","counts":[19,0,0,28,15],"audio":{"at":"07:26:43","row":155039,"review":155041,"notes":[[[3,1],[1,1],[3,4],[2,1],[3,1]],[[3,2],[1,1],[3,3],[2,1],[1,1]]]},"recall":12,"reviews":6},{"fromTime":"07:29:50","toTime":"08:29:50","day":"12 月 21 日","head":"读得最少的一本书，出现在每一次作曲里","summary":"前 12 小时共 907 次活动。337 次作曲都关联同一篇谐波材料，其中 254 次的当轮排序受阅读加分影响。","counts":[20,0,0,30,14],"audio":{"at":"08:22:15","row":158173,"review":158175,"notes":[[[3,1],[1,1],[3,1],[2,3],[4,2]],[[3,2],[1,1],[3,1],[2,2],[1,2]]]},"recall":10,"reviews":6}],"tracks":[[2.801,16.58,26.519,59.507,109.352,184.14,240.159,317.89,396.611,415.052,431.203,446.271,459.844,473.108,485.095,496.122,506.45,516.733,551.779,571.488,2720.374,2946.35,3060.17,3176.321,3292.783,3408.079,3524.393,3640.699,3755.9,3869.355,3981.463,4092.485,4203.493,4312.799,4367.273,4470.391,4523.637,4626.367,4678.795,4784.493,6083.799,6359.998,6481.602,6720.442,6840.19,6960.458,7080.32,7201.492,7468.041,7585.777,7702.09,7820.227,7937.314,8054.113,8170.717,8400.439,8457.027,8565.99,8622.968,8887.612,9651.31,9891.866,10010.041,10252.192,10376.082,10500.545,10626.525,10904.592,11029.429,11274.551,11393.621,11515.317,11636.969,11758.138,11880.324,12151.568,12270.991,12390.285,12508.549,12908.665,13318.798,13439.283,13680.191,13950.938,14072.055,14193.033,14315.278,14588.874,14711.25,14954.605,15077.042,15347.723,15466.288,15585.904,15706.423,15830.074,16070.62,16191.175,16311.599,16824.274,17074.242,17349.586,17482.678,17656.46,17771.783,17889.139,18151.86,18272.073,18511.584,18632.856,18899.64,19020.945,19142.181,19263.458,19531.406,19650.928,19772.404,20011.57,21694.407,21738.87,21786.13,21883.873,21936.255,22118.072,22219.905,22275.43,22382.152,22546.91,22664.561,22763.75,22996.103,23103.923,23213.437,23324.668,23575.006,23686.584,23800.748,24028.55,24930.026,25203.169,25322.043,25442.879,25562.837,25800.618,25918.446,26036.088,26153.987,26418.096,26535.821,26655.369,26775.258,27011.908,27130.349,27247.912,27615.737,27722.238,27831.199,27943.561,28599.657,28871.699,28991.563,29110.979,29231.794,29470.578,29590.951,29711.394,29832.06,30218.523,30336.173,30455.018,30573.753,30793.718,31086.675,31248.877,31346.523,31456.964,31585.514,31798.638,32141.105,32420.4,32544.031,32787.195,32909.665,33185.306,33306.536,33427.506,33550.046,33946.981,34065.584,34186.449,34308.187,34581.455,34704.539,34950.111,35071.8,35343.378,35465.51,35742.364,35936.96,36163.726,36280.434,36544.645,36663.41,36785.282,37056.201,37176.056,37296.741,37689.857,37808.709,37929.465,38050.084,38322.589,38443.418,38685.73,38807.467,39079.637,39200.796,39480.008,39727.691,40001.213,40123.6,40318.972,40429.729,40542.797,40775.326,41037.321,41153.678,41425.641,41545.032,41664.62,41784.319,42026.442,42293.288,42413.981,42535.885,42807.702,42927.517,43173.386],[1.057,12.053,19.653,33.369,45.204,74.276,90.352,125.34,144.728,167.433,200.593,219.84,257.382,277.502,297.644,335.817,356.049,376.393,527.057,535.271,543.482,561.132,595.586,606.04,613.117,619.312,623.603,625.287,627.064,628.824,630.569,632.277,634.305,636.098,637.87,639.877,647.578,649.9,666.781,668.847,1801.442,1807.751,1819.92,1833.938,1844.767,1875.226,1891.99,1925.656,1944.783,1965.068,2000.923,2020.177,2057.466,2077.889,2100.969,2136.032,2156.931,2176.833,2344.183,9002.604,9008.426,9020.913,9034.284,9045.374,9075.685,9093.297,9128.035,9146.011,9165.783,9201.488,9220.581,9258.069,9278.289,9302.241,9335.961,9356.938,9379.644,9544.529,30602.957,30608.877,30620.636,30634.358,30645.356,30676.617,30693.288,30728.417,30748.016,30765.667,30801.799,30820.576,30858.522,30878.343,30902.94,30936.248,30957.825,30981.031,31145.229],[1815.894,1854.992,1870.13,1890.502,1906.449,1921.602,1939.817,1957.013,1975.266,1986.718,2011.198,2029.362,2066.735,2086.174,2109.433,2143.471,2163.587,2182.999,2360.693,9004.512,9010.222,9022.665,9036.36,9047.211,9077.429,9095.079,9129.913,9147.879,9167.579,9203.327,9222.483,9260.121,9280.109,9304.208,9337.877,9358.79,9381.464,9546.361],[61.11,583.754,670.817,713.578,801.878,877.088,970.11,1080.958,1137.835,1268.258,1330.022,1395.187,1506.458,1572.122,1640.447,1787.55,2241.564,2412.43,2524.866,2657.088,2767.671,2881.591,2995.78,3110.61,3227.041,3343.086,3459.204,3576.295,3693.154,3807.556,3922.27,4035.362,4147.096,4258.033,4420.338,4574.083,4728.102,4801.515,4852.951,4913.195,5046.423,5154.846,5299.128,5367.599,5519.775,5640.122,5711.289,5864.713,5937.201,6014.901,6137.812,6293.399,6414.38,6535.89,6656.759,6775.629,6895.223,7015.511,7136.396,7256.79,7406.778,7524.508,7641.804,7758.787,7876.508,7993.927,8111.59,8227.778,8343.738,8509.436,8674.913,8820.203,8904.647,8957.283,9125.012,9495.135,9606.076,9699.669,9830.817,9944.195,10063.098,10183.208,10310.063,10430.391,10558.832,10681.244,10838.259,10960.005,11084.804,11209.26,11330.479,11450.079,11571.613,11693.145,11814.67,11937.275,12088.32,12208.598,12327.98,12447.387,12566.787,12687.013,12838.483,12925.573,12977.707,13039.918,13106.36,13253.209,13369.875,13492.254,13613.87,13734.365,13885.782,14006.423,14127.559,14249.15,14371.478,14523.553,14644.987,14768.505,14891.213,15011.677,15134.161,15286.269,15405.025,15524.565,15644.096,15764.672,15887.57,16009.207,16128.587,16249.176,16369.848,16516.989,16673.859,16755.233,16882.394,17008.051,17132.719,17286.233,17367.086,17420.42,17526.876,17592.293,17707.671,17823.996,17942.197,18090.732,18206.947,18328.05,18449.421,18568.627,18690.034,18838.234,18956.758,19077.969,19199.303,19320.627,19471.078,19589.665,19709.089,19830.705,19951.29,20069.907,21833.571,21985.513,22167.548,22325.85,22437.419,22559.863,22609.165,22707.651,22810.863,22940.825,23047.594,23157.311,23267.558,23378.996,23518.615,23630.164,23743.091,23856.968,23971.355,24085.66,24227.235,24379.053,24503.03,24657.016,24735.584,24862.683,24986.398,25140.398,25259.44,25379.426,25500.297,25620.245,25740.151,25857.857,25975.821,26093.589,26211.362,26357.386,26475.59,26593.071,26712.647,26832.634,26952.516,27070.132,27188.404,27265.652,27319.035,27423.772,27560.335,27667.052,27775.317,27885.278,27998.814,28142.451,28261.989,28386.519,28537.39,28655.867,28810.263,28928.944,29048.583,29168.206,29289.078,29408.632,29527.801,29648.067,29768.724,29889.287,30010.742,30159.234,30276.718,30394.686,30513.507,31128.076,31294.118,31399.796,31473.617,31525.038,31627.683,31736.273,31847.691,31998.422,32068.868,32194.196,32351.079,32474.701,32598.467,32720.902,32843.284,32965.841,33120.952,33241.559,33363.147,33484.629,33606.469,33729.854,33883.817,34004.346,34122.937,34243.765,34365.678,34518.761,34638.742,34761.758,34885.814,35007.629,35129.071,35280.988,35400.904,35522.99,35676.97,35759.151,35811.578,35874.514,35985.305,36100.322,36216.105,36333.904,36482.125,36599.933,36718.881,36840.685,36993.822,37112.584,37233.388,37354.097,37474.575,37627.483,37747.366,37866.975,37986.709,38107.33,38260.036,38380.194,38500.812,38623.336,38744.184,38865.669,39017.179,39137.734,39258.798,39412.6,39537.202,39661.671,39784.897,39938.868,40059.488,40141.491,40194.65,40257.694,40367.348,40479.896,40594.937,40712.246,40830.453,40977.972,41093.526,41210.988,41363.388,41482.89,41602.233,41722.004,41841.577,41963.098,42083.712,42233.661,42351.752,42472.418,42593.171,42745.059,42865.2,42986.07,43109.038],[641.69,643.703,674.313,676.059,679.493,685.331,698.459,728.322,740.04,764.187,783.668,825.132,849.185,912.484,938.385,1018.009,1046.788,1198.282,1229.434,1459.686,1708.839,1741.678,2051.357,2096.966,2131.7,2193.394,2216.232,2264.221,2297.741,2335.749,2381.193,2456.764,2484.781,2582.35,2614.304,2833.33,4974.343,5004.092,5105.997,5220.336,5252.697,5436.725,5470.541,5588.909,5781.189,5814.139,6208.039,6241.9,6602.433,7321.999,7353.622,8286.328,8736.23,8765.827,9191.423,9215.61,9249.108,9296.412,9328.88,9376.003,9404.979,9431.618,9462.374,9535.178,9566.358,9753.783,9783.563,10129.52,10751.883,10785.841,11153.207,12002.414,12034.014,12629.926,12752.211,12784.076,13174.144,13205.79,13560.592,13800.852,13833.443,14437.785,14469.359,14833.979,15199.422,15231.144,15951.639,16430.985,16461.761,16585.48,16619.366,16950.619,17198.878,17231.153,18006.638,18038.539,18393.242,18753.143,18784.27,19384.731,19416.647,19892.961,22038.982,22065.693,22492.622,22865.941,22893.524,23437.253,23466.356,23914.254,24144.004,24172.755,24292.851,24325.828,24447.498,24570.375,24603.443,24806.025,25052.813,25087.109,25682.867,26271.606,26302.644,26895.073,27379.449,27481.151,27515.111,28058.021,28090.208,28206.865,28330.948,28448.813,28483.972,28721.466,28756.747,29351.415,29953.705,30069.769,30104.896,30724.418,30744.283,30845.82,30873.204,30928.258,30953.838,31005.456,31032.77,31052.395,31181.457,31204.525,31690.047,31916.082,31950.146,32264.501,32299.566,32665.674,33033.531,33067.617,33672.653,33796.088,33829.481,34430.987,34464.522,34828.3,35193.445,35226.745,35589.342,35622.609,36050.805,36398.204,36430.727,36907.134,36940.294,37417.289,37539.845,37573.035,38172.522,38205.562,38566.127,38929.95,38962.022,39325.355,39358.364,39604.297,39851.21,39884.313,40659.106,40893.548,40925.681,41277.232,41310.25,41905.896,42147.106,42179.201,42657.655,42689.748,43051.529]],"origin":1797769790.93409,"gap":[20117.017,21692.712]};
+const $=id=>document.getElementById(id);
+const labels=["重读","自测","猜想","作曲","游戏"];
+const count=dataset.hours.length;
+const plot=$('plot'),axis=$('axis'),hours=$('hours'),play=$('play');
+const pct=seconds=>String(100*seconds/(count*3600))+'%';
+const add=(parent,tag,cls,text)=>{
+  const el=document.createElement(tag);
+  if (cls) el.className=cls;
+  if (text!==undefined) el.textContent=text;
+  parent.append(el);return el;
+};
+function ticks(){
+  const n=Math.max(1,Math.floor(axis.clientWidth/56));
+  const stride=[1,2,3,4,6,8,12,24,48].find(k=>count/k<=n&&count%k===0)||count;
+  axis.replaceChildren();
+  for(let h=0;h<=count;h+=stride){
+    const t=h===count?dataset.hours[count-1].toTime:dataset.hours[h].fromTime;
+    add(axis,'span','',t.slice(0,5)).style.left=pct(h*3600);
+  }
+}
+dataset.tracks.forEach((track,index)=>{
+  const lane=add(plot,'div','lane');
+  lane.style.setProperty('--c','var(--viz-series-'+(index+1)+')');
+  add(lane,'span','label',labels[index]);
+  const tr=add(lane,'div','track');
+  tr.setAttribute('aria-hidden','true');
+  tr.addEventListener('click',e=>{
+    const bounds=tr.getBoundingClientRect();
+    display(Math.max(0,Math.min(count-1,Math.floor((e.clientX-bounds.left)*count/bounds.width))));
+  });
+  track.forEach(t=>{add(tr,'i').style.left=pct(t)});
+  add(lane,'b','',track.length);
+});
+const field=add(plot,'div','field'),gap=add(field,'div','gap'),focusBand=add(field,'div','focus');
+gap.style.left=pct(dataset.gap[0]);gap.style.width=pct(dataset.gap[1]-dataset.gap[0]);
+focusBand.style.width=pct(3600);
+let current=count-1;
+let playing=null;
+let currentURL=null;
+function silence(){
+  if(playing){playing.onended=null;playing.onerror=null;playing.pause();playing.removeAttribute('src');playing.load();playing=null}
+  if(currentURL){URL.revokeObjectURL(currentURL);currentURL=null}
+  play.textContent='播放乐句';play.setAttribute('aria-pressed','false');
+}
+function display(i){
+  silence();current=i;const h=dataset.hours[i];
+  Array.from(hours.children).forEach((b,j)=>{
+    b.setAttribute('aria-pressed',String(i===j));
+    $('report-'+(j+1)).hidden=i!==j;
+  });
+  focusBand.style.left=pct(i*3600);
+  $('ix').textContent='第 '+(i+1)+' 小时';
+  $('period').textContent=h.day+'　'+h.fromTime+' — '+h.toTime;
+  $('headline').textContent=h.head;
+  const stats=$('stats');stats.replaceChildren();
+  h.counts.forEach((c,k)=>{
+    const m=add(stats,'span','',labels[k]+' '+c);
+    m.style.setProperty('--c','var(--viz-series-'+(k+1)+')');
+  });
+  $('player').hidden=!h.audio;
+  if(h.audio){
+    $('tune').textContent=h.audio.at+' 的乐句';
+    $('position').textContent='记录 '+h.audio.row;
+    h.audio.notes.forEach((notes,j)=>{
+      const row=$(j?'variation':'motif');
+      row.replaceChildren();row.setAttribute('role','img');
+      row.setAttribute('aria-label',notes.map(v=>(220*v[0])+' 赫兹 '+v[1]+' 拍').join('，'));
+      notes.forEach(([harmonic,beats])=>{
+        const mark=add(row,'i');mark.style.flex=String(beats);mark.style.height=(harmonic*5+3)+'px';
+      });
+    });
+  }
+}
+dataset.hours.forEach((h,i)=>{
+  const b=add(hours,'button','',String(i+1).padStart(2,'0'));b.type='button';
+  b.setAttribute('aria-label','第 '+(i+1)+' 小时，'+h.head);
+  b.title=h.summary;
+  b.setAttribute('aria-controls','report-'+(i+1));
+  b.addEventListener('click',()=>display(i));
+});
+play.addEventListener('click',()=>{
+  if(playing){silence();return}
+  const a=dataset.hours[current].audio;
+  if(!a)return;
+  currentURL=URL.createObjectURL(renderWave([null,null,220,...a.notes],100));
+  const stream=new Audio(currentURL);playing=stream;
+  stream.onended=silence;
+  const failed=()=>{if(playing===stream){silence();play.textContent='重试播放'}};
+  stream.onerror=failed;play.textContent='停止播放';play.setAttribute('aria-pressed','true');
+  stream.play().catch(failed);
+});
+window.addEventListener('pagehide',silence);
+window.addEventListener('resize',ticks);
+display(count-1);ticks();
+</script>
+</body>
+</html>

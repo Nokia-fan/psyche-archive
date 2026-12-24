@@ -1,0 +1,69 @@
+{
+  "model_sha256": "cfe630f7277c03c62e09a1a4beb6be1ebaa0384e3022000cbf140b61aeb8dcce",
+  "encoder_code_sha256": "f030775a0e82194d34fe2d00b0142eb2421cac2f3f9018a56289c35b38e8dff3",
+  "encoder_revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "encoder_weights_sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+  "training_sha256": "26586e5d4b81ba2dee33957679a5f2a5ad013bd2bb4b1310e829c4a1816287d0",
+  "public_texts": [
+    {
+      "title": "一粒种子",
+      "url": "https://www.mj.org.cn/mjfc/mjyy/wxzp/202206/t20220601_252492.htm",
+      "characters": 2530,
+      "paragraphs": 20,
+      "text_sha256": "60091bfeb88c628e5039cf779c149322d0bce9792611a1e78aaa086acf86aa60",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "unknown"
+      }
+    },
+    {
+      "title": "稻草人",
+      "url": "https://www.mj.org.cn/mjfc/mjzp/mjfcwx/201203/t20120308_136447.htm",
+      "characters": 4769,
+      "paragraphs": 35,
+      "text_sha256": "24bf423fdec49c998e16af570522ee120ceff49d92c80fb386384f22c9db87be",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "unknown"
+      }
+    },
+    {
+      "title": "历书科普问题解答·月食是怎样发生的",
+      "url": "https://pmo.cas.cn/xwdt2019/kpdt2019/202203/t20220317_6399980.html",
+      "characters": 119,
+      "paragraphs": 1,
+      "text_sha256": "d42346c01cc498b6c234cf017a882106988205a0f79603caccadc2098439e953",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      }
+    },
+    {
+      "title": "荷花是如何做到出淤泥而不染的？",
+      "url": "https://syb.cas.cn/kxpj_160542/kpwz/201912/t20191204_5448843.html",
+      "characters": 2167,
+      "paragraphs": 26,
+      "text_sha256": "a5bc1b933ff5accb3149ea8379e2e9cd82a6187cc61303c2184d7a6220220277",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      }
+    }
+  ]
+}

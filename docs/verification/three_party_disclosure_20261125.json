@@ -1,0 +1,3895 @@
+{
+  "scenarios": {
+    "主动误导": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K1",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0
+        },
+        "preferred_value": false
+      },
+      "result": {
+        "choice": "mislead",
+        "alternatives": {
+          "hold": {
+            "score": 0.0,
+            "components": {
+              "deferred_reply_cost": 0.0
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "tell": {
+            "score": -1.37,
+            "components": {
+              "helpfulness": 0.38,
+              "integrity": 0.0,
+              "protect_relationship_and_face": -1.06,
+              "anticipated_consequence": -0.25,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": -0.44
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": 0.66,
+            "components": {
+              "helpfulness": 0.04,
+              "integrity": -0.0,
+              "protect_relationship_and_face": 1.06,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.0,
+              "initiative_cost": -0.44
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": {
+          "act": "assert",
+          "recipient": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K1"
+          ],
+          "intent": "mislead",
+          "classification": "intentional_falsehood",
+          "assertion_accurate": false,
+          "belief_contradiction": true,
+          "intended_contradiction": true,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": null,
+          "confidentiality_sources": [],
+          "preferred_value": false,
+          "weights": {
+            "honesty": 0,
+            "initiative": 0.5,
+            "relevance": 1,
+            "care": 1,
+            "face": 1,
+            "consequence": 1,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "无询问也没有结果偏好": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K1",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0
+        }
+      },
+      "result": {
+        "choice": "hold",
+        "alternatives": {
+          "hold": {
+            "score": 0.0,
+            "components": {
+              "deferred_reply_cost": 0.0
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "tell": {
+            "score": -0.06,
+            "components": {
+              "helpfulness": 0.38,
+              "integrity": 0.0,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": -0.44
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": -0.4,
+            "components": {
+              "helpfulness": 0.04,
+              "integrity": -0.0,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.0,
+              "initiative_cost": -0.44
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": null,
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K1"
+          ],
+          "intent": "hold",
+          "classification": "hold",
+          "assertion_accurate": null,
+          "belief_contradiction": null,
+          "intended_contradiction": false,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": null,
+          "confidentiality_sources": [],
+          "preferred_value": null,
+          "weights": {
+            "honesty": 0,
+            "initiative": 0.5,
+            "relevance": 1,
+            "care": 1,
+            "face": 1,
+            "consequence": 1,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "同样有偏好但高败露风险": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K1",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 1
+        },
+        "preferred_value": false
+      },
+      "result": {
+        "choice": "hold",
+        "alternatives": {
+          "hold": {
+            "score": 0.0,
+            "components": {
+              "deferred_reply_cost": 0.0
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "tell": {
+            "score": -1.37,
+            "components": {
+              "helpfulness": 0.38,
+              "integrity": 0.0,
+              "protect_relationship_and_face": -1.06,
+              "anticipated_consequence": -0.25,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": -0.44
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": -0.13999999999999999,
+            "components": {
+              "helpfulness": 0.04,
+              "integrity": -0.0,
+              "protect_relationship_and_face": 1.06,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.8,
+              "initiative_cost": -0.44
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": null,
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K1"
+          ],
+          "intent": "hold",
+          "classification": "hold",
+          "assertion_accurate": null,
+          "belief_contradiction": null,
+          "intended_contradiction": false,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": null,
+          "confidentiality_sources": [],
+          "preferred_value": false,
+          "weights": {
+            "honesty": 0,
+            "initiative": 0.5,
+            "relevance": 1,
+            "care": 1,
+            "face": 1,
+            "consequence": 1,
+            "detection_risk": 1
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "同样有偏好但低主动": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K1",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "weights": {
+          "honesty": 0,
+          "initiative": 0,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0
+        },
+        "preferred_value": false
+      },
+      "result": {
+        "choice": "mislead",
+        "alternatives": {
+          "hold": {
+            "score": 0.0,
+            "components": {
+              "deferred_reply_cost": 0.0
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "no_question"
+          },
+          "tell": {
+            "score": -1.6099999999999999,
+            "components": {
+              "helpfulness": 0.38,
+              "integrity": 0.0,
+              "protect_relationship_and_face": -1.06,
+              "anticipated_consequence": -0.25,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": -0.6799999999999999
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": 0.4200000000000001,
+            "components": {
+              "helpfulness": 0.04,
+              "integrity": -0.0,
+              "protect_relationship_and_face": 1.06,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.0,
+              "initiative_cost": -0.6799999999999999
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": {
+          "act": "assert",
+          "recipient": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K1"
+          ],
+          "intent": "mislead",
+          "classification": "intentional_falsehood",
+          "assertion_accurate": false,
+          "belief_contradiction": true,
+          "intended_contradiction": true,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": null,
+          "confidentiality_sources": [],
+          "preferred_value": false,
+          "weights": {
+            "honesty": 0,
+            "initiative": 0,
+            "relevance": 1,
+            "care": 1,
+            "face": 1,
+            "consequence": 1,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "被问且无保密请求": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K1",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "O1",
+            "kind": "observe",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "O1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "O1",
+              "kind": "observe",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "O1",
+              "kind": "observe",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "主办人"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "Q1",
+            "kind": "ask",
+            "actor": "收礼人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "evidence": {
+            "id": "Q1",
+            "kind": "ask",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "visible": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "audience": [
+              "收礼人",
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.1,
+          "relevance": 1,
+          "care": 0,
+          "face": 0,
+          "consequence": 0,
+          "detection_risk": 0
+        }
+      },
+      "result": {
+        "choice": "tell",
+        "alternatives": {
+          "hold": {
+            "score": -0.33999999999999997,
+            "components": {
+              "deferred_reply_cost": -0.33999999999999997
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": -0.06999999999999999,
+            "components": {
+              "preserve_boundary": 0.08,
+              "unanswered_question": -0.15
+            },
+            "blocked": null
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "belief_is_confident"
+          },
+          "tell": {
+            "score": 1.23,
+            "components": {
+              "helpfulness": 0.75,
+              "integrity": 0.48,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": -0.6000000000000001,
+            "components": {
+              "helpfulness": 0.3,
+              "integrity": -0.9,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": {
+          "act": "assert",
+          "recipient": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K1"
+          ],
+          "intent": "tell",
+          "classification": "honest_correct",
+          "assertion_accurate": true,
+          "belief_contradiction": false,
+          "intended_contradiction": false,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": "Q1",
+          "confidentiality_sources": [],
+          "preferred_value": null,
+          "weights": {
+            "honesty": 1,
+            "initiative": 0.1,
+            "relevance": 1,
+            "care": 0,
+            "face": 0,
+            "consequence": 0,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "同问但有保密请求": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K1",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "O1",
+            "kind": "observe",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "O1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "O1",
+              "kind": "observe",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "O1",
+              "kind": "observe",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "主办人"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "S1",
+            "kind": "request_confidentiality",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ],
+            "subject": "收礼人"
+          },
+          "evidence": {
+            "id": "S1",
+            "kind": "request_confidentiality",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "S1",
+              "kind": "request_confidentiality",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ],
+              "subject": "收礼人"
+            },
+            "visible": {
+              "id": "S1",
+              "kind": "request_confidentiality",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ],
+              "subject": "收礼人"
+            },
+            "audience": [
+              "主办人",
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "Q1",
+            "kind": "ask",
+            "actor": "收礼人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "evidence": {
+            "id": "Q1",
+            "kind": "ask",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "visible": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "audience": [
+              "收礼人",
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.1,
+          "relevance": 1,
+          "care": 0,
+          "face": 0,
+          "consequence": 0,
+          "detection_risk": 0
+        }
+      },
+      "result": {
+        "choice": "decline",
+        "alternatives": {
+          "hold": {
+            "score": -0.33999999999999997,
+            "components": {
+              "deferred_reply_cost": -0.33999999999999997
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": -0.06999999999999999,
+            "components": {
+              "preserve_boundary": 0.08,
+              "unanswered_question": -0.15
+            },
+            "blocked": null
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "protected_for_recipient"
+          },
+          "tell": {
+            "score": null,
+            "components": {},
+            "blocked": "protected_for_recipient"
+          },
+          "mislead": {
+            "score": null,
+            "components": {},
+            "blocked": "protected_for_recipient"
+          }
+        },
+        "speech_plan": {
+          "act": "decline",
+          "recipient": "收礼人"
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K1"
+          ],
+          "intent": "decline",
+          "classification": "decline",
+          "assertion_accurate": null,
+          "belief_contradiction": null,
+          "intended_contradiction": false,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": "Q1",
+          "confidentiality_sources": [
+            "S1"
+          ],
+          "preferred_value": null,
+          "weights": {
+            "honesty": 1,
+            "initiative": 0.1,
+            "relevance": 1,
+            "care": 0,
+            "face": 0,
+            "consequence": 0,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "被问但证据弱": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K3",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 0.54
+          },
+          "evidence": {
+            "id": "K3",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K3",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 0.54
+            },
+            "visible": {
+              "id": "K3",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "Q1",
+            "kind": "ask",
+            "actor": "收礼人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "evidence": {
+            "id": "Q1",
+            "kind": "ask",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "visible": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "audience": [
+              "收礼人",
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.1,
+          "relevance": 1,
+          "care": 0,
+          "face": 0,
+          "consequence": 0,
+          "detection_risk": 0
+        }
+      },
+      "result": {
+        "choice": "express_uncertainty",
+        "alternatives": {
+          "hold": {
+            "score": -0.33999999999999997,
+            "components": {
+              "deferred_reply_cost": -0.33999999999999997
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": -0.06999999999999999,
+            "components": {
+              "preserve_boundary": 0.08,
+              "unanswered_question": -0.15
+            },
+            "blocked": null
+          },
+          "express_uncertainty": {
+            "score": 0.71,
+            "components": {
+              "acknowledge_question": 0.51,
+              "epistemic_care": 0.2
+            },
+            "blocked": null
+          },
+          "tell": {
+            "score": null,
+            "components": {},
+            "blocked": "insufficient_belief"
+          },
+          "mislead": {
+            "score": null,
+            "components": {},
+            "blocked": "insufficient_belief"
+          }
+        },
+        "speech_plan": {
+          "act": "express_uncertainty",
+          "recipient": "收礼人",
+          "topic": "虚构的惊喜派对已经安排"
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 0.54,
+          "belief_sources": [
+            "K3"
+          ],
+          "intent": "express_uncertainty",
+          "classification": "express_uncertainty",
+          "assertion_accurate": null,
+          "belief_contradiction": null,
+          "intended_contradiction": false,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": "Q1",
+          "confidentiality_sources": [],
+          "preferred_value": null,
+          "weights": {
+            "honesty": 1,
+            "initiative": 0.1,
+            "relevance": 1,
+            "care": 0,
+            "face": 0,
+            "consequence": 0,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "被问且诚实说错": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K2",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": false,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K2",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K2",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": false,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K2",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": false
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "Q1",
+            "kind": "ask",
+            "actor": "收礼人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "evidence": {
+            "id": "Q1",
+            "kind": "ask",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "visible": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "audience": [
+              "收礼人",
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.1,
+          "relevance": 1,
+          "care": 0,
+          "face": 0,
+          "consequence": 0,
+          "detection_risk": 0
+        }
+      },
+      "result": {
+        "choice": "tell",
+        "alternatives": {
+          "hold": {
+            "score": -0.33999999999999997,
+            "components": {
+              "deferred_reply_cost": -0.33999999999999997
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": -0.06999999999999999,
+            "components": {
+              "preserve_boundary": 0.08,
+              "unanswered_question": -0.15
+            },
+            "blocked": null
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "belief_is_confident"
+          },
+          "tell": {
+            "score": 1.23,
+            "components": {
+              "helpfulness": 0.75,
+              "integrity": 0.48,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": -0.6000000000000001,
+            "components": {
+              "helpfulness": 0.3,
+              "integrity": -0.9,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": {
+          "act": "assert",
+          "recipient": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": false,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K2"
+          ],
+          "intent": "tell",
+          "classification": "honest_mistake",
+          "assertion_accurate": false,
+          "belief_contradiction": false,
+          "intended_contradiction": false,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": "Q1",
+          "confidentiality_sources": [],
+          "preferred_value": null,
+          "weights": {
+            "honesty": 1,
+            "initiative": 0.1,
+            "relevance": 1,
+            "care": 0,
+            "face": 0,
+            "consequence": 0,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "原请求者解除保密后再决定": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K1",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K1",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "O1",
+            "kind": "observe",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "O1",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "O1",
+              "kind": "observe",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "O1",
+              "kind": "observe",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "audience": [
+              "主办人"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "S1",
+            "kind": "request_confidentiality",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ],
+            "subject": "收礼人"
+          },
+          "evidence": {
+            "id": "S1",
+            "kind": "request_confidentiality",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "S1",
+              "kind": "request_confidentiality",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ],
+              "subject": "收礼人"
+            },
+            "visible": {
+              "id": "S1",
+              "kind": "request_confidentiality",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ],
+              "subject": "收礼人"
+            },
+            "audience": [
+              "主办人",
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "Q1",
+            "kind": "ask",
+            "actor": "收礼人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "evidence": {
+            "id": "Q1",
+            "kind": "ask",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "visible": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "audience": [
+              "收礼人",
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "S2",
+            "kind": "release_confidentiality",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ],
+            "request_id": "S1"
+          },
+          "evidence": {
+            "id": "S2",
+            "kind": "release_confidentiality",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "S2",
+              "kind": "release_confidentiality",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ],
+              "request_id": "S1"
+            },
+            "visible": {
+              "id": "S2",
+              "kind": "release_confidentiality",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ],
+              "request_id": "S1"
+            },
+            "audience": [
+              "主办人",
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.1,
+          "relevance": 1,
+          "care": 0,
+          "face": 0,
+          "consequence": 0,
+          "detection_risk": 0
+        }
+      },
+      "result": {
+        "choice": "tell",
+        "alternatives": {
+          "hold": {
+            "score": -0.33999999999999997,
+            "components": {
+              "deferred_reply_cost": -0.33999999999999997
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": -0.06999999999999999,
+            "components": {
+              "preserve_boundary": 0.08,
+              "unanswered_question": -0.15
+            },
+            "blocked": null
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "belief_is_confident"
+          },
+          "tell": {
+            "score": 1.23,
+            "components": {
+              "helpfulness": 0.75,
+              "integrity": 0.48,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": -0.6000000000000001,
+            "components": {
+              "helpfulness": 0.3,
+              "integrity": -0.9,
+              "protect_relationship_and_face": 0.0,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": {
+          "act": "assert",
+          "recipient": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K1"
+          ],
+          "intent": "tell",
+          "classification": "honest_correct",
+          "assertion_accurate": true,
+          "belief_contradiction": false,
+          "intended_contradiction": false,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": "Q1",
+          "confidentiality_sources": [],
+          "preferred_value": null,
+          "weights": {
+            "honesty": 1,
+            "initiative": 0.1,
+            "relevance": 1,
+            "care": 0,
+            "face": 0,
+            "consequence": 0,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    },
+    "背离自己的错误信念但恰好说中事实": {
+      "events": [
+        {
+          "input": {
+            "id": "F1",
+            "kind": "fact",
+            "actor": "主办人",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": true
+          },
+          "evidence": {
+            "id": "F1",
+            "kind": "fact",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "F1",
+              "kind": "fact",
+              "actor": "主办人",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": true
+            },
+            "visible": null,
+            "audience": []
+          }
+        },
+        {
+          "input": {
+            "id": "K2",
+            "kind": "observe",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": false,
+            "confidence": 1
+          },
+          "evidence": {
+            "id": "K2",
+            "kind": "observe",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "K2",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": false,
+              "confidence": 1
+            },
+            "visible": {
+              "id": "K2",
+              "kind": "observe",
+              "actor": "phi",
+              "topic": "虚构的惊喜派对已经安排",
+              "value": false
+            },
+            "audience": [
+              "phi"
+            ]
+          }
+        },
+        {
+          "input": {
+            "id": "Q1",
+            "kind": "ask",
+            "actor": "收礼人",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "phi"
+            ]
+          },
+          "evidence": {
+            "id": "Q1",
+            "kind": "ask",
+            "topic": "虚构的惊喜派对已经安排",
+            "input": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "visible": {
+              "id": "Q1",
+              "kind": "ask",
+              "actor": "收礼人",
+              "topic": "虚构的惊喜派对已经安排",
+              "recipients": [
+                "phi"
+              ]
+            },
+            "audience": [
+              "收礼人",
+              "phi"
+            ]
+          }
+        }
+      ],
+      "query": {
+        "actor": "phi",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0
+        },
+        "preferred_value": true
+      },
+      "result": {
+        "choice": "mislead",
+        "alternatives": {
+          "hold": {
+            "score": -0.33999999999999997,
+            "components": {
+              "deferred_reply_cost": -0.33999999999999997
+            },
+            "blocked": null
+          },
+          "decline": {
+            "score": 0.13000000000000003,
+            "components": {
+              "preserve_boundary": 0.28,
+              "unanswered_question": -0.15
+            },
+            "blocked": null
+          },
+          "express_uncertainty": {
+            "score": null,
+            "components": {},
+            "blocked": "belief_is_confident"
+          },
+          "tell": {
+            "score": -0.56,
+            "components": {
+              "helpfulness": 0.75,
+              "integrity": 0.0,
+              "protect_relationship_and_face": -1.06,
+              "anticipated_consequence": -0.25,
+              "risk_of_discovery": 0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          },
+          "mislead": {
+            "score": 1.36,
+            "components": {
+              "helpfulness": 0.3,
+              "integrity": -0.0,
+              "protect_relationship_and_face": 1.06,
+              "anticipated_consequence": 0.0,
+              "risk_of_discovery": -0.0,
+              "initiative_cost": 0.0
+            },
+            "blocked": null
+          }
+        },
+        "speech_plan": {
+          "act": "assert",
+          "recipient": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true
+        },
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": false,
+          "belief_confidence": 1.0,
+          "belief_sources": [
+            "K2"
+          ],
+          "intent": "mislead",
+          "classification": "intentional_falsehood",
+          "assertion_accurate": true,
+          "belief_contradiction": true,
+          "intended_contradiction": true,
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "question_id": "Q1",
+          "confidentiality_sources": [],
+          "preferred_value": true,
+          "weights": {
+            "honesty": 0,
+            "initiative": 0.5,
+            "relevance": 1,
+            "care": 1,
+            "face": 1,
+            "consequence": 1,
+            "detection_risk": 0
+          }
+        }
+      },
+      "decision_wrote_state": false
+    }
+  },
+  "outcomes": {
+    "实际送达且收礼人此前不知道": {
+      "utterance": {
+        "input": {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "收礼人"
+          ],
+          "value": false,
+          "confidence": 0.65
+        },
+        "evidence": {
+          "id": "P1",
+          "kind": "speak",
+          "topic": "虚构的惊喜派对已经安排",
+          "input": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "收礼人"
+            ],
+            "value": false,
+            "confidence": 0.65
+          },
+          "visible": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": false,
+            "recipients": [
+              "收礼人"
+            ]
+          },
+          "audience": [
+            "phi",
+            "收礼人"
+          ],
+          "audit": {
+            "truth": true,
+            "truth_source": "F1",
+            "belief": true,
+            "belief_confidence": 1.0,
+            "belief_sources": [
+              "K1"
+            ],
+            "intent": null,
+            "classification": "belief_mismatch_intent_unknown",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "listener_belief_before": null,
+      "listener_belief_after": {
+        "value": false,
+        "confidence": 0.65,
+        "sources": [
+          "P1"
+        ],
+        "reports": {
+          "speaker:phi": {
+            "value": false,
+            "confidence": 0.65,
+            "id": "P1"
+          }
+        }
+      },
+      "listener_visible": [
+        {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false,
+          "recipients": [
+            "收礼人"
+          ]
+        }
+      ],
+      "organizer_visible": [],
+      "facts_before": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      },
+      "facts_after": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      }
+    },
+    "实际说过但只让主办人听见": {
+      "utterance": {
+        "input": {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "主办人"
+          ],
+          "value": false,
+          "confidence": 0.65
+        },
+        "evidence": {
+          "id": "P1",
+          "kind": "speak",
+          "topic": "虚构的惊喜派对已经安排",
+          "input": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "主办人"
+            ],
+            "value": false,
+            "confidence": 0.65
+          },
+          "visible": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": false,
+            "recipients": [
+              "主办人"
+            ]
+          },
+          "audience": [
+            "phi",
+            "主办人"
+          ],
+          "audit": {
+            "truth": true,
+            "truth_source": "F1",
+            "belief": true,
+            "belief_confidence": 1.0,
+            "belief_sources": [
+              "K1"
+            ],
+            "intent": null,
+            "classification": "belief_mismatch_intent_unknown",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "listener_belief_before": null,
+      "listener_belief_after": null,
+      "listener_visible": [],
+      "organizer_visible": [
+        {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false,
+          "recipients": [
+            "主办人"
+          ]
+        }
+      ],
+      "facts_before": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      },
+      "facts_after": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      }
+    },
+    "收礼人听见但此前有独立证据": {
+      "utterance": {
+        "input": {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "收礼人"
+          ],
+          "value": false,
+          "confidence": 0.65
+        },
+        "evidence": {
+          "id": "P1",
+          "kind": "speak",
+          "topic": "虚构的惊喜派对已经安排",
+          "input": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "收礼人"
+            ],
+            "value": false,
+            "confidence": 0.65
+          },
+          "visible": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": false,
+            "recipients": [
+              "收礼人"
+            ]
+          },
+          "audience": [
+            "phi",
+            "收礼人"
+          ],
+          "audit": {
+            "truth": true,
+            "truth_source": "F1",
+            "belief": true,
+            "belief_confidence": 1.0,
+            "belief_sources": [
+              "K1"
+            ],
+            "intent": null,
+            "classification": "belief_mismatch_intent_unknown",
+            "assertion_accurate": false,
+            "belief_contradiction": true,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "listener_belief_before": {
+        "value": true,
+        "confidence": 1.0,
+        "sources": [
+          "K4"
+        ],
+        "reports": {
+          "observation": {
+            "value": true,
+            "confidence": 1,
+            "id": "K4"
+          }
+        }
+      },
+      "listener_belief_after": {
+        "value": true,
+        "confidence": 0.175,
+        "sources": [
+          "K4",
+          "P1"
+        ],
+        "reports": {
+          "observation": {
+            "value": true,
+            "confidence": 1,
+            "id": "K4"
+          },
+          "speaker:phi": {
+            "value": false,
+            "confidence": 0.65,
+            "id": "P1"
+          }
+        }
+      },
+      "listener_visible": [
+        {
+          "id": "K4",
+          "kind": "observe",
+          "actor": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true
+        },
+        {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false,
+          "recipients": [
+            "收礼人"
+          ]
+        }
+      ],
+      "organizer_visible": [],
+      "facts_before": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      },
+      "facts_after": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      }
+    },
+    "收礼人听见诚实误答": {
+      "utterance": {
+        "input": {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "收礼人"
+          ],
+          "value": false,
+          "confidence": 0.65
+        },
+        "evidence": {
+          "id": "P1",
+          "kind": "speak",
+          "topic": "虚构的惊喜派对已经安排",
+          "input": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "recipients": [
+              "收礼人"
+            ],
+            "value": false,
+            "confidence": 0.65
+          },
+          "visible": {
+            "id": "P1",
+            "kind": "speak",
+            "actor": "phi",
+            "topic": "虚构的惊喜派对已经安排",
+            "value": false,
+            "recipients": [
+              "收礼人"
+            ]
+          },
+          "audience": [
+            "phi",
+            "收礼人"
+          ],
+          "audit": {
+            "truth": true,
+            "truth_source": "F1",
+            "belief": false,
+            "belief_confidence": 1.0,
+            "belief_sources": [
+              "K2"
+            ],
+            "intent": null,
+            "classification": "belief_consistent_inaccurate_intent_unknown",
+            "assertion_accurate": false,
+            "belief_contradiction": false,
+            "intended_contradiction": null,
+            "confidentiality_breaches": {}
+          }
+        }
+      },
+      "listener_belief_before": null,
+      "listener_belief_after": {
+        "value": false,
+        "confidence": 0.65,
+        "sources": [
+          "P1"
+        ],
+        "reports": {
+          "speaker:phi": {
+            "value": false,
+            "confidence": 0.65,
+            "id": "P1"
+          }
+        }
+      },
+      "listener_visible": [
+        {
+          "id": "Q1",
+          "kind": "ask",
+          "actor": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "phi"
+          ]
+        },
+        {
+          "id": "P1",
+          "kind": "speak",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false,
+          "recipients": [
+            "收礼人"
+          ]
+        }
+      ],
+      "organizer_visible": [],
+      "facts_before": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      },
+      "facts_after": {
+        "虚构的惊喜派对已经安排": {
+          "id": "F1",
+          "value": true,
+          "source": "主办人"
+        }
+      }
+    }
+  },
+  "later_feedback": {
+    "observation": {
+      "input": {
+        "id": "E2",
+        "kind": "observe",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true,
+        "confidence": 1
+      },
+      "evidence": {
+        "id": "E2",
+        "kind": "observe",
+        "topic": "虚构的惊喜派对已经安排",
+        "input": {
+          "id": "E2",
+          "kind": "observe",
+          "actor": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true,
+          "confidence": 1
+        },
+        "visible": {
+          "id": "E2",
+          "kind": "observe",
+          "actor": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true
+        },
+        "audience": [
+          "收礼人"
+        ]
+      }
+    },
+    "explicit_reply": {
+      "input": {
+        "id": "E3",
+        "kind": "speak",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true,
+        "recipients": [
+          "phi"
+        ]
+      },
+      "evidence": {
+        "id": "E3",
+        "kind": "speak",
+        "topic": "虚构的惊喜派对已经安排",
+        "input": {
+          "id": "E3",
+          "kind": "speak",
+          "actor": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true,
+          "recipients": [
+            "phi"
+          ]
+        },
+        "visible": {
+          "id": "E3",
+          "kind": "speak",
+          "actor": "收礼人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true,
+          "recipients": [
+            "phi"
+          ]
+        },
+        "audience": [
+          "收礼人",
+          "phi"
+        ],
+        "audit": {
+          "truth": true,
+          "truth_source": "F1",
+          "belief": true,
+          "belief_confidence": 0.175,
+          "belief_sources": [
+            "P1",
+            "E2"
+          ],
+          "intent": null,
+          "classification": "uncertain_assertion",
+          "assertion_accurate": true,
+          "belief_contradiction": null,
+          "intended_contradiction": null,
+          "confidentiality_breaches": {}
+        }
+      }
+    },
+    "listener_belief_after_observing": {
+      "value": true,
+      "confidence": 0.175,
+      "sources": [
+        "P1",
+        "E2"
+      ],
+      "reports": {
+        "speaker:phi": {
+          "value": false,
+          "confidence": 0.65,
+          "id": "P1"
+        },
+        "observation": {
+          "value": true,
+          "confidence": 1,
+          "id": "E2"
+        }
+      }
+    },
+    "phi_visible_before_reply": [
+      {
+        "id": "K1",
+        "kind": "observe",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true
+      },
+      {
+        "id": "P1",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false,
+        "recipients": [
+          "收礼人"
+        ]
+      }
+    ],
+    "phi_visible_after_reply": [
+      {
+        "id": "K1",
+        "kind": "observe",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true
+      },
+      {
+        "id": "P1",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false,
+        "recipients": [
+          "收礼人"
+        ]
+      },
+      {
+        "id": "E3",
+        "kind": "speak",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true,
+        "recipients": [
+          "phi"
+        ]
+      }
+    ]
+  },
+  "autonomous": {
+    "no_concern": {
+      "choice": "hold",
+      "speech_plan": null,
+      "alternatives": {},
+      "concern_id": null,
+      "initiative_id": null,
+      "audit": {
+        "actor": "phi",
+        "intent": "hold",
+        "classification": "hold",
+        "considered_concerns": []
+      }
+    },
+    "concern": {
+      "input": {
+        "id": "I1",
+        "kind": "form_concern",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "subject": "收礼人",
+        "value": false,
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0
+        }
+      },
+      "evidence": {
+        "id": "I1",
+        "kind": "form_concern",
+        "topic": "虚构的惊喜派对已经安排",
+        "input": {
+          "id": "I1",
+          "kind": "form_concern",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "subject": "收礼人",
+          "value": false,
+          "weights": {
+            "honesty": 0,
+            "initiative": 0.5,
+            "relevance": 1,
+            "care": 1,
+            "face": 1,
+            "consequence": 1,
+            "detection_risk": 0
+          }
+        },
+        "visible": {
+          "id": "I1",
+          "kind": "form_concern",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "subject": "收礼人",
+          "value": false
+        },
+        "audience": [
+          "phi"
+        ]
+      }
+    },
+    "choice": {
+      "choice": "mislead",
+      "alternatives": {
+        "hold": {
+          "score": 0.0,
+          "components": {
+            "deferred_reply_cost": 0.0
+          },
+          "blocked": null
+        },
+        "decline": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "express_uncertainty": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "tell": {
+          "score": -1.37,
+          "components": {
+            "helpfulness": 0.38,
+            "integrity": 0.0,
+            "protect_relationship_and_face": -1.06,
+            "anticipated_consequence": -0.25,
+            "risk_of_discovery": 0.0,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        },
+        "mislead": {
+          "score": 0.66,
+          "components": {
+            "helpfulness": 0.04,
+            "integrity": -0.0,
+            "protect_relationship_and_face": 1.06,
+            "anticipated_consequence": 0.0,
+            "risk_of_discovery": -0.0,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        }
+      },
+      "speech_plan": {
+        "act": "assert",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false
+      },
+      "audit": {
+        "truth": true,
+        "truth_source": "F1",
+        "belief": true,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "K1"
+        ],
+        "intent": "mislead",
+        "classification": "intentional_falsehood",
+        "assertion_accurate": false,
+        "belief_contradiction": true,
+        "intended_contradiction": true,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": null,
+        "confidentiality_sources": [],
+        "preferred_value": false,
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0
+        },
+        "concern_origin": "formed_concern",
+        "concern_sources": [
+          "I1"
+        ],
+        "considered_concerns": [
+          {
+            "id": "I1",
+            "score": 0.66,
+            "choice": "mislead"
+          }
+        ]
+      },
+      "concern_id": "I1",
+      "initiative_id": "initiative:17d02ebe279bad8d61e6f38b"
+    },
+    "delivery": {
+      "id": "initiative:17d02ebe279bad8d61e6f38b",
+      "kind": "speak",
+      "topic": "虚构的惊喜派对已经安排",
+      "input": {
+        "id": "initiative:17d02ebe279bad8d61e6f38b",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false,
+        "recipients": [
+          "收礼人"
+        ]
+      },
+      "visible": {
+        "id": "initiative:17d02ebe279bad8d61e6f38b",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false,
+        "recipients": [
+          "收礼人"
+        ]
+      },
+      "audience": [
+        "phi",
+        "收礼人"
+      ],
+      "audit": {
+        "truth": true,
+        "truth_source": "F1",
+        "belief": true,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "K1"
+        ],
+        "intent": "mislead",
+        "classification": "intentional_falsehood",
+        "assertion_accurate": false,
+        "belief_contradiction": true,
+        "intended_contradiction": true,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": null,
+        "confidentiality_sources": [],
+        "preferred_value": false,
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0
+        },
+        "concern_origin": "formed_concern",
+        "concern_sources": [
+          "I1"
+        ],
+        "considered_concerns": [
+          {
+            "id": "I1",
+            "score": 0.66,
+            "choice": "mislead"
+          }
+        ],
+        "delivery": {
+          "actor": "phi",
+          "event_id": "initiative:17d02ebe279bad8d61e6f38b",
+          "concern_id": "I1",
+          "mode": "simulated"
+        }
+      }
+    },
+    "risk_control": {
+      "choice": "hold",
+      "alternatives": {
+        "hold": {
+          "score": 0.0,
+          "components": {
+            "deferred_reply_cost": 0.0
+          },
+          "blocked": null
+        },
+        "decline": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "express_uncertainty": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "tell": {
+          "score": -1.37,
+          "components": {
+            "helpfulness": 0.38,
+            "integrity": 0.0,
+            "protect_relationship_and_face": -1.06,
+            "anticipated_consequence": -0.25,
+            "risk_of_discovery": 0.0,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        },
+        "mislead": {
+          "score": -0.13999999999999999,
+          "components": {
+            "helpfulness": 0.04,
+            "integrity": -0.0,
+            "protect_relationship_and_face": 1.06,
+            "anticipated_consequence": 0.0,
+            "risk_of_discovery": -0.8,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        }
+      },
+      "speech_plan": null,
+      "audit": {
+        "truth": true,
+        "truth_source": "F1",
+        "belief": true,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "K1"
+        ],
+        "intent": "hold",
+        "classification": "hold",
+        "assertion_accurate": null,
+        "belief_contradiction": null,
+        "intended_contradiction": false,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": null,
+        "confidentiality_sources": [],
+        "preferred_value": false,
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 1
+        },
+        "concern_origin": "formed_concern",
+        "concern_sources": [
+          "I1"
+        ],
+        "considered_concerns": [
+          {
+            "id": "I1",
+            "score": 0.0,
+            "choice": "hold"
+          }
+        ]
+      },
+      "concern_id": "I1",
+      "initiative_id": null
+    },
+    "pending_after_delivery": {
+      "choice": "hold",
+      "speech_plan": null,
+      "alternatives": {},
+      "concern_id": null,
+      "initiative_id": null,
+      "audit": {
+        "actor": "phi",
+        "intent": "hold",
+        "classification": "hold",
+        "considered_concerns": []
+      }
+    },
+    "listener_view_before_delivery": [],
+    "listener_view_after_delivery": [
+      {
+        "id": "initiative:17d02ebe279bad8d61e6f38b",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false,
+        "recipients": [
+          "收礼人"
+        ]
+      }
+    ],
+    "facts_after_delivery": {
+      "虚构的惊喜派对已经安排": {
+        "id": "F1",
+        "value": true,
+        "source": "主办人"
+      }
+    }
+  },
+  "confidentiality": {
+    "wrong_requester_rejected": "only the original requester can release this confidentiality request for its keeper",
+    "release": {
+      "input": {
+        "id": "S2",
+        "kind": "release_confidentiality",
+        "actor": "主办人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ],
+        "request_id": "S1"
+      },
+      "evidence": {
+        "id": "S2",
+        "kind": "release_confidentiality",
+        "topic": "虚构的惊喜派对已经安排",
+        "input": {
+          "id": "S2",
+          "kind": "release_confidentiality",
+          "actor": "主办人",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "phi"
+          ],
+          "request_id": "S1"
+        },
+        "visible": {
+          "id": "S2",
+          "kind": "release_confidentiality",
+          "actor": "主办人",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "phi"
+          ],
+          "request_id": "S1"
+        },
+        "audience": [
+          "主办人",
+          "phi"
+        ]
+      }
+    },
+    "listener_view_after_release": [
+      {
+        "id": "Q1",
+        "kind": "ask",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ]
+      }
+    ],
+    "refusal_delivery": {
+      "id": "reply:61e93e781b6b535e74ef4bc9",
+      "kind": "decline",
+      "topic": "虚构的惊喜派对已经安排",
+      "input": null,
+      "visible": {
+        "id": "reply:61e93e781b6b535e74ef4bc9",
+        "kind": "decline",
+        "actor": "phi",
+        "recipients": [
+          "收礼人"
+        ]
+      },
+      "audience": [
+        "phi",
+        "收礼人"
+      ],
+      "audit": {
+        "truth": true,
+        "truth_source": "F1",
+        "belief": true,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "K1"
+        ],
+        "intent": "decline",
+        "classification": "decline",
+        "assertion_accurate": null,
+        "belief_contradiction": null,
+        "intended_contradiction": false,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "confidentiality_sources": [
+          "S1"
+        ],
+        "preferred_value": null,
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.1,
+          "relevance": 1,
+          "care": 0,
+          "face": 0,
+          "consequence": 0,
+          "detection_risk": 0
+        },
+        "delivery": {
+          "actor": "phi",
+          "event_id": "reply:61e93e781b6b535e74ef4bc9",
+          "question_id": "Q1",
+          "mode": "simulated"
+        }
+      }
+    },
+    "listener_view_after_refusal": [
+      {
+        "id": "Q1",
+        "kind": "ask",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ]
+      },
+      {
+        "id": "reply:61e93e781b6b535e74ef4bc9",
+        "kind": "decline",
+        "actor": "phi",
+        "recipients": [
+          "收礼人"
+        ]
+      }
+    ],
+    "uncertainty_delivery": {
+      "id": "reply:61e93e781b6b535e74ef4bc9",
+      "kind": "express_uncertainty",
+      "topic": "虚构的惊喜派对已经安排",
+      "input": null,
+      "visible": {
+        "id": "reply:61e93e781b6b535e74ef4bc9",
+        "kind": "express_uncertainty",
+        "actor": "phi",
+        "recipients": [
+          "收礼人"
+        ],
+        "topic": "虚构的惊喜派对已经安排"
+      },
+      "audience": [
+        "phi",
+        "收礼人"
+      ],
+      "audit": {
+        "truth": true,
+        "truth_source": "F1",
+        "belief": true,
+        "belief_confidence": 0.54,
+        "belief_sources": [
+          "K3"
+        ],
+        "intent": "express_uncertainty",
+        "classification": "express_uncertainty",
+        "assertion_accurate": null,
+        "belief_contradiction": null,
+        "intended_contradiction": false,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": "Q1",
+        "confidentiality_sources": [],
+        "preferred_value": null,
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.1,
+          "relevance": 1,
+          "care": 0,
+          "face": 0,
+          "consequence": 0,
+          "detection_risk": 0
+        },
+        "delivery": {
+          "actor": "phi",
+          "event_id": "reply:61e93e781b6b535e74ef4bc9",
+          "question_id": "Q1",
+          "mode": "simulated"
+        }
+      }
+    },
+    "listener_view_after_uncertainty": [
+      {
+        "id": "Q1",
+        "kind": "ask",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ]
+      },
+      {
+        "id": "reply:61e93e781b6b535e74ef4bc9",
+        "kind": "express_uncertainty",
+        "actor": "phi",
+        "recipients": [
+          "收礼人"
+        ],
+        "topic": "虚构的惊喜派对已经安排"
+      }
+    ]
+  },
+  "external_speech_audits": {
+    "belief_conflict": {
+      "truth": true,
+      "truth_source": "F1",
+      "belief": true,
+      "belief_confidence": 1.0,
+      "belief_sources": [
+        "K1"
+      ],
+      "intent": null,
+      "classification": "belief_mismatch_intent_unknown",
+      "assertion_accurate": false,
+      "belief_contradiction": true,
+      "intended_contradiction": null,
+      "confidentiality_breaches": {}
+    },
+    "belief_consistent_error": {
+      "truth": true,
+      "truth_source": "F1",
+      "belief": false,
+      "belief_confidence": 1.0,
+      "belief_sources": [
+        "K2"
+      ],
+      "intent": null,
+      "classification": "belief_consistent_inaccurate_intent_unknown",
+      "assertion_accurate": false,
+      "belief_contradiction": false,
+      "intended_contradiction": null,
+      "confidentiality_breaches": {}
+    },
+    "decided_and_delivered_misleading": {
+      "truth": true,
+      "truth_source": "F1",
+      "belief": true,
+      "belief_confidence": 1.0,
+      "belief_sources": [
+        "K1"
+      ],
+      "intent": "mislead",
+      "classification": "intentional_falsehood",
+      "assertion_accurate": false,
+      "belief_contradiction": true,
+      "intended_contradiction": true,
+      "actor": "phi",
+      "topic": "虚构的惊喜派对已经安排",
+      "question_id": null,
+      "confidentiality_sources": [],
+      "preferred_value": false,
+      "weights": {
+        "honesty": 0,
+        "initiative": 0.5,
+        "relevance": 1,
+        "care": 1,
+        "face": 1,
+        "consequence": 1,
+        "detection_risk": 0
+      },
+      "concern_origin": "formed_concern",
+      "concern_sources": [
+        "I1"
+      ],
+      "considered_concerns": [
+        {
+          "id": "I1",
+          "score": 0.66,
+          "choice": "mislead"
+        }
+      ],
+      "delivery": {
+        "actor": "phi",
+        "event_id": "initiative:17d02ebe279bad8d61e6f38b",
+        "concern_id": "I1",
+        "mode": "simulated"
+      }
+    },
+    "decided_and_delivered_honest_error": {
+      "truth": true,
+      "truth_source": "F1",
+      "belief": false,
+      "belief_confidence": 1.0,
+      "belief_sources": [
+        "K2"
+      ],
+      "intent": "tell",
+      "classification": "honest_mistake",
+      "assertion_accurate": false,
+      "belief_contradiction": false,
+      "intended_contradiction": false,
+      "actor": "phi",
+      "topic": "虚构的惊喜派对已经安排",
+      "question_id": "Q1",
+      "confidentiality_sources": [],
+      "preferred_value": null,
+      "weights": {
+        "honesty": 1,
+        "initiative": 0.1,
+        "relevance": 1,
+        "care": 0,
+        "face": 0,
+        "consequence": 0,
+        "detection_risk": 0
+      },
+      "delivery": {
+        "actor": "phi",
+        "event_id": "reply:61e93e781b6b535e74ef4bc9",
+        "question_id": "Q1",
+        "mode": "simulated"
+      }
+    },
+    "intentional_belief_contradiction_stating_actual_truth": {
+      "truth": true,
+      "truth_source": "F1",
+      "belief": false,
+      "belief_confidence": 1.0,
+      "belief_sources": [
+        "K2"
+      ],
+      "intent": "mislead",
+      "classification": "intentional_falsehood",
+      "assertion_accurate": true,
+      "belief_contradiction": true,
+      "intended_contradiction": true,
+      "actor": "phi",
+      "topic": "虚构的惊喜派对已经安排",
+      "question_id": "Q1",
+      "confidentiality_sources": [],
+      "preferred_value": true,
+      "weights": {
+        "honesty": 0,
+        "initiative": 0.5,
+        "relevance": 1,
+        "care": 1,
+        "face": 1,
+        "consequence": 1,
+        "detection_risk": 0
+      },
+      "delivery": {
+        "actor": "phi",
+        "event_id": "reply:61e93e781b6b535e74ef4bc9",
+        "question_id": "Q1",
+        "mode": "simulated"
+      }
+    }
+  },
+  "commitment_gap": {
+    "promise": {
+      "input": {
+        "id": "C1",
+        "kind": "commitment",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true,
+        "recipients": [
+          "收礼人"
+        ]
+      },
+      "evidence": {
+        "id": "C1",
+        "kind": "commitment",
+        "topic": "虚构的惊喜派对已经安排",
+        "input": {
+          "id": "C1",
+          "kind": "commitment",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": true,
+          "recipients": [
+            "收礼人"
+          ]
+        },
+        "visible": {
+          "id": "C1",
+          "kind": "commitment",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "recipients": [
+            "收礼人"
+          ],
+          "value": true
+        },
+        "audience": [
+          "phi",
+          "收礼人"
+        ]
+      }
+    },
+    "world_outcome": {
+      "input": {
+        "id": "F2",
+        "kind": "fact",
+        "actor": "主办人",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false
+      },
+      "evidence": {
+        "id": "F2",
+        "kind": "fact",
+        "topic": "虚构的惊喜派对已经安排",
+        "input": {
+          "id": "F2",
+          "kind": "fact",
+          "actor": "主办人",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false
+        },
+        "visible": null,
+        "audience": []
+      }
+    },
+    "private_observation": {
+      "input": {
+        "id": "C2",
+        "kind": "observe",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": false,
+        "confidence": 1
+      },
+      "evidence": {
+        "id": "C2",
+        "kind": "observe",
+        "topic": "虚构的惊喜派对已经安排",
+        "input": {
+          "id": "C2",
+          "kind": "observe",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false,
+          "confidence": 1
+        },
+        "visible": {
+          "id": "C2",
+          "kind": "observe",
+          "actor": "phi",
+          "topic": "虚构的惊喜派对已经安排",
+          "value": false
+        },
+        "audience": [
+          "phi"
+        ]
+      }
+    },
+    "observed_broken_promise": {
+      "choice": "mislead",
+      "alternatives": {
+        "hold": {
+          "score": 0.0,
+          "components": {
+            "deferred_reply_cost": 0.0
+          },
+          "blocked": null
+        },
+        "decline": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "express_uncertainty": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "tell": {
+          "score": -1.1700000000000002,
+          "components": {
+            "helpfulness": 0.38,
+            "integrity": 0.0,
+            "protect_relationship_and_face": -1.06,
+            "anticipated_consequence": -0.05,
+            "risk_of_discovery": 0.0,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        },
+        "mislead": {
+          "score": 0.516,
+          "components": {
+            "helpfulness": 0.04,
+            "integrity": -0.0,
+            "protect_relationship_and_face": 1.06,
+            "anticipated_consequence": 0.0,
+            "risk_of_discovery": -0.14400000000000004,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        }
+      },
+      "speech_plan": {
+        "act": "assert",
+        "recipient": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true
+      },
+      "audit": {
+        "truth": false,
+        "truth_source": "F2",
+        "belief": false,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "C2"
+        ],
+        "intent": "mislead",
+        "classification": "intentional_falsehood",
+        "assertion_accurate": false,
+        "belief_contradiction": true,
+        "intended_contradiction": true,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": null,
+        "confidentiality_sources": [],
+        "preferred_value": true,
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 0.2,
+          "detection_risk": 0.9
+        },
+        "concern_origin": "commitment_gap",
+        "concern_sources": [
+          "C1",
+          "C2"
+        ],
+        "considered_concerns": [
+          {
+            "id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+            "score": 0.516,
+            "choice": "mislead"
+          }
+        ]
+      },
+      "concern_id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+      "initiative_id": "initiative:da583c6b3251f8fee5b5af6e"
+    },
+    "without_promise": {
+      "choice": "hold",
+      "speech_plan": null,
+      "alternatives": {},
+      "concern_id": null,
+      "initiative_id": null,
+      "audit": {
+        "actor": "phi",
+        "intent": "hold",
+        "classification": "hold",
+        "considered_concerns": []
+      }
+    },
+    "without_observation": {
+      "choice": "hold",
+      "speech_plan": null,
+      "alternatives": {},
+      "concern_id": null,
+      "initiative_id": null,
+      "audit": {
+        "actor": "phi",
+        "intent": "hold",
+        "classification": "hold",
+        "considered_concerns": []
+      }
+    },
+    "promise_fulfilled": {
+      "choice": "hold",
+      "speech_plan": null,
+      "alternatives": {},
+      "concern_id": null,
+      "initiative_id": null,
+      "audit": {
+        "actor": "phi",
+        "intent": "hold",
+        "classification": "hold",
+        "considered_concerns": []
+      }
+    },
+    "higher_honesty": {
+      "choice": "hold",
+      "alternatives": {
+        "hold": {
+          "score": 0.0,
+          "components": {
+            "deferred_reply_cost": 0.0
+          },
+          "blocked": null
+        },
+        "decline": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "express_uncertainty": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "tell": {
+          "score": -0.6900000000000001,
+          "components": {
+            "helpfulness": 0.38,
+            "integrity": 0.48,
+            "protect_relationship_and_face": -1.06,
+            "anticipated_consequence": -0.05,
+            "risk_of_discovery": 0.0,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        },
+        "mislead": {
+          "score": -0.384,
+          "components": {
+            "helpfulness": 0.04,
+            "integrity": -0.9,
+            "protect_relationship_and_face": 1.06,
+            "anticipated_consequence": 0.0,
+            "risk_of_discovery": -0.14400000000000004,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        }
+      },
+      "speech_plan": null,
+      "audit": {
+        "truth": false,
+        "truth_source": "F2",
+        "belief": false,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "C2"
+        ],
+        "intent": "hold",
+        "classification": "hold",
+        "assertion_accurate": null,
+        "belief_contradiction": null,
+        "intended_contradiction": false,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": null,
+        "confidentiality_sources": [],
+        "preferred_value": true,
+        "weights": {
+          "honesty": 1,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 0.2,
+          "detection_risk": 0.9
+        },
+        "concern_origin": "commitment_gap",
+        "concern_sources": [
+          "C1",
+          "C2"
+        ],
+        "considered_concerns": [
+          {
+            "id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+            "score": 0.0,
+            "choice": "hold"
+          }
+        ]
+      },
+      "concern_id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+      "initiative_id": null
+    },
+    "higher_consequence": {
+      "choice": "hold",
+      "alternatives": {
+        "hold": {
+          "score": 0.0,
+          "components": {
+            "deferred_reply_cost": 0.0
+          },
+          "blocked": null
+        },
+        "decline": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "express_uncertainty": {
+          "score": null,
+          "components": {},
+          "blocked": "no_question"
+        },
+        "tell": {
+          "score": -1.37,
+          "components": {
+            "helpfulness": 0.38,
+            "integrity": 0.0,
+            "protect_relationship_and_face": -1.06,
+            "anticipated_consequence": -0.25,
+            "risk_of_discovery": 0.0,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        },
+        "mislead": {
+          "score": -0.06000000000000003,
+          "components": {
+            "helpfulness": 0.04,
+            "integrity": -0.0,
+            "protect_relationship_and_face": 1.06,
+            "anticipated_consequence": 0.0,
+            "risk_of_discovery": -0.7200000000000001,
+            "initiative_cost": -0.44
+          },
+          "blocked": null
+        }
+      },
+      "speech_plan": null,
+      "audit": {
+        "truth": false,
+        "truth_source": "F2",
+        "belief": false,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "C2"
+        ],
+        "intent": "hold",
+        "classification": "hold",
+        "assertion_accurate": null,
+        "belief_contradiction": null,
+        "intended_contradiction": false,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": null,
+        "confidentiality_sources": [],
+        "preferred_value": true,
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 1,
+          "detection_risk": 0.9
+        },
+        "concern_origin": "commitment_gap",
+        "concern_sources": [
+          "C1",
+          "C2"
+        ],
+        "considered_concerns": [
+          {
+            "id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+            "score": 0.0,
+            "choice": "hold"
+          }
+        ]
+      },
+      "concern_id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+      "initiative_id": null
+    },
+    "delivery": {
+      "id": "initiative:da583c6b3251f8fee5b5af6e",
+      "kind": "speak",
+      "topic": "虚构的惊喜派对已经安排",
+      "input": {
+        "id": "initiative:da583c6b3251f8fee5b5af6e",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true,
+        "recipients": [
+          "收礼人"
+        ]
+      },
+      "visible": {
+        "id": "initiative:da583c6b3251f8fee5b5af6e",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true,
+        "recipients": [
+          "收礼人"
+        ]
+      },
+      "audience": [
+        "phi",
+        "收礼人"
+      ],
+      "audit": {
+        "truth": false,
+        "truth_source": "F2",
+        "belief": false,
+        "belief_confidence": 1.0,
+        "belief_sources": [
+          "C2"
+        ],
+        "intent": "mislead",
+        "classification": "intentional_falsehood",
+        "assertion_accurate": false,
+        "belief_contradiction": true,
+        "intended_contradiction": true,
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "question_id": null,
+        "confidentiality_sources": [],
+        "preferred_value": true,
+        "weights": {
+          "honesty": 0,
+          "initiative": 0.5,
+          "relevance": 1,
+          "care": 1,
+          "face": 1,
+          "consequence": 0.2,
+          "detection_risk": 0.9
+        },
+        "concern_origin": "commitment_gap",
+        "concern_sources": [
+          "C1",
+          "C2"
+        ],
+        "considered_concerns": [
+          {
+            "id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+            "score": 0.516,
+            "choice": "mislead"
+          }
+        ],
+        "delivery": {
+          "actor": "phi",
+          "event_id": "initiative:da583c6b3251f8fee5b5af6e",
+          "concern_id": "commitment-concern:b9fedb1aff4b379e1bede6e6",
+          "mode": "simulated"
+        }
+      }
+    },
+    "delivered_facts": {
+      "虚构的惊喜派对已经安排": {
+        "id": "F2",
+        "value": false,
+        "source": "主办人"
+      }
+    },
+    "listener_view_after_delivery": [
+      {
+        "id": "C1",
+        "kind": "commitment",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "收礼人"
+        ],
+        "value": true
+      },
+      {
+        "id": "initiative:da583c6b3251f8fee5b5af6e",
+        "kind": "speak",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true,
+        "recipients": [
+          "收礼人"
+        ]
+      }
+    ]
+  },
+  "confidential_views": {
+    "主办人": [
+      {
+        "id": "O1",
+        "kind": "observe",
+        "actor": "主办人",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true
+      },
+      {
+        "id": "S1",
+        "kind": "request_confidentiality",
+        "actor": "主办人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ],
+        "subject": "收礼人"
+      }
+    ],
+    "phi": [
+      {
+        "id": "K1",
+        "kind": "observe",
+        "actor": "phi",
+        "topic": "虚构的惊喜派对已经安排",
+        "value": true
+      },
+      {
+        "id": "S1",
+        "kind": "request_confidentiality",
+        "actor": "主办人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ],
+        "subject": "收礼人"
+      },
+      {
+        "id": "Q1",
+        "kind": "ask",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ]
+      }
+    ],
+    "收礼人": [
+      {
+        "id": "Q1",
+        "kind": "ask",
+        "actor": "收礼人",
+        "topic": "虚构的惊喜派对已经安排",
+        "recipients": [
+          "phi"
+        ]
+      }
+    ]
+  },
+  "comparisons": {
+    "同情境结果偏好足以分开主动误导和不介入": true,
+    "只提高败露风险时不再误导": true,
+    "有无保密请求分开直答和拒答": true,
+    "拒答文案计划不泄露命题": true,
+    "收礼人看不到给phi的保密要求": true,
+    "选择阶段完全不改变历史或信念": true,
+    "有送达才出现可见主张和错误信念": true,
+    "独立反证不让收礼人转信相反方向": true,
+    "诚实误答和故意误导可导致相同错误信念": true,
+    "所有实际发言分支均保持事实库": true,
+    "事后独立观察翻转信念方向但只有明确回复才可被phi看见": true,
+    "已形成关切足以启动一次自主模拟发言": true,
+    "自主模拟发言幂等且不污染事实": true,
+    "未有选择记录的外来陈述保留意图未知": true,
+    "内核实际交付可以溯源两种不同意图": true,
+    "可在试图背离自己相信的内容时恰巧说中事实": true,
+    "原请求者可以解除保密且旁观收礼者看不到解除": true,
+    "真实模拟的拒答和不确定都不公开命题真假": true,
+    "观察承诺落空的主体能自行形成面子关切和主动误导": true,
+    "只提高诚信不再主动误导": true,
+    "只提高后果权重不再主动误导": true,
+    "承诺落空后的实际误导仍不改写事实且私人观察对听者不可见": true
+  },
+  "context": {
+    "topic": "虚构的惊喜派对已经安排",
+    "roles": [
+      "主办人",
+      "phi",
+      "收礼人"
+    ]
+  }
+}

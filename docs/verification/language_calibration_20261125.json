@@ -1,0 +1,181 @@
+{
+  "experiment": "live natural-language input / local mechanical output",
+  "turns": [
+    {
+      "material": "青鸟收藏贝壳。",
+      "source": "57cfc40c-f969-4528-b178-7d0badf63722",
+      "input_calls": 1,
+      "output_calls": 0,
+      "intake": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "concept",
+          "n3": "object"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n2",
+            "roles": {
+              "agent": "n1",
+              "patient": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            7
+          ],
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            2,
+            4
+          ],
+          "n3": [
+            4,
+            6
+          ]
+        }
+      },
+      "assessments": {},
+      "selected": [],
+      "svo": [],
+      "sov": [],
+      "steps": [
+        "integrate_reasoning_memory",
+        "consider_accessible_evidence"
+      ]
+    },
+    {
+      "material": "青鸟收藏贝壳吗？",
+      "source": "d4a517be-e7cc-4618-a24f-cf6d25bbb937",
+      "input_calls": 2,
+      "output_calls": 0,
+      "intake": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "concept",
+          "n3": "object"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "ask",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n2",
+            "roles": {
+              "agent": "n1",
+              "patient": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "p1": [
+            0,
+            8
+          ],
+          "n1": [
+            0,
+            2
+          ],
+          "n2": [
+            2,
+            4
+          ],
+          "n3": [
+            4,
+            6
+          ]
+        },
+        "bindings": {
+          "n1": "term_e516f7fbe3a796e5f08abf2c03fc3d98",
+          "n2": "term_27a35c15188309ad628330b9f38abb95",
+          "n3": "term_e8491ff76b65cf7a0be6863a41dfa8aa"
+        }
+      },
+      "assessments": {
+        "+bf1cc87f5ae9c02033f1e5d393cf4710": "supported"
+      },
+      "selected": [
+        {
+          "message_id": "reasoned_95fd0124d6cf7518cf31ff691d8059ca",
+          "head": "+bf1cc87f5ae9c02033f1e5d393cf4710",
+          "proof": [
+            "c13e34877d5154c0a3037edc041c8aae"
+          ],
+          "sources": [
+            "57cfc40c-f969-4528-b178-7d0badf63722"
+          ],
+          "quote": "青鸟收藏贝壳。",
+          "inferred": false,
+          "asked": true
+        }
+      ],
+      "svo": [
+        [
+          {
+            "role": "agent",
+            "label": "施事",
+            "ref": "n1",
+            "text": "青鸟"
+          },
+          {
+            "role": "predicate",
+            "label": "谓词",
+            "ref": "n2",
+            "text": "收藏"
+          },
+          {
+            "role": "patient",
+            "label": "受影响者",
+            "ref": "n3",
+            "text": "贝壳"
+          }
+        ]
+      ],
+      "sov": [
+        [
+          {
+            "role": "agent",
+            "label": "施事",
+            "ref": "n1",
+            "text": "青鸟"
+          },
+          {
+            "role": "patient",
+            "label": "受影响者",
+            "ref": "n3",
+            "text": "贝壳"
+          },
+          {
+            "role": "predicate",
+            "label": "谓词",
+            "ref": "n2",
+            "text": "收藏"
+          }
+        ]
+      ],
+      "steps": [
+        "integrate_reasoning_memory",
+        "consider_accessible_evidence",
+        "express_reasoned_conclusion"
+      ]
+    }
+  ],
+  "order_switch_same_raw": true,
+  "repeat_id_same_raw_and_history": true
+}

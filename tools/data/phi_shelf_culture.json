@@ -1,0 +1,136 @@
+{
+  "cards": [
+    {
+      "id": "music-string-1",
+      "batch": 1,
+      "topic": "音乐声学",
+      "title": "弦长、张力与音高",
+      "source_title": "UNSW Music Acoustics — Strings, standing waves and harmonics",
+      "url": "https://phys.unsw.edu.au/jw/strings.html",
+      "units": [
+        {
+          "subject": "张力和线密度固定的理想弦",
+          "predicate": "会因自由振动弦段缩短而提高",
+          "object": "基频",
+          "text": "张力和线密度固定的理想弦会因自由振动弦段缩短而提高基频。"
+        },
+        {
+          "subject": "自由振动弦长和线密度固定的理想弦",
+          "predicate": "会因张力增大而提高",
+          "object": "基频",
+          "text": "自由振动弦长和线密度固定的理想弦会因张力增大而提高基频。"
+        }
+      ]
+    },
+    {
+      "id": "music-string-2",
+      "batch": 2,
+      "topic": "音乐声学",
+      "title": "驻波如何排出谐波",
+      "source_title": "UNSW Music Acoustics — Strings, standing waves and harmonics",
+      "url": "https://phys.unsw.edu.au/jw/strings.html",
+      "units": [
+        {
+          "subject": "两端固定的均匀理想弦的基频振动模式的波长",
+          "predicate": "等于",
+          "object": "振动弦长的两倍",
+          "text": "两端固定的均匀理想弦的基频振动模式的波长等于振动弦长的两倍。"
+        },
+        {
+          "subject": "两端固定、均匀且完全柔软的理想弦上第 n 个振动模式的频率",
+          "predicate": "等于",
+          "object": "基频的 n 倍",
+          "text": "两端固定、均匀且完全柔软的理想弦上第 n 个振动模式的频率等于基频的 n 倍。"
+        }
+      ]
+    },
+    {
+      "id": "music-string-3",
+      "batch": 3,
+      "topic": "音乐声学",
+      "title": "钢琴为什么拉宽八度",
+      "source_title": "UNSW Music Acoustics — Acoustics FAQ",
+      "url": "https://newt.phys.unsw.edu.au/jw/musFAQ.html",
+      "units": [
+        {
+          "subject": "受击钢琴弦的第二共振频率",
+          "predicate": "通常因弦的弯曲刚度而略高于",
+          "object": "该弦基频的两倍",
+          "text": "受击钢琴弦的第二共振频率通常因弦的弯曲刚度而略高于该弦基频的两倍。"
+        },
+        {
+          "subject": "为减弱八度拍音的钢琴调律",
+          "predicate": "通常对齐",
+          "object": "高音的基频与低八度音的第二分音频率",
+          "text": "为减弱八度拍音的钢琴调律通常对齐高音的基频与低八度音的第二分音频率。"
+        }
+      ]
+    },
+    {
+      "id": "printmaking-1",
+      "batch": 1,
+      "topic": "印刷与版画",
+      "title": "木刻的凸面怎样印出图形",
+      "source_title": "The Metropolitan Museum of Art — Woodcut",
+      "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut",
+      "units": [
+        {
+          "subject": "木刻版上保留下来的凸面",
+          "predicate": "承载",
+          "object": "转印到纸上的油墨",
+          "text": "木刻版上保留下来的凸面承载转印到纸上的油墨。"
+        },
+        {
+          "subject": "木版直接转印在纸上的图形",
+          "predicate": "呈现",
+          "object": "原版图形的镜像",
+          "text": "木版直接转印在纸上的图形呈现原版图形的镜像。"
+        }
+      ]
+    },
+    {
+      "id": "printmaking-2",
+      "batch": 2,
+      "topic": "印刷与版画",
+      "title": "雕版凹槽怎样把墨交给纸",
+      "source_title": "The Metropolitan Museum of Art — Engraving",
+      "url": "https://www.metmuseum.org/fr/perspectives/materials-and-techniques-printmaking-engraving",
+      "units": [
+        {
+          "subject": "擦去金属雕版版面多余油墨后的凹槽",
+          "predicate": "保留",
+          "object": "用于印线的油墨",
+          "text": "擦去金属雕版版面多余油墨后的凹槽保留用于印线的油墨。"
+        },
+        {
+          "subject": "滚筒印刷机在凹版印刷时施加的压力",
+          "predicate": "使",
+          "object": "湿润的纸进入金属雕版的刻线",
+          "text": "滚筒印刷机在凹版印刷时施加的压力使湿润的纸进入金属雕版的刻线。"
+        }
+      ]
+    },
+    {
+      "id": "printmaking-3",
+      "batch": 3,
+      "topic": "印刷与版画",
+      "title": "平整石版靠什么分开图文与留白",
+      "source_title": "The Metropolitan Museum of Art — Lithograph",
+      "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-lithograph",
+      "units": [
+        {
+          "subject": "传统石版印刷滚涂的油性墨",
+          "predicate": "附着在",
+          "object": "处理过的石版上带油脂的图像区域",
+          "text": "传统石版印刷滚涂的油性墨附着在处理过的石版上带油脂的图像区域。"
+        },
+        {
+          "subject": "传统石版上经处理并润湿的空白区域",
+          "predicate": "排斥",
+          "object": "滚筒施加的油性墨",
+          "text": "传统石版上经处理并润湿的空白区域排斥滚筒施加的油性墨。"
+        }
+      ]
+    }
+  ]
+}

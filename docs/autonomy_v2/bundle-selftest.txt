@@ -1,0 +1,20 @@
+test_artifact_escape_is_rejected (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_artifact_escape_is_rejected) ... ok
+test_artifact_tamper_is_detected (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_artifact_tamper_is_detected) ... ok
+test_bare_pass_claim_does_not_pass_report (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_bare_pass_claim_does_not_pass_report) ... ok
+test_cannot_lower_soak_gate_or_overwrite_existing_run (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_cannot_lower_soak_gate_or_overwrite_existing_run) ... ok
+test_dangling_and_cyclic_parentage_are_rejected (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_dangling_and_cyclic_parentage_are_rejected) ... ok
+test_empty_evidence_and_not_run_results_never_pass (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_empty_evidence_and_not_run_results_never_pass) ... ok
+test_fixed_data_seed_does_not_make_web_marker_reusable (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_fixed_data_seed_does_not_make_web_marker_reusable) ... ok
+test_fixture_and_frozen_configuration_changes_are_detected (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_fixture_and_frozen_configuration_changes_are_detected) ... ok
+test_fixture_preserves_csv_edge_cases_and_decimal_oracle (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_fixture_preserves_csv_edge_cases_and_decimal_oracle) ... ok
+test_fixture_server_exposes_dynamic_leaf_but_not_oracle (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_fixture_server_exposes_dynamic_leaf_but_not_oracle) ... ok
+test_live_layer_cannot_use_simulated_or_secret_evidence (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_live_layer_cannot_use_simulated_or_secret_evidence) ... ok
+test_plan_has_complete_requirement_mapping (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_plan_has_complete_requirement_mapping) ... ok
+test_preflight_uses_only_read_routes_and_blocks_missing_v2 (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_preflight_uses_only_read_routes_and_blocks_missing_v2) ... ok
+test_quality_report_requires_all_five_seeds (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_quality_report_requires_all_five_seeds) ... ok
+test_short_fake_eight_hour_run_is_rejected (tests.test_autonomy_acceptance_bundle.AcceptanceBundleTests.test_short_fake_eight_hour_run_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.418s
+
+OK

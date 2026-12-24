@@ -1,0 +1,178 @@
+{
+  "materials": [
+    {
+      "text": "如果北窗开着，门帘就会晃动。",
+      "source": "web_d528658316de4a5688b7d9ff15939d9b",
+      "status": "integrated",
+      "error": null
+    },
+    {
+      "text": "北窗开着。",
+      "source": "web_8bf2cd00602b4df88cfb5a93dce6c24a",
+      "status": "integrated",
+      "error": null
+    }
+  ],
+  "immediate_messages": [
+    0,
+    0
+  ],
+  "messages": [
+    {
+      "message_id": "reasoned_722478ca40c459c9a8fef6915d8e4fef",
+      "content": "根据已记录的说法和条件，可以推出「门帘就会晃动」。"
+    }
+  ],
+  "state": {
+    "terms": {
+      "term_f45eadf68e9211d1765ec029c46f075c": {
+        "kind": "object",
+        "label": "北窗",
+        "world": "unspecified",
+        "source": "web_d528658316de4a5688b7d9ff15939d9b"
+      },
+      "term_6c8a83f028976361bdfa90c13c892fde": {
+        "kind": "object",
+        "label": "门帘",
+        "world": "unspecified",
+        "source": "web_d528658316de4a5688b7d9ff15939d9b"
+      },
+      "term_f48e283271fddaaf28c7ed084d4835b0": {
+        "kind": "concept",
+        "label": "如果",
+        "world": "unspecified",
+        "source": "web_d528658316de4a5688b7d9ff15939d9b"
+      },
+      "term_3cf2f491d76e8c76e63099124047a85c": {
+        "kind": "concept",
+        "label": "开着",
+        "world": "unspecified",
+        "source": "web_d528658316de4a5688b7d9ff15939d9b",
+        "roles_seen": [
+          {
+            "patient": "term_f45eadf68e9211d1765ec029c46f075c"
+          }
+        ]
+      },
+      "term_ebc4deefd452faffaa314938aa573f3b": {
+        "kind": "concept",
+        "label": "晃动",
+        "world": "unspecified",
+        "source": "web_d528658316de4a5688b7d9ff15939d9b",
+        "roles_seen": [
+          {
+            "patient": "term_6c8a83f028976361bdfa90c13c892fde"
+          }
+        ]
+      }
+    },
+    "memories": {
+      "a71889f1c91375128cfc8289e32e89a9": {
+        "body": [
+          "+2c37048199dc9501996994b081a362e5"
+        ],
+        "head": "+90e415572067cef3410b28ecac82983b",
+        "cues": [
+          "term_6c8a83f028976361bdfa90c13c892fde",
+          "term_f45eadf68e9211d1765ec029c46f075c"
+        ],
+        "term_refs": [
+          "term_3cf2f491d76e8c76e63099124047a85c",
+          "term_6c8a83f028976361bdfa90c13c892fde",
+          "term_ebc4deefd452faffaa314938aa573f3b",
+          "term_f45eadf68e9211d1765ec029c46f075c"
+        ],
+        "quote": "门帘就会晃动",
+        "world": "unspecified",
+        "sources": [
+          "web_d528658316de4a5688b7d9ff15939d9b"
+        ],
+        "traces": [
+          [
+            1795092035.1640656,
+            1.0
+          ],
+          [
+            1795092078.2288566,
+            0.125
+          ],
+          [
+            1795092088.8974404,
+            0.15
+          ]
+        ]
+      },
+      "dbd026acce0397e0376e8d23a4b21453": {
+        "body": [],
+        "head": "+2c37048199dc9501996994b081a362e5",
+        "cues": [
+          "term_f45eadf68e9211d1765ec029c46f075c"
+        ],
+        "term_refs": [
+          "term_3cf2f491d76e8c76e63099124047a85c",
+          "term_f45eadf68e9211d1765ec029c46f075c"
+        ],
+        "quote": "北窗开着。",
+        "world": "unspecified",
+        "sources": [
+          "web_8bf2cd00602b4df88cfb5a93dce6c24a"
+        ],
+        "traces": [
+          [
+            1795092078.2288566,
+            1.0
+          ],
+          [
+            1795092088.8974404,
+            0.15
+          ]
+        ]
+      }
+    },
+    "questions": {},
+    "inquiries": {
+      "+90e415572067cef3410b28ecac82983b": {
+        "origin": "web_d528658316de4a5688b7d9ff15939d9b",
+        "status": "supported",
+        "proof": [
+          "a71889f1c91375128cfc8289e32e89a9",
+          "dbd026acce0397e0376e8d23a4b21453"
+        ]
+      }
+    },
+    "expressions": {
+      "+90e415572067cef3410b28ecac82983b": {
+        "message_id": "reasoned_722478ca40c459c9a8fef6915d8e4fef",
+        "head": "+90e415572067cef3410b28ecac82983b",
+        "proof": [
+          "a71889f1c91375128cfc8289e32e89a9",
+          "dbd026acce0397e0376e8d23a4b21453"
+        ],
+        "sources": [
+          "web_8bf2cd00602b4df88cfb5a93dce6c24a",
+          "web_d528658316de4a5688b7d9ff15939d9b"
+        ],
+        "quote": "门帘就会晃动",
+        "inferred": true,
+        "asked": false
+      }
+    },
+    "assessments": {},
+    "disputed": {}
+  },
+  "worker_errors": 0,
+  "calls": [
+    {
+      "source_id": "web_d528658316de4a5688b7d9ff15939d9b",
+      "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"北窗\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"门帘\"},{\"id\":\"n3\",\"kind\":\"concept\",\"quote\":\"如果\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"开着\"},{\"id\":\"n5\",\"kind\":\"concept\",\"quote\":\"晃动\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"regularity\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"如果北窗开着，门帘就会晃动。\",\"predicate\":\"n3\",\"roles\":{},\"links\":{\"condition\":[\"p2\"],\"consequence\":[\"p3\"]}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"state\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"北窗开着\",\"predicate\":\"n4\",\"roles\":{\"patient\":\"n1\"},\"links\":{}},{\"id\":\"p3\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"门帘就会晃动\",\"predicate\":\"n5\",\"roles\":{\"patient\":\"n2\"},\"links\":{}}]}",
+      "prompt_tokens": 929,
+      "completion_tokens": 1734
+    },
+    {
+      "source_id": "web_8bf2cd00602b4df88cfb5a93dce6c24a",
+      "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"北窗\",\"ref\":\"term_f45eadf68e9211d1765ec029c46f075c\"},{\"id\":\"n2\",\"kind\":\"concept\",\"quote\":\"开着\",\"ref\":\"term_3cf2f491d76e8c76e63099124047a85c\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"state\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"北窗开着。\",\"predicate\":\"n2\",\"roles\":{\"patient\":\"n1\"},\"links\":{}}]}",
+      "prompt_tokens": 1235,
+      "completion_tokens": 572
+    }
+  ]
+}

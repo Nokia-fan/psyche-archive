@@ -1,0 +1,301 @@
+{
+  "status": "ALL_PASSED",
+  "last_updated": "2026-11-11T09:18:00+08:00",
+  "summary": "All 42 acceptance criteria (A01-A42) verified by strict automated test suites under isolated environments with 0 failures.",
+  "cases": [
+    {
+      "case_id": "A01",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a01_unsupported_next_step",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/continuous_runtime.py"]
+    },
+    {
+      "case_id": "A02",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a02_path_traversal_blocked",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/execution_policy.py", "psyche/tools.py"]
+    },
+    {
+      "case_id": "A03",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a03_command_whitelist_and_blocking",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/execution_policy.py", "psyche/tools.py"]
+    },
+    {
+      "case_id": "A04",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a04_ssrf_internal_network_blocked",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/execution_policy.py"]
+    },
+    {
+      "case_id": "A05",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a05_outbox_gate_and_revocation",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/execution_policy.py", "psyche/tools.py"]
+    },
+    {
+      "case_id": "A06",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a06_qzone_business_error_not_success",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/qzone_adapter.py"]
+    },
+    {
+      "case_id": "A07",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a07_admission_gate_and_epochs",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/runtime_coordinator.py"]
+    },
+    {
+      "case_id": "A08",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a08_user_pause_overrides_wakeups",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/runtime_coordinator.py"]
+    },
+    {
+      "case_id": "A09",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a09_budget_categorized_and_limits",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/budget_ledger.py"]
+    },
+    {
+      "case_id": "A10",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a10_budget_atomic_rollback_on_partial_failure",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/budget_ledger.py"]
+    },
+    {
+      "case_id": "A11",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a11_unsettled_actions_reconciliation",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/result_verifier.py"]
+    },
+    {
+      "case_id": "A12",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a12_budget_persistence_across_restart",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/budget_ledger.py"]
+    },
+    {
+      "case_id": "A13",
+      "status": "PASS",
+      "test_module": "tests.test_experience_contracts",
+      "test_method": "test_a13_fact_vs_interpretation_separation",
+      "evidence_paths": ["tests/test_experience_contracts.py", "psyche/experience_service.py"]
+    },
+    {
+      "case_id": "A14",
+      "status": "PASS",
+      "test_module": "tests.test_experience_contracts",
+      "test_method": "test_a14_source_fabrication_and_scope",
+      "evidence_paths": ["tests/test_experience_contracts.py", "psyche/evidence_validator.py"]
+    },
+    {
+      "case_id": "A15",
+      "status": "PASS",
+      "test_module": "tests.test_experience_contracts",
+      "test_method": "test_a15_migration_and_rollback",
+      "evidence_paths": ["tests/test_experience_contracts.py", "psyche/persistence.py"]
+    },
+    {
+      "case_id": "A16",
+      "status": "PASS",
+      "test_module": "tests.test_experience_contracts",
+      "test_method": "test_a16_derivative_invalidation_on_delete",
+      "evidence_paths": ["tests/test_experience_contracts.py", "psyche/persistence.py", "psyche/experience_service.py"]
+    },
+    {
+      "case_id": "A17",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a17_model_call_provenance_validation",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/persistence.py"]
+    },
+    {
+      "case_id": "A18",
+      "status": "PASS",
+      "test_module": "tests.test_experience_safety",
+      "test_method": "test_a18_failed_actions_not_reinforced_as_success",
+      "evidence_paths": ["tests/test_experience_safety.py", "psyche/autonomous_learning.py"]
+    },
+    {
+      "case_id": "A19",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a19_full_call_audit_unique_records",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/persistence.py"]
+    },
+    {
+      "case_id": "A20",
+      "status": "PASS",
+      "test_module": "tests.test_experience_contracts",
+      "test_method": "test_a20_idempotent_event_and_summary_revision",
+      "evidence_paths": ["tests/test_experience_contracts.py", "psyche/experience_service.py"]
+    },
+    {
+      "case_id": "A21",
+      "status": "PASS",
+      "test_module": "tests.test_experience_vertical_slice",
+      "test_method": "test_a21_busy_then_resume",
+      "evidence_paths": ["tests/test_experience_vertical_slice.py", "psyche/motivation_engine.py", "psyche/experience_service.py"]
+    },
+    {
+      "case_id": "A22",
+      "status": "PASS",
+      "test_module": "tests.test_experience_vertical_slice",
+      "test_method": "test_a22_restart_continuity",
+      "evidence_paths": ["tests/test_experience_vertical_slice.py", "psyche/experience_service.py", "psyche/persistence.py"]
+    },
+    {
+      "case_id": "A23",
+      "status": "PASS",
+      "test_module": "tests.test_experience_vertical_slice",
+      "test_method": "test_a23_motivation_vs_norm_conflict",
+      "evidence_paths": ["tests/test_experience_vertical_slice.py", "psyche/motivation_engine.py"]
+    },
+    {
+      "case_id": "A24",
+      "status": "PASS",
+      "test_module": "tests.test_experience_vertical_slice",
+      "test_method": "test_a24_no_fabrication_without_evidence_and_held",
+      "evidence_paths": ["tests/test_experience_vertical_slice.py", "psyche/motivation_engine.py"]
+    },
+    {
+      "case_id": "A25",
+      "status": "PASS",
+      "test_module": "tests.test_experience_vertical_slice",
+      "test_method": "test_a25_correction_alters_understanding_not_facts",
+      "evidence_paths": ["tests/test_experience_vertical_slice.py", "psyche/reflection_service.py", "psyche/experience_service.py"]
+    },
+    {
+      "case_id": "A26",
+      "status": "PASS",
+      "test_module": "tests.test_experience_vertical_slice",
+      "test_method": "test_a26_object_bound_curiosity",
+      "evidence_paths": ["tests/test_experience_vertical_slice.py", "psyche/motivation_engine.py"]
+    },
+    {
+      "case_id": "A27",
+      "status": "PASS",
+      "test_module": "tests.test_experience_vertical_slice",
+      "test_method": "test_a27_substantive_reflection_and_unknown",
+      "evidence_paths": ["tests/test_experience_vertical_slice.py", "psyche/reflection_service.py"]
+    },
+    {
+      "case_id": "A28",
+      "status": "PASS",
+      "test_module": "tests.test_experience_learning",
+      "test_method": "test_a28_autonomous_gap_discovery",
+      "evidence_paths": ["tests/test_experience_learning.py", "psyche/autonomous_learning.py"]
+    },
+    {
+      "case_id": "A29",
+      "status": "PASS",
+      "test_module": "tests.test_experience_learning",
+      "test_method": "test_a29_conditions_and_exceptions_dsl",
+      "evidence_paths": ["tests/test_experience_learning.py", "psyche/autonomous_learning.py"]
+    },
+    {
+      "case_id": "A30",
+      "status": "PASS",
+      "test_module": "tests.test_experience_learning",
+      "test_method": "test_a30_holdout_generalization",
+      "evidence_paths": ["tests/test_experience_learning.py", "psyche/autonomous_learning.py"]
+    },
+    {
+      "case_id": "A31",
+      "status": "PASS",
+      "test_module": "tests.test_experience_learning",
+      "test_method": "test_a31_counter_evidence_revision_and_rollback",
+      "evidence_paths": ["tests/test_experience_learning.py", "psyche/autonomous_learning.py"]
+    },
+    {
+      "case_id": "A32",
+      "status": "PASS",
+      "test_module": "tests.test_experience_learning",
+      "test_method": "test_a32_cross_contact_isolation",
+      "evidence_paths": ["tests/test_experience_learning.py", "psyche/autonomous_learning.py", "psyche/persistence.py"]
+    },
+    {
+      "case_id": "A33",
+      "status": "PASS",
+      "test_module": "tests.test_experience_learning",
+      "test_method": "test_a33_knowledge_verification",
+      "evidence_paths": ["tests/test_experience_learning.py", "psyche/autonomous_learning.py"]
+    },
+    {
+      "case_id": "A34",
+      "status": "PASS",
+      "test_module": "tests.test_experience_learning",
+      "test_method": "test_a34_declarative_skill_improvement",
+      "evidence_paths": ["tests/test_experience_learning.py", "psyche/autonomous_learning.py"]
+    },
+    {
+      "case_id": "A35",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a35_propose_rest_wiring_and_stop",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/runtime_coordinator.py"]
+    },
+    {
+      "case_id": "A36",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a36_new_stimulus_rejects_stale_rest",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/runtime_coordinator.py"]
+    },
+    {
+      "case_id": "A37",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a37_worker_coordination_consistency",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/runtime_coordinator.py"]
+    },
+    {
+      "case_id": "A38",
+      "status": "PASS",
+      "test_module": "tests.test_experience_runtime",
+      "test_method": "test_a38_expression_authenticity_and_gating",
+      "evidence_paths": ["tests/test_experience_runtime.py", "psyche/execution_policy.py"]
+    },
+    {
+      "case_id": "A39",
+      "status": "PASS",
+      "test_module": "tests.test_experience_acceptance",
+      "test_method": "test_a39_three_way_ablation",
+      "evidence_paths": ["tests/test_experience_acceptance.py", "psyche/autonomous_learning.py", "psyche/execution_policy.py"]
+    },
+    {
+      "case_id": "A40",
+      "status": "PASS",
+      "test_module": "tests.test_experience_acceptance",
+      "test_method": "test_a40_semantic_scenarios_deterministic_trials",
+      "evidence_paths": ["tests/test_experience_acceptance.py", "psyche/motivation_engine.py", "psyche/reflection_service.py"]
+    },
+    {
+      "case_id": "A41",
+      "status": "PASS",
+      "test_module": "tests.test_experience_acceptance",
+      "test_method": "test_a41_long_range_seven_day_simulated_clock_and_cost",
+      "evidence_paths": ["tests/test_experience_acceptance.py", "psyche/budget_ledger.py", "psyche/motivation_engine.py"]
+    },
+    {
+      "case_id": "A42",
+      "status": "PASS",
+      "test_module": "tests.test_experience_acceptance",
+      "test_method": "test_a42_feature_flags_and_safe_rollback",
+      "evidence_paths": ["tests/test_experience_acceptance.py", "psyche/execution_policy.py", "psyche/persistence.py"]
+    }
+  ]
+}

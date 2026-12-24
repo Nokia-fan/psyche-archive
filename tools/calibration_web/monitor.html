@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Φ 状态监督</title>
+  <link rel="stylesheet" href="/monitor.css">
+  <script src="/monitor.js" defer></script>
+</head>
+<body>
+  <main class="monitor">
+    <header>
+      <a class="back" href="/">返回对话</a>
+      <h1>Φ 状态监督</h1>
+      <div class="toolbar">
+        <p id="connection" role="status">正在读取正式内核…</p>
+        <time id="sampled"></time>
+        <button type="button" id="pause">暂停更新</button>
+      </div>
+    </header>
+    <div class="readouts">
+      <section aria-labelledby="drive-heading">
+        <h2 id="drive-heading">驱力</h2>
+        <p class="note">标记为基线，深色线为当前值。统一选择直接使用联结、求知和归寂。</p>
+        <dl id="drives"></dl>
+      </section>
+      <section aria-labelledby="affect-heading">
+        <h2 id="affect-heading">情感</h2>
+        <p class="note" id="mood-summary">等待读取当前情感。</p>
+        <p class="note">效价以 ±0.10、唤醒以 0.30 分带，社交谨慎单独显示。</p>
+        <p class="note" id="mood-event" hidden></p>
+        <dl id="affect"></dl>
+      </section>
+    </div>
+    <section class="preference-sheet" aria-labelledby="preference-heading">
+      <h2 id="preference-heading">喜恶</h2>
+      <p class="note">正值趋近，负值回避。</p>
+      <p id="no-preferences" hidden>暂无已登记的喜恶。</p>
+      <table id="preferences" hidden>
+        <thead><tr><th scope="col">对象或特征</th><th scope="col">依据</th><th scope="col">倾向值</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

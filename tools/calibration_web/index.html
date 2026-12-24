@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>和 phi 对话</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="conversation">
+    <header class="chat-header">
+      <h1>和 phi 对话</h1>
+      <nav class="chat-actions" aria-label="校准工具">
+        <a class="text-action" href="/monitor" target="_blank" rel="noopener">状态监督</a>
+        <button class="text-action" id="inspect" type="button">校准详情</button>
+      </nav>
+    </header>
+    <section class="transcript" aria-label="对话记录" tabindex="0">
+      <div id="messages"></div>
+      <p id="empty-state" class="empty">正在读取对话…</p>
+    </section>
+    <form id="input-form" class="chat-form">
+      <details class="inventory-help">
+        <summary>库存工单写法</summary>
+        <p>使用文本工作台已登记的原件，在下方发送工单。例如：</p>
+        <p><code>请整理库存清单《库存示例.txt》，按编号排序去重，结果另存《整理结果.txt》。</code></p>
+        <p>句末加“接不接由你决定。”可提交可选工单。再加“愿不愿意承诺完成，由你决定。”可邀请 Phi 自己决定是否承诺。</p>
+        <p>收到工单编号后，可以发送“催办库存工单 编号”“撤回催促 编号”或“解除承诺 编号”。需要把节奏交回给 Phi 时发送“自主安排 编号”，需要暂停工作时发送“留出休息时间 编号 30秒”。把“编号”替换为回执里的完整编号。</p>
+      </details>
+      <div class="write-box">
+        <textarea aria-label="你的消息" id="input-text" name="text" rows="2" maxlength="3000" required placeholder="给 phi 写条消息…（回车发送，Shift+回车换行）"></textarea>
+        <button class="send" id="submit" type="submit">发送</button>
+      </div>
+      <p id="submit-status" role="status"></p>
+      <p id="stream-status" class="notice error" role="status" hidden></p>
+    </form>
+  </main>
+
+  <dialog id="inspector" aria-labelledby="detail-title">
+    <header class="inspector-header">
+      <h2 id="detail-title">校准详情</h2>
+      <button id="close-inspector" class="plain" type="button" autofocus>关闭</button>
+    </header>
+      <fieldset class="order-control" id="order-control" aria-describedby="order-note">
+        <legend>机械输出语序</legend>
+        <div class="segments">
+          <label><input type="radio" name="order" value="SVO" checked><span>SVO <small>主谓宾</small></span></label>
+          <label><input type="radio" name="order" value="SOV"><span>SOV <small>主宾谓</small></span></label>
+        </div>
+        <p id="order-note">切换语序只读取本地结果。</p>
+      </fieldset>
+
+    <section aria-labelledby="result-heading" aria-busy="true" id="result">
+      <div class="result-header">
+        <h2 id="result-heading">本轮校准</h2>
+        <div class="view-controls" aria-label="切换记录">
+          <button type="button" id="demo" class="plain">查看冻结示例</button>
+          <button type="button" id="native" class="plain">查看原生表达</button>
+        </div>
+      </div>
+      <div id="history-control" class="history-control" hidden>
+        <label for="history">已保存记录</label>
+        <select id="history" name="history"></select>
+      </div>
+      <div class="pipeline">
+        <section class="stage" aria-labelledby="source-heading">
+          <h3 id="source-heading">原文</h3>
+          <p id="source-mode" class="result-meta"></p>
+          <div id="source" class="source-text">正在读取…</div>
+        </section>
+        <section class="stage compiler" aria-labelledby="compiler-heading">
+          <h3 id="compiler-heading">模型编译输入</h3>
+          <p id="compile-status" class="result-meta"></p>
+          <pre id="compiled" tabindex="0" hidden></pre>
+        </section>
+        <section class="stage kernel-stage" aria-labelledby="kernel-heading">
+          <h3 id="kernel-heading">内核判断与机械输出</h3>
+          <h4 id="expression-heading">本轮选定的表达</h4>
+          <p id="output-status" class="result-meta"></p>
+          <ul id="expressions" class="lines"></ul>
+          <h4 id="diagnostics-heading">判断与候选</h4>
+          <ul id="lines" class="lines" aria-labelledby="diagnostics-heading"></ul>
+        </section>
+      </div>
+      <details class="raw">
+        <summary>查看原始 JSON</summary>
+        <div class="raw-body">
+          <div class="raw-tools">
+            <p id="copy-status" role="status"></p>
+            <button type="button" id="copy" class="plain" disabled>复制 JSON</button>
+          </div>
+          <pre id="raw" tabindex="0">暂无 JSON</pre>
+        </div>
+      </details>
+    </section>
+  </dialog>
+</body>
+</html>

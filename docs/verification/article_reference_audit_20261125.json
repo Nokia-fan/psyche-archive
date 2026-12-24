@@ -1,0 +1,4117 @@
+{
+  "model_sha256": "61ad5430da6bafcce5989fa77008fa45bb3440e9d6338093f779e7b07ee3eebb",
+  "reference_code_sha256": "bca66b1bcaadf49753ddf339b17f269be4e6270e9598e66f4842eefbdb396158",
+  "encoder_code_sha256": "f030775a0e82194d34fe2d00b0142eb2421cac2f3f9018a56289c35b38e8dff3",
+  "encoder_revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "encoder_weights_sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+  "training_articles": 128,
+  "training_sha256": "d6bdf42340fbcd71fa9f381429741d293d195147a676fe99fcbb1837a2864579",
+  "test_sha256": "24adbe6c47d0d583df9d03acd9b732f68e39debad19b370713347132311d0454",
+  "sense_transfer_sha256": "c5a6e3ab06dd2f6be286613936f8fa61e90222d5bc3ce5071c07bd52eddecac3",
+  "sense_transfer": {
+    "articles": 12,
+    "fairy_confusion": {
+      "before": {
+        "yes": {
+          "yes": 3,
+          "no": 0,
+          "unknown": 0
+        },
+        "no": {
+          "yes": 3,
+          "no": 5,
+          "unknown": 1
+        }
+      },
+      "after": {
+        "yes": {
+          "yes": 3,
+          "no": 0,
+          "unknown": 0
+        },
+        "no": {
+          "yes": 1,
+          "no": 5,
+          "unknown": 3
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "rt-01",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "f506f34cbf8d694ee5beb569c4c0fcda5cca5b7697d3d146e3f0982e52f3d79c",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "精灵",
+            "start": 30,
+            "end": 32,
+            "referent": "一位会给影子缝扣子的姑娘",
+            "referent_start": 10,
+            "referent_end": 22,
+            "usage": "name",
+            "evidence": "山里最后一间灯房住着一位会给影子缝扣子的姑娘。村里的孩子叫她精灵，因为只有她能在暮色中找到跑丢的影子。",
+            "evidence_start": 0,
+            "evidence_end": 51
+          }
+        ]
+      },
+      {
+        "id": "rt-02",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "9645dd7b0e421265d24c4c265732dd204e8085ace00cb3ff22e1a847a8fc371c",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "精灵",
+            "start": 20,
+            "end": 22,
+            "referent": "这辆浅绿色的小货车",
+            "referent_start": 29,
+            "referent_end": 38,
+            "usage": "inscribed_name",
+            "evidence": "修理铺的小货车挂着一块手写的木牌，上面是精灵两个字。老板给这辆浅绿色的小货车起名时，几个学徒还以为他收养了一只猫。",
+            "evidence_start": 0,
+            "evidence_end": 57
+          },
+          {
+            "form": "时",
+            "start": 40,
+            "end": 41,
+            "referent": "这辆浅绿色的小货车",
+            "referent_start": 29,
+            "referent_end": 38,
+            "usage": "name",
+            "evidence": "老板给这辆浅绿色的小货车起名时，几个学徒还以为他收养了一只猫。",
+            "evidence_start": 26,
+            "evidence_end": 57
+          }
+        ]
+      },
+      {
+        "id": "rt-03",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "0a7054f49859db20e92def60d5cb6f3bc169f7e87f7a040b1d61c6ca03c05b5e",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "精灵",
+            "start": 34,
+            "end": 36,
+            "referent": "往返河面的灯影",
+            "referent_start": 22,
+            "referent_end": 29,
+            "usage": "metaphorical_predicate",
+            "evidence": "往返河面的灯影是这一夜的精灵，一会儿落在船舷旁，一会儿又躲进桥孔。",
+            "evidence_start": 22,
+            "evidence_end": 55
+          }
+        ]
+      },
+      {
+        "id": "rt-04",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "312a4780bba383276fa1b7f90bebf372683875dfb1a694718b05dddc0437f075",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "精灵",
+            "start": 38,
+            "end": 40,
+            "referent": "这种短暂的高空放电",
+            "referent_start": 27,
+            "referent_end": 36,
+            "usage": "name",
+            "evidence": "他们把这种短暂的高空放电叫作精灵，图像上常能看见向下伸出的细丝。",
+            "evidence_start": 24,
+            "evidence_end": 56
+          }
+        ]
+      },
+      {
+        "id": "rt-05",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "0ae615697c7794cb9a637770935d7c1ec26969c131c1862225df40b4ed5590d9",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "小王子",
+            "start": 30,
+            "end": 33,
+            "referent": "会替星星擦灰的矮个子男孩",
+            "referent_start": 0,
+            "referent_end": 12,
+            "usage": "name",
+            "evidence": "会替星星擦灰的矮个子男孩每天沿着月牙上下班。住在麓下的人称他小王子，因为月亮落下前总让他替自己保管银冠。",
+            "evidence_start": 0,
+            "evidence_end": 52
+          }
+        ]
+      },
+      {
+        "id": "rt-06",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "3dfa0908aa1afe00c1378b1872e7f92d0232eb3ff575dd2c8fc7d8d690c0980e",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "小王子",
+            "start": 38,
+            "end": 41,
+            "referent": "那本带有铅笔涂鸦的旧译本",
+            "referent_start": 19,
+            "referent_end": 31,
+            "usage": "name",
+            "evidence": "那本带有铅笔涂鸦的旧译本在清单上登记为小王子，管理员查过扉页才发现它几年前被记错了版本。",
+            "evidence_start": 19,
+            "evidence_end": 63
+          }
+        ]
+      },
+      {
+        "id": "rt-07",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "822fe681c0d57b8266fba566cf50a8c79ecc912b423b8aa4d8b7736239e671a7",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "小王子",
+            "start": 16,
+            "end": 19,
+            "referent": "自己种的第一盆矮生番茄",
+            "referent_start": 3,
+            "referent_end": 14,
+            "usage": "name",
+            "evidence": "老邵把自己种的第一盆矮生番茄叫作小王子，因为盆底贴着儿子随手画的皇冠。",
+            "evidence_start": 0,
+            "evidence_end": 35
+          }
+        ]
+      },
+      {
+        "id": "rt-08",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5d8c9d57b94934558d9aece78c94b1286b6ff09c5ef75603bfe908dfe9e03f40",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "小王子",
+            "start": 12,
+            "end": 15,
+            "referent": "总抢在汽笛响前离岸的末班渡船",
+            "referent_start": 27,
+            "referent_end": 41,
+            "usage": "definition",
+            "evidence": "装货的老工人总说，港口的小王子一分钟也等不得。他指的是总抢在汽笛响前离岸的末班渡船。",
+            "evidence_start": 0,
+            "evidence_end": 42
+          }
+        ]
+      },
+      {
+        "id": "rt-09",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "337236354ea0b524b63c6788dc760e1b7ef87ebc384f31eb8c3f237712bdbe6e",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "银钥匙",
+            "start": 19,
+            "end": 22,
+            "referent": "溪边那条能把冰化开的小鱼",
+            "referent_start": 24,
+            "referent_end": 36,
+            "usage": "definition",
+            "evidence": "看门松鼠说，银钥匙就是溪边那条能把冰化开的小鱼，只要请它跳进锁眼旁的浅碟，门就会打开。",
+            "evidence_start": 13,
+            "evidence_end": 56
+          }
+        ]
+      },
+      {
+        "id": "rt-10",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "8ae838b14243c7004dd53741736ec891e41279d1857316102cfd96301f58c068",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "银钥匙",
+            "start": 25,
+            "end": 28,
+            "referent": "展柜里那枚刻有捐赠者姓名的银制旧钥匙",
+            "referent_start": 0,
+            "referent_end": 18,
+            "usage": "name",
+            "evidence": "展柜里那枚刻有捐赠者姓名的银制旧钥匙在清单上简写为银钥匙。",
+            "evidence_start": 0,
+            "evidence_end": 29
+          }
+        ]
+      },
+      {
+        "id": "rt-11",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "791215f019a71fc37adeaa92eeb38c729ea140765e5f10a480aacc471f8678d0",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "银钥匙",
+            "start": 20,
+            "end": 23,
+            "referent": "那封能让我回乡工作的调动函",
+            "referent_start": 6,
+            "referent_end": 19,
+            "usage": "name",
+            "evidence": "前台的姑娘称那封能让我回乡工作的调动函为银钥匙。",
+            "evidence_start": 0,
+            "evidence_end": 24
+          }
+        ]
+      },
+      {
+        "id": "rt-12",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "de215af8930b33063a44bb041037da150a04c4582d17840253b183bb5a7b8b34",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "银钥匙",
+            "start": 24,
+            "end": 27,
+            "referent": "用于提示转场的三声铃响",
+            "referent_start": 4,
+            "referent_end": 15,
+            "usage": "name",
+            "evidence": "排练组把用于提示转场的三声铃响编在提示表上，简称银钥匙。",
+            "evidence_start": 0,
+            "evidence_end": 28
+          }
+        ]
+      }
+    ]
+  },
+  "sense_transfer_checks": [
+    {
+      "id": "rt-01",
+      "form": "精灵",
+      "expected_referent": "一位会给影子缝扣子的姑娘",
+      "returned": [
+        "一位会给影子缝扣子的姑娘"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-02",
+      "form": "精灵",
+      "expected_referent": "这辆浅绿色的小货车",
+      "returned": [
+        "这辆浅绿色的小货车"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-03",
+      "form": "精灵",
+      "expected_referent": "往返河面的灯影",
+      "returned": [
+        "往返河面的灯影"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-04",
+      "form": "精灵",
+      "expected_referent": "这种短暂的高空放电",
+      "returned": [
+        "这种短暂的高空放电"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-05",
+      "form": "小王子",
+      "expected_referent": "会替星星擦灰的矮个子男孩",
+      "returned": [
+        "会替星星擦灰的矮个子男孩"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-06",
+      "form": "小王子",
+      "expected_referent": "那本带有铅笔涂鸦的旧译本",
+      "returned": [
+        "那本带有铅笔涂鸦的旧译本"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-07",
+      "form": "小王子",
+      "expected_referent": "第一盆矮生番茄",
+      "returned": [
+        "自己种的第一盆矮生番茄"
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": true,
+      "only_expected_referent": false
+    },
+    {
+      "id": "rt-08",
+      "form": "小王子",
+      "expected_referent": "总抢在汽笛响前离岸的末班渡船",
+      "returned": [
+        "总抢在汽笛响前离岸的末班渡船"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-09",
+      "form": "银钥匙",
+      "expected_referent": "溪边那条能把冰化开的小鱼",
+      "returned": [
+        "溪边那条能把冰化开的小鱼"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-10",
+      "form": "银钥匙",
+      "expected_referent": "那枚刻有捐赠者姓名的银制旧钥匙",
+      "returned": [
+        "展柜里那枚刻有捐赠者姓名的银制旧钥匙"
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": true,
+      "only_expected_referent": false
+    },
+    {
+      "id": "rt-11",
+      "form": "银钥匙",
+      "expected_referent": "那封能让我回乡工作的调动函",
+      "returned": [
+        "那封能让我回乡工作的调动函"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "rt-12",
+      "form": "银钥匙",
+      "expected_referent": "用于提示转场的三声铃响",
+      "returned": [
+        "用于提示转场的三声铃响"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    }
+  ],
+  "negative_set": {
+    "articles": 24,
+    "fairy_confusion": {
+      "before": {
+        "no": {
+          "yes": 4,
+          "no": 16,
+          "unknown": 4
+        }
+      },
+      "after": {
+        "no": {
+          "yes": 2,
+          "no": 17,
+          "unknown": 5
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "nf-01",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "0a0c95ba20f880896f3fba40048c2606f294901ceac61b5bc35c406632879a36",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "小王子",
+            "start": 21,
+            "end": 24,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "work_title",
+            "evidence": "参加《小王子》排演的学生请在下午四点前到一楼器材室领自己的服装，周末彩排改到文化馆黑匣子剧场。",
+            "evidence_start": 18,
+            "evidence_end": 65
+          }
+        ]
+      },
+      {
+        "id": "nf-02",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "701ba0da12d43171ed5ede30f1be1dd7f70c125ed1a6217c0286a1f69b4cefcb",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-03",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_grounded_activity",
+        "body_sha256": "28cfbadf1107b89f3ff6708ee750d219594c3f4dc9602ea3dc0d0df9b5aab699",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "童话书屋",
+            "start": 2,
+            "end": 6,
+            "referent": "北街童话书屋",
+            "referent_start": 0,
+            "referent_end": 6,
+            "usage": "named_place",
+            "evidence": "北街童话书屋月底将停止夜间营业。",
+            "evidence_start": 0,
+            "evidence_end": 16
+          }
+        ]
+      },
+      {
+        "id": "nf-04",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "52c80cfc0e0539968b80b392240950b6ac292d0f306f60c4661ba72269349a6f",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-05",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_grounded_activity",
+        "body_sha256": "132a2d9833bd36574e7f27f4bfd4146eb83560e099f76e9026ed25a6d72f102e",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "精灵",
+            "start": 50,
+            "end": 52,
+            "referent": "雨珠",
+            "referent_start": 41,
+            "referent_end": 43,
+            "usage": "metaphorical_predicate",
+            "evidence": "我总觉得雨珠是这一带最小的精灵，刚被抹走，又随着雾挤回玻璃边缘。",
+            "evidence_start": 37,
+            "evidence_end": 69
+          }
+        ]
+      },
+      {
+        "id": "nf-06",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "a38d76bcb2addfc58323412e5ffcc841d50a7997e7bc83f785f5b5a1d2c3db02",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "王国",
+            "start": 16,
+            "end": 18,
+            "referent": "包饺子的案板",
+            "referent_start": 7,
+            "referent_end": 13,
+            "usage": "metaphorical_predicate",
+            "evidence": "小时候，母亲说包饺子的案板是她的王国。",
+            "evidence_start": 0,
+            "evidence_end": 19
+          }
+        ]
+      },
+      {
+        "id": "nf-07",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "b64b55fa5761dc8cb54cc54ebf21bc5b5574218706a156c2b21a37c935010a56",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-08",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "14390a35a9ca4c5b6b698ee1648a13817b18298df924405aff172ca65ba1711e",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "城堡",
+            "start": 13,
+            "end": 15,
+            "referent": "河堤上那座四面漏风的粮仓",
+            "referent_start": 18,
+            "referent_end": 30,
+            "usage": "definition",
+            "evidence": "多年以后我才明白，父亲说的城堡不过是河堤上那座四面漏风的粮仓。",
+            "evidence_start": 0,
+            "evidence_end": 31
+          }
+        ]
+      },
+      {
+        "id": "nf-09",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "0b27448b029f3bd6c1fa207fb537958e5adecb2d0237348414f19ee93dda229c",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "精灵",
+            "start": 9,
+            "end": 11,
+            "referent": "三号棱镜",
+            "referent_start": 4,
+            "referent_end": 8,
+            "usage": "name",
+            "evidence": "测绘队管三号棱镜叫精灵。",
+            "evidence_start": 0,
+            "evidence_end": 12
+          },
+          {
+            "form": "精灵",
+            "start": 52,
+            "end": 54,
+            "referent": "三号棱镜",
+            "referent_start": 4,
+            "referent_end": 8,
+            "usage": "bound_name",
+            "evidence": "昨天精灵的底座松了，组长先用备件换下它，再把它送回库房校准。",
+            "evidence_start": 50,
+            "evidence_end": 80
+          }
+        ]
+      },
+      {
+        "id": "nf-10",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1cb5c4b39672cac4c12758a000f118ec3facdfe1be4049c7eec1aad2ef1be9b2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-11",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "12085f70bdf0d1de12545242c8b124261f8c98d23733cbb1b57738a7c79adc81",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "法",
+            "start": 35,
+            "end": 36,
+            "referent": "是行业里的",
+            "referent_start": 29,
+            "referent_end": 34,
+            "usage": "name",
+            "evidence": "账上那栏黑管是行业里的叫法，工人凭品名和规格取货，不能靠管子表面的深浅区分。",
+            "evidence_start": 23,
+            "evidence_end": 61
+          }
+        ]
+      },
+      {
+        "id": "nf-12",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "e46c2939dc9ab11117bfd58e3f04dacc770968eb362b073d3de92970d564af02",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "鬼帧",
+            "start": 6,
+            "end": 8,
+            "referent": "画面切换时误留的一帧旧素材",
+            "referent_start": 10,
+            "referent_end": 23,
+            "usage": "definition",
+            "evidence": "剪辑室里说的鬼帧，是画面切换时误留的一帧旧素材。",
+            "evidence_start": 0,
+            "evidence_end": 24
+          }
+        ]
+      },
+      {
+        "id": "nf-13",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "9314b57465430fcebf3e9332636b4ef15d9beca224072e41ce0610e6ef271e0b",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "青蛙王子",
+            "start": 11,
+            "end": 15,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "work_title",
+            "evidence": "我看了昨晚剧院重排的《青蛙王子》。",
+            "evidence_start": 0,
+            "evidence_end": 17
+          }
+        ]
+      },
+      {
+        "id": "nf-14",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "abdf928dc8fb18f21c8bda7e01ece93e2745f58c48966bfafb76f26e39d11470",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-15",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "320a0556b391006271d9a8c03fddd6c4c17bdd70126a5663ae6e794b96e3aa82",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-16",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "7e6d6bacc98c45d49372b59753e06dd56b7ceaea3d53b1427a5e9a5f2277b431",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-17",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "996277c79ed0b1a88fd807800f7f3913cc2e524128e34541df2f61b1415a4a7f",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "红色精灵",
+            "start": 13,
+            "end": 17,
+            "referent": "一种短暂的高空放电",
+            "referent_start": 23,
+            "referent_end": 32,
+            "usage": "definition",
+            "evidence": "大型雷暴云的上方有时会闪过红色精灵。这个名字指一种短暂的高空放电，常见于地面闪电之后。",
+            "evidence_start": 0,
+            "evidence_end": 43
+          }
+        ]
+      },
+      {
+        "id": "nf-18",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5faa15cf7087688ef09a9c498af9dc0a09c0ec584efcc2d99a475e9b3107fd12",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "一座慢慢拆解的仓库",
+            "start": 7,
+            "end": 16,
+            "referent": "森林里的倒木",
+            "referent_start": 0,
+            "referent_end": 6,
+            "usage": "simile",
+            "evidence": "森林里的倒木像一座慢慢拆解的仓库。",
+            "evidence_start": 0,
+            "evidence_end": 17
+          }
+        ]
+      },
+      {
+        "id": "nf-19",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "8e15a166172d2ceca4347bf18613ab6e30e78c817c21e15bcefa95d35043100b",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "铺了灰",
+            "start": 15,
+            "end": 18,
+            "referent": "玉兔二号车轮经过的月面",
+            "referent_start": 0,
+            "referent_end": 11,
+            "usage": "simile",
+            "evidence": "玉兔二号车轮经过的月面看上去像铺了灰，但那层月壤里还有许多形状不规则的小颗粒。",
+            "evidence_start": 0,
+            "evidence_end": 39
+          },
+          {
+            "form": "地球上的流水那样持续磨圆砂粒的过程",
+            "start": 46,
+            "end": 63,
+            "referent": "月球表面缺少",
+            "referent_start": 39,
+            "referent_end": 45,
+            "usage": "simile",
+            "evidence": "月球表面缺少像地球上的流水那样持续磨圆砂粒的过程，撞击产生的碎屑可以保留锐角。",
+            "evidence_start": 39,
+            "evidence_end": 78
+          }
+        ]
+      },
+      {
+        "id": "nf-20",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "3614e8cac6903fbdd01283a9d2834a2df81f458d7b15624aa7aaa7915ed62ed1",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "给水盖了一床薄被",
+            "start": 9,
+            "end": 17,
+            "referent": "冰面",
+            "referent_start": 6,
+            "referent_end": 8,
+            "usage": "simile",
+            "evidence": "池塘结冰时，冰面像给水盖了一床薄被。",
+            "evidence_start": 0,
+            "evidence_end": 18
+          }
+        ]
+      },
+      {
+        "id": "nf-21",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "f2fe1a0def40e01593cc6df05b3644ff65622bd7bb832b3ffcf0cb526d07b814",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "公主",
+            "start": 6,
+            "end": 8,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "name",
+            "evidence": "房东把她叫作公主的时候，何宁正在数煤气费找回来的零钱。",
+            "evidence_start": 0,
+            "evidence_end": 27
+          }
+        ]
+      },
+      {
+        "id": "nf-22",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "792775732c990f511bea5140e6c680b5e486a20abe67c5abec01cd10d1c330e8",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-23",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "fdbc3304fa57a3359192c3a8eb42d49d7bbf22efd14143620275e0a8b250f620",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-24",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "c5b11e84422d18b27fa2c7be8ff44a424cc2c52bcb23a3b9ac2e2ed487afeb1b",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "童话旅社",
+            "start": 8,
+            "end": 12,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "inscribed_name",
+            "evidence": "天井里挂着块写有童话旅社的铁招牌，几十年来陆同回家都从它下面走。",
+            "evidence_start": 0,
+            "evidence_end": 32
+          }
+        ]
+      }
+    ]
+  },
+  "mapping_checks": [
+    {
+      "id": "nf-03",
+      "form": "童话书屋",
+      "expected_referent": "北街童话书屋",
+      "returned": [
+        "北街童话书屋"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "nf-05",
+      "form": "精灵",
+      "expected_referent": "雨珠",
+      "returned": [
+        "雨珠"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "nf-09",
+      "form": "精灵",
+      "expected_referent": "三号棱镜",
+      "returned": [
+        "三号棱镜",
+        "三号棱镜"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "nf-17",
+      "form": "红色精灵",
+      "expected_referent": "短暂的高空放电",
+      "returned": [
+        "一种短暂的高空放电"
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": true,
+      "only_expected_referent": false
+    }
+  ],
+  "published": {
+    "articles": 3,
+    "fairy_confusion": {
+      "before": {
+        "no": {
+          "yes": 0,
+          "no": 2,
+          "unknown": 1
+        }
+      },
+      "after": {
+        "no": {
+          "yes": 0,
+          "no": 2,
+          "unknown": 1
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "published_essay_01",
+        "group": "published_nonfairy",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_grounded_activity",
+        "body_sha256": "7cfa18c22e889b126cb48f39610e54e50e682be17bbb3be50ef7da8bf3caff39",
+        "mappings": 11,
+        "title": "冬天",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%86%AC%E5%A4%A9",
+        "characters": 1126
+      },
+      {
+        "id": "published_fiction_01",
+        "group": "published_nonfairy",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "a55a0646294596988a4939a00c86f608e029c98891879ab4eb10e153f5255e81",
+        "mappings": 40,
+        "title": "孔乙己",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%AD%94%E4%B9%99%E5%B7%B1",
+        "characters": 2625
+      },
+      {
+        "id": "published_science_01",
+        "group": "published_nonfairy",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "d2cf2de93e2f67f3628b93cc2bf3e218b810d4dd227954cf86029d99d63f7d1e",
+        "mappings": 11,
+        "title": "為何每天太陽東升西落的位置及方位會變化呢？",
+        "url": "https://pweb.cwa.gov.tw/PopularScience/as/as_1.html",
+        "characters": 1180
+      }
+    ]
+  },
+  "previous_mixed_controls": {
+    "articles": 36,
+    "fairy_confusion": {
+      "before": {
+        "yes": {
+          "yes": 13,
+          "no": 0,
+          "unknown": 1
+        },
+        "no": {
+          "yes": 0,
+          "no": 16,
+          "unknown": 2
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 4
+        }
+      },
+      "after": {
+        "yes": {
+          "yes": 13,
+          "no": 0,
+          "unknown": 1
+        },
+        "no": {
+          "yes": 0,
+          "no": 16,
+          "unknown": 2
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 4
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "final-01",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "520985d2479ccde17ec6bb7e47c3a1685eb56920d5b865ea332f8f4db1addf55",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-02",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "20b50d24e6c0a8d04f51e99d30b2f79594b587f180ed81cf94bc86588d1412fe",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-03",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5fc04653e2fc0ea7b7068a536e0e3544cb8af13a598daafb30d4fbb4c8752d04",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-04",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "9c4f574c3bad96d4f02dda9d69de3bed6150db63ae3a9dad1a0fc9d6870cfd84",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-05",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "123992222e5beb1396f40533590b0e0165e436b8204790e0cc71fe4e670d9b04",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-06",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "49216726d6ec4d16f1081c9d079b673ad22256d273f1f9a44e848fac4657b991",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-07",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1e06dc614cf1bdffe905360bfd918e79843ff2a953310694183e15ac69bf5e90",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-08",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "aeb1632287ae61ac9e3bcc434a155ee71cff0192273c286d6823e2178675087c",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-09",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "d695e222de381acb67447f6d400f617cff39602ce360d1052f872fec526c79d6",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-10",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "7939b1c84b50bc6efc16a1d02718808a4f03524766a77395954c423bf4722da0",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-11",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "4a8ae728a3e2a2c40fa2d4b0b6d4a8c168174d32b82be31b25344b90608e1b14",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "先潜进水里",
+            "start": 29,
+            "end": 34,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "name",
+            "evidence": "蓝鲸想把生日歌唱给住在海岛另一边的妹妹，海底的山爷爷便叫它先潜进水里。",
+            "evidence_start": 0,
+            "evidence_end": 35
+          }
+        ]
+      },
+      {
+        "id": "final-12",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "7e50baad9e381c8c7c301c76f50bedf81b2beaae03e48666123efea8d696c8d2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-13",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "c78d824cd4c80fb91d3ddf1b93243bd89fa6cc97da4e593bb913d548a0e02f63",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-14",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "057b2982f6147e5f05c84ad736e6738d4020234af92d4c9b683c861b538955a5",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-15",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "27a433903b268b5a85b87031720bc29cff0148b3fae7be7d800915200c6b0bdc",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-16",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "4a906ad04a8ab90567660a810bdb37dc8c2901a732e4e719177e11df9c8d5a44",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-17",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "cd23e5330fbce1dee7efb912cc57a75a35e314a568ae5b9102613aad7e17fb94",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-18",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "insufficient_article_text",
+        "body_sha256": "b6a5f7d5830f76fd15d43cfbb4a16cd9cd8b334454ac235e2d80c31f063d2944",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-19",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1a6079e6bed6090fcb5e054cafdaed1fbab2804969be51e022668ef8a924543a",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-20",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "c9f6126c6292ab6958a3b06370c772d0df3f83b243bae71455c2ffe0dbff40b9",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-21",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "49b8e95a2d8084354ae916ec267fc10ebe35b7af60e2b11e50597daac35435a2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-22",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1528d8120e4967f48a0988ad59b6890a2af4174d3fe1e50f3af50b04cfb6e3ea",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-23",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "insufficient_article_text",
+        "body_sha256": "09d64a7b509fa1608d9dae973d13a5b4dcca861e6deaad8b656d3c90c04adb32",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-24",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "21041cd7df766f505c7394d0083630fac30eee0e0ba06856cb3742f17fec255e",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-25",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "f6fc7cbf1c8f32ac2a12799d8402b43b737b23d0fd38d137cc01e792f46757dd",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-26",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "85355cb6b24c8ea44907fb67080006a30de114d7b140b00a29c091870cb03a5c",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "你先走吧。",
+            "start": 1,
+            "end": 6,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "unresolved_quote",
+            "evidence": "「你先走吧。」她顺着前头那道斜坡指了一下，没说拿不拿伞。",
+            "evidence_start": 0,
+            "evidence_end": 28
+          }
+        ]
+      },
+      {
+        "id": "final-27",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "ae21d90943c0d50b909c4d699aae9934036d96e2ec8b12c10dd81a2acb85a568",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-28",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "4a330a0dae46a3284120a9775ca1a54b8b1168f088ceedf68eeda9c3e7b81552",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-29",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "2b7aeb70158ccb2d3f934a0ec30b3c80cac2448d5324607eacdbd52e2f17ac72",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-30",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "a26f041128d086229c47387f214604b12a348e091f67f81a5df7b2f16c8431bf",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-31",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "412694d1f097ae1939453996822f74eba6f4f93d1102f8809dae7128358849cd",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-32",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "b6c4c390a0554d20301f97737713eca83387a1861aee6b53e6541f7ba994d7b5",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-33",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5e6a43d0ec64c6de5aa421c350fc7cd8e2eaecb99b1dbce4ccdcf2d77ed14539",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-34",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "a1920caef312a09d58733e2cc80b5a0c8c10b1d504b49caafce0ba04908d42f1",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-35",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "52ddc409d5823feec2be89e71d0d8a09ab68534701679ae8b6cccefd8ed0c6d2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-36",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "ca1ae7236b525d1c487f6883c530c37b2be0c2e668ccf67e875c8da42b03574c",
+        "mappings": 0,
+        "reference_mappings": []
+      }
+    ]
+  },
+  "fresh_sha256": "a0f8d453f996c2645fcd5e8e8d705bc078dbbf4f9a99c230a4f3b4846bf8029a",
+  "fresh": {
+    "articles": 24,
+    "fairy_confusion": {
+      "before": {
+        "yes": {
+          "yes": 6,
+          "no": 0,
+          "unknown": 0
+        },
+        "no": {
+          "yes": 1,
+          "no": 12,
+          "unknown": 5
+        }
+      },
+      "after": {
+        "yes": {
+          "yes": 6,
+          "no": 0,
+          "unknown": 0
+        },
+        "no": {
+          "yes": 1,
+          "no": 11,
+          "unknown": 6
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "ref01",
+        "group": "档案",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "f49c83220919cc7b868fca581fda61321466aead8d67dfbd3b04b3f482a983d4",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "纸鹤",
+            "start": 21,
+            "end": 23,
+            "referent": "第三号巡检车",
+            "referent_start": 39,
+            "referent_end": 45,
+            "usage": "bound_name",
+            "evidence": "馆员拆开一包受潮的工单，发现边角反复出现「纸鹤」二字。",
+            "evidence_start": 0,
+            "evidence_end": 27
+          },
+          {
+            "form": "纸鹤",
+            "start": 36,
+            "end": 38,
+            "referent": "第三号巡检车",
+            "referent_start": 39,
+            "referent_end": 45,
+            "usage": "name",
+            "evidence": "在当年的机务簿里，纸鹤是第三号巡检车的代号。",
+            "evidence_start": 27,
+            "evidence_end": 49
+          }
+        ]
+      },
+      {
+        "id": "ref02",
+        "group": "新闻",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "53267d456adcdc25f6e643287f89b09a1b3547925727d223d030302caef24d71",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "纸鹤",
+            "start": 28,
+            "end": 30,
+            "referent": "那座焊成折翼形的自行车棚",
+            "referent_start": 35,
+            "referent_end": 47,
+            "usage": "definition",
+            "evidence": "居民说起「纸鹤」，指的是那座焊成折翼形的自行车棚。",
+            "evidence_start": 23,
+            "evidence_end": 48
+          }
+        ]
+      },
+      {
+        "id": "ref03",
+        "group": "写实小说",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "16e02a202719f3a9942975c5f1fcb69dc5225f636e5c56b92ebe612e53a02d6c",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "纸鹤",
+            "start": 43,
+            "end": 45,
+            "referent": "那位姓周的送件员",
+            "referent_start": 34,
+            "referent_end": 42,
+            "usage": "name",
+            "evidence": "大家管那位姓周的送件员叫纸鹤，因为他每趟都把收据折得尖尖的。",
+            "evidence_start": 31,
+            "evidence_end": 61
+          }
+        ]
+      },
+      {
+        "id": "ref04",
+        "group": "科普",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1ec32278d34f4c85bce6094b7cd8ca61943e24e54436d69002fe01a10e8b75b8",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "纸鹤",
+            "start": 20,
+            "end": 22,
+            "referent": "一块蜂窝状的纸板",
+            "referent_start": 9,
+            "referent_end": 17,
+            "usage": "name",
+            "evidence": "门诊墙上的光路图把一块蜂窝状的纸板标作「纸鹤」，方便讲解员指认。",
+            "evidence_start": 0,
+            "evidence_end": 32
+          }
+        ]
+      },
+      {
+        "id": "ref05",
+        "group": "展览",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "bfd7fd49a174c8b6ef35e2a3ad19150d77049e5bc24f970cbe90e652534f5a61",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "纸鹤",
+            "start": 6,
+            "end": 8,
+            "referent": "一段九分钟的工厂环境录音",
+            "referent_start": 10,
+            "referent_end": 22,
+            "usage": "work_title",
+            "evidence": "这次展出的《纸鹤》是一段九分钟的工厂环境录音。",
+            "evidence_start": 0,
+            "evidence_end": 23
+          }
+        ]
+      },
+      {
+        "id": "ref06",
+        "group": "戏剧",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "e2e0dae100bc00209d1bed955c714b0de363d814f4d6b3ebf24df1a1c0b2274c",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "蓝雀",
+            "start": 28,
+            "end": 30,
+            "referent": "一名始终没有出场的邮差",
+            "referent_start": 33,
+            "referent_end": 44,
+            "usage": "name",
+            "evidence": "剧本用「蓝雀」称呼一名始终没有出场的邮差。",
+            "evidence_start": 24,
+            "evidence_end": 45
+          }
+        ]
+      },
+      {
+        "id": "ref07",
+        "group": "图像比喻",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "951d4a2109949d937200be161ec8c684c6d7b599463b4bb83f7f2cde2f8835ef",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "蓝雀贴着玻璃睡了",
+            "start": 23,
+            "end": 31,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "unresolved_quote",
+            "evidence": "夜班旅客从候机厅拍到一团歪斜的蓝光，配图写着「蓝雀贴着玻璃睡了」。",
+            "evidence_start": 0,
+            "evidence_end": 33
+          },
+          {
+            "form": "蓝雀",
+            "start": 37,
+            "end": 39,
+            "referent": "玻璃上映出的蓝色登机提示灯",
+            "referent_start": 41,
+            "referent_end": 54,
+            "usage": "definition",
+            "evidence": "这句里的蓝雀就是玻璃上映出的蓝色登机提示灯。",
+            "evidence_start": 33,
+            "evidence_end": 55
+          }
+        ]
+      },
+      {
+        "id": "ref08",
+        "group": "取名",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "8659474cdc460e8571696f2056c6bc5d02c195ce8946e1f8e68905eee5bb12d2",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "蓝雀",
+            "start": 37,
+            "end": 39,
+            "referent": "这只左耳缺了一角的灰狗",
+            "referent_start": 24,
+            "referent_end": 35,
+            "usage": "name",
+            "evidence": "她给这只左耳缺了一角的灰狗取名蓝雀。",
+            "evidence_start": 22,
+            "evidence_end": 40
+          }
+        ]
+      },
+      {
+        "id": "ref09",
+        "group": "科普",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_features",
+        "body_sha256": "e8d8325a9d0edf545861bcd0d0fe45a30cf7419e6432e12c872803a6309a95ab",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "蓝雀",
+            "start": 8,
+            "end": 10,
+            "referent": "北坡的第三台温度记录仪",
+            "referent_start": 18,
+            "referent_end": 29,
+            "usage": "name",
+            "evidence": "野外记录表上，「蓝雀」是为了速记而给北坡的第三台温度记录仪起的名字。",
+            "evidence_start": 0,
+            "evidence_end": 34
+          }
+        ]
+      },
+      {
+        "id": "ref10",
+        "group": "档案",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "d3dda42c47e31b81c56b3bad7de9841e2d5097625dcf9d91a9cbbd4da2d243b0",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "蓝雀",
+            "start": 41,
+            "end": 43,
+            "referent": "周五午间的五分钟点歌栏目",
+            "referent_start": 25,
+            "referent_end": 37,
+            "usage": "work_title",
+            "evidence": "节目单把周五午间的五分钟点歌栏目登记为《蓝雀》。",
+            "evidence_start": 21,
+            "evidence_end": 45
+          }
+        ]
+      },
+      {
+        "id": "ref11",
+        "group": "新闻",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "79639e86509596273655bbba50ff523e6f31310eef529791a83a42340a499299",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "白塔",
+            "start": 24,
+            "end": 26,
+            "referent": "馆后那座圆筒形的旧水塔",
+            "referent_start": 29,
+            "referent_end": 40,
+            "usage": "definition",
+            "evidence": "馆方公告中的「白塔」专指馆后那座圆筒形的旧水塔，读者从那里沿砖路向西走即可到达。",
+            "evidence_start": 17,
+            "evidence_end": 57
+          }
+        ]
+      },
+      {
+        "id": "ref12",
+        "group": "写实小说",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "8139105ac749c5ebef6d3f30a6a9eb6c10c2c06669621888ee3ebec5324fb4e4",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "白塔",
+            "start": 26,
+            "end": 28,
+            "referent": "厨房里那摞缺口朝外的粗瓷碗",
+            "referent_start": 32,
+            "referent_end": 45,
+            "usage": "definition",
+            "evidence": "家里说的白塔，其实是厨房里那摞缺口朝外的粗瓷碗。",
+            "evidence_start": 22,
+            "evidence_end": 46
+          }
+        ]
+      },
+      {
+        "id": "ref13",
+        "group": "图像比喻",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "a2bfcad945eae7bbca333048874e997bd35367f734c8dba842376ee43ab91fdb",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "白塔",
+            "start": 21,
+            "end": 23,
+            "referent": "一朵从海平面上方升起的积云",
+            "referent_start": 43,
+            "referent_end": 56,
+            "usage": "bound_name",
+            "evidence": "画师在速写旁写道，黄昏时海那边又竖起一座「白塔」。",
+            "evidence_start": 0,
+            "evidence_end": 25
+          },
+          {
+            "form": "白塔",
+            "start": 38,
+            "end": 40,
+            "referent": "一朵从海平面上方升起的积云",
+            "referent_start": 43,
+            "referent_end": 56,
+            "usage": "definition",
+            "evidence": "画页底下另有一行铅笔注释，白塔指的是一朵从海平面上方升起的积云。",
+            "evidence_start": 25,
+            "evidence_end": 57
+          }
+        ]
+      },
+      {
+        "id": "ref14",
+        "group": "取名",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "25c70bc2ef5aa936995d5dbc83a3d0a6fcaf5630d51e7d952414b444e9f11707",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "白塔",
+            "start": 37,
+            "end": 39,
+            "referent": "那台立式双门冰柜",
+            "referent_start": 41,
+            "referent_end": 49,
+            "usage": "name",
+            "evidence": "厨师在订货清单上用白塔称呼那台立式双门冰柜，省得送货员和隔壁的卧柜搞混。",
+            "evidence_start": 28,
+            "evidence_end": 64
+          }
+        ]
+      },
+      {
+        "id": "ref15",
+        "group": "展览",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "e7e0187d66bcc8754007a54be0f76295482ea8fef824bcc9051afcb45f624113",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "白塔",
+            "start": 7,
+            "end": 9,
+            "referent": "一簇乳白色的方解石晶体",
+            "referent_start": 16,
+            "referent_end": 27,
+            "usage": "inscribed_name",
+            "evidence": "矿物展柜里，《白塔》这块标牌放在一簇乳白色的方解石晶体下面。",
+            "evidence_start": 0,
+            "evidence_end": 30
+          },
+          {
+            "form": "旧城楼才得了这个展名",
+            "start": 46,
+            "end": 56,
+            "referent": "这件标本因晶簇轮廓",
+            "referent_start": 36,
+            "referent_end": 45,
+            "usage": "simile",
+            "evidence": "策展人解释，这件标本因晶簇轮廓像旧城楼才得了这个展名。",
+            "evidence_start": 30,
+            "evidence_end": 57
+          }
+        ]
+      },
+      {
+        "id": "ref16",
+        "group": "科普",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "8efdc692c14c3f8472fd70d1e85a9457949477bd978e1b41dad7e6740c66d625",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "蒙着一层白纱",
+            "start": 59,
+            "end": 65,
+            "referent": "看起来",
+            "referent_start": 54,
+            "referent_end": 57,
+            "usage": "simile",
+            "evidence": "空气中的水汽在冷表面凝结为许多小水滴，水滴散射光线，看起来就像蒙着一层白纱。",
+            "evidence_start": 28,
+            "evidence_end": 66
+          }
+        ]
+      },
+      {
+        "id": "ref17",
+        "group": "戏剧",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "4a5be10df09a74c38a17293571f213dc3a3607f14512cac6865c5ed1aec62017",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "ref18",
+        "group": "新闻",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "68f3db178df4f04e8f00ae6ed2aa9130da800b5c2949722d68071fb51f2b9dca",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "ref19",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "446bc8c488fd617c9d1034219b11bd3ac0f32177da98b30ee2300a5de39dd1cf",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "ref20",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1eb6c1338e4cde460dfaa9c66a11847485835bb72f9e4de76ca8a287647b01b1",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "ref21",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "fb9f34b8cb801211fa7af8c764e8c7658106c8591d5e0f74142700d2e8d3655b",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "ref22",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "a77d4c5979b0d247bc885a07ca9d3f8123f68151e157a8a55c638b88d2c87945",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "ref23",
+        "group": "童话科普",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_features",
+        "body_sha256": "cf0d39d7f94709374fb8b014e82aca30d0d2bab673fb2a603febbad51c160197",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "ref24",
+        "group": "童话科普",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "434ff576e2c7df5da0a295e688bf920c0f09aad50040b71de0ed350f06aa7e44",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "一把小伞",
+            "start": 43,
+            "end": 47,
+            "referent": "顶上的冠毛",
+            "referent_start": 37,
+            "referent_end": 42,
+            "usage": "simile",
+            "evidence": "它的果实很轻，顶上的冠毛像一把小伞，能增加空气阻力，让果实下落得更慢，这样风就有更多时间把它带远。",
+            "evidence_start": 30,
+            "evidence_end": 79
+          }
+        ]
+      }
+    ]
+  },
+  "fresh_mapping_checks": [
+    {
+      "id": "ref01",
+      "form": "纸鹤",
+      "expected_referent": "第三号巡检车",
+      "returned": [
+        "第三号巡检车",
+        "第三号巡检车"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref02",
+      "form": "纸鹤",
+      "expected_referent": "那座焊成折翼形的自行车棚",
+      "returned": [
+        "那座焊成折翼形的自行车棚"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref03",
+      "form": "纸鹤",
+      "expected_referent": "那位姓周的送件员",
+      "returned": [
+        "那位姓周的送件员"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref04",
+      "form": "纸鹤",
+      "expected_referent": "一块蜂窝状的纸板",
+      "returned": [
+        "一块蜂窝状的纸板"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref05",
+      "form": "纸鹤",
+      "expected_referent": "一段九分钟的工厂环境录音",
+      "returned": [
+        "一段九分钟的工厂环境录音"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref06",
+      "form": "蓝雀",
+      "expected_referent": "一名始终没有出场的邮差",
+      "returned": [
+        "一名始终没有出场的邮差"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref07",
+      "form": "蓝雀",
+      "expected_referent": "玻璃上映出的蓝色登机提示灯",
+      "returned": [
+        "玻璃上映出的蓝色登机提示灯"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref08",
+      "form": "蓝雀",
+      "expected_referent": "这只左耳缺了一角的灰狗",
+      "returned": [
+        "这只左耳缺了一角的灰狗"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref09",
+      "form": "蓝雀",
+      "expected_referent": "北坡的第三台温度记录仪",
+      "returned": [
+        "北坡的第三台温度记录仪"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref10",
+      "form": "蓝雀",
+      "expected_referent": "周五午间的五分钟点歌栏目",
+      "returned": [
+        "周五午间的五分钟点歌栏目"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref11",
+      "form": "白塔",
+      "expected_referent": "馆后那座圆筒形的旧水塔",
+      "returned": [
+        "馆后那座圆筒形的旧水塔"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref12",
+      "form": "白塔",
+      "expected_referent": "厨房里那摞缺口朝外的粗瓷碗",
+      "returned": [
+        "厨房里那摞缺口朝外的粗瓷碗"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref13",
+      "form": "白塔",
+      "expected_referent": "一朵从海平面上方升起的积云",
+      "returned": [
+        "一朵从海平面上方升起的积云",
+        "一朵从海平面上方升起的积云"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref14",
+      "form": "白塔",
+      "expected_referent": "那台立式双门冰柜",
+      "returned": [
+        "那台立式双门冰柜"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    },
+    {
+      "id": "ref15",
+      "form": "白塔",
+      "expected_referent": "一簇乳白色的方解石晶体",
+      "returned": [
+        "一簇乳白色的方解石晶体"
+      ],
+      "exact_match": true,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": true
+    }
+  ],
+  "audit_sha256": "f132075246da4eaed368fca68de0effdb2cbef481619d996a28385c3be9fff8c",
+  "audit": {
+    "articles": 24,
+    "fairy_confusion": {
+      "before": {
+        "yes": {
+          "yes": 5,
+          "no": 0,
+          "unknown": 3
+        },
+        "no": {
+          "yes": 0,
+          "no": 6,
+          "unknown": 10
+        }
+      },
+      "after": {
+        "yes": {
+          "yes": 5,
+          "no": 0,
+          "unknown": 3
+        },
+        "no": {
+          "yes": 0,
+          "no": 5,
+          "unknown": 11
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "audit-01",
+        "group": "取名",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "a71fe8bada219c93488dd7bc9e9b9edefdda4c8ad526046752f73e39d1f717e1",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "作",
+            "start": 46,
+            "end": 47,
+            "referent": "这只灰鹦鹉",
+            "referent_start": 40,
+            "referent_end": 45,
+            "usage": "name",
+            "evidence": "饲养员于是把这只灰鹦鹉叫作“回声”。",
+            "evidence_start": 34,
+            "evidence_end": 52
+          },
+          {
+            "form": "回声",
+            "start": 48,
+            "end": 50,
+            "referent": "这只灰鹦鹉",
+            "referent_start": 40,
+            "referent_end": 45,
+            "usage": "name",
+            "evidence": "饲养员于是把这只灰鹦鹉叫作“回声”。",
+            "evidence_start": 34,
+            "evidence_end": 52
+          }
+        ]
+      },
+      {
+        "id": "audit-02",
+        "group": "自然生活",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "c0db2482a7d1c1d10dc992eca281d22d6f33d5ce47ff14f7e18d31e74c5dd13a",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "那",
+            "start": 52,
+            "end": 53,
+            "referent": "刚才的回声",
+            "referent_start": 55,
+            "referent_end": 60,
+            "usage": "definition",
+            "evidence": "向导指着对面的石壁说，那就是刚才的回声。",
+            "evidence_start": 41,
+            "evidence_end": 61
+          }
+        ]
+      },
+      {
+        "id": "audit-03",
+        "group": "科普",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "d61cd11517d9d13f489c0c99cb9de3bf948516491fc972c082979fb62ca856e7",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "回声",
+            "start": 34,
+            "end": 36,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "unresolved_quote",
+            "evidence": "海床反射回来的声波在仪器记录中标作“回声”。",
+            "evidence_start": 16,
+            "evidence_end": 38
+          }
+        ]
+      },
+      {
+        "id": "audit-04",
+        "group": "校园纪实",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "3f4e8d2a95e9fd7bfdb7e7fae52cfe1a7d77f55857d4f7874fd2f2ee364f4bb9",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "回声",
+            "start": 25,
+            "end": 27,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "work_title",
+            "evidence": "《回声》是这本油印小册子定下的刊名。",
+            "evidence_start": 24,
+            "evidence_end": 42
+          }
+        ]
+      },
+      {
+        "id": "audit-05",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "3ebb02d0936f3e2a4cfc318217bcc7c7d2fc8333e1d8f72b81fc50c9a5a7f850",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-06",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "512e6c6aba3f8cef8abc9e844206ba730234613bb1cbdee6a31c404d03e673fd",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-07",
+        "group": "取名",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "105b35439cfc0987ff4e44cdaf790ec1cc2334803b17df083e1fdf6f15083eda",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "一道橘色的刻度",
+            "start": 41,
+            "end": 48,
+            "referent": "觉得它披着湿毛时",
+            "referent_start": 32,
+            "referent_end": 40,
+            "usage": "simile",
+            "evidence": "祖母给它取名雨尺，觉得它披着湿毛时像一道橘色的刻度。",
+            "evidence_start": 23,
+            "evidence_end": 49
+          }
+        ]
+      },
+      {
+        "id": "audit-08",
+        "group": "自然生活",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "38d5cb4efaa53d044f5f4853f71cdcfdd497cb608c20e711c22a2bbbcd335fec",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "指的",
+            "start": 27,
+            "end": 29,
+            "referent": "那根拿来估看盆内水位的木条",
+            "referent_start": 31,
+            "referent_end": 44,
+            "usage": "definition",
+            "evidence": "家里说的雨尺，指的就是那根拿来估看盆内水位的木条。",
+            "evidence_start": 20,
+            "evidence_end": 45
+          }
+        ]
+      },
+      {
+        "id": "audit-09",
+        "group": "科普",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "3e28a11fac8ab760064cee9d8b1d94e8a07c0cd3b4c7144de308174c555a527d",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-10",
+        "group": "社区纪实",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "9785ce832842c001233d6f46a7a47629b59109cf29cf1e5114671c6bd182ed8f",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "雨尺",
+            "start": 47,
+            "end": 49,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "work_title",
+            "evidence": "墙绘作者把这条手绘水位线题作《雨尺》。",
+            "evidence_start": 32,
+            "evidence_end": 51
+          }
+        ]
+      },
+      {
+        "id": "audit-11",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "566b195c08e2673b361be8d7cb9144d05cfd204e879b5455ff67271854d888b7",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "名字",
+            "start": 46,
+            "end": 48,
+            "referent": "谁都知道那",
+            "referent_start": 38,
+            "referent_end": 43,
+            "usage": "metaphorical_predicate",
+            "evidence": "长针刻着雨尺两个字，谁都知道那是它的名字。",
+            "evidence_start": 28,
+            "evidence_end": 49
+          }
+        ]
+      },
+      {
+        "id": "audit-12",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "4a4a69dd6e8bfafeeea3755d3d93d1cea637f7a70bab4d54b7a27319ff670f2d",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "雨尺",
+            "start": 32,
+            "end": 34,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "direct_speech",
+            "evidence": "旁边的摊贩高喊“雨尺”，青蛙就跳下来替客人量袖口。",
+            "evidence_start": 24,
+            "evidence_end": 49
+          }
+        ]
+      },
+      {
+        "id": "audit-13",
+        "group": "取名",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "da69ca7e7a0e742b8940ce652a61a7d553093ff4b39dbdbd598ceeee5cabb815",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-14",
+        "group": "自然生活",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "81abba618a70afdf7ddcb3b2f7a8d052ff9ede022abce0a122b931526ebc8277",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-15",
+        "group": "科普",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "f4a2028101a2b78fba304cb113b943683ea3127cd81512338afcaec66047c033",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "灯塔",
+            "start": 23,
+            "end": 25,
+            "referent": "那颗脉冲星",
+            "referent_start": 26,
+            "referent_end": 31,
+            "usage": "definition",
+            "evidence": "这里的灯塔指那颗脉冲星，因为它的辐射束扫过地球时，望远镜能够周期性地记录到信号。",
+            "evidence_start": 20,
+            "evidence_end": 60
+          }
+        ]
+      },
+      {
+        "id": "audit-16",
+        "group": "社区纪实",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "4f64026901a9268af350db204151250a8a309d84a7ba68c09bbacea5668ef92b",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-17",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "dc877212785125096ae5c595cb497de7d819ea77ec5ffdd26d72b8fd1a4b6c37",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-18",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "75355097529f045991c48d30d0b71eeade59cb9937ff15fe36b65842132a4eb4",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "灯塔",
+            "start": 23,
+            "end": 25,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "unresolved_quote",
+            "evidence": "路人喊它“灯塔”，它便用胡萝卜鼻子指向山谷里的炊烟。",
+            "evidence_start": 18,
+            "evidence_end": 44
+          }
+        ]
+      },
+      {
+        "id": "audit-19",
+        "group": "取名",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "d33f94a2ce22ed3e586f91ebaf13e08963b8c7f55d9f7e87d5d7c7c6c8ef68e3",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "逗号",
+            "start": 13,
+            "end": 15,
+            "referent": "桌面上那盆弯茎多肉",
+            "referent_start": 2,
+            "referent_end": 11,
+            "usage": "name",
+            "evidence": "我给桌面上那盆弯茎多肉起名逗号。",
+            "evidence_start": 0,
+            "evidence_end": 16
+          }
+        ]
+      },
+      {
+        "id": "audit-20",
+        "group": "校园纪实",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5bfe497ff5fdbaf7320567e5450b7365aa1a98f4c20f26be9f2ec18fee850ec2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-21",
+        "group": "科普",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "df2c6c825d5a53902ba6eeb77d49dc003c5cea2b536f25252d1c77753cbbc293",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "逗号",
+            "start": 35,
+            "end": 37,
+            "referent": "画在黑板上的霍乱弧菌",
+            "referent_start": 22,
+            "referent_end": 32,
+            "usage": "name",
+            "evidence": "老师把画在黑板上的霍乱弧菌称作“逗号”，好让大家记住常见的外形。",
+            "evidence_start": 19,
+            "evidence_end": 51
+          }
+        ]
+      },
+      {
+        "id": "audit-22",
+        "group": "社区纪实",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "7fb67b7ee790cf9a5a91fa8c4c5f901c5ad62a0aa7b4adceec3096b841b0636b",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "这",
+            "start": 31,
+            "end": 32,
+            "referent": "那家候车茶摊",
+            "referent_start": 34,
+            "referent_end": 40,
+            "usage": "name",
+            "evidence": "牌匾只写着逗号，这就是那家候车茶摊的名字。",
+            "evidence_start": 23,
+            "evidence_end": 44
+          }
+        ]
+      },
+      {
+        "id": "audit-23",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "152cf33b372d3cdf1f172573294b6dceb9956edb3a4211de530de04c1d57ae30",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "audit-24",
+        "group": "童话",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "998d3b6750fd134959a295fb957e8590831a5f35b4f2ab18bb7b51cf4f9fac43",
+        "mappings": 0,
+        "reference_mappings": []
+      }
+    ]
+  },
+  "audit_mapping_checks": [
+    {
+      "id": "audit-01",
+      "form": "回声",
+      "expected_referent": "灰鹦鹉",
+      "returned": [
+        "这只灰鹦鹉"
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": true,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-02",
+      "form": "回声",
+      "expected_referent": "从岩壁折返的喊声",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-03",
+      "form": "回声",
+      "expected_referent": "海床反射回来的声波",
+      "returned": [
+        null
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-04",
+      "form": "回声",
+      "expected_referent": "油印小册子",
+      "returned": [
+        null
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-05",
+      "form": "回声",
+      "expected_referent": "透明的鱼",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-06",
+      "form": "回声",
+      "expected_referent": "影子邮差",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-07",
+      "form": "雨尺",
+      "expected_referent": "橘猫",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-08",
+      "form": "雨尺",
+      "expected_referent": "木条",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-09",
+      "form": "雨尺",
+      "expected_referent": "简易雨量计",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-10",
+      "form": "雨尺",
+      "expected_referent": "手绘水位线",
+      "returned": [
+        null
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-11",
+      "form": "雨尺",
+      "expected_referent": "从云里抽出的长针",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-12",
+      "form": "雨尺",
+      "expected_referent": "背着伞骨的青蛙",
+      "returned": [
+        null
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-13",
+      "form": "灯塔",
+      "expected_referent": "黄狗",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-14",
+      "form": "灯塔",
+      "expected_referent": "岸边的白色信号塔",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-15",
+      "form": "灯塔",
+      "expected_referent": "脉冲星",
+      "returned": [
+        "那颗脉冲星"
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": true,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-16",
+      "form": "灯塔",
+      "expected_referent": "社区阅览室",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-17",
+      "form": "灯塔",
+      "expected_referent": "长腿的松果",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-18",
+      "form": "灯塔",
+      "expected_referent": "会替别人找路的雪人",
+      "returned": [
+        null
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-19",
+      "form": "逗号",
+      "expected_referent": "弯茎多肉",
+      "returned": [
+        "桌面上那盆弯茎多肉"
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": true,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-20",
+      "form": "逗号",
+      "expected_referent": "表示句内停顿的标点",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-21",
+      "form": "逗号",
+      "expected_referent": "霍乱弧菌",
+      "returned": [
+        "画在黑板上的霍乱弧菌"
+      ],
+      "exact_match": false,
+      "longer_span_contains_expected": true,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-22",
+      "form": "逗号",
+      "expected_referent": "候车茶摊",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-23",
+      "form": "逗号",
+      "expected_referent": "随潮水搬家的礁石",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    },
+    {
+      "id": "audit-24",
+      "form": "逗号",
+      "expected_referent": "会打嗝的木椅",
+      "returned": [],
+      "exact_match": false,
+      "longer_span_contains_expected": false,
+      "only_expected_referent": false
+    }
+  ]
+}

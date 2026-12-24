@@ -1,0 +1,55 @@
+{
+  "cooldown_AB": {
+    "method": "Use the current worker and test fixtures for both groups. Replace both entire classes at local-kernel construction with the independent service-release copy for A. B instantiates current classes.",
+    "release": {
+      "runtime_data/service-releases/fffc7c093fe9b577887c46452ec6a7a13b09a011f9b7644df731273865728c7a/psyche/experiential_continuity.py": "01402f0172e1f6691a9f5f3174ea4532b2d5a6ec31e5300616ed893372701e62",
+      "runtime_data/service-releases/fffc7c093fe9b577887c46452ec6a7a13b09a011f9b7644df731273865728c7a/psyche/production_desire.py": "9041174a186ba5d51074c3538a4e96be207fca9f15d2337b71775247bd37f261"
+    },
+    "result": {
+      "preference disabled using previous classes": {
+        "tests_run": 2,
+        "errors": {
+          "test_cooldown_stops_autonomous_contacts_but_processes_explicit_input": "KeyError: 'reason'",
+          "test_local_model_budget_scope_distinguishes_contact_from_external_input": "AttributeError: 'NoneType' object has no attribute 'args'"
+        },
+        "failures": {}
+      },
+      "current preference integration": {
+        "tests_run": 2,
+        "errors": {
+          "test_cooldown_stops_autonomous_contacts_but_processes_explicit_input": "KeyError: 'reason'",
+          "test_local_model_budget_scope_distinguishes_contact_from_external_input": "AttributeError: 'NoneType' object has no attribute 'args'"
+        },
+        "failures": {}
+      }
+    }
+  },
+  "previous_observation": {
+    "source": "docs/verification/phi_open_shelf_20261125.json",
+    "seconds": 300.3289999999979,
+    "cards_opened": 18
+  },
+  "separate_current_observation": {
+    "source": "runtime_data/translated-shelf-object-final-c190505f/report.json",
+    "independent_audit": "runtime_data/translated-shelf-object-final-c190505f-audit.json",
+    "independent_audit_passed": true,
+    "seconds": 25.15700000000652,
+    "cards_opened": 18,
+    "unique_urls_read": 15,
+    "canonical_article_ids": 15,
+    "canonical_articles_with_affective_evidence": 0,
+    "reasoning_intakes": 18,
+    "restarts": {
+      "kernel_version": true,
+      "counts": true,
+      "inbox": true,
+      "inquiries": true,
+      "memories": true,
+      "terms": true,
+      "logical_queries": true,
+      "expressions": true,
+      "object_preferences": true
+    },
+    "blocked_calls": {}
+  }
+}

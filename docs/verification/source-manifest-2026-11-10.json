@@ -1,0 +1,621 @@
+{
+  "captured_at": "2026-11-10T21:46:22.880121+08:00",
+  "files": [
+    {
+      "file": "api.py",
+      "sha256": "4a07e4545fe2bae23cd5b7d9ec286231f549ea39f1ba8791d94f6798c986302f"
+    },
+    {
+      "file": "benchmark_complex_tasks.py",
+      "sha256": "037f4a0d0e69e882dda380cc40450d0d01802f5fa6fb0d1c44e55bd32c68d594"
+    },
+    {
+      "file": "cli_visualizer.py",
+      "sha256": "0115e0c652da86b8e3e2d061a43e4a0dc63cffc5cfa3bb63c92b48a3ad7f32b8"
+    },
+    {
+      "file": "codex_browser_server.py",
+      "sha256": "983f024bbcfb30f6f7c7381e548623b1155b29b6309cfbfb450fd89e34f8a215"
+    },
+    {
+      "file": "config.py",
+      "sha256": "3cee6f131771ca630e07bc5e1de06983ec2da3b2690fe73fa1a126b6151c6e6f"
+    },
+    {
+      "file": "inspect_bilibili.py",
+      "sha256": "de3dfddb1f0e7f686191d0ba8fa94593552299b03f879867e76910a42650a420"
+    },
+    {
+      "file": "learn_qq_skill.py",
+      "sha256": "e5b97af042c71685f217ef577454df06b10cbc8d00c27bc9ee3f7dfff3cf8f87"
+    },
+    {
+      "file": "orchestrator.py",
+      "sha256": "41df5393634bdff58abc523cb02848395d145f46c252907756422028b1cc2979"
+    },
+    {
+      "file": "qq_inbox_poll.py",
+      "sha256": "b820bd2dd1aacfede293998d9ff7d2c3138b75c9882124e76f4f2d7d21598798"
+    },
+    {
+      "file": "run.py",
+      "sha256": "688dd4606f774077d1a425231f5fdbae7a19c6290febd78fd74af1e247b67b2c"
+    },
+    {
+      "file": "run_cooperation_demo.py",
+      "sha256": "94c544b80d42560fc3c20b55d82472a96ffc6313ed77084d0717ba81a1c8aea5"
+    },
+    {
+      "file": "run_live_qq.py",
+      "sha256": "12970c3feee3e9390261a64745c1707e93ad1f80ad97b27d3712aeab1c1fd794"
+    },
+    {
+      "file": "server.py",
+      "sha256": "8ff5aca8bd0653a7ac84da2194ba3438be72064600993ff4798d96a2b9629b8a"
+    },
+    {
+      "file": "test_cdp.py",
+      "sha256": "d2255a3ef822a702057f43867611ea8611fd9a17afa79ec5d769a28f31bba2a4"
+    },
+    {
+      "file": "psyche/adaptive_topic_engine.py",
+      "sha256": "a96ad40b76558b9450d815afec569f1ac56d81c55f99dc385bbf302d594baabb"
+    },
+    {
+      "file": "psyche/agy_bridge.py",
+      "sha256": "3f2685ec49c010e35bf7103e9ff3f36a9e64a79a36a9e0a91a6bc703d9ee3b14"
+    },
+    {
+      "file": "psyche/autonomous_learning.py",
+      "sha256": "c79d7e4ebfa63b48c16843eb04154dd5cd225de6a789f224924695d0d0fc171c"
+    },
+    {
+      "file": "psyche/channel_adapters.py",
+      "sha256": "e294d663bf1435c1836f5c8f9dd96d57abb6cd77a15df8a4b6818c52b7ee5ef4"
+    },
+    {
+      "file": "psyche/cognitive_consultant.py",
+      "sha256": "0124e7381c6faaed462ff68ce6d12abca3364807c89236de71504194e1ca0787"
+    },
+    {
+      "file": "psyche/cognitive_learning.py",
+      "sha256": "88f4c70cc904569a9daabb6eb52bf13ceac930c1cc9b8691e7d889ec117001d5"
+    },
+    {
+      "file": "psyche/contact_policy.py",
+      "sha256": "f604a77fa75f60c25acbd8254ae289a6f0ce5e2523e58d5198634eb8abbb731c"
+    },
+    {
+      "file": "psyche/continuous_runtime.py",
+      "sha256": "59ad5fa3a820a9c252c3274fe21eda504d475a0ca625e33d77a832114f548d46"
+    },
+    {
+      "file": "psyche/conversation_recall.py",
+      "sha256": "44b7b8539eda84596cf2b592222715dbbbb2c9528f267d14ee0a165cee4b274c"
+    },
+    {
+      "file": "psyche/deliberation_engine.py",
+      "sha256": "3f0c89aa32d5f9fa0c5bdee235bf21470fa8c7b6a5a386177933691cc24d2b3f"
+    },
+    {
+      "file": "psyche/deliberation_worker.py",
+      "sha256": "01aa2698cac30ee2616a8e4c67ae19309592028da9626fdd5a4e748df7ee399e"
+    },
+    {
+      "file": "psyche/ego_agent.py",
+      "sha256": "d2165a8a62fdad09a9a251427317ccf2a80dd8a84f3c44a78c9997d16258fb7d"
+    },
+    {
+      "file": "psyche/expression_evaluator.py",
+      "sha256": "806948884a24155b04cb67257f20ca7351ba10ee7cb9d66f288ba6bd29a56943"
+    },
+    {
+      "file": "psyche/external_gateway.py",
+      "sha256": "5e98611441268edb29441762c377dc9d491f5a45532c8d42c3c6421533d7fcda"
+    },
+    {
+      "file": "psyche/forum_evaluator.py",
+      "sha256": "bddacf41b0044d169361507744090ef7ef16a28b3d5759dfad30aee38e3ca2d0"
+    },
+    {
+      "file": "psyche/heartbeat_daemon.py",
+      "sha256": "d72ca0f67867cbd1d3e9019bc6fd2ce0ebf33b8261bd9049208b4e2494708cd8"
+    },
+    {
+      "file": "psyche/http_fetch.py",
+      "sha256": "360b736e3774bd25a266153da0349b31038b846ff0a2e46f63db1ce6aae958e3"
+    },
+    {
+      "file": "psyche/id_engine.py",
+      "sha256": "681511b1c6ac6ff712eb6ff878bb879b843ea52a3edf93bf52d7d775513b33ee"
+    },
+    {
+      "file": "psyche/intrinsic_pulse.py",
+      "sha256": "54d1558cfcc534786c7ef178bc0c8ab25b235becd140c79d12f5b6c7d4c2e767"
+    },
+    {
+      "file": "psyche/jouissance_breaker.py",
+      "sha256": "515fc6dd86f3df86170a437924eef81d7bbcde2aab37713ce8eba32df3996139"
+    },
+    {
+      "file": "psyche/live_logger.py",
+      "sha256": "1f5d326bc733864f5ec27be55fb5d6960286ad38f2ff9bd4073b4ce4461766a8"
+    },
+    {
+      "file": "psyche/memory_vault.py",
+      "sha256": "97ba14891b924e638c86a2fd09c247c67bc5f8e5e85a3d7ee461f05bf3c4f4bf"
+    },
+    {
+      "file": "psyche/meta_judge.py",
+      "sha256": "ca2f930de6300bea771cdd2cb098eecb59a8dde9c02e248148ffa779a3564f7c"
+    },
+    {
+      "file": "psyche/migration.py",
+      "sha256": "5ea7ac39d22538eaed0acc22fac1d4a53e9ad4276cbbeb4e44bbe4da9e1d6c04"
+    },
+    {
+      "file": "psyche/onebot_learner.py",
+      "sha256": "d335c70208baf3009c3408d7c54950df4b51d66e2f03559f49194fc2835ab9bf"
+    },
+    {
+      "file": "psyche/outbound_dispatcher.py",
+      "sha256": "3c3502d449f6f009939d1c83c3c92659136a7ad2022f8c46c56eaebf5573c4d9"
+    },
+    {
+      "file": "psyche/persistence.py",
+      "sha256": "d9c4e4c4c3a633137b41962c43725a7a7a82bd45e98c02f569481e46f4b87569"
+    },
+    {
+      "file": "psyche/qzone_adapter.py",
+      "sha256": "f52590207de76b59cdcfb4d5471cbb6877e8edcbb0104c2dfa2d2f184b9a38fe"
+    },
+    {
+      "file": "psyche/reply_boundary.py",
+      "sha256": "ae20852a7636d9c17cacb50a5ddffd0bd521980b93bf833269b37983e50770f0"
+    },
+    {
+      "file": "psyche/situation_engine.py",
+      "sha256": "c5787cb3d5b4970353afc8be149596491755cea4c7ae6178f70a27bb3abc08fc"
+    },
+    {
+      "file": "psyche/skill_loader.py",
+      "sha256": "32072562e2e63b68659874b13f8547a009e44b2c5dd1b020a00141ba40cea2e5"
+    },
+    {
+      "file": "psyche/superego_engine.py",
+      "sha256": "b52763e7f0922bd70ddfdc604271f7f916214d6809888b1c5715f6bab181cfda"
+    },
+    {
+      "file": "psyche/superego_synthesizer.py",
+      "sha256": "d86d39d0d975eb9d7104548c7d0ca74ae67a899bd88f1ebec7adfae6fe893a57"
+    },
+    {
+      "file": "psyche/terminal_workspace.py",
+      "sha256": "2674e4e41f5b1275c52e8f788242d3513eb36be29205bd458d9bcf70b3a87a33"
+    },
+    {
+      "file": "psyche/tools.py",
+      "sha256": "fabc9cf18ddfcc988315f3ec754040477ca8c54b62e718312010573bdf969ce7"
+    },
+    {
+      "file": "psyche/tool_learner.py",
+      "sha256": "b3cd44d42e71d51cb9c29cc484362c21adfffc10ba6296894a89846b5b6170d3"
+    },
+    {
+      "file": "models/embeddings.py",
+      "sha256": "d3b9eedd2c8340ded1dadff66f00aa9208f124b80f1a35931489205dace6591f"
+    },
+    {
+      "file": "models/schemas.py",
+      "sha256": "6f1bfd77cd605b2fa4ce2be1c81d4f734251e5fc1e08f25b005ca521c2661533"
+    },
+    {
+      "file": "models/signifier_network.py",
+      "sha256": "7dc9d34743d33224a0702e26d5edaf211638308d480d0e77233e2b9be899dd56"
+    },
+    {
+      "file": "devices/base.py",
+      "sha256": "50aa9617a0d4e784af2a08277b2c5941499af9c44d4cb56a9d97e7c1dfc317b8"
+    },
+    {
+      "file": "devices/contracts.py",
+      "sha256": "c7e50e41f2664c99cc63fca83d890501048c47d5f48b1c27306ed0d4dcf12636"
+    },
+    {
+      "file": "devices/registry.py",
+      "sha256": "f102f85de5ddb59792fa959b79e051ace7b38927d10b8b08ba416d2919b18c39"
+    },
+    {
+      "file": "devices/secondary_chat.py",
+      "sha256": "b71d6a476d6ff6151322812fd8b698a950963af85aca348bc00d4eedb5635408"
+    },
+    {
+      "file": "devices/__init__.py",
+      "sha256": "baa7486051aecd7b59bc80d4d824cb0739ca95c7fcbe9d1b96180c43ead19796"
+    },
+    {
+      "file": "devices/bilibili/device.py",
+      "sha256": "efc293ddfa7b34cfbecda2567394463cc5159756cb635fd0c2786efcadb3adf8"
+    },
+    {
+      "file": "devices/bilibili/__init__.py",
+      "sha256": "6531d12b891283832462141114be138b65378b79655dcdc08125a5a11144920b"
+    },
+    {
+      "file": "devices/forum/device.py",
+      "sha256": "c79c0be910011c5e396c4e4cf343bc4dee875260c1226afccbed295d88c670d6"
+    },
+    {
+      "file": "devices/forum/__init__.py",
+      "sha256": "8aaccb3f30f12970332ee019933782fba0b51f5196c421d29656dc16dc0b5d3b"
+    },
+    {
+      "file": "devices/qq/device.py",
+      "sha256": "dcfe0cbeb8d8bcd38a81fc17f30d6dfab2f25ecc191309628d46bf19fbd508bf"
+    },
+    {
+      "file": "devices/qq/__init__.py",
+      "sha256": "c7d216fd7d662c9d553202f0a71caafcb7c8e7cf4c6542953532513b6e870c34"
+    },
+    {
+      "file": "embodied/actuator_engine.py",
+      "sha256": "2c5cb79daea1312e2742820d12ed63af7a758dcf77fb5e3b43105ea47d258444"
+    },
+    {
+      "file": "embodied/autonomous_surfer.py",
+      "sha256": "097bb9fa04c126c427a3069a6cbd68f95314b8fc93f0d727bf7084d2a600eda3"
+    },
+    {
+      "file": "embodied/browser_bridge.py",
+      "sha256": "f629e7018688600122753d773f13ccad891330e29c7513283f7805d9b96a4adc"
+    },
+    {
+      "file": "embodied/sensory_adapter.py",
+      "sha256": "fa63424fcd8f81a504d8ea09691a6de8a60e1bfa1e467f59a308dbaf3f9af002"
+    },
+    {
+      "file": "embodied/__init__.py",
+      "sha256": "cc83b5deab2be6109e7ed56d72769ed0bc8e159440b1a1a3ccce85e37917c0aa"
+    },
+    {
+      "file": "tests/check_orchestrator_verification.py",
+      "sha256": "b32e2940e851b063b5fa635d828d249b8cc299015593487fcdf0df6845eb40d1"
+    },
+    {
+      "file": "tests/identity_capability_benchmark.py",
+      "sha256": "570efa0cc2f7b75485ad440297974c01403054e87084bcf1a0ca1a7cadbe027d"
+    },
+    {
+      "file": "tests/situational_fixtures.py",
+      "sha256": "57cc74c73d2a85a8fae841b116c4b8fb3d43e4a3bd3fdaee15b769edb480fcae"
+    },
+    {
+      "file": "tests/test_a0_contact_boundary_baseline.py",
+      "sha256": "e03886e0d2a9553e1ee70df786710bd224993bb8837b0196020473ce02a8e691"
+    },
+    {
+      "file": "tests/test_a1_contact_rules_comprehensive.py",
+      "sha256": "6eeb2713897422c4e4e0b52718cc0f90ee1897a17845c72a7840ede40a52aa38"
+    },
+    {
+      "file": "tests/test_a2_situation_emotion_comprehensive.py",
+      "sha256": "f804a8179358a624f6d5a70cb00529716233f4f1a6d435151e26575a5d51c3ab"
+    },
+    {
+      "file": "tests/test_a3_cognitive_consultant_comprehensive.py",
+      "sha256": "bf96c2b86984bcbf93eb36448f32261d4048982fd791ea97f73da16cefb876e6"
+    },
+    {
+      "file": "tests/test_adaptive_engine.py",
+      "sha256": "1c10c36b0171d44137e1cc3f9636bc2d1058c3f836a3169bcee849864d959bb9"
+    },
+    {
+      "file": "tests/test_api.py",
+      "sha256": "66e51c2a998d85309c33321b732e257ec1e1d989a4fb8a5e97dbc8fcbb416159"
+    },
+    {
+      "file": "tests/test_associative_memory_p2_r1_r4.py",
+      "sha256": "18814d189a9f2c849ee2a830328f56fd6c2cdc2612b67f4a642382108bef4d41"
+    },
+    {
+      "file": "tests/test_autonomous_learning_a_to_f.py",
+      "sha256": "86e7eee549e4986e1a203e6de965f3cbf9e44089b5fd3f46f5a415aa64009c49"
+    },
+    {
+      "file": "tests/test_b1_tool_learning_comprehensive.py",
+      "sha256": "b4bbedcd6ec9bafafcdbaa4b922b49f5531f2e3c0c49765deaf769b63f0cf459"
+    },
+    {
+      "file": "tests/test_b2_skill_persistence_and_adapter.py",
+      "sha256": "2d22a96feb5661208f63ac7e41b5172af4c97242c6993ceb945882f7b8b3f43f"
+    },
+    {
+      "file": "tests/test_b3_napcat_qq_learning_and_autonomous.py",
+      "sha256": "c73949446e2be7726a16a79f35fa295ab4c94ffbf1da7cd778f0cfa08cee4e48"
+    },
+    {
+      "file": "tests/test_closure_j1_j5.py",
+      "sha256": "631c9739846295771ff6f512431a29b7ffb19105ea7b0a845f94312cf2afc674"
+    },
+    {
+      "file": "tests/test_cognitive_learning_p1_k1_k4.py",
+      "sha256": "7711b251feffc079af80546a6a1526aaa600e6fafee09bdbb20e0a89dca88f0e"
+    },
+    {
+      "file": "tests/test_computer_runtime.py",
+      "sha256": "850f2a46188d06ad10fa5538328252d2cba762ca4c32585b88457f47f45c1d24"
+    },
+    {
+      "file": "tests/test_continuous_runtime_spec.py",
+      "sha256": "38573ef1c1c63191dbf708387243453b3799779840bbd7902755051b155e5d19"
+    },
+    {
+      "file": "tests/test_devices_decoupling.py",
+      "sha256": "2ae30f91d9255a73d2d4a771b58458a3b1d022b1e566e09f0f708ffb730e363c"
+    },
+    {
+      "file": "tests/test_devices_e2e_fish_whale.py",
+      "sha256": "d9fd038251d41a8aec771aa106437495873711b9c8bc7c658576fbb51e5e6a0b"
+    },
+    {
+      "file": "tests/test_devices_media_forum.py",
+      "sha256": "638ea0712bd3d9b1d55d2c31263d8591c5eefe9614119b52740cb02687073759"
+    },
+    {
+      "file": "tests/test_devices_qq.py",
+      "sha256": "b0e438afff31562d90d6cb4ca0765d2f631ad1d2e6185fa7f374ebb49eba0931"
+    },
+    {
+      "file": "tests/test_fix_upgrade.py",
+      "sha256": "5ba64b0fdd4c3bb22ef07cb8734dc5649ce3178f4e5327cacc7eb49fff3366c8"
+    },
+    {
+      "file": "tests/test_gap_reproduction_deliberation_zero_calls.py",
+      "sha256": "b9b15e16779f4c20dd943da8ae4776b5b7d0cf411862889d2b80250140388004"
+    },
+    {
+      "file": "tests/test_gap_reproduction_j0.py",
+      "sha256": "8ebd5f4e1a971c4a68c0c7761395ae4e28df23ba0b09935922c6ebe847686870"
+    },
+    {
+      "file": "tests/test_identity_and_personality_archive.py",
+      "sha256": "7ec0602d0f49a353d15dd611ad3c8346ad7e02f3dd8fa1a0f31f8835bd02f1a3"
+    },
+    {
+      "file": "tests/test_independent_joint_acceptance.py",
+      "sha256": "7d7ea877effd6d31df21ab77cacc76eee84d65bbdcf5c27706098c0c732b5514"
+    },
+    {
+      "file": "tests/test_l5_emergence_and_offline_l3.py",
+      "sha256": "76cbc71644c89c8d445f7962bad044cb0e95ec7d2cbf65f537515be2ab490c44"
+    },
+    {
+      "file": "tests/test_level4_level5_standards_audit.py",
+      "sha256": "039de553cd314a1492d687fbfd201e12dcdc94129b4b2030127ac4b475fc0f0a"
+    },
+    {
+      "file": "tests/test_multi_identity_shared_memory_expression.py",
+      "sha256": "493d9a84d3f0907e9e3f796d3ea403843f46e108cf0d1d7de35ad5bcdaa55bcc"
+    },
+    {
+      "file": "tests/test_order1_deliberation_worker.py",
+      "sha256": "721c45dbf1b3df14b8778a188d45fcd059c7f043c1aeb297e07a3b5831d11f6d"
+    },
+    {
+      "file": "tests/test_order2_facts_attention_and_proposals.py",
+      "sha256": "319b46478550c4f2f6facadd4a9c7e2e49ed3800c81288cda20ac608620f968a"
+    },
+    {
+      "file": "tests/test_order3_persistent_intents_and_friendship.py",
+      "sha256": "2a00c61a9bf7b001e049a2dd10839bcfc199b8fb654809fea01e4fc4273601f6"
+    },
+    {
+      "file": "tests/test_order4_forum_and_unified_outbound.py",
+      "sha256": "b5222342cc0919cc60c215950a8742d5a4e874a8978c122d0ddd1933611b70fd"
+    },
+    {
+      "file": "tests/test_order5_integration_migration_and_scenarios_c1_c3.py",
+      "sha256": "52a1f28c7f09ea842105830d6a70a466f6cecfaffdb0f3d4418f1d5042895b83"
+    },
+    {
+      "file": "tests/test_p0_acceptance_20261104.py",
+      "sha256": "0b4dff07545505e33f5d99bc6a7c6b54f4972aff1d43bbf5a971d8d2f1866870"
+    },
+    {
+      "file": "tests/test_p1_acceptance_20261104.py",
+      "sha256": "faa970718530e0e21f260c50d4339cad3a3f8be61e52c19beb6bf07eedb386ef"
+    },
+    {
+      "file": "tests/test_p2_acceptance_20261104.py",
+      "sha256": "da2ab5c5b2bfa3cc0f33b5bcbd79e4ea86a1ffaa6662cf2e6d25f237863d3651"
+    },
+    {
+      "file": "tests/test_personality_handoff.py",
+      "sha256": "898cb9474aa0c5bb56145a431fdd31b5d125e6966f1058f74bc9e166e358bb30"
+    },
+    {
+      "file": "tests/test_personality_skills_plan.py",
+      "sha256": "3065d30ae208b1dcce19d8d59a154dadbde6dbe0c92b03c1a3eb1aba950c105b"
+    },
+    {
+      "file": "tests/test_phase_a_events_recall.py",
+      "sha256": "30aa4d656af282b79394912cb93d53c087606347b4c222ee66cc7405ff26aba5"
+    },
+    {
+      "file": "tests/test_phase_b_deliberation.py",
+      "sha256": "84f1010bc147df92a920756a9a9bb4c64f89d8b849ffceac04a4dbb42219ec32"
+    },
+    {
+      "file": "tests/test_phase_c_revisable_intents.py",
+      "sha256": "83067df7a932d692642d9c9b6f5f88a3172d3c6b3384dafd1f23122e0ab8cf43"
+    },
+    {
+      "file": "tests/test_phase_d_forum_deliberation.py",
+      "sha256": "37be3789676ab4124e76e6e601cb247d3f8c875365d36a46ee926e0f86c9a778"
+    },
+    {
+      "file": "tests/test_phase_e_outbound_channels.py",
+      "sha256": "57497757dff702faa5573d80430b199446c171b9147df1e106b319cd50267328"
+    },
+    {
+      "file": "tests/test_psyche_refactor_p0.py",
+      "sha256": "c5352bd348fe148a417c01231ace78a7752fb4f6c698b02186af174a99d59731"
+    },
+    {
+      "file": "tests/test_qq_episodes_and_terminal.py",
+      "sha256": "e89576b61f8a0be1338078a6d3aeeb147947cfbe9d0b1564ba8cef3cc304d4f8"
+    },
+    {
+      "file": "tests/test_qq_final_reply_regressions.py",
+      "sha256": "c0b0005df0a15319b531a2caa643dc69c65d7dad8ac2feb69b8dfc25e2344abd"
+    },
+    {
+      "file": "tests/test_qq_human_like_interaction.py",
+      "sha256": "c826339727661b837e3b1d9cb08aae2821bd08f8a2543180c3ef4c46b1b60d61"
+    },
+    {
+      "file": "tests/test_qq_package_a_acceptance.py",
+      "sha256": "4468cd36556e6c628537d0d613a4bf9ca97620698240c3d08edba1e7e7acd9d6"
+    },
+    {
+      "file": "tests/test_round2_gaps_red.py",
+      "sha256": "2310b7b9cfa39dfe1d44b1739363124428940895c1c9bacbe340abd383769c78"
+    },
+    {
+      "file": "tests/test_round2_remediation_w_q_l.py",
+      "sha256": "d692d11a91676e89227e15d63e53bf0d5910ced440f2a784e857905990fad187"
+    },
+    {
+      "file": "tests/test_round3_a_reproduction.py",
+      "sha256": "affacca8e6820905f2a0429be14bff0047267f1c90547b4b747f3d68b438d9c9"
+    },
+    {
+      "file": "tests/test_round3_q_reproduction.py",
+      "sha256": "9e630099eaaeb3f288063d51605566942b05a21912f175bcac2c7356c3040476"
+    },
+    {
+      "file": "tests/test_round3_w_reproduction.py",
+      "sha256": "e26a21cd28c2b08784e5de99b0a2c11fb292ab69c02c403ae5df26b64df70073"
+    },
+    {
+      "file": "tests/test_round4_gap_cases.py",
+      "sha256": "218b39bda9921d47d968a8615d3e3d7220a0f8ee6f7709cbf0a6ce0e86cfc7ff"
+    },
+    {
+      "file": "tests/test_run_awareness_and_cross_app.py",
+      "sha256": "88e7ef65ca273cad1a98c9928f42b62ea574d35b3d0035f7de871aaf83cb58f3"
+    },
+    {
+      "file": "tests/test_section5_delivery_acceptance.py",
+      "sha256": "ce7c2dd77519abdb77a6aa9ac6b1421463c7366c29c64ed1300ac4088c364298"
+    },
+    {
+      "file": "tests/test_self_validation_p4_s1_s2.py",
+      "sha256": "f8eb76dccd4a1a075f95c373a490d32d2c8f3c47170a95140d9cfe51e721e353"
+    },
+    {
+      "file": "tests/test_server_e2e_20261104.py",
+      "sha256": "caf06136d74e5ac273ed49556acc080b2edb0bb909895f2c0092d2b32fcebc6d"
+    },
+    {
+      "file": "tests/test_simulated_qq_complex_tasks.py",
+      "sha256": "ab19de3d3549781199d5c005984535963a42f8f391faadcf0632dbb50227b69b"
+    },
+    {
+      "file": "tests/test_situational_emotion_p3_e1_e3.py",
+      "sha256": "3e2894d52481358075881e115a0aae05f6c7b08a1422b8f3012a06c753fbbead"
+    },
+    {
+      "file": "tests/test_situational_runtime_regressions.py",
+      "sha256": "d883d093246b155eeb977b42a40bc56aa5bdecd7f5510a473ab2d9f9eaa6ff20"
+    },
+    {
+      "file": "tests/test_spec_conformance_fixes.py",
+      "sha256": "304f2c1b1996e958b6c46f009ae1030aec6cef56d1b98bc9775cbf09cfad485b"
+    },
+    {
+      "file": "tests/test_state_driven_autonomy.py",
+      "sha256": "92018a70eb8f6286ff702e72cb7791090d8478a4647d8844d484d7523008bf5b"
+    },
+    {
+      "file": "tests/test_step1.py",
+      "sha256": "9b316dfa39fcd48085870d7c3a9e93d83064c762f6a7309c458b39cced46709e"
+    },
+    {
+      "file": "tests/test_step2.py",
+      "sha256": "656992ad0c78a0e2ce3b4fd8849a87c6262014e6d1be3f758dd00a43c13b17d5"
+    },
+    {
+      "file": "tests/test_step3.py",
+      "sha256": "248cc5dc080cf8372b9fb4c09986e326614690bee8287a560e7f81aa4b7a35ee"
+    },
+    {
+      "file": "tests/test_step4.py",
+      "sha256": "bf14989df663204f9ada2efb09794ed8281bdb8ce337bfec7ca56f15b64d0637"
+    },
+    {
+      "file": "tests/test_v2_verification.py",
+      "sha256": "31ab14b4a4c0b43b7aff887a6cfbe7eaae3e5ba6279d488a82208f2595005a59"
+    },
+    {
+      "file": "tests/test_v3_embodied_verification.py",
+      "sha256": "ae54fe1164d639c4b684cafb8ecaa9b7191fdca47091a602a6399329d25cf8fb"
+    },
+    {
+      "file": "tools/mock_comm_v1.py",
+      "sha256": "077df69000585ca865c37e2b4552d3c90f88a4631f60e312a5f30d3d21eebc7e"
+    },
+    {
+      "file": "tools/mock_comm_v2.py",
+      "sha256": "819c517256ec8e60098b5a99d86f9297784b0d420050d32fedc77cff3ba022d3"
+    },
+    {
+      "file": "computer_runtime/browser.py",
+      "sha256": "85fa9b084a3fff6edc29e1426e76f102e889d5a8abcbe0725a4c74a24431b1e6"
+    },
+    {
+      "file": "computer_runtime/client.py",
+      "sha256": "87455618aef74da7532deef4869f616f0a15d00e90eb3952dd7cab13e9be706d"
+    },
+    {
+      "file": "computer_runtime/contracts.py",
+      "sha256": "88495bba9d2f854e0d4bdcd1c7e47396593105f790b71867a85eaa54606753b3"
+    },
+    {
+      "file": "computer_runtime/desktop.py",
+      "sha256": "310acc8055bb5e449db0bbcda11696281d0b2bbf757d42001127d7873f9b630e"
+    },
+    {
+      "file": "computer_runtime/filesystem.py",
+      "sha256": "0bd9d7932d0668acc28863f0aca89a41ab54ab0187973138e269b21842bb4206"
+    },
+    {
+      "file": "computer_runtime/server.py",
+      "sha256": "f07451aa85068baefc0cd3dc1bf1d84a3bce25beb60eb9baf6db7e6cd47aba14"
+    },
+    {
+      "file": "computer_runtime/store.py",
+      "sha256": "f5166c0ef59bf1b81b74545e04c4da57314c32193a4d0cbbc952f6dfcf1682c5"
+    },
+    {
+      "file": "computer_runtime/terminal.py",
+      "sha256": "5596c75fea0488cd1fc59bf029c243ed6c694ee2b5662bd599a7db0504696e12"
+    },
+    {
+      "file": "computer_runtime/web_ui.py",
+      "sha256": "ae89203db92ff43e03aa5ca39648d02cde09968f6f55f57a32c449a7fc432491"
+    },
+    {
+      "file": "computer_runtime/__init__.py",
+      "sha256": "d4c00e077d6529da094b220a89fad4083f16b93963323697a2d9615ef576d781"
+    },
+    {
+      "file": "computer_runtime/__main__.py",
+      "sha256": "bae3a390db1a56f94c1c2280b658390b389f1a756894f182e764b0d39de470a4"
+    },
+    {
+      "file": "psyche/distributional_lexicon.json",
+      "sha256": "3c3f071cb44d34194b867268f307f51aae6f5eedbb2a71e12cc853a48d7750ae"
+    }
+  ]
+}

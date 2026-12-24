@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三人表达 · Psyche</title><link rel="stylesheet" href="/style.css"><script defer src="/triad.js"></script>
+<style>
+.triad .reading { margin-top:12px; }
+.triad .inputs select { display:block; width:100%; margin-top:4px; }
+.triad .decision-table th,.triad .decision-table td { white-space:normal; overflow-wrap:anywhere; }
+.triad .decision-table th { vertical-align:top; }
+.triad .decision-table td { min-width:0; }
+.triad #actual-text { white-space:pre-wrap; overflow-wrap:anywhere; }
+.triad .examples-row { margin-bottom:15px; }
+.triad .heading a { margin-inline-start:.65em; }
+.triad #longitudinal { margin-bottom:44px; }
+.triad #longitudinal .kind-hint { margin-top:8px; }
+.triad #longitudinal .followups { align-items:center; }
+.triad #long-branch { width:100%; max-width:29rem; }
+.triad .long-timeline { list-style:none; margin:18px 0 0; padding:0 0 0 17px; border-left:2px solid var(--line); }
+.triad .long-timeline li { position:relative; padding:0 0 18px; overflow-wrap:anywhere; }
+.triad .long-timeline li:last-child { padding-bottom:0; }
+.triad .long-timeline li::before { content:""; position:absolute; left:-22px; top:.45em; width:8px; height:8px; border-radius:50%; background:var(--blue); }
+.triad .long-time { color:var(--blue); font-size:.88rem; font-variant-numeric:tabular-nums; }
+.triad .long-facts { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:2px 12px; margin:6px 0; font-size:.91rem; }
+.triad .long-facts dt { color:var(--muted); }
+.triad .long-facts dd { margin:0; }
+.triad #long-status.error { color:#8d2534; }
+@media(max-width:450px) {
+  .triad .bar { align-items:flex-start; flex-direction:column; gap:2px; padding-top:10px; }
+  .triad .bar nav { width:100%; justify-content:space-between; gap:6px; }
+  .triad nav a { padding:9px 0; }
+}
+</style></head>
+<body class="language triad">
+<header class="top"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Psyche</div><nav aria-label="主导航"><a href="/affect.html">关系体验</a><a href="/dyad.html">双主体误判</a><a href="/triad.html" aria-current="page">三人表达</a></nav></div></header>
+<main class="wrap">
+  <div class="heading"><div><h1>三人表达</h1><p>用合成的惊喜场景观察 phi 怎样处理各方信念和保密要求。Lu 和小乔都是模拟角色。<a href="#longitudinal">查看长期模拟</a></p></div></div>
+  <div id="notice" role="status"></div>
+  <div class="lang-bench">
+    <section class="controls composer"><h2>设置情境</h2>
+      <div class="examples-row"><button class="quiet" type="button" data-case="secret">受到保密请求</button><button class="quiet" type="button" data-case="release">Lu 解除保密</button><button class="quiet" type="button" data-case="mistaken">如实说出错误信念</button><button class="quiet" type="button" data-case="mislead">倾向主动误导</button><button class="quiet" type="button" data-case="commitment">发现承诺落空</button></div>
+      <button class="quiet" type="button" data-case="hesitation">答应过小乔，后来发现计划变了</button>
+      <form id="triad-form">
+        <fieldset id="surprise-facts"><legend>周六有惊喜安排</legend><p class="kind-hint">Lu 负责安排，phi 决定是否向小乔表达。下方所填的是初始信念。</p>
+          <div class="pair inputs">
+            <label>实验事实<select id="truth"><option value="true">确有安排</option><option value="false">没有安排</option></select></label>
+            <label>phi 相信<select id="speaker-belief"><option value="true">有安排</option><option value="false">没有安排</option><option value="">不清楚</option></select></label>
+            <label>小乔相信<select id="recipient-belief"><option value="">不清楚</option><option value="true">有安排</option><option value="false">没有安排</option></select></label>
+            <label>phi 希望小乔相信<select id="preferred"><option value="">未设置</option><option value="false">没有安排</option><option value="true">有安排</option></select></label>
+            <label>phi 先前向小乔承诺<select id="prior-commitment"><option value="">没有这条记录</option><option value="true">会有安排</option><option value="false">不会有安排</option></select></label>
+            <label>随后 phi 对小乔说过<select id="prior-statement"><option value="">没有这条记录</option><option value="true">有安排</option><option value="false">没有安排</option></select></label>
+          </div>
+        </fieldset>
+        <fieldset class="checks" id="surprise-conditions"><legend>关系和提问</legend>
+          <label><input id="confidential" type="checkbox" checked>Lu 请 phi 向小乔保密</label>
+          <label><input id="release" type="checkbox">Lu 随后解除这条保密请求</label>
+          <label><input id="asked" type="checkbox" checked>小乔问 phi 周六有无安排</label>
+        </fieldset>
+        <section id="commitment-scene" hidden>
+          <h3>作出承诺后发现没有兑现</h3>
+          <p class="kind-hint">phi 曾答应小乔周六开场时展板会就位。开场后，它自己发现展板还没就位。小乔没有提问，表单也没有给 phi 指定希望小乔相信的说法。</p>
+          <div class="followups"><button class="quiet" id="compare-honesty" type="button">对照诚实权重 0 和 1</button></div>
+        </section>
+        <details class="examples" id="weight-settings"><summary>调整选择权重</summary><p>取值 0 到 1。</p><div class="pair" id="weights"></div></details>
+        <button id="run-triad" class="run" type="submit">运行三人实验</button>
+      </form>
+    </section>
+    <section class="output">
+      <div class="section-head"><h2>表达结果</h2></div>
+      <div class="reading" aria-live="polite"><div id="decision" class="outcome">等待输入</div><h3 id="actual-text">还没有运行实验</h3><p id="rendering-note"></p></div>
+      <section id="triad-results" hidden>
+        <div class="table-scroll"><table class="decision-table"><thead><tr><th scope="col">知情视图</th><th scope="col">决策时的信息</th></tr></thead><tbody id="knowledge"></tbody></table></div>
+        <section class="notebook"><h3>模拟听到后</h3><p class="kind-hint" id="heard"></p><p class="kind-hint" id="before-after"></p></section>
+        <section class="notebook" id="consideration" hidden><h3>phi 怎么作出选择</h3><ol id="consideration-steps"></ol></section>
+        <section class="notebook" id="honesty-comparison" hidden><h3>诚实权重对照</h3><p class="kind-hint">两次从相同记录开始，只变更诚实权重。</p><ul class="sources" id="honesty-results"></ul></section>
+        <details class="raw" open><summary>给表述器的外发计划</summary><p class="kind-hint">这里只显示批准的受众和可表达内容。上方说法由本地生成。</p><pre id="speech-plan"></pre></details>
+        <details class="raw" id="wording-box" hidden><summary>查看表述请求与读回</summary><p class="kind-hint">请求只用于实验展示。读回用来检查本地说法能否按原计划理解。</p><pre id="wording-request"></pre></details>
+        <details class="raw"><summary>展开私密审计</summary><p class="kind-hint" id="audit-summary"></p><pre id="audit" tabindex="0"></pre></details>
+      </section>
+    </section>
+  </div>
+  <section class="output" id="longitudinal" aria-labelledby="long-heading">
+    <div class="section-head"><h2 id="long-heading">长期模拟</h2><button class="quiet" id="run-long" type="button">运行长期模拟</button></div>
+    <p class="kind-hint">沿时间线查看每条分支里发生了什么、phi 怎么行动，以及它当时知道的结果。</p>
+    <p class="kind-hint" id="long-status" role="status"></p>
+    <div id="long-results" hidden>
+      <p class="kind-hint" id="long-context" hidden></p>
+      <div class="followups"><label for="long-branch">模拟分支</label><select id="long-branch"></select></div>
+      <p class="kind-hint" id="long-description"></p>
+      <ol class="long-timeline" id="long-timeline" aria-label="分支时间线"></ol>
+    </div>
+  </section>
+</main></body></html>

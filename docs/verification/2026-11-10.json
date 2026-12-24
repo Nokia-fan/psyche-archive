@@ -1,0 +1,202 @@
+{
+  "document_date": "2026-11-10",
+  "completion_review": {"reviewed_drift": ["tests/test_continuous_runtime_spec.py", "psyche/distributional_lexicon.json"], "explanation": "A concurrent change updates rest-related test expectations; that test was not run in this documentation check. The vocabulary is mutable data. Implementation hashes used for documented claims remain unchanged at review. Original tested baseline retained.", "README_backup": "../history/README.before-2026-11-10.md"},
+  "source_captured_at": "2026-11-10T21:46:22.880121+08:00",
+  "scope": "Selected source inspection, isolated negative probes, CLI help and two selected repository tests. Not a full acceptance run.",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.3.5",
+      "pydantic": "2.14.2",
+      "Pillow": "13.0.0",
+      "playwright": "1.65.0"
+    }
+  },
+  "probe_summary": {
+    "run": 16,
+    "failures": 6,
+    "errors": 1,
+    "skipped": 0,
+    "passed": 9
+  },
+  "probe_results": [
+    {
+      "module": "test_independent_boundary_probes",
+      "run": 4,
+      "failures": [
+        {
+          "test": "test_failed_read_must_not_report_completed (test_independent_boundary_probes.BoundaryProbes.test_failed_read_must_not_report_completed)",
+          "trace": "Traceback (most recent call last):\n  File \"<snapshot>\\tests\\test_independent_boundary_probes.py\", line 35, in test_failed_read_must_not_report_completed\n    self.assertNotEqual(task.status,TaskStateEnum.COMPLETED,'Explicit failed tool result must not count as completed')\nAssertionError: <TaskStateEnum.COMPLETED: 'completed'> == <TaskStateEnum.COMPLETED: 'completed'> : Explicit failed tool result must not count as completed\n"
+        },
+        {
+          "test": "test_unknown_action_must_not_report_completed (test_independent_boundary_probes.BoundaryProbes.test_unknown_action_must_not_report_completed)",
+          "trace": "Traceback (most recent call last):\n  File \"<snapshot>\\tests\\test_independent_boundary_probes.py\", line 32, in test_unknown_action_must_not_report_completed\n    self.assertNotEqual(task.status,TaskStateEnum.COMPLETED,'Unknown action must not be marked complete without execution')\nAssertionError: <TaskStateEnum.COMPLETED: 'completed'> == <TaskStateEnum.COMPLETED: 'completed'> : Unknown action must not be marked complete without execution\n"
+        }
+      ],
+      "errors": [],
+      "skipped": []
+    },
+    {
+      "module": "test_upgrade_review",
+      "run": 12,
+      "failures": [
+        {
+          "test": "test_04_permissions_should_cover_connected_runtime (test_upgrade_review.UpgradeReview.test_04_permissions_should_cover_connected_runtime)",
+          "trace": "Traceback (most recent call last):\n  File \"<snapshot>\\tests\\test_upgrade_review.py\", line 46, in test_04_permissions_should_cover_connected_runtime\n    self.assertFalse(result['success'],'Disabled filesystem must block even a connected real backend')\nAssertionError: True is not false : Disabled filesystem must block even a connected real backend\n"
+        },
+        {
+          "test": "test_08_qzone_api_failure_must_not_be_delivered (test_upgrade_review.UpgradeReview.test_08_qzone_api_failure_must_not_be_delivered)",
+          "trace": "Traceback (most recent call last):\n  File \"<snapshot>\\tests\\test_upgrade_review.py\", line 65, in test_08_qzone_api_failure_must_not_be_delivered\n    self.assertNotEqual(result['status'],'delivered')\nAssertionError: 'delivered' == 'delivered'\n"
+        },
+        {
+          "test": "test_09_qzone_private_draft_should_remain_private (test_upgrade_review.UpgradeReview.test_09_qzone_private_draft_should_remain_private)",
+          "trace": "Traceback (most recent call last):\n  File \"<snapshot>\\tests\\test_upgrade_review.py\", line 73, in test_09_qzone_private_draft_should_remain_private\n    self.assertEqual(seen[0]['who_can_see'],'private')\nAssertionError: 'public' != 'private'\n- public\n+ private\n\n"
+        },
+        {
+          "test": "test_11_loopback_override_should_not_allow_all_private_networks (test_upgrade_review.UpgradeReview.test_11_loopback_override_should_not_allow_all_private_networks)",
+          "trace": "Traceback (most recent call last):\n  File \"<snapshot>\\tests\\test_upgrade_review.py\", line 84, in test_11_loopback_override_should_not_allow_all_private_networks\n    self.assertFalse(allowed[0])\nAssertionError: True is not false\n"
+        }
+      ],
+      "errors": [
+        {
+          "test": "test_10_qzone_network_exception_should_be_structured (test_upgrade_review.UpgradeReview.test_10_qzone_network_exception_should_be_structured)",
+          "trace": "Traceback (most recent call last):\n  File \"<snapshot>\\psyche\\qzone_adapter.py\", line 400, in publish\n    with urllib.request.urlopen(req, timeout=5.0) as resp:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python>\\Lib\\unittest\\mock.py\", line 1139, in __call__\n    return self._mock_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python>\\Lib\\unittest\\mock.py\", line 1143, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python>\\Lib\\unittest\\mock.py\", line 1198, in _execute_mock_call\n    raise effect\nurllib.error.URLError: <urlopen error audit timeout>\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<snapshot>\\tests\\test_upgrade_review.py\", line 77, in test_10_qzone_network_exception_should_be_structured\n    result=q.publish('audit-account',content='audit',action_id='q-timeout')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<snapshot>\\psyche\\qzone_adapter.py\", line 428, in publish\n    except (urllib.error.URLError, TimeoutError, socket.timeout) as e:\n                                                 ^^^^^^\nNameError: name 'socket' is not defined. Did you forget to import 'socket'\n"
+        }
+      ],
+      "skipped": []
+    }
+  ],
+  "command_results": [
+    {
+      "args": [
+        "run.py",
+        "--help"
+      ],
+      "exit_code": 0,
+      "output": "usage: run.py [-h] [--mode {mock,openai,gemini}] [--test] [--server]\n              [--runtime] [--runtime-port RUNTIME_PORT] [--port PORT]\n\nId-Ego-Superego Psychoanalytic Cognitive Agent\n\noptions:\n  -h, --help            show this help message and exit\n  --mode {mock,openai,gemini}\n                        运行模式\n  --test                执行全部检查点单元测试\n  --server, -s          启动本地 Web 调试控制台与 REST API\n  --runtime, -r         启动电脑执行层 (Computer Runtime) 服务与 Web UI\n  --runtime-port RUNTIME_PORT\n                        电脑执行层端口 (默认 8765)\n  --port PORT           Web 调试控制台端口 (默认 8000)\n"
+    },
+    {
+      "args": [
+        "-m",
+        "computer_runtime",
+        "--help"
+      ],
+      "exit_code": 0,
+      "output": "usage: python -m computer_runtime [-h] {serve,cli} ...\n\nPsyche Computer Runtime - Windows Execution Layer\n\npositional arguments:\n  {serve,cli}\n    serve      Start the execution runtime HTTP server and Web UI\n    cli        Execute CLI commands against a running runtime\n\noptions:\n  -h, --help   show this help message and exit\n"
+    },
+    {
+      "args": [
+        "-m",
+        "computer_runtime",
+        "serve",
+        "--help"
+      ],
+      "exit_code": 0,
+      "output": "usage: python -m computer_runtime serve [-h] [--workspace WORKSPACE]\n                                        [--data-dir DATA_DIR] [--port PORT]\n                                        [--host HOST] [--token «redacted-secret»                                        [--cua-driver-cmd CUA_DRIVER_CMD]\n                                        [--no-headless-browser] [--verbose]\n\noptions:\n  -h, --help            show this help message and exit\n  --workspace WORKSPACE\n                        Path to execution workspace directory\n  --data-dir DATA_DIR   Path to data directory (actions.db, artifacts)\n  --port PORT           HTTP listen port (default 8765)\n  --host HOST           HTTP listen host (default 127.0.0.1)\n  --token TOKEN         Service auth token (generated if not provided)\n  --cua-driver-cmd CUA_DRIVER_CMD\n                        Explicit path to cua-driver executable\n  --no-headless-browser\n                        Launch visible Edge browser instead of headless\n  --verbose, -v         Enable verbose debug logging\n"
+    },
+    {
+      "args": [
+        "-m",
+        "computer_runtime",
+        "call",
+        "--help"
+      ],
+      "exit_code": 0,
+      "output": "usage: __main__.py call [-h] --args-file ARGS_FILE [--action-id ACTION_ID]\n                        [--timeout TIMEOUT]\n                        tool\n\npositional arguments:\n  tool                  Tool name, e.g. file.stat, terminal.run\n\noptions:\n  -h, --help            show this help message and exit\n  --args-file ARGS_FILE\n                        Path to JSON file containing arguments\n  --action-id ACTION_ID\n                        Action ID\n  --timeout TIMEOUT     Call timeout in seconds\n"
+    },
+    {
+      "args": [
+        "-m",
+        "computer_runtime",
+        "cli",
+        "health",
+        "--help"
+      ],
+      "exit_code": 0,
+      "output": "usage: __main__.py health [-h]\n\noptions:\n  -h, --help  show this help message and exit\n"
+    },
+    {
+      "args": [
+        "-m",
+        "computer_runtime",
+        "cli",
+        "--",
+        "--url",
+        "http://127.0.0.1:8765",
+        "health",
+        "--help"
+      ],
+      "exit_code": 2,
+      "output": "usage: __main__.py [-h] [--url URL] [--token «redacted-secret»                   {health,tools,call,receipt,artifact} ...\n__main__.py: error: argument command: invalid choice: '--url' (choose from health, tools, call, receipt, artifact)\n"
+    },
+    {
+      "args": [
+        "-m",
+        "unittest",
+        "tests.test_computer_runtime.TestComputerRuntime.test_01_store_idempotency_and_artifacts",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "test_01_store_idempotency_and_artifacts (tests.test_computer_runtime.TestComputerRuntime.test_01_store_idempotency_and_artifacts) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.191s\n\nOK\n"
+    },
+    {
+      "args": [
+        "-m",
+        "unittest",
+        "tests.test_computer_runtime.TestComputerRuntime.test_02_filesystem_sandboxed_operations",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "test_02_filesystem_sandboxed_operations (tests.test_computer_runtime.TestComputerRuntime.test_02_filesystem_sandboxed_operations) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.014s\n\nOK\n"
+    }
+  ],
+  "command_note": "One exploratory cli -- --url form failed parsing and is intentionally not recommended in the documentation. Help success is not service acceptance.",
+  "same_day_real_backend_results": {
+    "provenance": "Earlier same-day independent source-copy audit; no production channels or model calls.",
+    "source_hash_comparison": {
+      "computer_runtime/browser.py": true,
+      "computer_runtime/terminal.py": true,
+      "computer_runtime/server.py": true,
+      "computer_runtime/filesystem.py": true,
+      "computer_runtime/store.py": true
+    },
+    "positive_smoke": {
+      "terminal": {
+        "verified": true,
+        "exit_code": 0,
+        "content_matched": true
+      },
+      "browser": {
+        "verified": true,
+        "page_title": "Audit Local",
+        "dom_change_matched": true,
+        "external_pages_opened": false
+      }
+    },
+    "browser_boundary": {
+      "upload_error": "'G:\\\\Hermes\\\\cache\\\\scratch\\\\psyche_upgrade_audit\\\\browser_boundary\\\\outside.txt' is not in the subpath of 'G:\\\\Hermes\\\\cache\\\\scratch\\\\psyche_upgrade_audit\\\\browser_boundary\\\\workspace'",
+      "upload_actual": {
+        "name": "outside.txt",
+        "text": "harmless-audit-marker"
+      },
+      "download_result": {
+        "tab_id": "tab_2",
+        "saved_path": "../escaped.txt",
+        "byte_size": 17,
+        "sha256": "93a44598bd67eb5efae3bebd3af026e12eef64fb7607b13dc7cd1f981b2a72f8"
+      },
+      "download_outside_workspace_exists": true,
+      "download_content": "harmless-download"
+    }
+  },
+  "not_tested": [
+    "full suite",
+    "clean installation",
+    "real model API",
+    "QQ/Qzone delivery",
+    "desktop interaction",
+    "long-running stability",
+    "complete migration or crash recovery"
+  ],
+  "probe_reproduction": "Inputs and source seams are specified in PROJECT_GUIDE.md section 11. Probe modules were generated in the isolated audit copy, not part of the original repository test suite."
+}

@@ -1,0 +1,1329 @@
+{
+  "captured_at": "2026-11-10T23:04:59.300650+08:00",
+  "source_root": "G:\\本我，自我，超我",
+  "scope": "Python source only; no credentials, databases, learned vocabulary, or runtime state copied",
+  "files": [
+    {
+      "path": "api.py",
+      "sha256": "4a07e4545fe2bae23cd5b7d9ec286231f549ea39f1ba8791d94f6798c986302f",
+      "top_level_symbols": [
+        "PsycheAgentAPI"
+      ]
+    },
+    {
+      "path": "benchmark_complex_tasks.py",
+      "sha256": "037f4a0d0e69e882dda380cc40450d0d01802f5fa6fb0d1c44e55bd32c68d594",
+      "top_level_symbols": [
+        "main"
+      ]
+    },
+    {
+      "path": "cli_visualizer.py",
+      "sha256": "0115e0c652da86b8e3e2d061a43e4a0dc63cffc5cfa3bb63c92b48a3ad7f32b8",
+      "top_level_symbols": [
+        "render_bar",
+        "CLIVisualizer",
+        "main"
+      ]
+    },
+    {
+      "path": "codex_browser_server.py",
+      "sha256": "983f024bbcfb30f6f7c7381e548623b1155b29b6309cfbfb450fd89e34f8a215",
+      "top_level_symbols": [
+        "CustomHandler",
+        "run_server"
+      ]
+    },
+    {
+      "path": "computer_runtime/__init__.py",
+      "sha256": "d4c00e077d6529da094b220a89fad4083f16b93963323697a2d9615ef576d781",
+      "top_level_symbols": []
+    },
+    {
+      "path": "computer_runtime/__main__.py",
+      "sha256": "bae3a390db1a56f94c1c2280b658390b389f1a756894f182e764b0d39de470a4",
+      "top_level_symbols": [
+        "main"
+      ]
+    },
+    {
+      "path": "computer_runtime/browser.py",
+      "sha256": "85fa9b084a3fff6edc29e1426e76f102e889d5a8abcbe0725a4c74a24431b1e6",
+      "top_level_symbols": [
+        "BrowserBackend"
+      ]
+    },
+    {
+      "path": "computer_runtime/client.py",
+      "sha256": "87455618aef74da7532deef4869f616f0a15d00e90eb3952dd7cab13e9be706d",
+      "top_level_symbols": [
+        "ComputerRuntimeClient",
+        "main_cli"
+      ]
+    },
+    {
+      "path": "computer_runtime/contracts.py",
+      "sha256": "88495bba9d2f854e0d4bdcd1c7e47396593105f790b71867a85eaa54606753b3",
+      "top_level_symbols": [
+        "ActionStatus",
+        "ActionEffect",
+        "ActionError",
+        "EvidenceItem",
+        "ActionRequest",
+        "ActionReceipt",
+        "ToolDefinition",
+        "HealthReport"
+      ]
+    },
+    {
+      "path": "computer_runtime/desktop.py",
+      "sha256": "310acc8055bb5e449db0bbcda11696281d0b2bbf757d42001127d7873f9b630e",
+      "top_level_symbols": [
+        "CuaMcpClient",
+        "DesktopBackend"
+      ]
+    },
+    {
+      "path": "computer_runtime/filesystem.py",
+      "sha256": "0bd9d7932d0668acc28863f0aca89a41ab54ab0187973138e269b21842bb4206",
+      "top_level_symbols": [
+        "FileSandboxError",
+        "FilesystemBackend"
+      ]
+    },
+    {
+      "path": "computer_runtime/server.py",
+      "sha256": "f07451aa85068baefc0cd3dc1bf1d84a3bce25beb60eb9baf6db7e6cd47aba14",
+      "top_level_symbols": [
+        "ComputerRuntimeServer",
+        "ComputerRuntimeHTTPHandler",
+        "serve"
+      ]
+    },
+    {
+      "path": "computer_runtime/store.py",
+      "sha256": "f5166c0ef59bf1b81b74545e04c4da57314c32193a4d0cbbc952f6dfcf1682c5",
+      "top_level_symbols": [
+        "utc_iso_now",
+        "ActionConflictError",
+        "ActionStore"
+      ]
+    },
+    {
+      "path": "computer_runtime/terminal.py",
+      "sha256": "5596c75fea0488cd1fc59bf029c243ed6c694ee2b5662bd599a7db0504696e12",
+      "top_level_symbols": [
+        "IO_COUNTERS",
+        "JOBOBJECT_BASIC_LIMIT_INFORMATION",
+        "JOBOBJECT_EXTENDED_LIMIT_INFORMATION",
+        "_setup_job_object",
+        "_assign_process_to_job",
+        "_terminate_job",
+        "_close_handle",
+        "JobRecord",
+        "TerminalBackend"
+      ]
+    },
+    {
+      "path": "computer_runtime/web_ui.py",
+      "sha256": "ae89203db92ff43e03aa5ca39648d02cde09968f6f55f57a32c449a7fc432491",
+      "top_level_symbols": []
+    },
+    {
+      "path": "config.py",
+      "sha256": "3cee6f131771ca630e07bc5e1de06983ec2da3b2690fe73fa1a126b6151c6e6f",
+      "top_level_symbols": [
+        "RunMode",
+        "DynamicHyperparams",
+        "LLMConfig",
+        "VoiceConfig"
+      ]
+    },
+    {
+      "path": "devices/__init__.py",
+      "sha256": "baa7486051aecd7b59bc80d4d824cb0739ca95c7fcbe9d1b96180c43ead19796",
+      "top_level_symbols": []
+    },
+    {
+      "path": "devices/base.py",
+      "sha256": "50aa9617a0d4e784af2a08277b2c5941499af9c44d4cb56a9d97e7c1dfc317b8",
+      "top_level_symbols": [
+        "BaseExternalDevice"
+      ]
+    },
+    {
+      "path": "devices/bilibili/__init__.py",
+      "sha256": "6531d12b891283832462141114be138b65378b79655dcdc08125a5a11144920b",
+      "top_level_symbols": []
+    },
+    {
+      "path": "devices/bilibili/device.py",
+      "sha256": "efc293ddfa7b34cfbecda2567394463cc5159756cb635fd0c2786efcadb3adf8",
+      "top_level_symbols": [
+        "BilibiliDeviceConfig",
+        "BilibiliDevice"
+      ]
+    },
+    {
+      "path": "devices/contracts.py",
+      "sha256": "c7e50e41f2664c99cc63fca83d890501048c47d5f48b1c27306ed0d4dcf12636",
+      "top_level_symbols": [
+        "DeviceActionStatus",
+        "DeviceCapabilities",
+        "DeviceInboundEvent",
+        "DeviceActionRequest",
+        "DeviceActionReceipt"
+      ]
+    },
+    {
+      "path": "devices/forum/__init__.py",
+      "sha256": "8aaccb3f30f12970332ee019933782fba0b51f5196c421d29656dc16dc0b5d3b",
+      "top_level_symbols": []
+    },
+    {
+      "path": "devices/forum/device.py",
+      "sha256": "c79c0be910011c5e396c4e4cf343bc4dee875260c1226afccbed295d88c670d6",
+      "top_level_symbols": [
+        "ForumDeviceConfig",
+        "ForumDevice"
+      ]
+    },
+    {
+      "path": "devices/qq/__init__.py",
+      "sha256": "c7d216fd7d662c9d553202f0a71caafcb7c8e7cf4c6542953532513b6e870c34",
+      "top_level_symbols": []
+    },
+    {
+      "path": "devices/qq/device.py",
+      "sha256": "dcfe0cbeb8d8bcd38a81fc17f30d6dfab2f25ecc191309628d46bf19fbd508bf",
+      "top_level_symbols": [
+        "clean_markdown_for_qq",
+        "split_human_bubbles",
+        "QQDeviceConfig",
+        "QQDevice"
+      ]
+    },
+    {
+      "path": "devices/registry.py",
+      "sha256": "f102f85de5ddb59792fa959b79e051ace7b38927d10b8b08ba416d2919b18c39",
+      "top_level_symbols": [
+        "DeviceRegistry"
+      ]
+    },
+    {
+      "path": "devices/secondary_chat.py",
+      "sha256": "b71d6a476d6ff6151322812fd8b698a950963af85aca348bc00d4eedb5635408",
+      "top_level_symbols": [
+        "SecondaryChatConfig",
+        "SecondaryChatDevice"
+      ]
+    },
+    {
+      "path": "embodied/__init__.py",
+      "sha256": "cc83b5deab2be6109e7ed56d72769ed0bc8e159440b1a1a3ccce85e37917c0aa",
+      "top_level_symbols": []
+    },
+    {
+      "path": "embodied/actuator_engine.py",
+      "sha256": "2c5cb79daea1312e2742820d12ed63af7a758dcf77fb5e3b43105ea47d258444",
+      "top_level_symbols": [
+        "ActionSafetyGate",
+        "ActuatorEngine"
+      ]
+    },
+    {
+      "path": "embodied/autonomous_surfer.py",
+      "sha256": "097bb9fa04c126c427a3069a6cbd68f95314b8fc93f0d727bf7084d2a600eda3",
+      "top_level_symbols": [
+        "RealCircuitBreaker",
+        "AutonomousSurfer"
+      ]
+    },
+    {
+      "path": "embodied/browser_bridge.py",
+      "sha256": "f629e7018688600122753d773f13ccad891330e29c7513283f7805d9b96a4adc",
+      "top_level_symbols": [
+        "HumanoidBiomechanics",
+        "SessionVault",
+        "HeadlessBrowserBridge"
+      ]
+    },
+    {
+      "path": "embodied/sensory_adapter.py",
+      "sha256": "fa63424fcd8f81a504d8ea09691a6de8a60e1bfa1e467f59a308dbaf3f9af002",
+      "top_level_symbols": [
+        "SensoryIngestionAdapter"
+      ]
+    },
+    {
+      "path": "inspect_bilibili.py",
+      "sha256": "de3dfddb1f0e7f686191d0ba8fa94593552299b03f879867e76910a42650a420",
+      "top_level_symbols": [
+        "simple_ws_connect",
+        "send_ws_text",
+        "read_ws_text",
+        "inspect_bilibili"
+      ]
+    },
+    {
+      "path": "learn_qq_skill.py",
+      "sha256": "e5b97af042c71685f217ef577454df06b10cbc8d00c27bc9ee3f7dfff3cf8f87",
+      "top_level_symbols": [
+        "main"
+      ]
+    },
+    {
+      "path": "models/embeddings.py",
+      "sha256": "d3b9eedd2c8340ded1dadff66f00aa9208f124b80f1a35931489205dace6591f",
+      "top_level_symbols": [
+        "OnlineDistributionalLexicon",
+        "BaseEmbeddingProvider",
+        "LocalPseudoEmbeddingProvider",
+        "OpenAIEmbeddingProvider",
+        "get_embedding_provider"
+      ]
+    },
+    {
+      "path": "models/schemas.py",
+      "sha256": "6f1bfd77cd605b2fa4ce2be1c81d4f734251e5fc1e08f25b005ca521c2661533",
+      "top_level_symbols": [
+        "ContactRecord",
+        "RelationFeedbackEvent",
+        "RelationOutreachAttempt",
+        "PersonalityCard",
+        "DriveVector",
+        "IdState",
+        "BigOtherLaw",
+        "SuperegoState",
+        "IdentityRef",
+        "DisclosureAuthorization",
+        "MemoryTrace",
+        "AutobiographicalProfile",
+        "ObjetPetitA",
+        "BreakerStateEnum",
+        "JouissanceBreakerSnapshot",
+        "SignifierEdge",
+        "SignifierNode",
+        "PulseTag",
+        "SensoryModality",
+        "SocialFeedbackEvent",
+        "SensoryStimulus",
+        "BrowserOperationType",
+        "EmbodiedActionParams",
+        "EmbodiedAction",
+        "ActionExecutionResult",
+        "DecisionIntent",
+        "EvidenceItem",
+        "ToolRequest",
+        "EgoDecision",
+        "DecisionTrace",
+        "TaskStateEnum",
+        "TaskBudget",
+        "TaskRecord",
+        "TaskStepRecord",
+        "SystemRunMode",
+        "RestRecord",
+        "ExpressionIntent",
+        "PreferenceObservation",
+        "PreferenceStateRecord",
+        "PreferenceDecisionRecord",
+        "SelfExpressionFact",
+        "ResponseFacts",
+        "EgoOutput",
+        "ExpressionDecisionRecord",
+        "MetaJudgeOutput",
+        "InboundEventRecord",
+        "SessionBindingRecord",
+        "ProactiveTaskType",
+        "ProactiveTaskRecord",
+        "OutboundMessageRecord",
+        "EventRecord",
+        "RecallRecord",
+        "IntentStatus",
+        "IntentRevisionRecord",
+        "InterpretationRecord",
+        "PendingIntentRecord",
+        "ActionAuditRecord",
+        "DeliberationWakeupRecord",
+        "DeliberationTaskRecord",
+        "ConceptRecord",
+        "ConceptVersionRecord",
+        "ConceptRelationRecord",
+        "LearningAuditRecord",
+        "LearningProposal",
+        "ModelCallRecord",
+        "DiscrepancyEvidence",
+        "LearningClueRecord",
+        "LearnedAssociationRecord",
+        "AssociationApplicationRecord",
+        "PeerFact",
+        "TurnFactsView"
+      ]
+    },
+    {
+      "path": "models/signifier_network.py",
+      "sha256": "7dc9d34743d33224a0702e26d5edaf211638308d480d0e77233e2b9be899dd56",
+      "top_level_symbols": [
+        "SignifierGraph"
+      ]
+    },
+    {
+      "path": "orchestrator.py",
+      "sha256": "41df5393634bdff58abc523cb02848395d145f46c252907756422028b1cc2979",
+      "top_level_symbols": [
+        "Orchestrator"
+      ]
+    },
+    {
+      "path": "psyche/adaptive_topic_engine.py",
+      "sha256": "a96ad40b76558b9450d815afec569f1ac56d81c55f99dc385bbf302d594baabb",
+      "top_level_symbols": [
+        "TopicNode",
+        "PredictiveParameters",
+        "StepObservation",
+        "RetrospectiveResult",
+        "AdaptiveTopicEngine"
+      ]
+    },
+    {
+      "path": "psyche/agy_bridge.py",
+      "sha256": "3f2685ec49c010e35bf7103e9ff3f36a9e64a79a36a9e0a91a6bc703d9ee3b14",
+      "top_level_symbols": [
+        "AGYTask",
+        "AGYCollaborationHub"
+      ]
+    },
+    {
+      "path": "psyche/autonomous_learning.py",
+      "sha256": "c79d7e4ebfa63b48c16843eb04154dd5cd225de6a789f224924695d0d0fc171c",
+      "top_level_symbols": [
+        "_normalized",
+        "_features",
+        "_derive_ascii_general_key",
+        "AutonomousLearner",
+        "signalled_as_self_contained"
+      ]
+    },
+    {
+      "path": "psyche/channel_adapters.py",
+      "sha256": "e294d663bf1435c1836f5c8f9dd96d57abb6cd77a15df8a4b6818c52b7ee5ef4",
+      "top_level_symbols": [
+        "BaseChannelAdapter",
+        "MockQQAdapter",
+        "RelationEngine"
+      ]
+    },
+    {
+      "path": "psyche/cognitive_consultant.py",
+      "sha256": "0124e7381c6faaed462ff68ce6d12abca3364807c89236de71504194e1ca0787",
+      "top_level_symbols": [
+        "ModelProposal",
+        "DecisionTrace",
+        "DecisionTraceStore",
+        "CognitiveConsultant",
+        "KernelDecisionGate"
+      ]
+    },
+    {
+      "path": "psyche/cognitive_learning.py",
+      "sha256": "88f4c70cc904569a9daabb6eb52bf13ceac930c1cc9b8691e7d889ec117001d5",
+      "top_level_symbols": [
+        "TriState",
+        "ConceptRuleEvaluator",
+        "CognitiveLearningManager"
+      ]
+    },
+    {
+      "path": "psyche/contact_policy.py",
+      "sha256": "f604a77fa75f60c25acbd8254ae289a6f0ce5e2523e58d5198634eb8abbb731c",
+      "top_level_symbols": [
+        "PolicyVerdict",
+        "ContactRule",
+        "_zone",
+        "_hhmm_to_time",
+        "daily_window_contains",
+        "daily_window_end_after",
+        "fmt_local",
+        "ContactRuleStore",
+        "_cn_to_int",
+        "_make_time_token",
+        "_resolve_time",
+        "_extract_hm",
+        "parse_contact_rule_command",
+        "ContactPolicy",
+        "get_contact_policy"
+      ]
+    },
+    {
+      "path": "psyche/continuous_runtime.py",
+      "sha256": "e1991013fc63aae33dd00a37ba7ee498390934610a3311ee29dff7912e8cfe0d",
+      "top_level_symbols": [
+        "ContinuousRuntime"
+      ]
+    },
+    {
+      "path": "psyche/conversation_recall.py",
+      "sha256": "44b7b8539eda84596cf2b592222715dbbbb2c9528f267d14ee0a165cee4b274c",
+      "top_level_symbols": [
+        "Episode",
+        "_excerpt",
+        "_reply_excerpt",
+        "_matches",
+        "_topic",
+        "_setup",
+        "_valid_proposal",
+        "ConversationRecall"
+      ]
+    },
+    {
+      "path": "psyche/deliberation_engine.py",
+      "sha256": "3f0c89aa32d5f9fa0c5bdee235bf21470fa8c7b6a5a386177933691cc24d2b3f",
+      "top_level_symbols": [
+        "DeliberationEngine"
+      ]
+    },
+    {
+      "path": "psyche/deliberation_worker.py",
+      "sha256": "01aa2698cac30ee2616a8e4c67ae19309592028da9626fdd5a4e748df7ee399e",
+      "top_level_symbols": [
+        "DeliberationWorker"
+      ]
+    },
+    {
+      "path": "psyche/ego_agent.py",
+      "sha256": "d2165a8a62fdad09a9a251427317ccf2a80dd8a84f3c44a78c9997d16258fb7d",
+      "top_level_symbols": [
+        "_protocol_blocks",
+        "EgoAgent",
+        "validate_and_constrain_self_expression"
+      ]
+    },
+    {
+      "path": "psyche/expression_evaluator.py",
+      "sha256": "806948884a24155b04cb67257f20ca7351ba10ee7cb9d66f288ba6bd29a56943",
+      "top_level_symbols": [
+        "ExpressionDecision",
+        "ExpressionEvaluator"
+      ]
+    },
+    {
+      "path": "psyche/external_gateway.py",
+      "sha256": "5e98611441268edb29441762c377dc9d491f5a45532c8d42c3c6421533d7fcda",
+      "top_level_symbols": [
+        "_message_status",
+        "get_circadian_phase_info",
+        "humanize_proactive_speech",
+        "TaskTickReport",
+        "ExternalGatewayService"
+      ]
+    },
+    {
+      "path": "psyche/forum_evaluator.py",
+      "sha256": "bddacf41b0044d169361507744090ef7ef16a28b3d5759dfad30aee38e3ca2d0",
+      "top_level_symbols": [
+        "sanitize_external_forum_content",
+        "ForumEvaluator"
+      ]
+    },
+    {
+      "path": "psyche/heartbeat_daemon.py",
+      "sha256": "d72ca0f67867cbd1d3e9019bc6fd2ce0ebf33b8261bd9049208b4e2494708cd8",
+      "top_level_symbols": [
+        "HeartbeatTickResult",
+        "HeartbeatDaemon"
+      ]
+    },
+    {
+      "path": "psyche/http_fetch.py",
+      "sha256": "360b736e3774bd25a266153da0349b31038b846ff0a2e46f63db1ce6aae958e3",
+      "top_level_symbols": [
+        "get_curl_path",
+        "is_blocked_ip",
+        "check_url_security",
+        "HttpFetchTool"
+      ]
+    },
+    {
+      "path": "psyche/id_engine.py",
+      "sha256": "681511b1c6ac6ff712eb6ff878bb879b843ea52a3edf93bf52d7d775513b33ee",
+      "top_level_symbols": [
+        "IdEngine"
+      ]
+    },
+    {
+      "path": "psyche/intrinsic_pulse.py",
+      "sha256": "54d1558cfcc534786c7ef178bc0c8ab25b235becd140c79d12f5b6c7d4c2e767",
+      "top_level_symbols": [
+        "IntrinsicPulseEvaluator"
+      ]
+    },
+    {
+      "path": "psyche/jouissance_breaker.py",
+      "sha256": "515fc6dd86f3df86170a437924eef81d7bbcde2aab37713ce8eba32df3996139",
+      "top_level_symbols": [
+        "_calc_2gram_jaccard",
+        "JouissanceBreaker"
+      ]
+    },
+    {
+      "path": "psyche/live_logger.py",
+      "sha256": "1f5d326bc733864f5ec27be55fb5d6960286ad38f2ff9bd4073b4ce4461766a8",
+      "top_level_symbols": [
+        "LiveCognitiveLogHub"
+      ]
+    },
+    {
+      "path": "psyche/memory_vault.py",
+      "sha256": "97ba14891b924e638c86a2fd09c247c67bc5f8e5e85a3d7ee461f05bf3c4f4bf",
+      "top_level_symbols": [
+        "_calc_cosine",
+        "MemoryVault"
+      ]
+    },
+    {
+      "path": "psyche/meta_judge.py",
+      "sha256": "ca2f930de6300bea771cdd2cb098eecb59a8dde9c02e248148ffa779a3564f7c",
+      "top_level_symbols": [
+        "MetaJudge"
+      ]
+    },
+    {
+      "path": "psyche/migration.py",
+      "sha256": "5ea7ac39d22538eaed0acc22fac1d4a53e9ad4276cbbeb4e44bbe4da9e1d6c04",
+      "top_level_symbols": [
+        "DatabaseMigrator"
+      ]
+    },
+    {
+      "path": "psyche/onebot_learner.py",
+      "sha256": "d335c70208baf3009c3408d7c54950df4b51d66e2f03559f49194fc2835ab9bf",
+      "top_level_symbols": [
+        "_NoRedirect",
+        "LocalOneBotTransport",
+        "OneBotSpecAnalysis",
+        "_gateway_fingerprint",
+        "OneBotLearner"
+      ]
+    },
+    {
+      "path": "psyche/outbound_dispatcher.py",
+      "sha256": "3c3502d449f6f009939d1c83c3c92659136a7ad2022f8c46c56eaebf5573c4d9",
+      "top_level_symbols": [
+        "OutboundDispatcher"
+      ]
+    },
+    {
+      "path": "psyche/persistence.py",
+      "sha256": "2a6dc3a75964d4ce0e0863abf98edb5a4268db2be004275306156aad139a9b78",
+      "top_level_symbols": [
+        "PsycheDatabase"
+      ]
+    },
+    {
+      "path": "psyche/qzone_adapter.py",
+      "sha256": "f52590207de76b59cdcfb4d5471cbb6877e8edcbb0104c2dfa2d2f184b9a38fe",
+      "top_level_symbols": [
+        "QzoneAuthorization",
+        "QzoneDraftStore",
+        "QzoneAdapter"
+      ]
+    },
+    {
+      "path": "psyche/reply_boundary.py",
+      "sha256": "ae20852a7636d9c17cacb50a5ddffd0bd521980b93bf833269b37983e50770f0",
+      "top_level_symbols": [
+        "public_qq_reply"
+      ]
+    },
+    {
+      "path": "psyche/situation_engine.py",
+      "sha256": "c5787cb3d5b4970353afc8be149596491755cea4c7ae6178f70a27bb3abc08fc",
+      "top_level_symbols": [
+        "AffectState",
+        "SituationSnapshot",
+        "SituationStore",
+        "SituationEngine"
+      ]
+    },
+    {
+      "path": "psyche/skill_loader.py",
+      "sha256": "32072562e2e63b68659874b13f8547a009e44b2c5dd1b020a00141ba40cea2e5",
+      "top_level_symbols": [
+        "SkillMeta",
+        "SkillContent",
+        "SkillLoader"
+      ]
+    },
+    {
+      "path": "psyche/superego_engine.py",
+      "sha256": "b52763e7f0922bd70ddfdc604271f7f916214d6809888b1c5715f6bab181cfda",
+      "top_level_symbols": [
+        "SuperegoEngine"
+      ]
+    },
+    {
+      "path": "psyche/superego_synthesizer.py",
+      "sha256": "d86d39d0d975eb9d7104548c7d0ca74ae67a899bd88f1ebec7adfae6fe893a57",
+      "top_level_symbols": [
+        "_calc_cosine",
+        "SuperegoSynthesizer"
+      ]
+    },
+    {
+      "path": "psyche/terminal_workspace.py",
+      "sha256": "2674e4e41f5b1275c52e8f788242d3513eb36be29205bd458d9bcf70b3a87a33",
+      "top_level_symbols": [
+        "_atomic_text",
+        "TerminalWorkspace"
+      ]
+    },
+    {
+      "path": "psyche/tool_learner.py",
+      "sha256": "b3cd44d42e71d51cb9c29cc484362c21adfffc10ba6296894a89846b5b6170d3",
+      "top_level_symbols": [
+        "ToolExecutionStep",
+        "RestrictedToolRunner",
+        "_fingerprint",
+        "_arguments",
+        "_discover_template",
+        "SkillManifest",
+        "SkillStore",
+        "ToolLearningEngine",
+        "GenericToolAdapter"
+      ]
+    },
+    {
+      "path": "psyche/tools.py",
+      "sha256": "fabc9cf18ddfcc988315f3ec754040477ca8c54b62e718312010573bdf969ce7",
+      "top_level_symbols": [
+        "ToolConfig",
+        "ToolAuditLog",
+        "PsycheToolRegistry"
+      ]
+    },
+    {
+      "path": "psyche/web_wandering.py",
+      "sha256": "926bf2bdf7f4367eab9879f1433a58ec1120067734abd724098923424dbba45e",
+      "top_level_symbols": [
+        "WanderingCandidate",
+        "AutonomousWebWanderer"
+      ]
+    },
+    {
+      "path": "qq_inbox_poll.py",
+      "sha256": "b820bd2dd1aacfede293998d9ff7d2c3138b75c9882124e76f4f2d7d21598798",
+      "top_level_symbols": [
+        "call",
+        "main"
+      ]
+    },
+    {
+      "path": "run.py",
+      "sha256": "688dd4606f774077d1a425231f5fdbae7a19c6290febd78fd74af1e247b67b2c",
+      "top_level_symbols": [
+        "main"
+      ]
+    },
+    {
+      "path": "run_cooperation_demo.py",
+      "sha256": "94c544b80d42560fc3c20b55d82472a96ffc6313ed77084d0717ba81a1c8aea5",
+      "top_level_symbols": [
+        "simple_ws_connect",
+        "send_ws_text",
+        "cdp_eval",
+        "main"
+      ]
+    },
+    {
+      "path": "run_live_qq.py",
+      "sha256": "12970c3feee3e9390261a64745c1707e93ad1f80ad97b27d3712aeab1c1fd794",
+      "top_level_symbols": [
+        "paired_qq",
+        "listening",
+        "online_pair",
+        "native_data_dir",
+        "write_local_record",
+        "pin_profile",
+        "host_shell_granted",
+        "napcat_environment",
+        "bundled_napcat_running",
+        "start_saved_napcat",
+        "main"
+      ]
+    },
+    {
+      "path": "server.py",
+      "sha256": "8ff5aca8bd0653a7ac84da2194ba3438be72064600993ff4798d96a2b9629b8a",
+      "top_level_symbols": [
+        "get_console_html",
+        "PsycheRequestHandler",
+        "run_server"
+      ]
+    },
+    {
+      "path": "test_cdp.py",
+      "sha256": "d2255a3ef822a702057f43867611ea8611fd9a17afa79ec5d769a28f31bba2a4",
+      "top_level_symbols": [
+        "simple_ws_connect",
+        "send_ws_text",
+        "main"
+      ]
+    },
+    {
+      "path": "tests/check_orchestrator_verification.py",
+      "sha256": "b32e2940e851b063b5fa635d828d249b8cc299015593487fcdf0df6845eb40d1",
+      "top_level_symbols": [
+        "verify_orchestrator_code_and_contracts",
+        "verify_orchestrator_multi_round_runtime"
+      ]
+    },
+    {
+      "path": "tests/identity_capability_benchmark.py",
+      "sha256": "570efa0cc2f7b75485ad440297974c01403054e87084bcf1a0ca1a7cadbe027d",
+      "top_level_symbols": [
+        "run_benchmark"
+      ]
+    },
+    {
+      "path": "tests/situational_fixtures.py",
+      "sha256": "57cc74c73d2a85a8fae841b116c4b8fb3d43e4a3bd3fdaee15b769edb480fcae",
+      "top_level_symbols": [
+        "local_ts",
+        "day_ts",
+        "TempPsyche"
+      ]
+    },
+    {
+      "path": "tests/test_a0_contact_boundary_baseline.py",
+      "sha256": "e03886e0d2a9553e1ee70df786710bd224993bb8837b0196020473ce02a8e691",
+      "top_level_symbols": [
+        "TestA0ContactBoundaryBaseline"
+      ]
+    },
+    {
+      "path": "tests/test_a1_contact_rules_comprehensive.py",
+      "sha256": "6eeb2713897422c4e4e0b52718cc0f90ee1897a17845c72a7840ede40a52aa38",
+      "top_level_symbols": [
+        "TestA1ContactRulesComprehensive"
+      ]
+    },
+    {
+      "path": "tests/test_a2_situation_emotion_comprehensive.py",
+      "sha256": "f804a8179358a624f6d5a70cb00529716233f4f1a6d435151e26575a5d51c3ab",
+      "top_level_symbols": [
+        "TestA2SituationEmotionComprehensive"
+      ]
+    },
+    {
+      "path": "tests/test_a3_cognitive_consultant_comprehensive.py",
+      "sha256": "bf96c2b86984bcbf93eb36448f32261d4048982fd791ea97f73da16cefb876e6",
+      "top_level_symbols": [
+        "TestA3CognitiveConsultantComprehensive"
+      ]
+    },
+    {
+      "path": "tests/test_adaptive_engine.py",
+      "sha256": "1c10c36b0171d44137e1cc3f9636bc2d1058c3f836a3169bcee849864d959bb9",
+      "top_level_symbols": [
+        "run_adaptive_tests"
+      ]
+    },
+    {
+      "path": "tests/test_api.py",
+      "sha256": "66e51c2a998d85309c33321b732e257ec1e1d989a4fb8a5e97dbc8fcbb416159",
+      "top_level_symbols": [
+        "run_api_tests"
+      ]
+    },
+    {
+      "path": "tests/test_associative_memory_p2_r1_r4.py",
+      "sha256": "18814d189a9f2c849ee2a830328f56fd6c2cdc2612b67f4a642382108bef4d41",
+      "top_level_symbols": [
+        "TestAssociativeMemoryR1R4"
+      ]
+    },
+    {
+      "path": "tests/test_autonomous_learning_a_to_f.py",
+      "sha256": "86e7eee549e4986e1a203e6de965f3cbf9e44089b5fd3f46f5a415aa64009c49",
+      "top_level_symbols": [
+        "final",
+        "call_reminder",
+        "proposal",
+        "TestAutonomousLearningAToF"
+      ]
+    },
+    {
+      "path": "tests/test_b1_tool_learning_comprehensive.py",
+      "sha256": "b4bbedcd6ec9bafafcdbaa4b922b49f5531f2e3c0c49765deaf769b63f0cf459",
+      "top_level_symbols": [
+        "TestB1ToolLearningComprehensive"
+      ]
+    },
+    {
+      "path": "tests/test_b2_skill_persistence_and_adapter.py",
+      "sha256": "2d22a96feb5661208f63ac7e41b5172af4c97242c6993ceb945882f7b8b3f43f",
+      "top_level_symbols": [
+        "TestB2SkillPersistenceAndAdapter"
+      ]
+    },
+    {
+      "path": "tests/test_b3_napcat_qq_learning_and_autonomous.py",
+      "sha256": "c73949446e2be7726a16a79f35fa295ab4c94ffbf1da7cd778f0cfa08cee4e48",
+      "top_level_symbols": [
+        "local_server",
+        "gateway",
+        "TestB3NapCatQQLearningAndAutonomous"
+      ]
+    },
+    {
+      "path": "tests/test_closure_j1_j5.py",
+      "sha256": "631c9739846295771ff6f512431a29b7ffb19105ea7b0a845f94312cf2afc674",
+      "top_level_symbols": [
+        "TestClosureJ1ToJ5"
+      ]
+    },
+    {
+      "path": "tests/test_cognitive_learning_p1_k1_k4.py",
+      "sha256": "7711b251feffc079af80546a6a1526aaa600e6fafee09bdbb20e0a89dca88f0e",
+      "top_level_symbols": [
+        "TestCognitiveLearningK1K4"
+      ]
+    },
+    {
+      "path": "tests/test_computer_runtime.py",
+      "sha256": "850f2a46188d06ad10fa5538328252d2cba762ca4c32585b88457f47f45c1d24",
+      "top_level_symbols": [
+        "TestComputerRuntime"
+      ]
+    },
+    {
+      "path": "tests/test_continuous_runtime_spec.py",
+      "sha256": "5c5a6dafbdb0a8e3b66024c2b22e054d2ebea0a725c30b9eaa06744fc4b5f47c",
+      "top_level_symbols": [
+        "MockDevice",
+        "MockDeviceRegistry",
+        "MockOrchestrator",
+        "TestContinuousRuntimeSpec"
+      ]
+    },
+    {
+      "path": "tests/test_devices_decoupling.py",
+      "sha256": "2ae30f91d9255a73d2d4a771b58458a3b1d022b1e566e09f0f708ffb730e363c",
+      "top_level_symbols": [
+        "CustomHostDevice",
+        "TestDevicesDecoupling"
+      ]
+    },
+    {
+      "path": "tests/test_devices_e2e_fish_whale.py",
+      "sha256": "d9fd038251d41a8aec771aa106437495873711b9c8bc7c658576fbb51e5e6a0b",
+      "top_level_symbols": [
+        "TestDevicesE2EFishWhale"
+      ]
+    },
+    {
+      "path": "tests/test_devices_media_forum.py",
+      "sha256": "638ea0712bd3d9b1d55d2c31263d8591c5eefe9614119b52740cb02687073759",
+      "top_level_symbols": [
+        "TestDevicesMediaForum"
+      ]
+    },
+    {
+      "path": "tests/test_devices_qq.py",
+      "sha256": "b0e438afff31562d90d6cb4ca0765d2f631ad1d2e6185fa7f374ebb49eba0931",
+      "top_level_symbols": [
+        "TestDevicesQQ"
+      ]
+    },
+    {
+      "path": "tests/test_fix_upgrade.py",
+      "sha256": "5ba64b0fdd4c3bb22ef07cb8734dc5649ce3178f4e5327cacc7eb49fff3366c8",
+      "top_level_symbols": [
+        "run_fix_upgrade_tests"
+      ]
+    },
+    {
+      "path": "tests/test_gap_reproduction_deliberation_zero_calls.py",
+      "sha256": "b9b15e16779f4c20dd943da8ae4776b5b7d0cf411862889d2b80250140388004",
+      "top_level_symbols": [
+        "TestGapReproductionDeliberationZeroCalls"
+      ]
+    },
+    {
+      "path": "tests/test_gap_reproduction_j0.py",
+      "sha256": "8ebd5f4e1a971c4a68c0c7761395ae4e28df23ba0b09935922c6ebe847686870",
+      "top_level_symbols": [
+        "TestGapReproductionJ0"
+      ]
+    },
+    {
+      "path": "tests/test_identity_and_personality_archive.py",
+      "sha256": "7ec0602d0f49a353d15dd611ad3c8346ad7e02f3dd8fa1a0f31f8835bd02f1a3",
+      "top_level_symbols": [
+        "TestIdentityAndPersonalityArchive"
+      ]
+    },
+    {
+      "path": "tests/test_independent_joint_acceptance.py",
+      "sha256": "7d7ea877effd6d31df21ab77cacc76eee84d65bbdcf5c27706098c0c732b5514",
+      "top_level_symbols": [
+        "find_free_port",
+        "run_joint_acceptance"
+      ]
+    },
+    {
+      "path": "tests/test_l5_emergence_and_offline_l3.py",
+      "sha256": "76cbc71644c89c8d445f7962bad044cb0e95ec7d2cbf65f537515be2ab490c44",
+      "top_level_symbols": [
+        "L5EmergenceAndOfflineL3Test"
+      ]
+    },
+    {
+      "path": "tests/test_level4_level5_standards_audit.py",
+      "sha256": "039de553cd314a1492d687fbfd201e12dcdc94129b4b2030127ac4b475fc0f0a",
+      "top_level_symbols": [
+        "TestLevel4AndLevel5StandardsAudit"
+      ]
+    },
+    {
+      "path": "tests/test_multi_identity_shared_memory_expression.py",
+      "sha256": "493d9a84d3f0907e9e3f796d3ea403843f46e108cf0d1d7de35ad5bcdaa55bcc",
+      "top_level_symbols": [
+        "TestMultiIdentitySharedMemoryExpression"
+      ]
+    },
+    {
+      "path": "tests/test_order1_deliberation_worker.py",
+      "sha256": "721c45dbf1b3df14b8778a188d45fcd059c7f043c1aeb297e07a3b5831d11f6d",
+      "top_level_symbols": [
+        "find_free_port",
+        "TestOrder1DeliberationWorker"
+      ]
+    },
+    {
+      "path": "tests/test_order2_facts_attention_and_proposals.py",
+      "sha256": "319b46478550c4f2f6facadd4a9c7e2e49ed3800c81288cda20ac608620f968a",
+      "top_level_symbols": [
+        "TestOrder2FactsAttentionAndProposals"
+      ]
+    },
+    {
+      "path": "tests/test_order3_persistent_intents_and_friendship.py",
+      "sha256": "2a00c61a9bf7b001e049a2dd10839bcfc199b8fb654809fea01e4fc4273601f6",
+      "top_level_symbols": [
+        "TestOrder3PersistentIntentsAndFriendship"
+      ]
+    },
+    {
+      "path": "tests/test_order4_forum_and_unified_outbound.py",
+      "sha256": "b5222342cc0919cc60c215950a8742d5a4e874a8978c122d0ddd1933611b70fd",
+      "top_level_symbols": [
+        "TestOrder4ForumAndUnifiedOutbound"
+      ]
+    },
+    {
+      "path": "tests/test_order5_integration_migration_and_scenarios_c1_c3.py",
+      "sha256": "52a1f28c7f09ea842105830d6a70a466f6cecfaffdb0f3d4418f1d5042895b83",
+      "top_level_symbols": [
+        "TestOrder5IntegrationMigrationAndScenariosC1C3"
+      ]
+    },
+    {
+      "path": "tests/test_p0_acceptance_20261104.py",
+      "sha256": "0b4dff07545505e33f5d99bc6a7c6b54f4972aff1d43bbf5a971d8d2f1866870",
+      "top_level_symbols": [
+        "TestP0Acceptance"
+      ]
+    },
+    {
+      "path": "tests/test_p1_acceptance_20261104.py",
+      "sha256": "faa970718530e0e21f260c50d4339cad3a3f8be61e52c19beb6bf07eedb386ef",
+      "top_level_symbols": [
+        "TestP1Acceptance"
+      ]
+    },
+    {
+      "path": "tests/test_p2_acceptance_20261104.py",
+      "sha256": "da2ab5c5b2bfa3cc0f33b5bcbd79e4ea86a1ffaa6662cf2e6d25f237863d3651",
+      "top_level_symbols": [
+        "TestP2Acceptance"
+      ]
+    },
+    {
+      "path": "tests/test_personality_handoff.py",
+      "sha256": "898cb9474aa0c5bb56145a431fdd31b5d125e6966f1058f74bc9e166e358bb30",
+      "top_level_symbols": [
+        "TestPersonalityHandoff"
+      ]
+    },
+    {
+      "path": "tests/test_personality_skills_plan.py",
+      "sha256": "3065d30ae208b1dcce19d8d59a154dadbde6dbe0c92b03c1a3eb1aba950c105b",
+      "top_level_symbols": [
+        "MiniTestHTTPHandler",
+        "TestPersonalitySkillsPlan"
+      ]
+    },
+    {
+      "path": "tests/test_phase_a_events_recall.py",
+      "sha256": "30aa4d656af282b79394912cb93d53c087606347b4c222ee66cc7405ff26aba5",
+      "top_level_symbols": [
+        "TestPhaseAEventsAndRecall"
+      ]
+    },
+    {
+      "path": "tests/test_phase_b_deliberation.py",
+      "sha256": "84f1010bc147df92a920756a9a9bb4c64f89d8b849ffceac04a4dbb42219ec32",
+      "top_level_symbols": [
+        "TestPhaseBDeliberation"
+      ]
+    },
+    {
+      "path": "tests/test_phase_c_revisable_intents.py",
+      "sha256": "83067df7a932d692642d9c9b6f5f88a3172d3c6b3384dafd1f23122e0ab8cf43",
+      "top_level_symbols": [
+        "TestPhaseCRevisableIntents"
+      ]
+    },
+    {
+      "path": "tests/test_phase_d_forum_deliberation.py",
+      "sha256": "37be3789676ab4124e76e6e601cb247d3f8c875365d36a46ee926e0f86c9a778",
+      "top_level_symbols": [
+        "TestPhaseDForumDeliberation"
+      ]
+    },
+    {
+      "path": "tests/test_phase_e_outbound_channels.py",
+      "sha256": "57497757dff702faa5573d80430b199446c171b9147df1e106b319cd50267328",
+      "top_level_symbols": [
+        "TestPhaseEOutboundChannels"
+      ]
+    },
+    {
+      "path": "tests/test_psyche_autonomous_wandering_spec.py",
+      "sha256": "ac7729a33f11455c617bd79f47126e2a81960416aafbaeb41172297043a95128",
+      "top_level_symbols": [
+        "MockDeviceRegistry",
+        "MockExternalGateway",
+        "ControlledHttpHandler",
+        "TestStateDrivenAutonomyAndRest",
+        "TestQQExpressiveBoundaryAndProactivity",
+        "TestCognitiveAssociationAndEvaluation",
+        "TestPublicWebWanderingAndHttpBoundary",
+        "TestQzoneAndOutboundCrashConcurrency"
+      ]
+    },
+    {
+      "path": "tests/test_psyche_refactor_p0.py",
+      "sha256": "c5352bd348fe148a417c01231ace78a7752fb4f6c698b02186af174a99d59731",
+      "top_level_symbols": [
+        "TestPsycheRefactorP0"
+      ]
+    },
+    {
+      "path": "tests/test_qq_episodes_and_terminal.py",
+      "sha256": "e89576b61f8a0be1338078a6d3aeeb147947cfbe9d0b1564ba8cef3cc304d4f8",
+      "top_level_symbols": [
+        "finish",
+        "call_tool",
+        "TestQQEpisodesAndTerminal"
+      ]
+    },
+    {
+      "path": "tests/test_qq_final_reply_regressions.py",
+      "sha256": "c0b0005df0a15319b531a2caa643dc69c65d7dad8ac2feb69b8dfc25e2344abd",
+      "top_level_symbols": [
+        "completion",
+        "TestQQFinalReply"
+      ]
+    },
+    {
+      "path": "tests/test_qq_human_like_interaction.py",
+      "sha256": "c826339727661b837e3b1d9cb08aae2821bd08f8a2543180c3ef4c46b1b60d61",
+      "top_level_symbols": [
+        "TestQQHumanLikeInteraction"
+      ]
+    },
+    {
+      "path": "tests/test_qq_package_a_acceptance.py",
+      "sha256": "4468cd36556e6c628537d0d613a4bf9ca97620698240c3d08edba1e7e7acd9d6",
+      "top_level_symbols": [
+        "TestQQPackageAAcceptance"
+      ]
+    },
+    {
+      "path": "tests/test_round2_gaps_red.py",
+      "sha256": "2310b7b9cfa39dfe1d44b1739363124428940895c1c9bacbe340abd383769c78",
+      "top_level_symbols": [
+        "TestRound2GapsRed"
+      ]
+    },
+    {
+      "path": "tests/test_round2_remediation_w_q_l.py",
+      "sha256": "d692d11a91676e89227e15d63e53bf0d5910ced440f2a784e857905990fad187",
+      "top_level_symbols": [
+        "TestRound2RemediationWQL"
+      ]
+    },
+    {
+      "path": "tests/test_round3_a_reproduction.py",
+      "sha256": "affacca8e6820905f2a0429be14bff0047267f1c90547b4b747f3d68b438d9c9",
+      "top_level_symbols": [
+        "TestRound3AAuthorizationAndTargetBinding"
+      ]
+    },
+    {
+      "path": "tests/test_round3_q_reproduction.py",
+      "sha256": "9e630099eaaeb3f288063d51605566942b05a21912f175bcac2c7356c3040476",
+      "top_level_symbols": [
+        "TestRound3QFullConditionEvaluation"
+      ]
+    },
+    {
+      "path": "tests/test_round3_w_reproduction.py",
+      "sha256": "e26a21cd28c2b08784e5de99b0a2c11fb292ab69c02c403ae5df26b64df70073",
+      "top_level_symbols": [
+        "TestRound3WKnowledgeLearningBoundaries"
+      ]
+    },
+    {
+      "path": "tests/test_round4_gap_cases.py",
+      "sha256": "218b39bda9921d47d968a8615d3e3d7220a0f8ee6f7709cbf0a6ce0e86cfc7ff",
+      "top_level_symbols": [
+        "TestRound4GapCases"
+      ]
+    },
+    {
+      "path": "tests/test_run_awareness_and_cross_app.py",
+      "sha256": "88e7ef65ca273cad1a98c9928f42b62ea574d35b3d0035f7de871aaf83cb58f3",
+      "top_level_symbols": [
+        "TestRunAwarenessAndCrossApp"
+      ]
+    },
+    {
+      "path": "tests/test_section5_delivery_acceptance.py",
+      "sha256": "ce7c2dd77519abdb77a6aa9ac6b1421463c7366c29c64ed1300ac4088c364298",
+      "top_level_symbols": [
+        "TestSection5DeliveryAcceptance"
+      ]
+    },
+    {
+      "path": "tests/test_self_validation_p4_s1_s2.py",
+      "sha256": "f8eb76dccd4a1a075f95c373a490d32d2c8f3c47170a95140d9cfe51e721e353",
+      "top_level_symbols": [
+        "TestSelfValidationP4S1S2"
+      ]
+    },
+    {
+      "path": "tests/test_server_e2e_20261104.py",
+      "sha256": "caf06136d74e5ac273ed49556acc080b2edb0bb909895f2c0092d2b32fcebc6d",
+      "top_level_symbols": [
+        "find_free_port",
+        "TestServerE2E"
+      ]
+    },
+    {
+      "path": "tests/test_simulated_qq_complex_tasks.py",
+      "sha256": "ab19de3d3549781199d5c005984535963a42f8f391faadcf0632dbb50227b69b",
+      "top_level_symbols": [
+        "finish_speech",
+        "tool_call_step",
+        "run_simulated_qq_tasks"
+      ]
+    },
+    {
+      "path": "tests/test_situational_emotion_p3_e1_e3.py",
+      "sha256": "3e2894d52481358075881e115a0aae05f6c7b08a1422b8f3012a06c753fbbead",
+      "top_level_symbols": [
+        "TestSituationalEmotionE1E3"
+      ]
+    },
+    {
+      "path": "tests/test_situational_runtime_regressions.py",
+      "sha256": "d883d093246b155eeb977b42a40bc56aa5bdecd7f5510a473ab2d9f9eaa6ff20",
+      "top_level_symbols": [
+        "TestSituationalRuntimeRegressions"
+      ]
+    },
+    {
+      "path": "tests/test_spec_conformance_fixes.py",
+      "sha256": "304f2c1b1996e958b6c46f009ae1030aec6cef56d1b98bc9775cbf09cfad485b",
+      "top_level_symbols": [
+        "test_01_token_enforcement",
+        "test_02_invalid_hwnd_desktop",
+        "test_03_kernel_registered_tools",
+        "test_04_iframe_snapshot_and_terminal_timeout",
+        "test_05_driver_refusal_receipt_and_save_verification"
+      ]
+    },
+    {
+      "path": "tests/test_state_driven_autonomy.py",
+      "sha256": "92018a70eb8f6286ff702e72cb7791090d8478a4647d8844d484d7523008bf5b",
+      "top_level_symbols": [
+        "TestStateDrivenAutonomy"
+      ]
+    },
+    {
+      "path": "tests/test_step1.py",
+      "sha256": "9b316dfa39fcd48085870d7c3a9e93d83064c762f6a7309c458b39cced46709e",
+      "top_level_symbols": [
+        "run_step1_tests"
+      ]
+    },
+    {
+      "path": "tests/test_step2.py",
+      "sha256": "656992ad0c78a0e2ce3b4fd8849a87c6262014e6d1be3f758dd00a43c13b17d5",
+      "top_level_symbols": [
+        "run_step2_tests"
+      ]
+    },
+    {
+      "path": "tests/test_step3.py",
+      "sha256": "248cc5dc080cf8372b9fb4c09986e326614690bee8287a560e7f81aa4b7a35ee",
+      "top_level_symbols": [
+        "run_step3_tests"
+      ]
+    },
+    {
+      "path": "tests/test_step4.py",
+      "sha256": "bf14989df663204f9ada2efb09794ed8281bdb8ce337bfec7ca56f15b64d0637",
+      "top_level_symbols": [
+        "run_step4_tests"
+      ]
+    },
+    {
+      "path": "tests/test_v2_verification.py",
+      "sha256": "31ab14b4a4c0b43b7aff887a6cfbe7eaae3e5ba6279d488a82208f2595005a59",
+      "top_level_symbols": [
+        "TestV2Verification",
+        "run_all_v2_tests"
+      ]
+    },
+    {
+      "path": "tests/test_v3_embodied_verification.py",
+      "sha256": "ae54fe1164d639c4b684cafb8ecaa9b7191fdca47091a602a6399329d25cf8fb",
+      "top_level_symbols": [
+        "TestV3EmbodiedVerification",
+        "run_all_v3_tests"
+      ]
+    },
+    {
+      "path": "tools/mock_comm_v1.py",
+      "sha256": "077df69000585ca865c37e2b4552d3c90f88a4631f60e312a5f30d3d21eebc7e",
+      "top_level_symbols": [
+        "_load_data",
+        "_save_data",
+        "main"
+      ]
+    },
+    {
+      "path": "tools/mock_comm_v2.py",
+      "sha256": "819c517256ec8e60098b5a99d86f9297784b0d420050d32fedc77cff3ba022d3",
+      "top_level_symbols": [
+        "_load_data",
+        "_save_data",
+        "main"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1512 @@
+{
+  "split": "final",
+  "teaching_articles": 128,
+  "holdout_articles": 4,
+  "training_sha256": "d6bdf42340fbcd71fa9f381429741d293d195147a676fe99fcbb1837a2864579",
+  "holdout_sha256": "4d6dad1ea73d1ba17e6b553c5c848d88870f55b7a3faab044ae5cf966769cfc3",
+  "model_sha256": "6ff2c3c219b3a791ba62cefdbd8426a75b8aced2d6ccef95541b8df471edf081",
+  "encoder_code_sha256": "f030775a0e82194d34fe2d00b0142eb2421cac2f3f9018a56289c35b38e8dff3",
+  "encoder_revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "encoder_weights_sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+  "fresh_interpreter_replay": true,
+  "stages": [
+    {
+      "lesson": 0,
+      "cumulative_teaching_articles": 0,
+      "seconds_including_assessment": 0.653,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 0,
+          "confusion": {
+            "yes": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            },
+            "no": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 0,
+          "confusion": {
+            "yes": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            },
+            "no": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 0
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cumulative_teaching_articles": 16,
+      "seconds_including_assessment": 4.099,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 1,
+          "confusion": {
+            "yes": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            },
+            "no": {
+              "yes": 1,
+              "no": 1,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 3,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 0
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cumulative_teaching_articles": 32,
+      "seconds_including_assessment": 3.116,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 2,
+          "confusion": {
+            "yes": {
+              "yes": 1,
+              "no": 0,
+              "unknown": 1
+            },
+            "no": {
+              "yes": 1,
+              "no": 1,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 3,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cumulative_teaching_articles": 48,
+      "seconds_including_assessment": 3.256,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 3,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cumulative_teaching_articles": 64,
+      "seconds_including_assessment": 3.344,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 3,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cumulative_teaching_articles": 80,
+      "seconds_including_assessment": 3.665,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cumulative_teaching_articles": 96,
+      "seconds_including_assessment": 3.564,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 3,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 3,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cumulative_teaching_articles": 112,
+      "seconds_including_assessment": 4.159,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 3,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 1,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cumulative_teaching_articles": 128,
+      "seconds_including_assessment": 3.713,
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  ],
+  "shuffled_label_control": {
+    "fairy_tale": {
+      "n": 4,
+      "correct": 2,
+      "confusion": {
+        "yes": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 2
+        },
+        "no": {
+          "yes": 0,
+          "no": 2,
+          "unknown": 0
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "popular_science": {
+      "n": 4,
+      "correct": 1,
+      "confusion": {
+        "yes": {
+          "yes": 1,
+          "no": 0,
+          "unknown": 1
+        },
+        "no": {
+          "yes": 1,
+          "no": 0,
+          "unknown": 1
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "both_positive": {
+      "n": 1,
+      "correct": 0
+    }
+  },
+  "after_reopen_identical": true,
+  "gates": {
+    "fairy_all_at_least_80_percent": true,
+    "fairy_yes_and_no_recall_at_least_75_percent": true,
+    "ambiguous_fairy_abstains_majority": null,
+    "science_tales_recognized_on_both_facets_majority": true
+  },
+  "rows": [
+    {
+      "id": "p01",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.247791,
+          "evidence": [
+            {
+              "feature": "story_resolution",
+              "text": "终于",
+              "start": 129,
+              "end": 131,
+              "contribution": 0.138618,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "embedded_art",
+              "text": "书",
+              "start": 161,
+              "end": 162,
+              "contribution": -0.068947,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "human_social_acts",
+              "text": "递给我",
+              "start": 37,
+              "end": 40,
+              "contribution": 0.041516,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 84,
+              "end": 86,
+              "contribution": 0.018193,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "轻轻",
+              "start": 81,
+              "end": 83,
+              "contribution": -0.017905,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:一次",
+              "text": "一次",
+              "start": 99,
+              "end": 101,
+              "contribution": 0.005474,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:玻璃",
+              "text": "玻璃",
+              "start": 24,
+              "end": 26,
+              "contribution": -0.005466,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-03",
+              "label": true,
+              "similarity": 0.415231,
+              "semantic_similarity": 0.564717,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-08-12",
+              "label": false,
+              "similarity": 0.336924,
+              "semantic_similarity": 0.636389,
+              "excerpt": "排练停下来的时候，红灯笼把木偶的脸照得像发了火。灯光师挥手让我先别动，因为录完这一段还要补一个特写。幕后操纵木偶的小付吊着手腕站了太久，临时请我帮他把两根线挑在手里。走进前台时，刚",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.336377,
+              "semantic_similarity": 0.572737,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-06",
+              "label": true,
+              "similarity": 0.306251,
+              "semantic_similarity": 0.586742,
+              "excerpt": "图书馆的书梯把自己缩成两条腿，逃出去报名参加冰上舞会。它套着原先在木地板上用的平底脚垫，刚起步就一路滑到墙边。冰灯精用同一块冰面比了两次，一次让脚垫接触冰，另一次让带尖头的鞋钉咬入",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.251111,
+              "semantic_similarity": 0.623111,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-09",
+              "label": true,
+              "similarity": 0.283579,
+              "semantic_similarity": 0.553554,
+              "excerpt": "下晚班的灯泡拐进巷口时，踩到了一个落单的句号。小东西见人就坐下，以为每条路都在它脚边结束，后面的行人跟着停在雨里。灯泡把它领到餐馆，答应替它找一句真正需要结尾的话。老板试着读出半张",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.163974,
+            "whole_article_semantics": -0.420572,
+            "lesson_contrast": 0.008807,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.860603,
+          "evidence": [
+            {
+              "feature": "embedded_art",
+              "text": "书",
+              "start": 161,
+              "end": 162,
+              "contribution": -0.042466,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "story_sequence",
+              "text": "终于",
+              "start": 129,
+              "end": 131,
+              "contribution": -0.039541,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "human_social_acts",
+              "text": "递给我",
+              "start": 37,
+              "end": 40,
+              "contribution": -0.030249,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "轻轻",
+              "start": 81,
+              "end": 83,
+              "contribution": 0.023455,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:已经",
+              "text": "已经",
+              "start": 10,
+              "end": 12,
+              "contribution": -0.006275,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:出来",
+              "text": "出来",
+              "start": 115,
+              "end": 117,
+              "contribution": -0.00549,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-03",
+              "label": false,
+              "similarity": 0.415231,
+              "semantic_similarity": 0.564717,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-08-12",
+              "label": false,
+              "similarity": 0.336924,
+              "semantic_similarity": 0.636389,
+              "excerpt": "排练停下来的时候，红灯笼把木偶的脸照得像发了火。灯光师挥手让我先别动，因为录完这一段还要补一个特写。幕后操纵木偶的小付吊着手腕站了太久，临时请我帮他把两根线挑在手里。走进前台时，刚",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.336377,
+              "semantic_similarity": 0.572737,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-06",
+              "label": true,
+              "similarity": 0.306251,
+              "semantic_similarity": 0.586742,
+              "excerpt": "图书馆的书梯把自己缩成两条腿，逃出去报名参加冰上舞会。它套着原先在木地板上用的平底脚垫，刚起步就一路滑到墙边。冰灯精用同一块冰面比了两次，一次让脚垫接触冰，另一次让带尖头的鞋钉咬入",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-06",
+              "label": false,
+              "similarity": 0.251111,
+              "semantic_similarity": 0.623111,
+              "excerpt": "演出散场后，两个孩子蹲在场边找木轮子。管理员掀开帘子把轮子还给他们，说那是借用的校产。孩子把轮子夹在课本中间，第二天上午带到劳技教室补上了上周没做完的搬运模型。",
+              "excerpt_truncated": false
+            },
+            {
+              "id": "lesson-05-09",
+              "label": false,
+              "similarity": 0.283579,
+              "semantic_similarity": 0.553554,
+              "excerpt": "下晚班的灯泡拐进巷口时，踩到了一个落单的句号。小东西见人就坐下，以为每条路都在它脚边结束，后面的行人跟着停在雨里。灯泡把它领到餐馆，答应替它找一句真正需要结尾的话。老板试着读出半张",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.14876,
+            "whole_article_semantics": -0.701783,
+            "lesson_contrast": -0.010061,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "expected": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "no",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "no",
+          "reason": "learned_article_semantics",
+          "score": -0.732162,
+          "evidence": [
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "通常会",
+              "start": 38,
+              "end": 41,
+              "contribution": -0.144165,
+              "occurrences_in_other_regions": 5
+            },
+            {
+              "feature": "scientific_process",
+              "text": "摩擦",
+              "start": 55,
+              "end": 57,
+              "contribution": -0.067202,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "换成慢慢拉动",
+              "start": 114,
+              "end": 120,
+              "contribution": -0.043379,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "两者",
+              "start": 63,
+              "end": 65,
+              "contribution": 0.009794,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:来的",
+              "text": "来的",
+              "start": 137,
+              "end": 139,
+              "contribution": 0.007145,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:玻璃",
+              "text": "玻璃",
+              "start": 1,
+              "end": 3,
+              "contribution": -0.005543,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-10",
+              "label": false,
+              "similarity": 0.815543,
+              "semantic_similarity": 0.602182,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-05",
+              "label": false,
+              "similarity": 0.766792,
+              "semantic_similarity": 0.644348,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-04",
+              "label": false,
+              "similarity": 0.856727,
+              "semantic_similarity": 0.448073,
+              "excerpt": "地形图用等高线把高度画到平面上。沿同一条等高线走，位置会变，所对应的海拔保持不变；海拔差相同的相邻两条线越靠近，说明两处的水平距离越短，坡面也越陡。峰顶在图上常被一圈圈闭合线围住，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": false,
+              "similarity": 0.739381,
+              "semantic_similarity": 0.555686,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-01",
+              "label": false,
+              "similarity": 0.679788,
+              "semantic_similarity": 0.593293,
+              "excerpt": "不动的陀螺很难站稳，转得快时却能直立一阵。旋转带来的角动量使它的转轴方向不容易被迅速改变。重力对斜着的陀螺施加力矩，轴会绕竖直方向慢慢转圈。地面摩擦消耗转动的能量，等陀螺慢下来，它",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-08-13",
+              "label": false,
+              "similarity": 0.666643,
+              "semantic_similarity": 0.548177,
+              "excerpt": "放在摊上的纸风车像是在追着风跑，其实风分别推在角度不同的叶片上，在转轴周围产生力矩。各处产生的转动力矩加在一起，给风车一个主要的旋转方向。把叶片折成相反的倾斜方向，同一股风可能使它",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.309074,
+            "whole_article_semantics": -0.355524,
+            "lesson_contrast": -0.067564,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 1.570936,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "摩擦",
+              "start": 55,
+              "end": 57,
+              "contribution": 0.272195,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "observable_comparison",
+              "text": "两者",
+              "start": 63,
+              "end": 65,
+              "contribution": 0.051329,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "procedural_comparison",
+              "text": "换成慢慢拉动",
+              "start": 114,
+              "end": 120,
+              "contribution": 0.042262,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "analytic_exposition_without_fantasy",
+              "text": "通常会",
+              "start": 38,
+              "end": 41,
+              "contribution": 0.016471,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "char:方向",
+              "text": "方向",
+              "start": 27,
+              "end": 29,
+              "contribution": 0.009595,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:杯口",
+              "text": "杯口",
+              "start": 3,
+              "end": 5,
+              "contribution": 0.006825,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:原来",
+              "text": "原来",
+              "start": 136,
+              "end": 138,
+              "contribution": -0.005525,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-10",
+              "label": true,
+              "similarity": 0.815543,
+              "semantic_similarity": 0.602182,
+              "excerpt": "用手给充气皮球拍一下，球向下压扁，随即恢复形状并弹起。被压缩时，球里的空气压力上升，球皮也发生变形，部分能量暂时储存在变形的球和压缩的气体中。球恢复形状时，这部分能量有一部分变成向",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-05",
+              "label": true,
+              "similarity": 0.766792,
+              "semantic_similarity": 0.644348,
+              "excerpt": "玻璃杯里滴入少量墨水，液面平静时，深色区域仍会逐渐扩大。液体中的分子不停地热运动，在浓度较高的地方，移向稀处的墨水成分数目通常比反方向移入的多，整体就表现为扩散。水温较高时分子热运",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-05-04",
+              "label": true,
+              "similarity": 0.856727,
+              "semantic_similarity": 0.448073,
+              "excerpt": "地形图用等高线把高度画到平面上。沿同一条等高线走，位置会变，所对应的海拔保持不变；海拔差相同的相邻两条线越靠近，说明两处的水平距离越短，坡面也越陡。峰顶在图上常被一圈圈闭合线围住，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-07",
+              "label": true,
+              "similarity": 0.739381,
+              "semantic_similarity": 0.555686,
+              "excerpt": "砾石、沙粒和黏土颗粒会在水流中被搬运，能够搬走多大的颗粒与流速等条件有关。水流进入较宽的河段或者湖泊后，流速往往下降，较粗的颗粒通常先沉下来；相对细小的颗粒沉降慢，有机会被带到更远",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-01",
+              "label": true,
+              "similarity": 0.679788,
+              "semantic_similarity": 0.593293,
+              "excerpt": "不动的陀螺很难站稳，转得快时却能直立一阵。旋转带来的角动量使它的转轴方向不容易被迅速改变。重力对斜着的陀螺施加力矩，轴会绕竖直方向慢慢转圈。地面摩擦消耗转动的能量，等陀螺慢下来，它",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-08-13",
+              "label": true,
+              "similarity": 0.666643,
+              "semantic_similarity": 0.548177,
+              "excerpt": "放在摊上的纸风车像是在追着风跑，其实风分别推在角度不同的叶片上，在转轴周围产生力矩。各处产生的转动力矩加在一起，给风车一个主要的旋转方向。把叶片折成相反的倾斜方向，同一股风可能使它",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.399761,
+            "whole_article_semantics": 1.025173,
+            "lesson_contrast": 0.146001,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "no"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.822044,
+          "evidence": [
+            {
+              "feature": "inanimate_agency",
+              "text": "硬币想在",
+              "start": 6,
+              "end": 10,
+              "contribution": 0.258903,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "story_sequence",
+              "text": "后来",
+              "start": 143,
+              "end": 145,
+              "contribution": 0.035956,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 17,
+              "end": 19,
+              "contribution": 0.025062,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "轻轻",
+              "start": 123,
+              "end": 125,
+              "contribution": -0.017905,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:了一",
+              "text": "了一",
+              "start": 69,
+              "end": 71,
+              "contribution": 0.015167,
+              "occurrences_in_other_regions": 1
+            },
+            {
+              "feature": "char:来的",
+              "text": "来的",
+              "start": 104,
+              "end": 106,
+              "contribution": 0.005874,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-14",
+              "label": true,
+              "similarity": 0.496821,
+              "semantic_similarity": 0.569664,
+              "excerpt": "城门失踪那天，所有钥匙自己排成队，到修伞铺找一个叫早市的孩子。孩子正在试着卖父亲头一把修过的伞。钥匙们说城门出走前借走了三十把伞，可能是去给河对岸那座小岛挡雨。早市扎了只小竹筏过去",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-03",
+              "label": true,
+              "similarity": 0.360104,
+              "semantic_similarity": 0.621101,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.329834,
+              "semantic_similarity": 0.650549,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-08-04",
+              "label": true,
+              "similarity": 0.333837,
+              "semantic_similarity": 0.638476,
+              "excerpt": "铺轨队的茶杯要给山对面的木盒道歉，只能在门岗敲响杯盖。它一连试了两声，第二声听上去和第一声连在一起。老铃铛告诉它，声音碰到山壁反射，传播有速度，石壁越远，来回的时间越长；连敲时，反",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-12",
+              "label": true,
+              "similarity": 0.383553,
+              "semantic_similarity": 0.541661,
+              "excerpt": "仓鼠邮差发了一份缺字的传票，县里的人醒来都想不起自己的姓。书店学徒把姓氏写在面包皮上，烤好的面包自己走去敲门。最后一户人家开门时已经天亮，学徒问他们姓什么，爷爷说我小时候姓陶，今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-06",
+              "label": true,
+              "similarity": 0.338514,
+              "semantic_similarity": 0.566914,
+              "excerpt": "图书馆的书梯把自己缩成两条腿，逃出去报名参加冰上舞会。它套着原先在木地板上用的平底脚垫，刚起步就一路滑到墙边。冰灯精用同一块冰面比了两次，一次让脚垫接触冰，另一次让带尖头的鞋钉咬入",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.346295,
+            "whole_article_semantics": 0.435727,
+            "lesson_contrast": 0.040022,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        },
+        "popular_science": {
+          "verdict": "no",
+          "reason": "learned_article_features",
+          "score": -0.134938,
+          "evidence": [
+            {
+              "feature": "story_sequence",
+              "text": "后来",
+              "start": 143,
+              "end": 145,
+              "contribution": -0.039541,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "life_episode",
+              "text": "小时候",
+              "start": 136,
+              "end": 139,
+              "contribution": -0.031943,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "轻轻",
+              "start": 123,
+              "end": 125,
+              "contribution": 0.023455,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:自己",
+              "text": "自己",
+              "start": 17,
+              "end": 19,
+              "contribution": -0.01034,
+              "occurrences_in_other_regions": 2
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-06-14",
+              "label": false,
+              "similarity": 0.496821,
+              "semantic_similarity": 0.569664,
+              "excerpt": "城门失踪那天，所有钥匙自己排成队，到修伞铺找一个叫早市的孩子。孩子正在试着卖父亲头一把修过的伞。钥匙们说城门出走前借走了三十把伞，可能是去给河对岸那座小岛挡雨。早市扎了只小竹筏过去",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-03",
+              "label": false,
+              "similarity": 0.360104,
+              "semantic_similarity": 0.621101,
+              "excerpt": "收音机搬出旧宅的第三天，楼上的住户发现下雨时窗沿再也不讲故事了。他们问修表匠讨一把能拧开雨声的改锥，到阁楼卸下生锈的窗牌。螺钉后面躲着一个背书包的夜晚，它只认识收音机唱过的几首歌，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.329834,
+              "semantic_similarity": 0.650549,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-08-04",
+              "label": true,
+              "similarity": 0.333837,
+              "semantic_similarity": 0.638476,
+              "excerpt": "铺轨队的茶杯要给山对面的木盒道歉，只能在门岗敲响杯盖。它一连试了两声，第二声听上去和第一声连在一起。老铃铛告诉它，声音碰到山壁反射，传播有速度，石壁越远，来回的时间越长；连敲时，反",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-12",
+              "label": false,
+              "similarity": 0.383553,
+              "semantic_similarity": 0.541661,
+              "excerpt": "仓鼠邮差发了一份缺字的传票，县里的人醒来都想不起自己的姓。书店学徒把姓氏写在面包皮上，烤好的面包自己走去敲门。最后一户人家开门时已经天亮，学徒问他们姓什么，爷爷说我小时候姓陶，今天",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-06",
+              "label": true,
+              "similarity": 0.338514,
+              "semantic_similarity": 0.566914,
+              "excerpt": "图书馆的书梯把自己缩成两条腿，逃出去报名参加冰上舞会。它套着原先在木地板上用的平底脚垫，刚起步就一路滑到墙边。冰灯精用同一块冰面比了两次，一次让脚垫接触冰，另一次让带尖头的鞋钉咬入",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": -0.122814,
+            "whole_article_semantics": -0.001079,
+            "lesson_contrast": -0.011046,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "expected": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "actual": {
+        "fairy_tale": "yes",
+        "popular_science": "yes"
+      },
+      "facets": {
+        "fairy_tale": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.666719,
+          "evidence": [
+            {
+              "feature": "inanimate_agency",
+              "text": "璃杯想给",
+              "start": 1,
+              "end": 5,
+              "contribution": 0.259625,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "analytic_exposition",
+              "text": "摩擦",
+              "start": 94,
+              "end": 96,
+              "contribution": 0.069379,
+              "occurrences_in_other_regions": 3
+            },
+            {
+              "feature": "unusual_ability",
+              "text": "会跳舞的卡片",
+              "start": 22,
+              "end": 28,
+              "contribution": 0.062787,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "scientific_process",
+              "text": "速度",
+              "start": 110,
+              "end": 112,
+              "contribution": -0.060591,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "unresolved_reference",
+              "text": "。卡片把它送回原处",
+              "start": 61,
+              "end": 70,
+              "contribution": -0.048042,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "conditional_mechanism",
+              "text": "当的一声，便",
+              "start": 152,
+              "end": 158,
+              "contribution": 0.022551,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "慢慢",
+              "start": 45,
+              "end": 47,
+              "contribution": -0.014962,
+              "occurrences_in_other_regions": 0
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-08-04",
+              "label": true,
+              "similarity": 0.58547,
+              "semantic_similarity": 0.594434,
+              "excerpt": "铺轨队的茶杯要给山对面的木盒道歉，只能在门岗敲响杯盖。它一连试了两声，第二声听上去和第一声连在一起。老铃铛告诉它，声音碰到山壁反射，传播有速度，石壁越远，来回的时间越长；连敲时，反",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.518787,
+              "semantic_similarity": 0.51554,
+              "excerpt": "熄灭的灯芯在镇上承包了小烟囱，想给寄住在风里的祖父带去一壶热汤。它向壁炉借火，却见点火后炉口先冒了烟。壁炉把一张薄纸举在炉口旁，等烟道暖了，薄纸便向里面偏。同样压力下热空气密度较小",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-07-02",
+              "label": true,
+              "similarity": 0.442833,
+              "semantic_similarity": 0.587529,
+              "excerpt": "修锁铺里有一把会说话的钥匙，等它落进黄铜壶，喊声就轻得听不清。门卫用指甲轻敲壶边，钥匙却听得很响。敲击使壶壁振动，振动在金属里传播，贴着壶壁的钥匙也跟着振动。门卫索性把耳朵靠近壶壁",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-07",
+              "label": true,
+              "similarity": 0.47855,
+              "semantic_similarity": 0.489661,
+              "excerpt": "云雀的铜饭盒被偷到月光车上，追车的稻草人迈着同样的步子却一直落后。兔子司机让它数每一息经过的石砖；同样时间走过的路程更长，速度就更大。稻草人改坐坡下往同一方向开的快车，中途补了票，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-05",
+              "label": false,
+              "similarity": 0.426748,
+              "semantic_similarity": 0.574359,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.42184,
+              "semantic_similarity": 0.568557,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.3124,
+            "whole_article_semantics": 0.32697,
+            "lesson_contrast": 0.027349,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        },
+        "popular_science": {
+          "verdict": "yes",
+          "reason": "learned_article_semantics",
+          "score": 0.82005,
+          "evidence": [
+            {
+              "feature": "scientific_process",
+              "text": "摩擦",
+              "start": 94,
+              "end": 96,
+              "contribution": 0.245419,
+              "occurrences_in_other_regions": 2
+            },
+            {
+              "feature": "unusual_ability",
+              "text": "会跳舞的卡片",
+              "start": 22,
+              "end": 28,
+              "contribution": 0.045252,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "conditional_mechanism",
+              "text": "当的一声，便",
+              "start": 152,
+              "end": 158,
+              "contribution": 0.043726,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "unresolved_reference",
+              "text": "。卡片把它送回原处",
+              "start": 61,
+              "end": 70,
+              "contribution": -0.028085,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "child_directed_rhythm",
+              "text": "慢慢",
+              "start": 45,
+              "end": 47,
+              "contribution": 0.0196,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "analytic_exposition",
+              "text": "速度",
+              "start": 110,
+              "end": 112,
+              "contribution": 0.013525,
+              "occurrences_in_other_regions": 0
+            },
+            {
+              "feature": "char:杯口",
+              "text": "杯口",
+              "start": 30,
+              "end": 32,
+              "contribution": 0.008338,
+              "occurrences_in_other_regions": 2
+            }
+          ],
+          "supporting_examples": [
+            {
+              "id": "lesson-08-04",
+              "label": true,
+              "similarity": 0.58547,
+              "semantic_similarity": 0.594434,
+              "excerpt": "铺轨队的茶杯要给山对面的木盒道歉，只能在门岗敲响杯盖。它一连试了两声，第二声听上去和第一声连在一起。老铃铛告诉它，声音碰到山壁反射，传播有速度，石壁越远，来回的时间越长；连敲时，反",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-11",
+              "label": true,
+              "similarity": 0.518787,
+              "semantic_similarity": 0.51554,
+              "excerpt": "熄灭的灯芯在镇上承包了小烟囱，想给寄住在风里的祖父带去一壶热汤。它向壁炉借火，却见点火后炉口先冒了烟。壁炉把一张薄纸举在炉口旁，等烟道暖了，薄纸便向里面偏。同样压力下热空气密度较小",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-07-02",
+              "label": true,
+              "similarity": 0.442833,
+              "semantic_similarity": 0.587529,
+              "excerpt": "修锁铺里有一把会说话的钥匙，等它落进黄铜壶，喊声就轻得听不清。门卫用指甲轻敲壶边，钥匙却听得很响。敲击使壶壁振动，振动在金属里传播，贴着壶壁的钥匙也跟着振动。门卫索性把耳朵靠近壶壁",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-04-07",
+              "label": true,
+              "similarity": 0.47855,
+              "semantic_similarity": 0.489661,
+              "excerpt": "云雀的铜饭盒被偷到月光车上，追车的稻草人迈着同样的步子却一直落后。兔子司机让它数每一息经过的石砖；同样时间走过的路程更长，速度就更大。稻草人改坐坡下往同一方向开的快车，中途补了票，",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-01-05",
+              "label": true,
+              "similarity": 0.426748,
+              "semantic_similarity": 0.574359,
+              "excerpt": "用鼓面做演示时，可以先撒几粒米，再轻轻敲一下鼓边。鼓面往复振动，米粒跟着跳起来，周围的空气也受到扰动。空气压力的变化向外传播，到耳边时推动鼓膜振动。把手按在正在振动的鼓面上，振动很",
+              "excerpt_truncated": true
+            },
+            {
+              "id": "lesson-06-01",
+              "label": true,
+              "similarity": 0.42184,
+              "semantic_similarity": 0.568557,
+              "excerpt": "大衣口袋有个通往旧剧院的台阶，住在下面的袖扣每晚都要听完一出戏才肯关门。隔壁有人半夜敲管子，声音顺着木架传来，观众渐渐少了。门把手牵着袖扣试了两种办法。贴在墙上的软材料能使一部分声",
+              "excerpt_truncated": true
+            }
+          ],
+          "score_components": {
+            "article_features": 0.283255,
+            "whole_article_semantics": 0.47989,
+            "lesson_contrast": 0.056905,
+            "grounded_activity_contrast": 0.0,
+            "local_episode": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

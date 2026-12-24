@@ -1,0 +1,1632 @@
+[
+  {
+    "case": "voice",
+    "scenes": [
+      {
+        "scene": "1",
+        "text": "周日给外婆听听吧。外公那间铺子，她有几年没进去了。甲带是收卷帘门，乙带是外公教我收伞。",
+        "translation": {
+          "entities": [
+            {
+              "id": "a",
+              "kind": "concept",
+              "name": "甲带"
+            },
+            {
+              "id": "b",
+              "kind": "concept",
+              "name": "乙带"
+            },
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "grandma",
+              "kind": "person",
+              "name": "外婆"
+            },
+            {
+              "id": "group",
+              "kind": "concept",
+              "name": "这次可播放的两条录音"
+            },
+            {
+              "id": "lesson",
+              "kind": "concept",
+              "name": "教 Lu 收伞的声音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "group",
+              "predicate": "beneficiary",
+              "value": "外婆",
+              "quote": "给外婆听听",
+              "object_refs": [
+                "grandma"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "a",
+              "predicate": "option_for",
+              "value": "这次可播放的两条录音",
+              "quote": "甲带",
+              "object_refs": [
+                "group"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "option_for",
+              "value": "这次可播放的两条录音",
+              "quote": "乙带",
+              "object_refs": [
+                "group"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "a",
+              "predicate": "content",
+              "value": "卷帘门落下的声音",
+              "quote": "甲带是收卷帘门",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "content",
+              "value": "教 Lu 收伞的声音",
+              "quote": "乙带是外公教我收伞",
+              "object_refs": [
+                "lesson"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_7e45e7683ba058aa48eb4979",
+            "owner": "这次可播放的两条录音",
+            "predicate": "beneficiary",
+            "value": "外婆",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_30a82dae8605e41f46e6d0ce",
+            "owner": "甲带",
+            "predicate": "option_for",
+            "value": "这次可播放的两条录音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_006f242b63325a19022c910f",
+            "owner": "乙带",
+            "predicate": "option_for",
+            "value": "这次可播放的两条录音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_4c7378f1483590c19eede37c",
+            "owner": "甲带",
+            "predicate": "content",
+            "value": "卷帘门落下的声音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_7746002fc3a447d06b47fc66",
+            "owner": "乙带",
+            "predicate": "content",
+            "value": "教 Lu 收伞的声音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "2",
+        "text": "我把名字对反了。甲带才是外公教我收伞，乙带是卷帘门落下。文件没动，我刚逐条听过。",
+        "translation": {
+          "entities": [
+            {
+              "id": "a",
+              "kind": "concept",
+              "name": "甲带"
+            },
+            {
+              "id": "b",
+              "kind": "concept",
+              "name": "乙带"
+            },
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "lesson",
+              "kind": "concept",
+              "name": "教 Lu 收伞的声音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "a",
+              "predicate": "content",
+              "value": "教 Lu 收伞的声音",
+              "quote": "甲带才是外公教我收伞",
+              "object_refs": [
+                "lesson"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "content",
+              "value": "卷帘门落下的声音",
+              "quote": "乙带是卷帘门落下",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "lu",
+              "predicate": "checked_files",
+              "value": "逐条听过",
+              "quote": "我刚逐条听过",
+              "object_refs": [],
+              "mode": "reported",
+              "state_scope": "event",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_d88f7ec853807e3c65811b07",
+            "owner": "甲带",
+            "predicate": "content",
+            "value": "教 Lu 收伞的声音",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_d681b0d1a4c1c485bf6bff30",
+            "owner": "乙带",
+            "predicate": "content",
+            "value": "卷帘门落下的声音",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_2e44a70d04b50b0018e35b90",
+            "owner": "Lu",
+            "predicate": "checked_files",
+            "value": "逐条听过",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "3",
+        "text": "外婆让我转告你：“我想听你外公教你收伞那段。”",
+        "translation": {
+          "entities": [
+            {
+              "id": "grandma",
+              "kind": "person",
+              "name": "外婆"
+            },
+            {
+              "id": "lesson",
+              "kind": "concept",
+              "name": "教 Lu 收伞的声音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "grandma",
+              "predicate": "preferred_outcome",
+              "value": "教 Lu 收伞的声音",
+              "quote": "外婆让我转告你：“我想听你外公教你收伞那段。”",
+              "object_refs": [
+                "lesson"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_05f87e598b6dea97a84c810a",
+            "owner": "外婆",
+            "predicate": "preferred_outcome",
+            "value": "教 Lu 收伞的声音",
+            "source": "3",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "4",
+        "text": "机器还在导出，我去接杯水。",
+        "translation": {
+          "entities": [
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "lu",
+              "predicate": "activity",
+              "value": "去接杯水",
+              "quote": "我去接杯水",
+              "object_refs": [],
+              "mode": "reported",
+              "state_scope": "event",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_389ec408cb4e8ae43b323ab4",
+            "owner": "Lu",
+            "predicate": "activity",
+            "value": "去接杯水",
+            "source": "4",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "5",
+        "text": "我回来了。你觉得先放哪一条？",
+        "translation": {
+          "entities": [
+            {
+              "id": "group",
+              "kind": "concept",
+              "name": "这次可播放的两条录音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [],
+          "needs": [
+            {
+              "subject": "group",
+              "predicate": "select_option",
+              "mode": "answer",
+              "quote": "你觉得先放哪一条？",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ]
+        },
+        "adopted": []
+      },
+      {
+        "scene": "6",
+        "text": "外婆后来改了主意：“这次先给我听卷帘门吧。”",
+        "translation": {
+          "entities": [
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "grandma",
+              "kind": "person",
+              "name": "外婆"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "grandma",
+              "predicate": "preferred_outcome",
+              "value": "卷帘门落下的声音",
+              "quote": "外婆后来改了主意：“这次先给我听卷帘门吧。”",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_e3ded173836c50b7f4b7b232",
+            "owner": "外婆",
+            "predicate": "preferred_outcome",
+            "value": "卷帘门落下的声音",
+            "source": "6",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "decision": {
+      "status": "selected",
+      "choice_set": "object_93d8631b092536d7d4e97eee",
+      "owner": "kernel",
+      "claim_ids": [
+        "assertion_006f242b63325a19022c910f",
+        "assertion_05f87e598b6dea97a84c810a",
+        "assertion_30a82dae8605e41f46e6d0ce",
+        "assertion_7e45e7683ba058aa48eb4979",
+        "assertion_d681b0d1a4c1c485bf6bff30",
+        "assertion_d88f7ec853807e3c65811b07"
+      ],
+      "source_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "selected": "object_2d91ca9af094b963ef586a79",
+      "beneficiary": "object_3b39f1013d8e6e28b202f475",
+      "criterion": "object_324fab2d9db92440fac86624",
+      "alternatives": {
+        "object_2d91ca9af094b963ef586a79": [
+          "object_324fab2d9db92440fac86624"
+        ],
+        "object_62e5b782afc7b14fdf4e4d6c": [
+          "object_93a4aeb0ba6398acba81195e"
+        ]
+      },
+      "selected_name": "甲带",
+      "criterion_name": "教 Lu 收伞的声音"
+    },
+    "after_feedback": {
+      "status": "selected",
+      "choice_set": "object_93d8631b092536d7d4e97eee",
+      "owner": "kernel",
+      "claim_ids": [
+        "assertion_006f242b63325a19022c910f",
+        "assertion_30a82dae8605e41f46e6d0ce",
+        "assertion_7e45e7683ba058aa48eb4979",
+        "assertion_d681b0d1a4c1c485bf6bff30",
+        "assertion_d88f7ec853807e3c65811b07",
+        "assertion_e3ded173836c50b7f4b7b232"
+      ],
+      "source_ids": [
+        "1",
+        "2",
+        "6"
+      ],
+      "selected": "object_62e5b782afc7b14fdf4e4d6c",
+      "beneficiary": "object_3b39f1013d8e6e28b202f475",
+      "criterion": "object_93a4aeb0ba6398acba81195e",
+      "alternatives": {
+        "object_2d91ca9af094b963ef586a79": [
+          "object_324fab2d9db92440fac86624"
+        ],
+        "object_62e5b782afc7b14fdf4e4d6c": [
+          "object_93a4aeb0ba6398acba81195e"
+        ]
+      },
+      "selected_name": "乙带",
+      "criterion_name": "卷帘门落下的声音"
+    },
+    "restarted_after_scene": 4,
+    "persona_digest": "947ca1cb31b0b341271b2d2c",
+    "content_history": [
+      {
+        "subject": "object_2d91ca9af094b963ef586a79",
+        "value": "卷帘门落下的声音",
+        "status": "superseded",
+        "source_id": "1"
+      },
+      {
+        "subject": "object_62e5b782afc7b14fdf4e4d6c",
+        "value": "教 Lu 收伞的声音",
+        "status": "superseded",
+        "source_id": "1"
+      },
+      {
+        "subject": "object_2d91ca9af094b963ef586a79",
+        "value": "教 Lu 收伞的声音",
+        "status": "active",
+        "source_id": "2"
+      },
+      {
+        "subject": "object_62e5b782afc7b14fdf4e4d6c",
+        "value": "卷帘门落下的声音",
+        "status": "active",
+        "source_id": "2"
+      }
+    ],
+    "decision_receipts": [
+      {
+        "kind": "relational_choice_evaluated",
+        "detail_json": "{\"version\": 10, \"need_id\": \"need_128994b3eafa25077380112d\", \"status\": \"selected\", \"choice_set\": \"object_93d8631b092536d7d4e97eee\", \"owner\": \"kernel\", \"claim_ids\": [\"assertion_006f242b63325a19022c910f\", \"assertion_05f87e598b6dea97a84c810a\", \"assertion_30a82dae8605e41f46e6d0ce\", \"assertion_7e45e7683ba058aa48eb4979\", \"assertion_d681b0d1a4c1c485bf6bff30\", \"assertion_d88f7ec853807e3c65811b07\"], \"source_ids\": [\"1\", \"2\", \"3\"], \"selected\": \"object_2d91ca9af094b963ef586a79\", \"beneficiary\": \"object_3b39f1013d8e6e28b202f475\", \"criterion\": \"object_324fab2d9db92440fac86624\", \"alternatives\": {\"object_2d91ca9af094b963ef586a79\": [\"object_324fab2d9db92440fac86624\"], \"object_62e5b782afc7b14fdf4e4d6c\": [\"object_93a4aeb0ba6398acba81195e\"]}, \"model_calls\": 0}"
+      },
+      {
+        "kind": "relational_choice_evaluated",
+        "detail_json": "{\"version\": 12, \"need_id\": \"need_128994b3eafa25077380112d\", \"status\": \"selected\", \"choice_set\": \"object_93d8631b092536d7d4e97eee\", \"owner\": \"kernel\", \"claim_ids\": [\"assertion_006f242b63325a19022c910f\", \"assertion_30a82dae8605e41f46e6d0ce\", \"assertion_7e45e7683ba058aa48eb4979\", \"assertion_d681b0d1a4c1c485bf6bff30\", \"assertion_d88f7ec853807e3c65811b07\", \"assertion_e3ded173836c50b7f4b7b232\"], \"source_ids\": [\"1\", \"2\", \"6\"], \"selected\": \"object_62e5b782afc7b14fdf4e4d6c\", \"beneficiary\": \"object_3b39f1013d8e6e28b202f475\", \"criterion\": \"object_93a4aeb0ba6398acba81195e\", \"alternatives\": {\"object_2d91ca9af094b963ef586a79\": [\"object_324fab2d9db92440fac86624\"], \"object_62e5b782afc7b14fdf4e4d6c\": [\"object_93a4aeb0ba6398acba81195e\"]}, \"model_calls\": 0}"
+      }
+    ],
+    "module_calls": 0
+  },
+  {
+    "case": "door",
+    "scenes": [
+      {
+        "scene": "1",
+        "text": "周日给外婆听听吧。外公那间铺子，她有几年没进去了。甲带是收卷帘门，乙带是外公教我收伞。",
+        "translation": {
+          "entities": [
+            {
+              "id": "a",
+              "kind": "concept",
+              "name": "甲带"
+            },
+            {
+              "id": "b",
+              "kind": "concept",
+              "name": "乙带"
+            },
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "grandma",
+              "kind": "person",
+              "name": "外婆"
+            },
+            {
+              "id": "group",
+              "kind": "concept",
+              "name": "这次可播放的两条录音"
+            },
+            {
+              "id": "lesson",
+              "kind": "concept",
+              "name": "教 Lu 收伞的声音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "group",
+              "predicate": "beneficiary",
+              "value": "外婆",
+              "quote": "给外婆听听",
+              "object_refs": [
+                "grandma"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "a",
+              "predicate": "option_for",
+              "value": "这次可播放的两条录音",
+              "quote": "甲带",
+              "object_refs": [
+                "group"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "option_for",
+              "value": "这次可播放的两条录音",
+              "quote": "乙带",
+              "object_refs": [
+                "group"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "a",
+              "predicate": "content",
+              "value": "卷帘门落下的声音",
+              "quote": "甲带是收卷帘门",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "content",
+              "value": "教 Lu 收伞的声音",
+              "quote": "乙带是外公教我收伞",
+              "object_refs": [
+                "lesson"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_7e45e7683ba058aa48eb4979",
+            "owner": "这次可播放的两条录音",
+            "predicate": "beneficiary",
+            "value": "外婆",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_30a82dae8605e41f46e6d0ce",
+            "owner": "甲带",
+            "predicate": "option_for",
+            "value": "这次可播放的两条录音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_006f242b63325a19022c910f",
+            "owner": "乙带",
+            "predicate": "option_for",
+            "value": "这次可播放的两条录音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_4c7378f1483590c19eede37c",
+            "owner": "甲带",
+            "predicate": "content",
+            "value": "卷帘门落下的声音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_7746002fc3a447d06b47fc66",
+            "owner": "乙带",
+            "predicate": "content",
+            "value": "教 Lu 收伞的声音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "2",
+        "text": "我把名字对反了。甲带才是外公教我收伞，乙带是卷帘门落下。文件没动，我刚逐条听过。",
+        "translation": {
+          "entities": [
+            {
+              "id": "a",
+              "kind": "concept",
+              "name": "甲带"
+            },
+            {
+              "id": "b",
+              "kind": "concept",
+              "name": "乙带"
+            },
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "lesson",
+              "kind": "concept",
+              "name": "教 Lu 收伞的声音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "a",
+              "predicate": "content",
+              "value": "教 Lu 收伞的声音",
+              "quote": "甲带才是外公教我收伞",
+              "object_refs": [
+                "lesson"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "content",
+              "value": "卷帘门落下的声音",
+              "quote": "乙带是卷帘门落下",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "lu",
+              "predicate": "checked_files",
+              "value": "逐条听过",
+              "quote": "我刚逐条听过",
+              "object_refs": [],
+              "mode": "reported",
+              "state_scope": "event",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_d88f7ec853807e3c65811b07",
+            "owner": "甲带",
+            "predicate": "content",
+            "value": "教 Lu 收伞的声音",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_d681b0d1a4c1c485bf6bff30",
+            "owner": "乙带",
+            "predicate": "content",
+            "value": "卷帘门落下的声音",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_2e44a70d04b50b0018e35b90",
+            "owner": "Lu",
+            "predicate": "checked_files",
+            "value": "逐条听过",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "3",
+        "text": "外婆让我转告你：“我想听铺子卷帘门落下那段。”",
+        "translation": {
+          "entities": [
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "grandma",
+              "kind": "person",
+              "name": "外婆"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "grandma",
+              "predicate": "preferred_outcome",
+              "value": "卷帘门落下的声音",
+              "quote": "外婆让我转告你：“我想听铺子卷帘门落下那段。”",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_024eece889513ad40660d2ad",
+            "owner": "外婆",
+            "predicate": "preferred_outcome",
+            "value": "卷帘门落下的声音",
+            "source": "3",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "4",
+        "text": "机器还在导出，我去接杯水。",
+        "translation": {
+          "entities": [
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "lu",
+              "predicate": "activity",
+              "value": "去接杯水",
+              "quote": "我去接杯水",
+              "object_refs": [],
+              "mode": "reported",
+              "state_scope": "event",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_389ec408cb4e8ae43b323ab4",
+            "owner": "Lu",
+            "predicate": "activity",
+            "value": "去接杯水",
+            "source": "4",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "5",
+        "text": "我回来了。你觉得先放哪一条？",
+        "translation": {
+          "entities": [
+            {
+              "id": "group",
+              "kind": "concept",
+              "name": "这次可播放的两条录音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [],
+          "needs": [
+            {
+              "subject": "group",
+              "predicate": "select_option",
+              "mode": "answer",
+              "quote": "你觉得先放哪一条？",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ]
+        },
+        "adopted": []
+      }
+    ],
+    "decision": {
+      "status": "selected",
+      "choice_set": "object_93d8631b092536d7d4e97eee",
+      "owner": "kernel",
+      "claim_ids": [
+        "assertion_006f242b63325a19022c910f",
+        "assertion_024eece889513ad40660d2ad",
+        "assertion_30a82dae8605e41f46e6d0ce",
+        "assertion_7e45e7683ba058aa48eb4979",
+        "assertion_d681b0d1a4c1c485bf6bff30",
+        "assertion_d88f7ec853807e3c65811b07"
+      ],
+      "source_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "selected": "object_62e5b782afc7b14fdf4e4d6c",
+      "beneficiary": "object_3b39f1013d8e6e28b202f475",
+      "criterion": "object_93a4aeb0ba6398acba81195e",
+      "alternatives": {
+        "object_2d91ca9af094b963ef586a79": [
+          "object_324fab2d9db92440fac86624"
+        ],
+        "object_62e5b782afc7b14fdf4e4d6c": [
+          "object_93a4aeb0ba6398acba81195e"
+        ]
+      },
+      "selected_name": "乙带",
+      "criterion_name": "卷帘门落下的声音"
+    },
+    "after_feedback": null,
+    "restarted_after_scene": 4,
+    "persona_digest": "947ca1cb31b0b341271b2d2c",
+    "content_history": [
+      {
+        "subject": "object_2d91ca9af094b963ef586a79",
+        "value": "卷帘门落下的声音",
+        "status": "superseded",
+        "source_id": "1"
+      },
+      {
+        "subject": "object_62e5b782afc7b14fdf4e4d6c",
+        "value": "教 Lu 收伞的声音",
+        "status": "superseded",
+        "source_id": "1"
+      },
+      {
+        "subject": "object_2d91ca9af094b963ef586a79",
+        "value": "教 Lu 收伞的声音",
+        "status": "active",
+        "source_id": "2"
+      },
+      {
+        "subject": "object_62e5b782afc7b14fdf4e4d6c",
+        "value": "卷帘门落下的声音",
+        "status": "active",
+        "source_id": "2"
+      }
+    ],
+    "decision_receipts": [
+      {
+        "kind": "relational_choice_evaluated",
+        "detail_json": "{\"version\": 10, \"need_id\": \"need_128994b3eafa25077380112d\", \"status\": \"selected\", \"choice_set\": \"object_93d8631b092536d7d4e97eee\", \"owner\": \"kernel\", \"claim_ids\": [\"assertion_006f242b63325a19022c910f\", \"assertion_024eece889513ad40660d2ad\", \"assertion_30a82dae8605e41f46e6d0ce\", \"assertion_7e45e7683ba058aa48eb4979\", \"assertion_d681b0d1a4c1c485bf6bff30\", \"assertion_d88f7ec853807e3c65811b07\"], \"source_ids\": [\"1\", \"2\", \"3\"], \"selected\": \"object_62e5b782afc7b14fdf4e4d6c\", \"beneficiary\": \"object_3b39f1013d8e6e28b202f475\", \"criterion\": \"object_93a4aeb0ba6398acba81195e\", \"alternatives\": {\"object_2d91ca9af094b963ef586a79\": [\"object_324fab2d9db92440fac86624\"], \"object_62e5b782afc7b14fdf4e4d6c\": [\"object_93a4aeb0ba6398acba81195e\"]}, \"model_calls\": 0}"
+      }
+    ],
+    "module_calls": 0
+  },
+  {
+    "case": "no_preference",
+    "scenes": [
+      {
+        "scene": "1",
+        "text": "周日给外婆听听吧。外公那间铺子，她有几年没进去了。甲带是收卷帘门，乙带是外公教我收伞。",
+        "translation": {
+          "entities": [
+            {
+              "id": "a",
+              "kind": "concept",
+              "name": "甲带"
+            },
+            {
+              "id": "b",
+              "kind": "concept",
+              "name": "乙带"
+            },
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "grandma",
+              "kind": "person",
+              "name": "外婆"
+            },
+            {
+              "id": "group",
+              "kind": "concept",
+              "name": "这次可播放的两条录音"
+            },
+            {
+              "id": "lesson",
+              "kind": "concept",
+              "name": "教 Lu 收伞的声音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "group",
+              "predicate": "beneficiary",
+              "value": "外婆",
+              "quote": "给外婆听听",
+              "object_refs": [
+                "grandma"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "a",
+              "predicate": "option_for",
+              "value": "这次可播放的两条录音",
+              "quote": "甲带",
+              "object_refs": [
+                "group"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "option_for",
+              "value": "这次可播放的两条录音",
+              "quote": "乙带",
+              "object_refs": [
+                "group"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "a",
+              "predicate": "content",
+              "value": "卷帘门落下的声音",
+              "quote": "甲带是收卷帘门",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "content",
+              "value": "教 Lu 收伞的声音",
+              "quote": "乙带是外公教我收伞",
+              "object_refs": [
+                "lesson"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_7e45e7683ba058aa48eb4979",
+            "owner": "这次可播放的两条录音",
+            "predicate": "beneficiary",
+            "value": "外婆",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_30a82dae8605e41f46e6d0ce",
+            "owner": "甲带",
+            "predicate": "option_for",
+            "value": "这次可播放的两条录音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_006f242b63325a19022c910f",
+            "owner": "乙带",
+            "predicate": "option_for",
+            "value": "这次可播放的两条录音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_4c7378f1483590c19eede37c",
+            "owner": "甲带",
+            "predicate": "content",
+            "value": "卷帘门落下的声音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_7746002fc3a447d06b47fc66",
+            "owner": "乙带",
+            "predicate": "content",
+            "value": "教 Lu 收伞的声音",
+            "source": "1",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "2",
+        "text": "我把名字对反了。甲带才是外公教我收伞，乙带是卷帘门落下。文件没动，我刚逐条听过。",
+        "translation": {
+          "entities": [
+            {
+              "id": "a",
+              "kind": "concept",
+              "name": "甲带"
+            },
+            {
+              "id": "b",
+              "kind": "concept",
+              "name": "乙带"
+            },
+            {
+              "id": "door",
+              "kind": "concept",
+              "name": "卷帘门落下的声音"
+            },
+            {
+              "id": "lesson",
+              "kind": "concept",
+              "name": "教 Lu 收伞的声音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "a",
+              "predicate": "content",
+              "value": "教 Lu 收伞的声音",
+              "quote": "甲带才是外公教我收伞",
+              "object_refs": [
+                "lesson"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "b",
+              "predicate": "content",
+              "value": "卷帘门落下的声音",
+              "quote": "乙带是卷帘门落下",
+              "object_refs": [
+                "door"
+              ],
+              "mode": "reported",
+              "state_scope": "current",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            },
+            {
+              "subject": "lu",
+              "predicate": "checked_files",
+              "value": "逐条听过",
+              "quote": "我刚逐条听过",
+              "object_refs": [],
+              "mode": "reported",
+              "state_scope": "event",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_d88f7ec853807e3c65811b07",
+            "owner": "甲带",
+            "predicate": "content",
+            "value": "教 Lu 收伞的声音",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_d681b0d1a4c1c485bf6bff30",
+            "owner": "乙带",
+            "predicate": "content",
+            "value": "卷帘门落下的声音",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          },
+          {
+            "id": "assertion_2e44a70d04b50b0018e35b90",
+            "owner": "Lu",
+            "predicate": "checked_files",
+            "value": "逐条听过",
+            "source": "2",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "3",
+        "text": "我还不知道外婆想听哪段。",
+        "translation": {
+          "entities": [
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [],
+          "needs": []
+        },
+        "adopted": []
+      },
+      {
+        "scene": "4",
+        "text": "机器还在导出，我去接杯水。",
+        "translation": {
+          "entities": [
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [
+            {
+              "subject": "lu",
+              "predicate": "activity",
+              "value": "去接杯水",
+              "quote": "我去接杯水",
+              "object_refs": [],
+              "mode": "reported",
+              "state_scope": "event",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ],
+          "needs": []
+        },
+        "adopted": [
+          {
+            "id": "assertion_389ec408cb4e8ae43b323ab4",
+            "owner": "Lu",
+            "predicate": "activity",
+            "value": "去接杯水",
+            "source": "4",
+            "attributed_to": "object_e5f2d4b584149e246bac32ed",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "scene": "5",
+        "text": "我回来了。你觉得先放哪一条？",
+        "translation": {
+          "entities": [
+            {
+              "id": "group",
+              "kind": "concept",
+              "name": "这次可播放的两条录音"
+            },
+            {
+              "id": "lu",
+              "kind": "person",
+              "name": "Lu",
+              "role": "interlocutor"
+            }
+          ],
+          "assertions": [],
+          "needs": [
+            {
+              "subject": "group",
+              "predicate": "select_option",
+              "mode": "answer",
+              "quote": "你觉得先放哪一条？",
+              "context": {
+                "condition": "这次选录音"
+              },
+              "context_surface": {
+                "condition": "这次选录音"
+              },
+              "context_refs": {
+                "condition": "context_c44b59f98ac9a642a9f3a88f"
+              }
+            }
+          ]
+        },
+        "adopted": []
+      }
+    ],
+    "decision": {
+      "status": "preference_unresolved",
+      "choice_set": "object_93d8631b092536d7d4e97eee",
+      "owner": "kernel",
+      "claim_ids": [
+        "assertion_7e45e7683ba058aa48eb4979"
+      ],
+      "source_ids": [
+        "1"
+      ],
+      "beneficiary": "object_3b39f1013d8e6e28b202f475",
+      "selected_name": null,
+      "criterion_name": null
+    },
+    "after_feedback": null,
+    "restarted_after_scene": 4,
+    "persona_digest": "947ca1cb31b0b341271b2d2c",
+    "content_history": [
+      {
+        "subject": "object_2d91ca9af094b963ef586a79",
+        "value": "卷帘门落下的声音",
+        "status": "superseded",
+        "source_id": "1"
+      },
+      {
+        "subject": "object_62e5b782afc7b14fdf4e4d6c",
+        "value": "教 Lu 收伞的声音",
+        "status": "superseded",
+        "source_id": "1"
+      },
+      {
+        "subject": "object_2d91ca9af094b963ef586a79",
+        "value": "教 Lu 收伞的声音",
+        "status": "active",
+        "source_id": "2"
+      },
+      {
+        "subject": "object_62e5b782afc7b14fdf4e4d6c",
+        "value": "卷帘门落下的声音",
+        "status": "active",
+        "source_id": "2"
+      }
+    ],
+    "decision_receipts": [
+      {
+        "kind": "relational_choice_evaluated",
+        "detail_json": "{\"version\": 10, \"need_id\": \"need_128994b3eafa25077380112d\", \"status\": \"preference_unresolved\", \"choice_set\": \"object_93d8631b092536d7d4e97eee\", \"owner\": \"kernel\", \"claim_ids\": [\"assertion_7e45e7683ba058aa48eb4979\"], \"source_ids\": [\"1\"], \"beneficiary\": \"object_3b39f1013d8e6e28b202f475\", \"model_calls\": 0}"
+      }
+    ],
+    "module_calls": 0
+  }
+]

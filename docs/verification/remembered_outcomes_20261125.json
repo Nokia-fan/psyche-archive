@@ -1,0 +1,590 @@
+[
+  {
+    "order": [
+      "a0",
+      "a1"
+    ],
+    "effect": 0.4,
+    "first_scores": {
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "first_trace": {
+      "trace_id": "trace_primary_89b11a78ef604cc3b2c93a2b0f48b62c",
+      "sequence": 1,
+      "action_id": "primary_89b11a78ef604cc3b2c93a2b0f48b62c",
+      "actuator_id": "a0",
+      "cue": [
+        1.0,
+        0.0
+      ],
+      "before": [
+        0.2,
+        0.8
+      ],
+      "observation_id": "first-encounter",
+      "predicted_change": [
+        0.0,
+        0.0
+      ],
+      "training_exposure": false,
+      "after": [
+        0.6000000000000001,
+        0.8
+      ],
+      "change": [
+        0.4000000000000001,
+        0.0
+      ],
+      "prediction_error": [
+        0.4000000000000001,
+        0.0
+      ],
+      "receipt_id": "sensor_cada391a431c4550bd5528cc3c3d9cff",
+      "relief": 0.16000000000000006
+    },
+    "affective_recollection": {
+      "id": "affect_reflection_9dc7b396e6b957fa77091892",
+      "formed_at": 1795591451.135538,
+      "kind": "primary_recollection",
+      "thought": {
+        "interpretation": "measured_consequence",
+        "action_id": "primary_89b11a78ef604cc3b2c93a2b0f48b62c",
+        "receipt_id": "sensor_cada391a431c4550bd5528cc3c3d9cff",
+        "relief": 0.16000000000000006,
+        "prediction_error": [
+          0.4000000000000001,
+          0.0
+        ]
+      },
+      "concern_id": "primary_regulation",
+      "source_ids": [],
+      "evidence_refs": [
+        "trace_primary_89b11a78ef604cc3b2c93a2b0f48b62c",
+        "primary_89b11a78ef604cc3b2c93a2b0f48b62c",
+        "sensor_cada391a431c4550bd5528cc3c3d9cff"
+      ],
+      "person": "peer_6a1770f2c80e6bef9622cb9e",
+      "impulse": {
+        "pleasure": 0.16000000000000006,
+        "discomfort": 0.0,
+        "arousal": 0.20000000000000004
+      },
+      "habituation": 0,
+      "epistemic_status": "internal_appraisal"
+    },
+    "reloaded_feeling": {
+      "pleasure": 0.15997033483735834,
+      "discomfort": 0.0,
+      "arousal": 0.1999629185466979
+    },
+    "appraisal_with_need_met": "primary_rest",
+    "appraisal_with_only_a_available": "primary_act",
+    "choice_scores_before_second_contact": {
+      "a0": {
+        "expected_relief": 0.14515200000000006,
+        "exploration": 0.007200000000000002,
+        "investment": 0.14875200000000008,
+        "recalled": [
+          {
+            "trace_id": "trace_primary_89b11a78ef604cc3b2c93a2b0f48b62c",
+            "activation": 0.42000000000000015,
+            "receipt_id": "sensor_cada391a431c4550bd5528cc3c3d9cff"
+          }
+        ]
+      },
+      "a1": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "second_contact": "a0",
+    "second_receipt": "sensor_b460c5ada7fd43a4a5ed7ce10888fd5a",
+    "model_calls": 0
+  },
+  {
+    "order": [
+      "a0",
+      "a1"
+    ],
+    "effect": 0.0,
+    "first_scores": {
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "first_trace": {
+      "trace_id": "trace_primary_f2a22641528448268c06a76671bba401",
+      "sequence": 1,
+      "action_id": "primary_f2a22641528448268c06a76671bba401",
+      "actuator_id": "a0",
+      "cue": [
+        1.0,
+        0.0
+      ],
+      "before": [
+        0.2,
+        0.8
+      ],
+      "observation_id": "first-encounter",
+      "predicted_change": [
+        0.0,
+        0.0
+      ],
+      "training_exposure": false,
+      "after": [
+        0.2,
+        0.8
+      ],
+      "change": [
+        0.0,
+        0.0
+      ],
+      "prediction_error": [
+        0.0,
+        0.0
+      ],
+      "receipt_id": "sensor_ef2090bcab5743259dae393c8a4e8978",
+      "relief": 0.0
+    },
+    "affective_recollection": null,
+    "reloaded_feeling": null,
+    "appraisal_with_need_met": "primary_rest",
+    "appraisal_with_only_a_available": "primary_act",
+    "choice_scores_before_second_contact": {
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.007200000000000002,
+        "investment": 0.003600000000000001,
+        "recalled": [
+          {
+            "trace_id": "trace_primary_f2a22641528448268c06a76671bba401",
+            "activation": 0.18000000000000005,
+            "receipt_id": "sensor_ef2090bcab5743259dae393c8a4e8978"
+          }
+        ]
+      },
+      "a1": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "second_contact": "a1",
+    "second_receipt": "sensor_8244f331b99b493199e8386579fa0aed",
+    "model_calls": 0
+  },
+  {
+    "order": [
+      "a0",
+      "a1"
+    ],
+    "effect": -0.2,
+    "first_scores": {
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "first_trace": {
+      "trace_id": "trace_primary_e1b19f2bc7144cd2b8da3eea06b157af",
+      "sequence": 1,
+      "action_id": "primary_e1b19f2bc7144cd2b8da3eea06b157af",
+      "actuator_id": "a0",
+      "cue": [
+        1.0,
+        0.0
+      ],
+      "before": [
+        0.2,
+        0.8
+      ],
+      "observation_id": "first-encounter",
+      "predicted_change": [
+        0.0,
+        0.0
+      ],
+      "training_exposure": false,
+      "after": [
+        0.0,
+        0.8
+      ],
+      "change": [
+        -0.2,
+        0.0
+      ],
+      "prediction_error": [
+        -0.2,
+        0.0
+      ],
+      "receipt_id": "sensor_2b0a55a4426a439da3a07be839f15bb9",
+      "relief": -0.14
+    },
+    "affective_recollection": {
+      "id": "affect_reflection_24219e454b6a9eb255539e36",
+      "formed_at": 1795591452.9432595,
+      "kind": "primary_recollection",
+      "thought": {
+        "interpretation": "measured_consequence",
+        "action_id": "primary_e1b19f2bc7144cd2b8da3eea06b157af",
+        "receipt_id": "sensor_2b0a55a4426a439da3a07be839f15bb9",
+        "relief": -0.14,
+        "prediction_error": [
+          -0.2,
+          0.0
+        ]
+      },
+      "concern_id": "primary_regulation",
+      "source_ids": [],
+      "evidence_refs": [
+        "trace_primary_e1b19f2bc7144cd2b8da3eea06b157af",
+        "primary_e1b19f2bc7144cd2b8da3eea06b157af",
+        "sensor_2b0a55a4426a439da3a07be839f15bb9"
+      ],
+      "person": "peer_6a1770f2c80e6bef9622cb9e",
+      "impulse": {
+        "pleasure": 0.0,
+        "discomfort": 0.14,
+        "arousal": 0.1
+      },
+      "habituation": 0,
+      "epistemic_status": "internal_appraisal"
+    },
+    "reloaded_feeling": {
+      "pleasure": 0.0,
+      "discomfort": 0.1399763627938888,
+      "arousal": 0.09998311628134915
+    },
+    "appraisal_with_need_met": "primary_rest",
+    "appraisal_with_only_a_available": "primary_wait",
+    "choice_scores_before_second_contact": {
+      "a0": {
+        "expected_relief": -0.10720221606648195,
+        "exploration": 0.007200000000000002,
+        "investment": -0.10360221606648196,
+        "recalled": [
+          {
+            "trace_id": "trace_primary_e1b19f2bc7144cd2b8da3eea06b157af",
+            "activation": 0.30000000000000004,
+            "receipt_id": "sensor_2b0a55a4426a439da3a07be839f15bb9"
+          }
+        ]
+      },
+      "a1": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "second_contact": "a1",
+    "second_receipt": "sensor_0f0af55d767b4359870534bfc10dc647",
+    "model_calls": 0
+  },
+  {
+    "order": [
+      "a1",
+      "a0"
+    ],
+    "effect": 0.4,
+    "first_scores": {
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "first_trace": {
+      "trace_id": "trace_primary_b7f3b0e9d4d7410ba8ef26f8c8ed9b00",
+      "sequence": 1,
+      "action_id": "primary_b7f3b0e9d4d7410ba8ef26f8c8ed9b00",
+      "actuator_id": "a0",
+      "cue": [
+        1.0,
+        0.0
+      ],
+      "before": [
+        0.2,
+        0.8
+      ],
+      "observation_id": "first-encounter",
+      "predicted_change": [
+        0.0,
+        0.0
+      ],
+      "training_exposure": false,
+      "after": [
+        0.6000000000000001,
+        0.8
+      ],
+      "change": [
+        0.4000000000000001,
+        0.0
+      ],
+      "prediction_error": [
+        0.4000000000000001,
+        0.0
+      ],
+      "receipt_id": "sensor_c7a2427becec4ac18d04f7f9cba9111b",
+      "relief": 0.16000000000000006
+    },
+    "affective_recollection": {
+      "id": "affect_reflection_71a77b4513c8808d8b0f5d28",
+      "formed_at": 1795591453.8963952,
+      "kind": "primary_recollection",
+      "thought": {
+        "interpretation": "measured_consequence",
+        "action_id": "primary_b7f3b0e9d4d7410ba8ef26f8c8ed9b00",
+        "receipt_id": "sensor_c7a2427becec4ac18d04f7f9cba9111b",
+        "relief": 0.16000000000000006,
+        "prediction_error": [
+          0.4000000000000001,
+          0.0
+        ]
+      },
+      "concern_id": "primary_regulation",
+      "source_ids": [],
+      "evidence_refs": [
+        "trace_primary_b7f3b0e9d4d7410ba8ef26f8c8ed9b00",
+        "primary_b7f3b0e9d4d7410ba8ef26f8c8ed9b00",
+        "sensor_c7a2427becec4ac18d04f7f9cba9111b"
+      ],
+      "person": "peer_6a1770f2c80e6bef9622cb9e",
+      "impulse": {
+        "pleasure": 0.16000000000000006,
+        "discomfort": 0.0,
+        "arousal": 0.20000000000000004
+      },
+      "habituation": 0,
+      "epistemic_status": "internal_appraisal"
+    },
+    "reloaded_feeling": {
+      "pleasure": 0.1599718912829547,
+      "discomfort": 0.0,
+      "arousal": 0.19996486410369332
+    },
+    "appraisal_with_need_met": "primary_rest",
+    "appraisal_with_only_a_available": "primary_act",
+    "choice_scores_before_second_contact": {
+      "a1": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      },
+      "a0": {
+        "expected_relief": 0.14515200000000006,
+        "exploration": 0.007200000000000002,
+        "investment": 0.14875200000000008,
+        "recalled": [
+          {
+            "trace_id": "trace_primary_b7f3b0e9d4d7410ba8ef26f8c8ed9b00",
+            "activation": 0.42000000000000015,
+            "receipt_id": "sensor_c7a2427becec4ac18d04f7f9cba9111b"
+          }
+        ]
+      }
+    },
+    "second_contact": "a0",
+    "second_receipt": "sensor_6ba0eafd06a44517a41be37b16fc576f",
+    "model_calls": 0
+  },
+  {
+    "order": [
+      "a1",
+      "a0"
+    ],
+    "effect": 0.0,
+    "first_scores": {
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "first_trace": {
+      "trace_id": "trace_primary_b84759024183497db1ac6aff2778199b",
+      "sequence": 1,
+      "action_id": "primary_b84759024183497db1ac6aff2778199b",
+      "actuator_id": "a0",
+      "cue": [
+        1.0,
+        0.0
+      ],
+      "before": [
+        0.2,
+        0.8
+      ],
+      "observation_id": "first-encounter",
+      "predicted_change": [
+        0.0,
+        0.0
+      ],
+      "training_exposure": false,
+      "after": [
+        0.2,
+        0.8
+      ],
+      "change": [
+        0.0,
+        0.0
+      ],
+      "prediction_error": [
+        0.0,
+        0.0
+      ],
+      "receipt_id": "sensor_2f66dbccf2ff4a948ae805766f1b332a",
+      "relief": 0.0
+    },
+    "affective_recollection": null,
+    "reloaded_feeling": null,
+    "appraisal_with_need_met": "primary_rest",
+    "appraisal_with_only_a_available": "primary_act",
+    "choice_scores_before_second_contact": {
+      "a1": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      },
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.007200000000000002,
+        "investment": 0.003600000000000001,
+        "recalled": [
+          {
+            "trace_id": "trace_primary_b84759024183497db1ac6aff2778199b",
+            "activation": 0.18000000000000005,
+            "receipt_id": "sensor_2f66dbccf2ff4a948ae805766f1b332a"
+          }
+        ]
+      }
+    },
+    "second_contact": "a1",
+    "second_receipt": "sensor_ea13208d876d4eb5997a9b2058b1f2f1",
+    "model_calls": 0
+  },
+  {
+    "order": [
+      "a1",
+      "a0"
+    ],
+    "effect": -0.2,
+    "first_scores": {
+      "a0": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      }
+    },
+    "first_trace": {
+      "trace_id": "trace_primary_453f74e87d874feaa4eda0ed872962d4",
+      "sequence": 1,
+      "action_id": "primary_453f74e87d874feaa4eda0ed872962d4",
+      "actuator_id": "a0",
+      "cue": [
+        1.0,
+        0.0
+      ],
+      "before": [
+        0.2,
+        0.8
+      ],
+      "observation_id": "first-encounter",
+      "predicted_change": [
+        0.0,
+        0.0
+      ],
+      "training_exposure": false,
+      "after": [
+        0.0,
+        0.8
+      ],
+      "change": [
+        -0.2,
+        0.0
+      ],
+      "prediction_error": [
+        -0.2,
+        0.0
+      ],
+      "receipt_id": "sensor_fc8bb2e64e714fb0a8e38e5f359bcc47",
+      "relief": -0.14
+    },
+    "affective_recollection": {
+      "id": "affect_reflection_a2ea3522b3fa517a71a16c8c",
+      "formed_at": 1795591455.814458,
+      "kind": "primary_recollection",
+      "thought": {
+        "interpretation": "measured_consequence",
+        "action_id": "primary_453f74e87d874feaa4eda0ed872962d4",
+        "receipt_id": "sensor_fc8bb2e64e714fb0a8e38e5f359bcc47",
+        "relief": -0.14,
+        "prediction_error": [
+          -0.2,
+          0.0
+        ]
+      },
+      "concern_id": "primary_regulation",
+      "source_ids": [],
+      "evidence_refs": [
+        "trace_primary_453f74e87d874feaa4eda0ed872962d4",
+        "primary_453f74e87d874feaa4eda0ed872962d4",
+        "sensor_fc8bb2e64e714fb0a8e38e5f359bcc47"
+      ],
+      "person": "peer_6a1770f2c80e6bef9622cb9e",
+      "impulse": {
+        "pleasure": 0.0,
+        "discomfort": 0.14,
+        "arousal": 0.1
+      },
+      "habituation": 0,
+      "epistemic_status": "internal_appraisal"
+    },
+    "reloaded_feeling": {
+      "pleasure": 0.0,
+      "discomfort": 0.13997464716596283,
+      "arousal": 0.0999818908328306
+    },
+    "appraisal_with_need_met": "primary_rest",
+    "appraisal_with_only_a_available": "primary_wait",
+    "choice_scores_before_second_contact": {
+      "a1": {
+        "expected_relief": 0.0,
+        "exploration": 0.014400000000000005,
+        "investment": 0.010800000000000004,
+        "recalled": []
+      },
+      "a0": {
+        "expected_relief": -0.10720221606648195,
+        "exploration": 0.007200000000000002,
+        "investment": -0.10360221606648196,
+        "recalled": [
+          {
+            "trace_id": "trace_primary_453f74e87d874feaa4eda0ed872962d4",
+            "activation": 0.30000000000000004,
+            "receipt_id": "sensor_fc8bb2e64e714fb0a8e38e5f359bcc47"
+          }
+        ]
+      }
+    },
+    "second_contact": "a1",
+    "second_receipt": "sensor_ad211db0219248b09f373f9a7488a449",
+    "model_calls": 0
+  }
+]

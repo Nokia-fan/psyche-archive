@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>内核实验台 · Psyche</title>
+  <link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Psyche</div><nav aria-label="主导航"><a href="/language.html">词汇组句</a><a href="/" aria-current="page">数值实验</a><a href="/affect.html">关系体验</a><a href="/guide.html">内核详解</a></nav></div></header>
+<main class="wrap">
+  <div class="heading"><div><h1>内核实验台</h1><p>给内核一帧观测，看它怎样选择。也可以<a href="/language.html">用中文词汇组句</a>，跟踪一句话的依据。</p></div><button type="button" id="fresh" class="quiet" disabled>新建实验</button></div>
+  <p><a href="/article.html">阅读文章 · 判断童话体裁与科普用途</a></p>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <div class="bench">
+    <section class="controls" aria-labelledby="input-title"><h2 id="input-title">输入与环境</h2>
+      <form id="inputs">
+        <fieldset class="modes"><legend>本轮输入方式</legend><label><input type="radio" name="mode" value="sense" checked>新观测</label><label><input type="radio" name="mode" value="idle">无新观测</label></fieldset>
+        <div id="observation">
+          <fieldset><legend>当前读数 <code>sensed</code></legend><div class="pair"><label>通道 1<input id="s0" type="number" min="0" max="1" step="any" value="0.2" required></label><label>通道 2<input id="s1" type="number" min="0" max="1" step="any" value="0.8" required></label></div></fieldset>
+          <fieldset><legend>情境线索 <code>cue</code></legend><div class="pair"><label>分量 1<input id="c0" type="number" step="any" value="1" required></label><label>分量 2<input id="c1" type="number" step="any" value="0" required></label></div></fieldset>
+          <fieldset><legend>可用动作 <code>available</code></legend><div class="checks"><label><input type="checkbox" id="a0" checked> a0</label><label><input type="checkbox" id="a1" checked> a1</label></div></fieldset>
+        </div>
+        <p id="idle-help" hidden>沿用内核已有的观测推进一轮。若有尚可执行的动作，内核仍可行动。</p>
+        <details id="environment"><summary>环境反馈设置</summary><p>动作执行后，环境将下列变化加到两个通道，读数限制在 0 到 1。内核从回执学习这些效果。</p>
+          <fieldset><legend>a0 执行后的变化</legend><div class="pair"><label>通道 1<input id="e00" type="number" step="any" value="0.4" required></label><label>通道 2<input id="e01" type="number" step="any" value="0" required></label></div></fieldset>
+          <fieldset><legend>a1 执行后的变化</legend><div class="pair"><label>通道 1<input id="e10" type="number" step="any" value="-0.2" required></label><label>通道 2<input id="e11" type="number" step="any" value="0" required></label></div></fieldset>
+        </details>
+        <button class="run" type="submit" id="step" disabled><span aria-hidden="true">▸</span> 推进一轮</button>
+      </form>
+    </section>
+    <section class="output" aria-labelledby="output-title">
+      <div class="section-head"><h2 id="output-title">观测与输出</h2><label class="round">查看轮次 <select id="history" disabled><option>尚无记录</option></select></label></div>
+      <div class="scope" role="group" aria-label="通道读数与目标对照">
+        <div class="scope-head"><h3 id="scope-title">待提交的读数</h3><span><b class="tick-key" aria-hidden="true"></b>目标 <span id="target">0.8 / 0.8</span></span></div>
+        <div class="channel"><span>通道 1</span><div class="track"><i></i><b></b></div><output>0.2</output></div>
+        <div class="channel"><span>通道 2</span><div class="track"><i></i><b></b></div><output>0.8</output></div>
+        <div class="scope-foot" id="scope-foot">推进一轮后可对照实际读数。</div>
+      </div>
+      <div class="verdict"><h3 id="decision">等待第一轮输入</h3><p id="explain">可以直接使用左侧初始值；两种动作均可用，内核将自行选择。</p></div>
+      <div id="measurements" hidden><h3>预测与实测</h3><div class="table-scroll"><table><thead><tr><th>动作</th><th>预测变化</th><th>实测变化</th><th>选择得分</th></tr></thead><tbody id="candidates"></tbody></table></div><p id="comparison"></p></div>
+      <section class="raw"><div class="raw-head"><h3>原始输出</h3><button id="copy" type="button" class="quiet" disabled>复制 JSON</button></div>
+        <label class="raw-label">查看字段 <select id="raw-kind"><option value="result">result · 本轮返回</option><option value="appraisal">appraisal · 执行前评估</option><option value="receipt">receipt · 环境回执</option><option value="trace">trace · 新增经历</option><option value="full">整轮记录</option></select></label>
+        <p id="raw-help">result 是内核推进这一轮时的原始返回值。</p><pre id="json" tabindex="0">尚无输出</pre></section>
+    </section>
+  </div>
+</main></body></html>

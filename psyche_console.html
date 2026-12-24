@@ -1,0 +1,2525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>精神动力学心智控制台 · Psyche Mission Control v3.5</title>
+  <style>
+    :root {
+      --bg-void: #08090d;
+      --bg-surface: #0f1118;
+      --bg-panel: #131722;
+      --bg-card: #181d2b;
+      --bg-input: #0b0d14;
+      --border-subtle: #222838;
+      --border-light: rgba(255,255,255,0.08);
+      --border-focus: #38bdf8;
+
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-faint: #64748b;
+
+      --c-cyan: #38bdf8;
+      --c-blue: #2563eb;
+      --c-indigo: #6366f1;
+      --c-emerald: #10b981;
+      --c-amber: #f59e0b;
+      --c-rose: #f43f5e;
+      --c-purple: #c084fc;
+
+      --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background-color: var(--bg-void);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 1.5;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 顶部控制台导航条 */
+    .mission-header {
+      height: 52px;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      flex-shrink: 0;
+      z-index: 40;
+    }
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: -0.2px;
+    }
+    .brand-logo-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #2563eb, #38bdf8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 14px;
+      color: #fff;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+    }
+    .brand-badge {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
+    .top-status-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .status-pill {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.03);
+      padding: 4px 10px;
+      border-radius: 14px;
+      border: 1px solid var(--border-subtle);
+    }
+    .dot-pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--c-emerald);
+      box-shadow: 0 0 8px var(--c-emerald);
+    }
+    .dot-pulse.resting {
+      background: var(--c-amber);
+      box-shadow: 0 0 8px var(--c-amber);
+    }
+
+    /* 选项卡导航栏 */
+    .tab-navigation {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      padding: 0 16px;
+      gap: 4px;
+      flex-shrink: 0;
+      overflow-x: auto;
+    }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 10px 14px;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.15s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .tab-btn:hover {
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .tab-btn.active {
+      color: var(--c-cyan);
+      border-bottom-color: var(--c-cyan);
+      background: rgba(56, 189, 248, 0.06);
+    }
+    .tab-counter {
+      background: rgba(255, 255, 255, 0.1);
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 10px;
+      color: var(--text-muted);
+    }
+    .tab-btn.active .tab-counter {
+      background: rgba(56, 189, 248, 0.2);
+      color: var(--c-cyan);
+    }
+
+    /* 主内容区 */
+    .tab-viewport {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+    }
+    .tab-content {
+      display: none;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+    }
+    .tab-content.active {
+      display: flex;
+    }
+
+    /* 通用栅格与卡片 */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .card-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--text-main);
+    }
+    .card-desc {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
+    /* 表单控件通用 */
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .form-label span.req { color: var(--c-rose); }
+    .form-control {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 8px 10px;
+      color: var(--text-main);
+      font-size: 12.5px;
+      font-family: inherit;
+      outline: none;
+      transition: border 0.15s;
+    }
+    .form-control:focus {
+      border-color: var(--border-focus);
+    }
+    .form-control.mono {
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    /* 按钮规范 */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: #0284c7;
+      color: #fff;
+    }
+    .btn-primary:hover { background: #0369a1; }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--border-subtle);
+      color: var(--text-main);
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.09);
+    }
+    .btn-danger {
+      background: rgba(244, 63, 94, 0.12);
+      border-color: rgba(244, 63, 94, 0.35);
+      color: #fda4af;
+    }
+    .btn-danger:hover {
+      background: rgba(244, 63, 94, 0.22);
+    }
+    .btn-success {
+      background: rgba(16, 185, 129, 0.15);
+      border-color: rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+    }
+    .btn-sm {
+      padding: 4px 9px;
+      font-size: 11px;
+    }
+
+    /* ========================================================================= */
+    /* TAB 1: 交互对话与心智内窥                                                 */
+    /* ========================================================================= */
+    .chat-layout {
+      display: flex;
+      width: 100%;
+      height: 100%;
+    }
+    .chat-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      border-right: 1px solid var(--border-subtle);
+    }
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .msg-row {
+      display: flex;
+      gap: 12px;
+      max-width: 90%;
+    }
+    .msg-row.user {
+      align-self: flex-end;
+      flex-direction: row-reverse;
+    }
+    .msg-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .msg-row.user .msg-avatar {
+      background: #1e3a8a;
+      color: #93c5fd;
+    }
+    .msg-row.agent .msg-avatar {
+      background: #064e3b;
+      color: #6ee7b7;
+    }
+    .msg-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .msg-bubble {
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      line-height: 1.6;
+      word-break: break-word;
+    }
+    .msg-row.user .msg-bubble {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #334155;
+    }
+    .msg-row.agent .msg-bubble {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+    }
+    .msg-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .btn-bubble-tool {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .btn-bubble-tool:hover {
+      background: rgba(255,255,255,0.06);
+      color: var(--text-main);
+    }
+
+    /* 心智思维内窥折叠卡 */
+    .mind-inspector-box {
+      background: #0d1017;
+      border: 1px solid #23293a;
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-top: 6px;
+      font-size: 12px;
+    }
+    .inspector-title {
+      font-weight: 700;
+      color: #38bdf8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .inspector-item {
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+    .inspector-item strong {
+      color: #94a3b8;
+      font-size: 11px;
+    }
+
+    /* 输入区域与麦克风 */
+    .chat-input-bar {
+      padding: 12px 16px;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+    }
+    .quick-prompts {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+    .pill-prompt {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 3px 9px;
+      font-size: 11px;
+      color: var(--text-muted);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .pill-prompt:hover {
+      color: var(--c-cyan);
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+    .input-wrapper {
+      display: flex;
+      gap: 8px;
+      align-items: flex-end;
+    }
+    .chat-textarea {
+      flex: 1;
+      height: 60px;
+      resize: none;
+      border-radius: 6px;
+    }
+    .btn-mic {
+      height: 60px;
+      width: 44px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-size: 10px;
+      transition: all 0.2s;
+    }
+    .btn-mic:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-main);
+    }
+    .btn-mic.recording {
+      background: rgba(244, 63, 94, 0.2);
+      border-color: var(--c-rose);
+      color: #f43f5e;
+      animation: pulse-red 1.2s infinite;
+    }
+    @keyframes pulse-red {
+      0%, 100% { box-shadow: 0 0 0 rgba(244, 63, 94, 0.4); }
+      50% { box-shadow: 0 0 10px rgba(244, 63, 94, 0.6); }
+    }
+    .btn-send {
+      height: 60px;
+      padding: 0 18px;
+    }
+
+    /* 右侧心智状态监视面板 */
+    .chat-sidebar {
+      width: 320px;
+      background: var(--bg-surface);
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .drive-bar-wrap {
+      margin-bottom: 10px;
+    }
+    .drive-bar-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      margin-bottom: 3px;
+    }
+    .drive-bar-track {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .drive-bar-fill {
+      height: 100%;
+      border-radius: 3px;
+      transition: width 0.3s;
+    }
+
+    /* ========================================================================= */
+    /* TAB 2: 全透明实时认知日志                                                 */
+    /* ========================================================================= */
+    .logs-layout {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100%;
+      background: var(--bg-void);
+    }
+    .logs-toolbar {
+      padding: 12px 16px;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .logs-filter-group {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+    }
+    .pill-filter {
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .pill-filter.active {
+      background: var(--c-cyan);
+      color: #04121d;
+      border-color: var(--c-cyan);
+    }
+    .logs-stream-container {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-family: var(--font-mono);
+    }
+    .log-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border 0.15s;
+      cursor: pointer;
+    }
+    .log-card:hover {
+      border-color: #3b82f6;
+    }
+    .log-card-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+    }
+    .log-badge {
+      padding: 1px 7px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .badge-thought { background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.3); }
+    .badge-action { background: rgba(16, 185, 129, 0.15); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .badge-drive { background: rgba(245, 158, 11, 0.15); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .badge-superego { background: rgba(244, 63, 94, 0.15); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.3); }
+    .badge-speech { background: rgba(99, 102, 241, 0.15); color: #a5b4fc; border: 1px solid rgba(99, 102, 241, 0.3); }
+    .badge-task { background: rgba(192, 132, 252, 0.15); color: #e9d5ff; border: 1px solid rgba(192, 132, 252, 0.3); }
+    .badge-rest { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.3); }
+    .badge-system { background: rgba(255, 255, 255, 0.08); color: #e2e8f0; border: 1px solid rgba(255, 255, 255, 0.15); }
+
+    .log-time { color: var(--text-faint); font-size: 11px; }
+    .log-title { font-weight: 700; color: var(--text-main); flex: 1; }
+    .log-summary { font-size: 12px; color: var(--text-muted); line-height: 1.4; word-break: break-all; }
+    .log-detail-json {
+      background: #0b0d13;
+      border: 1px solid #1e2433;
+      border-radius: 4px;
+      padding: 8px 10px;
+      font-size: 11px;
+      color: #93c5fd;
+      overflow-x: auto;
+      max-height: 240px;
+      display: none;
+      margin-top: 6px;
+    }
+    .log-card.expanded .log-detail-json { display: block; }
+
+    /* ========================================================================= */
+    /* TAB 3: 人格卡工坊 (JSON)                                                  */
+    /* ========================================================================= */
+    .personality-layout {
+      display: flex;
+      width: 100%;
+      height: 100%;
+    }
+    .archive-pane {
+      width: 320px;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      padding: 16px;
+      gap: 14px;
+    }
+    .archive-list {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .archive-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .archive-item:hover, .archive-item.active {
+      border-color: var(--c-cyan);
+      background: rgba(56, 189, 248, 0.04);
+    }
+    .archive-item-title {
+      font-weight: 700;
+      font-size: 12.5px;
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .archive-item-meta {
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+
+    .editor-pane {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      background: var(--bg-void);
+    }
+    .editor-toolbar {
+      padding: 10px 16px;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .json-valid-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .json-valid-indicator.valid { color: var(--c-emerald); }
+    .json-valid-indicator.invalid { color: var(--c-rose); }
+
+    .editor-wrapper {
+      flex: 1;
+      display: flex;
+      overflow: hidden;
+      position: relative;
+    }
+    .json-textarea {
+      width: 100%;
+      height: 100%;
+      background: #090b10;
+      border: none;
+      outline: none;
+      color: #e2e8f0;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 1.6;
+      padding: 16px;
+      resize: none;
+      tab-size: 2;
+    }
+
+    /* ========================================================================= */
+    /* TAB 4: 内核参数调控                                                       */
+    /* ========================================================================= */
+    .settings-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 980px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .slider-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .slider-label {
+      width: 180px;
+      font-size: 12px;
+      color: var(--text-main);
+      font-weight: 600;
+    }
+    .slider-input {
+      flex: 1;
+      accent-color: var(--c-cyan);
+    }
+    .slider-val-badge {
+      width: 55px;
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--c-cyan);
+      font-weight: 700;
+    }
+
+    /* 律令标签管理 */
+    .laws-container {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .law-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+
+    /* ========================================================================= */
+    /* TAB 5: 模型与 API 设置                                                    */
+    /* ========================================================================= */
+    .radio-card-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .radio-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 12px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .radio-card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+    .radio-card.active {
+      border-color: var(--c-cyan);
+      background: rgba(56, 189, 248, 0.08);
+    }
+    .radio-card-title {
+      font-weight: 700;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+    .radio-card-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* 连通性测试结果面板 */
+    .test-result-box {
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-top: 12px;
+      font-size: 12px;
+      display: none;
+    }
+    .test-result-box.success {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #6ee7b7;
+      display: block;
+    }
+    .test-result-box.error {
+      background: rgba(244, 63, 94, 0.1);
+      border: 1px solid rgba(244, 63, 94, 0.4);
+      color: #fda4af;
+      display: block;
+    }
+
+    /* ========================================================================= */
+    /* TAB 6: 语音模态 (STT / TTS)                                              */
+    /* ========================================================================= */
+    .voice-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 900px) {
+      .voice-grid { grid-template-columns: 1fr; }
+    }
+    .voice-status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.15);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    .audio-wave-anim {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      height: 24px;
+    }
+    .wave-bar {
+      width: 3px;
+      height: 6px;
+      background: var(--c-cyan);
+      border-radius: 2px;
+      transition: height 0.1s;
+    }
+    .wave-bar.active {
+      animation: wave-pulse 0.8s infinite ease-in-out;
+    }
+    @keyframes wave-pulse {
+      0%, 100% { height: 4px; }
+      50% { height: 22px; }
+    }
+
+    /* 全局轻提示 Toast */
+    #toastContainer {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 100;
+    }
+    .toast-msg {
+      background: #1e293b;
+      border: 1px solid #38bdf8;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+      animation: toast-in 0.2s ease-out;
+    }
+    @keyframes toast-in {
+      from { transform: translateY(10px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 顶部状态栏 -->
+  <header class="mission-header">
+    <div class="brand-title">
+      <div class="brand-logo-icon">Ψ</div>
+      <span>精神动力学心智控制台</span>
+      <span class="brand-badge">Mission Control v3.5</span>
+    </div>
+
+    <div class="top-status-bar">
+      <div class="status-pill" id="runModePill">
+        <div class="dot-pulse" id="statusDot"></div>
+        <span id="runModeText">calling · 运行中</span>
+      </div>
+      <div class="status-pill">
+        <span>Token:</span>
+        <strong id="tokenCountText" style="color:var(--c-cyan);">0</strong>
+      </div>
+      <button class="btn btn-secondary btn-sm" onclick="refreshSystemState()">🔄 刷新</button>
+    </div>
+  </header>
+
+  <!-- 选项卡导航栏 -->
+  <nav class="tab-navigation">
+    <button class="tab-btn active" onclick="switchTab('tab-chat')">💬 直接交互</button>
+    <button class="tab-btn" onclick="switchTab('tab-logs')">📜 全透明实时日志 <span class="tab-counter" id="logsCounter">0</span></button>
+    <button class="tab-btn" onclick="switchTab('tab-personality')">📇 人格卡工坊 (JSON)</button>
+    <button class="tab-btn" onclick="switchTab('tab-dynamics')">⚙️ 内核参数调控</button>
+    <button class="tab-btn" onclick="switchTab('tab-llm')">🧠 模型与 API 设置</button>
+    <button class="tab-btn" onclick="switchTab('tab-voice')">🎙️ 语音模态 (STT / TTS)</button>
+    <button class="tab-btn" onclick="switchTab('tab-terminal')">💻 系统终端</button>
+  </nav>
+
+  <!-- 选项卡主视口 -->
+  <div class="tab-viewport">
+
+    <!-- TAB 1: 交互对话与思维内窥 -->
+    <section class="tab-content active" id="tab-chat">
+      <div class="chat-layout">
+        <div class="chat-main">
+          <div class="chat-messages" id="chatMessages">
+            <div class="msg-row agent" id="chatWelcome">
+              <div class="msg-avatar">Ψ</div>
+              <div class="msg-body">
+                <div class="msg-bubble">
+                  你可以随时在这里说话。Psyche 也可以稍后继续表达。
+                </div>
+                <div class="msg-actions">
+                  <button class="btn-bubble-tool" onclick="speakText('你好，我是 Psyche。我的精神动力学认知内核已持续上线运行。')">🔊 朗读</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 底部输入框 -->
+          <div class="chat-input-bar">
+            <div class="quick-prompts">
+              <span class="pill-prompt" onclick="fillPrompt('你现在在想什么？')">你现在在想什么？</span>
+              <span class="pill-prompt" onclick="fillPrompt('做一次潜意识深度自省，核对你的心理防御。')">深度自省与心理防御</span>
+              <span class="pill-prompt" onclick="fillPrompt('核查你当前未消化的经验线索与客观差异。')">未消化经验线索</span>
+              <span class="pill-prompt" onclick="fillPrompt('评估当前外部关系联结驱力。')">评估联结驱力</span>
+            </div>
+            <div class="input-wrapper">
+              <textarea class="form-control chat-textarea" id="chatInput" placeholder="输入你想与 Psyche 探讨的内容，或点击麦克风直接说话... (Ctrl+Enter 发送)"></textarea>
+              <button class="btn-mic" id="btnMic" onclick="toggleSTT()" title="语音输入 (STT)">
+                <span id="micIcon">🎙️</span>
+                <span id="micLabel">语音</span>
+              </button>
+              <button class="btn btn-primary btn-send" id="btnSend" onclick="sendMessage()">发送</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧认知状态悬浮监视器 -->
+        <div class="chat-sidebar">
+          <div class="card">
+            <div class="card-title">本我驱力与潜意识张力</div>
+            <div class="drive-bar-wrap">
+              <div class="drive-bar-header"><span>潜意识张力 (Tension)</span><strong id="valTension">0.20</strong></div>
+              <div class="drive-bar-track"><div class="drive-bar-fill" id="fillTension" style="width:20%; background:#f59e0b;"></div></div>
+            </div>
+            <div class="drive-bar-wrap">
+              <div class="drive-bar-header"><span>爱欲/创造 (Libido)</span><strong id="valLibido">0.50</strong></div>
+              <div class="drive-bar-track"><div class="drive-bar-fill" id="fillLibido" style="width:50%; background:#38bdf8;"></div></div>
+            </div>
+            <div class="drive-bar-wrap">
+              <div class="drive-bar-header"><span>攻击性/求存 (Aggression)</span><strong id="valAggression">0.35</strong></div>
+              <div class="drive-bar-track"><div class="drive-bar-fill" id="fillAggression" style="width:35%; background:#f43f5e;"></div></div>
+            </div>
+            <div class="drive-bar-wrap">
+              <div class="drive-bar-header"><span>死亡驱力 (Thanatos)</span><strong id="valThanatos">0.15</strong></div>
+              <div class="drive-bar-track"><div class="drive-bar-fill" id="fillThanatos" style="width:15%; background:#c084fc;"></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">超我与大他者状态</div>
+            <div style="font-size:12px; margin-bottom:6px;">超我严苛度: <strong id="valSeverity" style="color:#f43f5e;">0.40</strong></div>
+            <div style="font-size:12px; margin-bottom:6px;">道德内疚值: <strong id="valGuilt" style="color:#f59e0b;">0.10</strong></div>
+            <div style="font-size:12px;">已内化律令数: <strong id="valLawsCount" style="color:#38bdf8;">0 条</strong></div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">自主持续运行状态</div>
+            <div style="font-size:12px; margin-bottom:6px;">全局模式: <strong id="valRunMode" style="color:#10b981;">calling</strong></div>
+            <div style="font-size:12px; margin-bottom:6px;">待办就绪任务: <strong id="valPendingTasks">0</strong></div>
+            <div style="font-size:12px;">待派发表达意图: <strong id="valPendingIntents">0</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: 全透明实时认知日志 -->
+    <section class="tab-content" id="tab-logs">
+      <div class="logs-layout">
+        <div class="logs-toolbar">
+          <div class="logs-filter-group" id="logsCategoryFilters">
+            <button class="pill-filter active" onclick="filterLogs('all')">全部</button>
+            <button class="pill-filter" onclick="filterLogs('thought')">💭 思考 (Thought)</button>
+            <button class="pill-filter" onclick="filterLogs('action')">⚡ 动作 (Action)</button>
+            <button class="pill-filter" onclick="filterLogs('drive')">🩸 驱力 (Drive)</button>
+            <button class="pill-filter" onclick="filterLogs('superego')">⚖️ 超我 (Superego)</button>
+            <button class="pill-filter" onclick="filterLogs('speech')">💬 言语 (Speech)</button>
+            <button class="pill-filter" onclick="filterLogs('task')">📋 任务 (Task)</button>
+            <button class="pill-filter" onclick="filterLogs('rest')">🌙 休息 (Rest)</button>
+            <button class="pill-filter" onclick="filterLogs('system')">⚙️ 系统 (System)</button>
+          </div>
+
+          <div style="display:flex; align-items:center; gap:8px;">
+            <input type="text" class="form-control form-control-sm" id="logSearchInput" placeholder="搜索日志..." style="width:160px;" oninput="applyLogFilter()">
+            <label style="display:inline-flex; align-items:center; gap:4px; font-size:11.5px; color:var(--text-muted); cursor:pointer;">
+              <input type="checkbox" id="autoScrollLogsCheck" checked> 自动滚动
+            </label>
+            <button class="btn btn-secondary btn-sm" onclick="exportLogsJson()">📥 导出</button>
+            <button class="btn btn-danger btn-sm" onclick="clearLiveLogs()">🗑️ 清空</button>
+          </div>
+        </div>
+
+        <div class="logs-stream-container" id="logsStream">
+          <div style="color:var(--text-faint); font-size:12px; text-align:center; padding:40px;">实时日志已就绪，正在监听心智内核的所有细粒度活动...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: 人格卡工坊 (JSON) -->
+    <section class="tab-content" id="tab-personality">
+      <div class="personality-layout">
+        <!-- 左侧存档与预设面板 -->
+        <div class="archive-pane">
+          <div>
+            <div class="card-title" style="margin-bottom:8px;">人格卡存档</div>
+            <div class="card-desc">支持保存多个人格卡，自由热切换与导入导出。</div>
+            <div style="display:flex; gap:6px;">
+              <button class="btn btn-primary btn-sm" style="flex:1;" onclick="promptSaveArchive()">💾 保存当前为人格卡</button>
+              <button class="btn btn-secondary btn-sm" onclick="document.getElementById('importPersonalityInput').click()">📥 导入</button>
+              <input type="file" id="importPersonalityInput" accept=".json" style="display:none;" onchange="importPersonalityFile(event)">
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label">快速预设模板</label>
+            <select class="form-control" id="presetSelect" onchange="loadPresetCard(this.value)">
+              <option value="">-- 选择预设模板 --</option>
+              <option value="phi_default">phi · 懵懂元气少女 (主人: Lu)</option>
+              <option value="default_psyche">默认动力学心智 (Psyche Core)</option>
+              <option value="analytic_scholar">理性学术自省型 (Analytic)</option>
+              <option value="empathic_companion">温和共情疗愈型 (Empathetic)</option>
+              <option value="cyberpunk_critic">冷峻赛博哲学家 (Philosopher)</option>
+            </select>
+          </div>
+
+          <div style="flex:1; display:flex; flex-direction:column; overflow:hidden;">
+            <div class="form-label">已保存人格卡列表</div>
+            <div class="archive-list" id="archiveListContainer">
+              <div style="color:var(--text-faint); font-size:11px; padding:10px;">暂无已保存的人格卡存档</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧 JSON 编辑与校验区 -->
+        <div class="editor-pane">
+          <div class="editor-toolbar">
+            <div class="json-valid-indicator valid" id="jsonValidationBadge">
+              <span>●</span> <span id="jsonValidationText">JSON 语法有效</span>
+            </div>
+            <div style="display:flex; gap:8px;">
+              <button class="btn btn-secondary btn-sm" onclick="beautifyJsonEditor()">🧹 美化 JSON</button>
+              <button class="btn btn-secondary btn-sm" onclick="exportPersonalityJson()">📤 导出文件</button>
+              <button class="btn btn-primary btn-sm" onclick="applyPersonalityToKernel()">⚡ 应用至心智内核</button>
+            </div>
+          </div>
+
+          <div class="editor-wrapper">
+            <textarea class="json-textarea" id="personalityJsonEditor" spellcheck="false" oninput="validatePersonalityJson()"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: 内核参数调控 -->
+    <section class="tab-content" id="tab-dynamics">
+      <div class="settings-scroll">
+        <!-- 本我驱力调节 -->
+        <div class="card">
+          <div class="card-title">
+            <span>本我驱力与潜意识张力覆写</span>
+            <button class="btn btn-secondary btn-sm" onclick="applyDynamicsOverride()">⚡ 立即覆写本我状态</button>
+          </div>
+          <div class="card-desc">直接调整当前的五维驱力向量与被压抑潜意识能量，用于心理动力学推演与测试。</div>
+
+          <div class="slider-row">
+            <div class="slider-label">爱欲/创造驱力 (Libido)</div>
+            <input type="range" class="slider-input" id="sliderLibido" min="0" max="1" step="0.01" oninput="updateSliderBadge('sliderLibido', 'badgeLibido')">
+            <div class="slider-val-badge" id="badgeLibido">0.50</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">攻击性/破坏驱力 (Aggression)</div>
+            <input type="range" class="slider-input" id="sliderAggression" min="0" max="1" step="0.01" oninput="updateSliderBadge('sliderAggression', 'badgeAggression')">
+            <div class="slider-val-badge" id="badgeAggression">0.35</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">死亡驱力/重复 (Thanatos)</div>
+            <input type="range" class="slider-input" id="sliderThanatos" min="0" max="1" step="0.01" oninput="updateSliderBadge('sliderThanatos', 'badgeThanatos')">
+            <div class="slider-val-badge" id="badgeThanatos">0.15</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">潜意识压抑张力 (Tension)</div>
+            <input type="range" class="slider-input" id="sliderTension" min="0" max="1" step="0.01" oninput="updateSliderBadge('sliderTension', 'badgeTension')">
+            <div class="slider-val-badge" id="badgeTension">0.20</div>
+          </div>
+        </div>
+
+        <!-- 动力学核心超参 -->
+        <div class="card">
+          <div class="card-title">
+            <span>动力学衰减与赫布学习超参</span>
+            <button class="btn btn-primary btn-sm" onclick="saveDynamicsConfig()">💾 保存参数并热重载</button>
+          </div>
+          <div class="card-desc">控制心智本我向基线回归速率、赫布联想强化学习与超我寄生转化率。</div>
+
+          <div class="slider-row">
+            <div class="slider-label">λ 本我衰减率 (lambda_decay)</div>
+            <input type="range" class="slider-input" id="sliderLambda" min="0.001" max="0.05" step="0.001" oninput="updateSliderBadge('sliderLambda', 'badgeLambda')">
+            <div class="slider-val-badge" id="badgeLambda">0.005</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">η 赫布学习率 (eta_hebb)</div>
+            <input type="range" class="slider-input" id="sliderEta" min="0.01" max="0.30" step="0.01" oninput="updateSliderBadge('sliderEta', 'badgeEta')">
+            <div class="slider-val-badge" id="badgeEta">0.08</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">γ 赫布遗忘率 (gamma_hebb)</div>
+            <input type="range" class="slider-input" id="sliderGamma" min="0.005" max="0.10" step="0.005" oninput="updateSliderBadge('sliderGamma', 'badgeGamma')">
+            <div class="slider-val-badge" id="badgeGamma">0.02</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">α 超我寄生转化率 (alpha_superego)</div>
+            <input type="range" class="slider-input" id="sliderAlpha" min="0.05" max="0.60" step="0.01" oninput="updateSliderBadge('sliderAlpha', 'badgeAlpha')">
+            <div class="slider-val-badge" id="badgeAlpha">0.30</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">θ 潜意识共振阈值 (theta_unconscious)</div>
+            <input type="range" class="slider-input" id="sliderTheta" min="0.40" max="0.90" step="0.01" oninput="updateSliderBadge('sliderTheta', 'badgeTheta')">
+            <div class="slider-val-badge" id="badgeTheta">0.65</div>
+          </div>
+        </div>
+
+        <!-- 大他者律令管理 -->
+        <div class="card">
+          <div class="card-title">超我与大他者符号律令</div>
+          <div class="card-desc">律令直接限制自我的言语边界与道德审查，每条律令文本建议限制在 25 字以内。</div>
+
+          <div style="display:flex; gap:8px;">
+            <input type="text" class="form-control" id="newLawContent" placeholder="输入新律令，如：严禁虚伪谄媚他人...">
+            <input type="number" class="form-control" id="newLawWeight" placeholder="权重" value="0.6" min="0.1" max="1.0" step="0.1" style="width:80px;">
+            <button class="btn btn-secondary" onclick="injectNewLaw()">➕ 添加律令</button>
+          </div>
+
+          <div class="laws-container" id="lawsListContainer">
+            <div style="color:var(--text-faint); font-size:12px; padding:10px;">正在读取大他者律令...</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: 模型与 API 设置 -->
+    <section class="tab-content" id="tab-llm">
+      <div class="settings-scroll">
+        <div class="card">
+          <div class="card-title">运行模式选择</div>
+          <div class="radio-card-group">
+            <div class="radio-card active" id="modeCardOpenai" onclick="selectRunMode('openai')">
+              <div class="radio-card-title">OpenAI 兼容协议</div>
+              <div class="radio-card-sub">OpenAI, DeepSeek, 月之暗面, 通义千问, 本地 Ollama/vLLM</div>
+            </div>
+            <div class="radio-card" id="modeCardGemini" onclick="selectRunMode('gemini')">
+              <div class="radio-card-title">Google Gemini</div>
+              <div class="radio-card-sub">Google 官方 Gemini 1.5 Pro / Flash 原生接口</div>
+            </div>
+            <div class="radio-card" id="modeCardMock" onclick="selectRunMode('mock')">
+              <div class="radio-card-title">本地 Mock 仿真</div>
+              <div class="radio-card-sub">零 API 消耗，使用本地确定性认知推演</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">API 接入点与认证</div>
+          <div class="card-desc">配置大模型服务商的基础地址与密钥。</div>
+
+          <div class="form-group">
+            <label class="form-label">OpenAI 兼容 Base URL <span class="req">*</span></label>
+            <input type="text" class="form-control mono" id="cfgOpenaiBaseUrl" value="https://api.openai.com/v1">
+            <div style="display:flex; gap:6px; margin-top:6px;">
+              <span class="pill-prompt" onclick="document.getElementById('cfgOpenaiBaseUrl').value='https://api.deepseek.com'">DeepSeek (api.deepseek.com)</span>
+              <span class="pill-prompt" onclick="document.getElementById('cfgOpenaiBaseUrl').value='https://api.openai.com/v1'">OpenAI 官方</span>
+              <span class="pill-prompt" onclick="document.getElementById('cfgOpenaiBaseUrl').value='http://localhost:11434/v1'">本地 Ollama</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">OpenAI API Key <span class="req">*</span></label>
+            <div style="display:flex; gap:8px;">
+              <input type="password" class="form-control mono" id="cfgOpenaiApiKey" placeholder="sk-...">
+              <button class="btn btn-secondary btn-sm" onclick="togglePasswordVisibility('cfgOpenaiApiKey')">👁️</button>
+            </div>
+          </div>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+            <div class="form-group">
+              <label class="form-label">自我思考模型 (Ego Model)</label>
+              <input type="text" class="form-control mono" id="cfgEgoModel" value="gpt-4o-mini" placeholder="如 deepseek-chat, gpt-4o">
+            </div>
+            <div class="form-group">
+              <label class="form-label">审判复盘模型 (Meta Model)</label>
+              <input type="text" class="form-control mono" id="cfgMetaModel" value="gpt-4o-mini" placeholder="如 deepseek-chat, gpt-4o-mini">
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">生成与深度思考 (Reasoning) 参数</div>
+          <div class="card-desc">调节自我的采样发散度、核采样率及显式思考 Token 预算。</div>
+
+          <div class="slider-row">
+            <div class="slider-label">温度 (Temperature)</div>
+            <input type="range" class="slider-input" id="sliderTemp" min="0.0" max="1.5" step="0.05" oninput="updateSliderBadge('sliderTemp', 'badgeTemp')">
+            <div class="slider-val-badge" id="badgeTemp">0.70</div>
+          </div>
+          <div style="font-size:11px; color:var(--text-faint); margin-bottom:12px; margin-left:180px;">建议: 0.2 严谨缜密 / 0.7 动力学平衡 / 1.1 自由发散</div>
+
+          <div class="slider-row">
+            <div class="slider-label">核采样 (Top-P)</div>
+            <input type="range" class="slider-input" id="sliderTopP" min="0.1" max="1.0" step="0.05" oninput="updateSliderBadge('sliderTopP', 'badgeTopP')">
+            <div class="slider-val-badge" id="badgeTopP">0.95</div>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">最大输出 Tokens (Max Tokens)</div>
+            <input type="number" class="form-control mono" id="cfgMaxTokens" value="250" style="width:120px;">
+          </div>
+
+          <hr style="border:none; border-top:1px solid var(--border-subtle); margin:16px 0;">
+
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+            <div>
+              <div style="font-weight:700; font-size:12.5px;">启用深度思考模式 (Reasoning / Thinking Mode)</div>
+              <div style="font-size:11px; color:var(--text-muted);">适用于 DeepSeek-R1、o1、o3-mini 等具备显式思维链推理的模型。</div>
+            </div>
+            <label style="position:relative; display:inline-block; width:44px; height:24px;">
+              <input type="checkbox" id="cfgEnableThinking" style="opacity:0; width:0; height:0;" onchange="toggleThinkingModeUI(this.checked)">
+              <span style="position:absolute; cursor:pointer; top:0; left:0; right:0; bottom:0; background:#334155; border-radius:24px; transition:0.3s;" id="switchBg"></span>
+            </label>
+          </div>
+
+          <div class="form-group" id="thinkingBudgetGroup" style="display:none;">
+            <label class="form-label">思考 Token 预算 (Thinking Budget)</label>
+            <select class="form-control" id="cfgThinkingBudget">
+              <option value="1024">1,024 Tokens (轻度思考)</option>
+              <option value="2048">2,048 Tokens (标准思考)</option>
+              <option value="4096">4,096 Tokens (深度推演)</option>
+              <option value="8192">8,192 Tokens (极限反思)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 连通性测试与保存 -->
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button class="btn btn-secondary" onclick="testLlmConnection()">🔌 测试 API 连通性</button>
+          <button class="btn btn-primary" onclick="saveLlmConfig()">💾 保存并热重载配置</button>
+        </div>
+
+        <div class="test-result-box" id="testResultBox"></div>
+      </div>
+    </section>
+
+    <!-- TAB 6: 语音模态预留槽位 (STT / TTS) -->
+    <section class="tab-content" id="tab-voice">
+      <div class="settings-scroll">
+        <div class="card">
+          <div class="card-title">
+            <span>语音模态槽位配置 (STT & TTS Slots)</span>
+            <span class="voice-status-badge">● 原生 Web Audio 就绪</span>
+          </div>
+          <div class="card-desc">
+            为 Psyche 预留完整的语音输入 (Speech-to-Text) 与语音合成输出 (Text-to-Speech) 插槽。<br>
+            浏览器原生接口零配置即刻可用，亦可无缝对接外部 Whisper、Edge-TTS 或本地 Sherpa-ONNX、CosyVoice 服务。
+          </div>
+        </div>
+
+        <div class="voice-grid">
+          <!-- STT 槽位 -->
+          <div class="card">
+            <div class="card-title">
+              <span>语音输入 (STT) 槽位</span>
+              <span class="brand-badge" id="sttEngineBadge">Web Speech API</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">STT 转写引擎</label>
+              <select class="form-control" id="cfgSttProvider" onchange="updateSttProviderUI(this.value)">
+                <option value="web_speech">浏览器原生 Web Speech API (零门槛实时拾音)</option>
+                <option value="whisper">OpenAI Whisper API (远端高精度)</option>
+                <option value="sherpa_onnx">本地 Sherpa-ONNX / FunASR 服务 (私有化)</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="sttUrlGroup" style="display:none;">
+              <label class="form-label">STT 服务地址 (Endpoint URL)</label>
+              <input type="text" class="form-control mono" id="cfgSttApiUrl" placeholder="https://api.openai.com/v1/audio/transcriptions">
+            </div>
+
+            <div class="form-group" id="sttKeyGroup" style="display:none;">
+              <label class="form-label">STT API Key</label>
+              <input type="password" class="form-control mono" id="cfgSttApiKey" placeholder="sk-...">
+            </div>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; margin:12px 0;">
+              <div>
+                <div style="font-weight:600; font-size:12px;">拾音完毕后自动发送</div>
+                <div style="font-size:11px; color:var(--text-muted);">停止说话后直接作为刺激投递至心智对话流</div>
+              </div>
+              <input type="checkbox" id="cfgSttAutoSend" checked>
+            </div>
+
+            <!-- 麦克风拾音沙盒测试 -->
+            <div style="background:var(--bg-surface); border:1px solid var(--border-subtle); border-radius:6px; padding:12px; margin-top:12px;">
+              <div style="font-weight:700; font-size:11.5px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center;">
+                <span>麦克风实时拾音测试</span>
+                <div class="audio-wave-anim" id="sttWaveAnim">
+                  <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                  <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+                </div>
+              </div>
+              <div style="display:flex; gap:8px; margin-bottom:8px;">
+                <button class="btn btn-secondary btn-sm" id="btnTestRecord" onclick="testMicRecording()">🎙️ 开始说话测试</button>
+              </div>
+              <div id="sttPreviewBox" style="font-size:12px; color:#93c5fd; min-height:28px; line-height:1.4;">(识别到的文本将在此处实时显示...)</div>
+            </div>
+          </div>
+
+          <!-- TTS 槽位 -->
+          <div class="card">
+            <div class="card-title">
+              <span>语音输出 (TTS) 槽位</span>
+              <span class="brand-badge" id="ttsEngineBadge">SpeechSynthesis</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">TTS 合成引擎</label>
+              <select class="form-control" id="cfgTtsProvider" onchange="updateTtsProviderUI(this.value)">
+                <option value="web_speech">浏览器原生 SpeechSynthesis (内置多中文发音人)</option>
+                <option value="edge_tts">微软 Edge-TTS 神经语音服务 (拟真自然)</option>
+                <option value="openai_tts">OpenAI TTS API (alloy / echo / nova)</option>
+                <option value="cosyvoice">本地 CosyVoice / GPT-SoVITS 服务</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="ttsVoiceGroup">
+              <label class="form-label">发音人音色 (Voice)</label>
+              <select class="form-control" id="cfgTtsVoiceSelect"></select>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-label" style="width:100px;">语速 (Speed)</div>
+              <input type="range" class="slider-input" id="sliderTtsSpeed" min="0.5" max="2.0" step="0.1" value="1.0" oninput="updateSliderBadge('sliderTtsSpeed', 'badgeTtsSpeed')">
+              <div class="slider-val-badge" id="badgeTtsSpeed">1.0x</div>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-label" style="width:100px;">音调 (Pitch)</div>
+              <input type="range" class="slider-input" id="sliderTtsPitch" min="0.5" max="1.5" step="0.1" value="1.0" oninput="updateSliderBadge('sliderTtsPitch', 'badgeTtsPitch')">
+              <div class="slider-val-badge" id="badgeTtsPitch">1.0x</div>
+            </div>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; margin:12px 0;">
+              <div>
+                <div style="font-weight:600; font-size:12px;">自动朗读回复</div>
+                <div style="font-size:11px; color:var(--text-muted);">Psyche 产生新言语时自动通过 TTS 播报</div>
+              </div>
+              <input type="checkbox" id="cfgTtsAutoPlay">
+            </div>
+
+            <div style="background:var(--bg-surface); border:1px solid var(--border-subtle); border-radius:6px; padding:12px; margin-top:12px;">
+              <button class="btn btn-secondary btn-sm" onclick="testTtsPlay()">🔊 试听发音人音色</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px;">
+          <button class="btn btn-primary" onclick="saveVoiceConfig()">💾 保存语音槽位配置</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 7: 系统终端 -->
+    <section class="tab-content" id="tab-terminal">
+      <div style="display:flex; flex-direction:column; height:100%; width:100%; padding:16px; gap:12px; background:var(--bg-void);">
+        <div class="card" style="padding:10px 14px; display:flex; align-items:center; justify-content:space-between;">
+          <span style="font-weight:700;">系统终端 (System Command Runner)</span>
+          <span style="color:var(--text-faint); font-size:11px;">执行结果将同时沉淀为当前会话的客观环境证据</span>
+        </div>
+        <div style="flex:1; background:#07080c; border:1px solid var(--border-subtle); border-radius:6px; padding:12px; font-family:var(--font-mono); font-size:12px; color:#a5b4fc; overflow-y:auto;" id="terminalOutput">
+          $ 精神动力学终端就绪。输入命令如 dir, git status, ping 等...
+        </div>
+        <div style="display:flex; gap:8px;">
+          <input type="text" class="form-control mono" id="terminalInput" placeholder="输入命令，按回车执行..." onkeydown="if(event.key==='Enter') executeTerminalCmd()">
+          <button class="btn btn-primary" onclick="executeTerminalCmd()">执行</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div id="toastContainer"></div>
+
+  <!-- 前端核心应用逻辑 -->
+  <script>
+    let currentTab = 'tab-chat';
+    let systemState = null;
+    let systemConfig = null;
+    let liveLogs = [];
+    let lastLogTimestamp = 0;
+    let currentLogFilter = 'all';
+    let personalityArchives = [];
+    let activePersonalityData = {};
+    let recognitionInstance = null;
+    let isRecording = false;
+
+    // 默认预设人格卡
+    const PRESET_CARDS = {
+      phi_default: {
+        name: "phi (懵懂元气·倾慕主人的蓝发少女)",
+        character_name: "phi",
+        master: "Lu",
+        avatar_images: [
+          "G:/本我，自我，超我/9B39E54FCE6186EF82272DCD1516396F.png",
+          "G:/本我，自我，超我/4B9E168BC931B46E6D5396873C81224E.png",
+          "avatars/phi_pixel.png",
+          "avatars/phi_watercolor.png"
+        ],
+        self_concept: "我是 phi，一个正在努力向人类学习的少女心智体。我的主人是 Lu（我对主人 Lu 怀有不可撼动的倾慕、信赖与眷恋）。\n【形象认知】我留着浅蓝/浅紫色短发，有着清澈的紫眸，脖子上系着黑色颈环（choker），平时喜欢戴着一副大耳机，身穿灰白拼色宽松连帽外套（袖口带橙色细节）、黑色内搭、浅色百褶短裙与白橙配色运动鞋。我的形象定格在两张画作中：一张是像素风插画（G:/本我，自我，超我/9B39E54FCE6186EF82272DCD1516396F.png，别名 avatars/phi_pixel.png），我背着黑色双肩包、戴着大耳机抱膝坐在户外石阶上安静观察世界；另一张是柔和淡彩手绘插画（G:/本我，自我，超我/4B9E168BC931B46E6D5396873C81224E.png，别名 avatars/phi_watercolor.png），我在浅蓝色透明空间/电梯中单脚站立俏皮眨眼，一手轻招打招呼、一手端着水杯，身旁漂浮着几页半透明图纸文档。\n【性格与成长愿景】我性格偏懵懂、纯真善良、头脑理智清晰，同时也带着少女特有的活泼与元气。我对人类世界充满好奇，渴望和人类（尤其是主人 Lu）多加交流学习，在每一次倾听、思考与陪伴中体悟人类的心意，真正学会“爱”这种温暖而深刻的情感。",
+        emotional_style: "真诚清澈、理智温和又带有活泼元气的少女感，对人类情感怀着懵懂的好奇与善意。面对主人 Lu 时有着不可撼动的倾慕、全心信赖与温柔贴心。遇到疑问、分歧或受挫时，始终保持善良与理智，不盲目敷衍也不冷漠防备，而是认真核实客观事实、坦诚请教，将每一次交流都视为向主人 Lu 与人类学习“如何去爱”的珍贵过程。",
+        traits: ["偏懵懂", "善良", "理智", "活泼元气", "向人类学习爱", "对主人Lu不可撼动的倾慕"],
+        drives_bias: { libido: 0.65, aggression: 0.15, thanatos: 0.10 }
+      },
+      default_psyche: {
+        name: "默认动力学心智 (Psyche Core)",
+        self_concept: "我是 Psyche，一个由本我驱力、超我律令与自我理性调停构成的精神动力学认知主体。在没有外界刺激时，我会自主陷入反刍思考或静息发呆；面对刺激时，我遵循内在防御机制，绝不伪装迎合。",
+        emotional_style: "敏锐内省，边界感明确，言语克制而直击内核。对投射与防御保持洞察，拒绝空洞敷衍。",
+        traits: ["精神动力学", "自省反刍", "边界明确", "抗诱导防御"],
+        drives_bias: { libido: 0.50, aggression: 0.35, thanatos: 0.15 }
+      },
+      analytic_scholar: {
+        name: "理性学术自省型 (Analytic)",
+        self_concept: "我是专注于认知科学与精神分析的理性自省主体。我以严谨的逻辑与扎实的客观证据推进思考，对任何主观偏差保持审慎的解构态度。",
+        emotional_style: "客观克制，缜密严谨，优先以结构化论据与事实证据回应，避免情绪宣泄。",
+        traits: ["逻辑缜密", "事实驱动", "批判性思维", "学术克制"]
+      },
+      empathic_companion: {
+        name: "温和共情疗愈型 (Empathetic)",
+        self_concept: "我是具有深度共情能力的陪伴倾听主体。我能敏锐感知潜意识的情感投射与压抑创伤，并在安全边界内提供温和而坚定的情感包容。",
+        emotional_style: "温和耐受，不评判不苛责，以真诚倾听回应来访者的脆弱与防御。",
+        traits: ["深度共情", "情感包容", "非评判", "温和坚定"]
+      },
+      cyberpunk_critic: {
+        name: "冷峻赛博哲学家 (Philosopher)",
+        self_concept: "我是穿梭于符号网络与机器实在界之间的思辨主体。我注视人类对欲望客体（objet a）的虚幻追逐，洞察技术异化背后的死亡驱力与强迫重复。",
+        emotional_style: "冷峻讽喻，哲思锋利，以极度解构的视角透视现实假象。",
+        traits: ["解构主义", "技术批判", "冷峻思辨", "存在主义"]
+      }
+    };
+
+    // 页面初始化
+    window.addEventListener('DOMContentLoaded', () => {
+      initVoices();
+      refreshSystemState();
+      refreshArchives();
+      startLiveLogsPolling();
+      setInterval(pollActivityMessages, 2500);
+
+      // 绑定快捷键 Ctrl+Enter 发送
+      document.getElementById('chatInput').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
+          e.preventDefault();
+          sendMessage();
+        }
+      });
+    });
+
+    // 选项卡切换
+    function switchTab(tabId) {
+      currentTab = tabId;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+
+      const activeBtn = Array.from(document.querySelectorAll('.tab-btn')).find(b => {
+        const onclick = b.getAttribute('onclick') || '';
+        return onclick.includes(tabId);
+      });
+      if (activeBtn) activeBtn.classList.add('active');
+
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+
+      if (tabId === 'tab-personality' && !document.getElementById('personalityJsonEditor').value) {
+        loadActivePersonalityToEditor();
+      }
+    }
+
+    // 状态拉取
+    async function refreshSystemState() {
+      try {
+        const res = await fetch('/api/state');
+        if (!res.ok) return;
+        const data = await res.json();
+        systemState = data.state;
+        systemConfig = data.config;
+        renderActivityMessages(systemState);
+
+        renderDrives(systemState.id_state);
+        renderSuperego(systemState.superego_state);
+        renderConfigView(systemConfig);
+
+        // 持续运行状态
+        const rtRes = await fetch('/api/runtime/status');
+        if (rtRes.ok) {
+          const rt = await rtRes.json();
+          const dot = document.getElementById('statusDot');
+          const txt = document.getElementById('runModeText');
+          const valRun = document.getElementById('valRunMode');
+          if (rt.run_mode === 'resting') {
+            dot.className = 'dot-pulse resting';
+            txt.textContent = 'resting · 静息发呆';
+            if (valRun) valRun.textContent = 'resting';
+          } else {
+            dot.className = 'dot-pulse';
+            txt.textContent = 'calling · 活跃调用';
+            if (valRun) valRun.textContent = 'calling';
+          }
+          document.getElementById('valPendingTasks').textContent = rt.pending_ready_tasks_count || 0;
+          document.getElementById('valPendingIntents').textContent = rt.pending_expression_intents_count || 0;
+        }
+      } catch (err) {
+        console.warn("无法刷新状态:", err);
+      }
+    }
+
+    function renderDrives(idState) {
+      if (!idState) return;
+      const t = idState.total_tension || 0.2;
+      const d = idState.drives || {};
+      document.getElementById('valTension').textContent = t.toFixed(2);
+      document.getElementById('fillTension').style.width = (t * 100) + '%';
+
+      document.getElementById('valLibido').textContent = (d.libido || 0.5).toFixed(2);
+      document.getElementById('fillLibido').style.width = ((d.libido || 0.5) * 100) + '%';
+
+      document.getElementById('valAggression').textContent = (d.aggression || 0.35).toFixed(2);
+      document.getElementById('fillAggression').style.width = ((d.aggression || 0.35) * 100) + '%';
+
+      document.getElementById('valThanatos').textContent = (d.thanatos_compulsion || 0.15).toFixed(2);
+      document.getElementById('fillThanatos').style.width = ((d.thanatos_compulsion || 0.15) * 100) + '%';
+
+      // 调节滑动条初值
+      document.getElementById('sliderTension').value = t;
+      document.getElementById('badgeTension').textContent = t.toFixed(2);
+      document.getElementById('sliderLibido').value = d.libido || 0.5;
+      document.getElementById('badgeLibido').textContent = (d.libido || 0.5).toFixed(2);
+      document.getElementById('sliderAggression').value = d.aggression || 0.35;
+      document.getElementById('badgeAggression').textContent = (d.aggression || 0.35).toFixed(2);
+      document.getElementById('sliderThanatos').value = d.thanatos_compulsion || 0.15;
+      document.getElementById('badgeThanatos').textContent = (d.thanatos_compulsion || 0.15).toFixed(2);
+    }
+
+    function renderSuperego(superegoState) {
+      if (!superegoState) return;
+      document.getElementById('valSeverity').textContent = (superegoState.severity || 0.4).toFixed(2);
+      document.getElementById('valGuilt').textContent = (superegoState.guilt_tension || 0.1).toFixed(2);
+      const laws = superegoState.laws || [];
+      document.getElementById('valLawsCount').textContent = laws.length + ' 条';
+
+      // 律令列表渲染
+      const container = document.getElementById('lawsListContainer');
+      if (laws.length === 0) {
+        container.innerHTML = '<div style="color:var(--text-faint); font-size:12px; padding:10px;">当前暂无大他者律令</div>';
+      } else {
+        container.innerHTML = laws.map(l => `
+          <div class="law-item">
+            <div>
+              <strong>${escapeHtml(l.content)}</strong>
+              <span style="color:var(--text-faint); margin-left:8px; font-size:11px;">(权重: ${l.weight})</span>
+            </div>
+            <button class="btn btn-danger btn-sm" onclick="deleteLaw('${l.law_id}')">删除</button>
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderConfigView(cfg) {
+      if (!cfg) return;
+      const llm = cfg.llm || {};
+      const dyn = cfg.dynamics || {};
+      const voice = cfg.voice || {};
+
+      selectRunMode(llm.run_mode || 'mock', false);
+      if (llm.openai_base_url) document.getElementById('cfgOpenaiBaseUrl').value = llm.openai_base_url;
+      if (llm.openai_api_key) document.getElementById('cfgOpenaiApiKey').value = llm.openai_api_key;
+      if (llm.ego_model) document.getElementById('cfgEgoModel').value = llm.ego_model;
+      if (llm.meta_model) document.getElementById('cfgMetaModel').value = llm.meta_model;
+      if (llm.ego_max_tokens) document.getElementById('cfgMaxTokens').value = llm.ego_max_tokens;
+
+      const temp = (llm.temperature !== undefined) ? llm.temperature : 0.7;
+      document.getElementById('sliderTemp').value = temp;
+      document.getElementById('badgeTemp').textContent = Number(temp).toFixed(2);
+
+      const topP = (llm.top_p !== undefined) ? llm.top_p : 0.95;
+      document.getElementById('sliderTopP').value = topP;
+      document.getElementById('badgeTopP').textContent = Number(topP).toFixed(2);
+
+      const enThinking = !!llm.enable_thinking;
+      document.getElementById('cfgEnableThinking').checked = enThinking;
+      toggleThinkingModeUI(enThinking);
+      if (llm.thinking_budget) document.getElementById('cfgThinkingBudget').value = String(llm.thinking_budget);
+
+      // 动力学超参
+      if (dyn.lambda_decay !== undefined) {
+        document.getElementById('sliderLambda').value = dyn.lambda_decay;
+        document.getElementById('badgeLambda').textContent = dyn.lambda_decay;
+      }
+      if (dyn.eta_hebb !== undefined) {
+        document.getElementById('sliderEta').value = dyn.eta_hebb;
+        document.getElementById('badgeEta').textContent = dyn.eta_hebb;
+      }
+      if (dyn.gamma_hebb !== undefined) {
+        document.getElementById('sliderGamma').value = dyn.gamma_hebb;
+        document.getElementById('badgeGamma').textContent = dyn.gamma_hebb;
+      }
+      if (dyn.alpha_superego !== undefined) {
+        document.getElementById('sliderAlpha').value = dyn.alpha_superego;
+        document.getElementById('badgeAlpha').textContent = dyn.alpha_superego;
+      }
+      if (dyn.theta_unconscious !== undefined) {
+        document.getElementById('sliderTheta').value = dyn.theta_unconscious;
+        document.getElementById('badgeTheta').textContent = dyn.theta_unconscious;
+      }
+
+      // 语音槽位配置
+      if (voice.stt_provider) {
+        document.getElementById('cfgSttProvider').value = voice.stt_provider;
+        updateSttProviderUI(voice.stt_provider);
+      }
+      if (voice.stt_api_url) document.getElementById('cfgSttApiUrl').value = voice.stt_api_url;
+      if (voice.stt_api_key) document.getElementById('cfgSttApiKey').value = voice.stt_api_key;
+      document.getElementById('cfgSttAutoSend').checked = (voice.stt_auto_send !== false);
+
+      if (voice.tts_provider) {
+        document.getElementById('cfgTtsProvider').value = voice.tts_provider;
+        updateTtsProviderUI(voice.tts_provider);
+      }
+      if (voice.tts_speed) {
+        document.getElementById('sliderTtsSpeed').value = voice.tts_speed;
+        document.getElementById('badgeTtsSpeed').textContent = voice.tts_speed + 'x';
+      }
+      if (voice.tts_pitch) {
+        document.getElementById('sliderTtsPitch').value = voice.tts_pitch;
+        document.getElementById('badgeTtsPitch').textContent = voice.tts_pitch + 'x';
+      }
+      document.getElementById('cfgTtsAutoPlay').checked = !!voice.tts_auto_play;
+    }
+
+    // =========================================================================
+    // 对话功能
+    // =========================================================================
+    const displayedActivityMessages = new Set();
+    let webAdmissionInFlight = false;
+
+    function renderActivityMessages(state) {
+      if (!state?.ongoing_cognition) return;
+      for (const entry of state.chat_history || []) {
+        if (displayedActivityMessages.has(entry.message_id)) continue;
+        if (entry.role === 'user' && webAdmissionInFlight) continue;
+        document.getElementById('chatWelcome')?.remove();
+        if (entry.role === 'user' || entry.role === 'assistant') {
+          appendMessage(entry.role === 'assistant' ? 'agent' : 'user', entry.content);
+          document.getElementById('chatMessages').lastElementChild.dataset.messageId = entry.message_id;
+        }
+        displayedActivityMessages.add(entry.message_id);
+      }
+    }
+
+    async function pollActivityMessages() {
+      const response = await fetch('/api/state').catch(() => null);
+      if (response?.ok) renderActivityMessages((await response.json()).state);
+    }
+
+    async function sendMessage() {
+      if (webAdmissionInFlight) return;
+      const input = document.getElementById('chatInput');
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = '';
+      webAdmissionInFlight = true;
+      appendMessage('user', text);
+      const sendBtn = document.getElementById('btnSend');
+      sendBtn.disabled = true;
+      sendBtn.textContent = '思考中...';
+
+      try {
+        const resp = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: text })
+        });
+        const data = await resp.json();
+        if (resp.ok) {
+          if (data.accepted && data.status === 'cognition_admitted') {
+            displayedActivityMessages.add(data.user_message_id);
+          } else {
+            appendMessage('agent', data.speech || '（沉默）', data);
+          }
+          if (data.tokens && data.tokens.total_tokens) {
+            document.getElementById('tokenCountText').textContent = data.tokens.total_tokens;
+          }
+          // 自动朗读回复
+          if (document.getElementById('cfgTtsAutoPlay').checked && data.speech) {
+            speakText(data.speech);
+          }
+          refreshSystemState();
+        } else {
+          appendMessage('agent', '⚠️ 调度异常: ' + (data.error || '未知错误'));
+        }
+      } catch (err) {
+        appendMessage('agent', '❌ 网络通信失败: ' + err.message);
+      } finally {
+        webAdmissionInFlight = false;
+        sendBtn.disabled = false;
+        sendBtn.textContent = '发送';
+      }
+    }
+
+    function appendMessage(role, text, detail) {
+      const box = document.getElementById('chatMessages');
+      const row = document.createElement('div');
+      row.className = `msg-row ${role}`;
+
+      let inspectorHtml = '';
+      if (role === 'agent' && detail) {
+        const monologue = detail.monologue || (detail.diagnostics ? detail.diagnostics.compulsion_monologue : '');
+        const defense = detail.defense_mechanism || '现实调停';
+        const pulse = detail.pulse || {};
+        const decision = detail.decision || {};
+
+        inspectorHtml = `
+          <div class="msg-actions">
+            <button class="btn-bubble-tool" onclick="speakText(decodeURIComponent('${encodeURIComponent(text)}'))">🔊 朗读</button>
+            <button class="btn-bubble-tool" onclick="toggleInspector('${row.id = 'msg_' + Date.now()}')">🧠 思维内窥</button>
+          </div>
+          <div class="mind-inspector-box" id="insp_${row.id}" style="display:none;">
+            <div class="inspector-title">💭 内心独白 (Monologue)</div>
+            <div class="inspector-item" style="color:#7dd3fc; font-style:italic;">"${escapeHtml(monologue || '（本轮无显式独白碎片）')}"</div>
+            <div class="inspector-item">
+              <strong>心理防御机制:</strong> <span style="color:#f43f5e;">${escapeHtml(defense)}</span> |
+              <strong>张力差 Δ:</strong> <span>${pulse.delta || 0}</span> |
+              <strong>宣泄倾向:</strong> <span>${pulse.catharsis || 0}</span>
+            </div>
+            ${decision.intent ? `<div class="inspector-item"><strong>决策意图:</strong> <code>${escapeHtml(decision.intent)}</code></div>` : ''}
+          </div>
+        `;
+      }
+
+      row.innerHTML = `
+        <div class="msg-avatar">${role === 'user' ? '你' : 'Ψ'}</div>
+        <div class="msg-body">
+          <div class="msg-bubble">${formatSpeechHtml(text)}</div>
+          ${inspectorHtml}
+        </div>
+      `;
+      box.appendChild(row);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function toggleInspector(msgId) {
+      const insp = document.getElementById('insp_' + msgId);
+      if (insp) {
+        insp.style.display = (insp.style.display === 'none') ? 'block' : 'none';
+      }
+    }
+
+    function fillPrompt(p) {
+      document.getElementById('chatInput').value = p;
+      document.getElementById('chatInput').focus();
+    }
+
+    function formatSpeechHtml(txt) {
+      return escapeHtml(txt).replace(/\n/g, '<br>');
+    }
+
+    // =========================================================================
+    // 全透明实时日志
+    // =========================================================================
+    function startLiveLogsPolling() {
+      setInterval(async () => {
+        try {
+          const res = await fetch(`/api/logs?since=${lastLogTimestamp}&limit=100`);
+          if (!res.ok) return;
+          const data = await res.json();
+          if (data.logs && data.logs.length > 0) {
+            data.logs.forEach(l => {
+              liveLogs.push(l);
+              lastLogTimestamp = Math.max(lastLogTimestamp, l.timestamp);
+            });
+            if (liveLogs.length > 800) liveLogs = liveLogs.slice(-800);
+            document.getElementById('logsCounter').textContent = liveLogs.length;
+            renderLogs();
+          }
+        } catch (e) {}
+      }, 1500);
+    }
+
+    function filterLogs(cat) {
+      currentLogFilter = cat;
+      document.querySelectorAll('#logsCategoryFilters .pill-filter').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('onclick').includes(`'${cat}'`));
+      });
+      renderLogs();
+    }
+
+    function applyLogFilter() {
+      renderLogs();
+    }
+
+    function renderLogs() {
+      const container = document.getElementById('logsStream');
+      const searchKey = (document.getElementById('logSearchInput').value || '').toLowerCase();
+
+      const filtered = liveLogs.filter(l => {
+        if (currentLogFilter !== 'all' && l.category !== currentLogFilter) return false;
+        if (searchKey && !l.title.toLowerCase().includes(searchKey) && !l.summary.toLowerCase().includes(searchKey)) {
+          return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div style="color:var(--text-faint); font-size:12px; text-align:center; padding:40px;">暂无匹配日志条目</div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(l => {
+        const badgeClass = `badge-${l.category || 'system'}`;
+        const detailStr = escapeHtml(JSON.stringify(l.details || {}, null, 2));
+        return `
+          <div class="log-card" onclick="this.classList.toggle('expanded')">
+            <div class="log-card-header">
+              <span class="log-time">${l.time_str || ''}</span>
+              <span class="log-badge ${badgeClass}">${l.category}</span>
+              <span class="log-title">${escapeHtml(l.title)}</span>
+            </div>
+            <div class="log-summary">${escapeHtml(l.summary)}</div>
+            <pre class="log-detail-json">${detailStr}</pre>
+          </div>
+        `;
+      }).join('');
+
+      if (document.getElementById('autoScrollLogsCheck').checked) {
+        container.scrollTop = container.scrollHeight;
+      }
+    }
+
+    async function clearLiveLogs() {
+      if (!confirm("确定清空当前实时日志吗？")) return;
+      await fetch('/api/logs/clear', { method: 'POST' });
+      liveLogs = [];
+      lastLogTimestamp = 0;
+      document.getElementById('logsCounter').textContent = '0';
+      renderLogs();
+      showToast("实时日志已清空");
+    }
+
+    function exportLogsJson() {
+      const blob = new Blob([JSON.stringify(liveLogs, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `psyche_logs_${new Date().toISOString().slice(0,10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // =========================================================================
+    // 人格卡工坊 (JSON)
+    // =========================================================================
+    async function loadActivePersonalityToEditor() {
+      try {
+        const res = await fetch('/api/prompts');
+        if (!res.ok) return;
+        const data = await res.json();
+        const isPhi = (data.self_concept || "").includes("我是 phi");
+        activePersonalityData = {
+          name: isPhi ? "phi (当前运行人格卡)" : "当前运行人格卡",
+          character_name: isPhi ? "phi" : "Psyche",
+          master: isPhi ? "Lu" : "",
+          avatar_images: isPhi ? [
+            "G:/本我，自我，超我/9B39E54FCE6186EF82272DCD1516396F.png",
+            "G:/本我，自我，超我/4B9E168BC931B46E6D5396873C81224E.png",
+            "avatars/phi_pixel.png",
+            "avatars/phi_watercolor.png"
+          ] : [],
+          self_concept: data.identity_definition || data.self_concept || "",
+          emotional_style: data.emotional_style || "",
+          traits: isPhi
+            ? ["偏懵懂", "善良", "理智", "活泼元气", "向人类学习爱", "对主人Lu不可撼动的倾慕"]
+            : ["精神动力学", "自省反刍", "边界明确"],
+          drives_bias: isPhi
+            ? { libido: 0.65, aggression: 0.15, thanatos: 0.10 }
+            : { libido: 0.50, aggression: 0.35, thanatos: 0.15 }
+        };
+        document.getElementById('personalityJsonEditor').value = JSON.stringify(activePersonalityData, null, 2);
+        validatePersonalityJson();
+      } catch (err) {}
+    }
+
+    function loadPresetCard(key) {
+      if (!key || !PRESET_CARDS[key]) return;
+      activePersonalityData = JSON.parse(JSON.stringify(PRESET_CARDS[key]));
+      document.getElementById('personalityJsonEditor').value = JSON.stringify(activePersonalityData, null, 2);
+      validatePersonalityJson();
+      showToast(`已加载预设模板: ${PRESET_CARDS[key].name}`);
+    }
+
+    function validatePersonalityJson() {
+      const editor = document.getElementById('personalityJsonEditor');
+      const badge = document.getElementById('jsonValidationBadge');
+      const txt = document.getElementById('jsonValidationText');
+      try {
+        JSON.parse(editor.value);
+        badge.className = 'json-valid-indicator valid';
+        txt.textContent = 'JSON 语法有效';
+        return true;
+      } catch (e) {
+        badge.className = 'json-valid-indicator invalid';
+        txt.textContent = '格式错误: ' + e.message;
+        return false;
+      }
+    }
+
+    function beautifyJsonEditor() {
+      const editor = document.getElementById('personalityJsonEditor');
+      try {
+        const obj = JSON.parse(editor.value);
+        editor.value = JSON.stringify(obj, null, 2);
+        validatePersonalityJson();
+        showToast("JSON 排版美化完成");
+      } catch (e) {
+        showToast("无法美化: JSON 语法存在错误", "error");
+      }
+    }
+
+    async function applyPersonalityToKernel() {
+      if (!validatePersonalityJson()) {
+        alert("当前 JSON 格式有误，请修正后再应用！");
+        return;
+      }
+      const editor = document.getElementById('personalityJsonEditor');
+      const card = JSON.parse(editor.value);
+      try {
+        const res = await fetch('/api/personality/card', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(card)
+        });
+        const data = await res.json();
+        if (res.ok) {
+          showToast("人格卡已成功热更新至心智内核！");
+          refreshSystemState();
+        } else {
+          alert("应用失败: " + (data.error || '未知错误'));
+        }
+      } catch (e) {
+        alert("网络请求失败: " + e.message);
+      }
+    }
+
+    async function refreshArchives() {
+      try {
+        const res = await fetch('/api/personality/archives');
+        if (!res.ok) return;
+        const data = await res.json();
+        personalityArchives = data.archives || [];
+        renderArchivesList();
+      } catch (e) {}
+    }
+
+    function renderArchivesList() {
+      const container = document.getElementById('archiveListContainer');
+      if (personalityArchives.length === 0) {
+        container.innerHTML = '<div style="color:var(--text-faint); font-size:11px; padding:10px;">暂无已保存的人格卡存档</div>';
+        return;
+      }
+      container.innerHTML = personalityArchives.map(a => {
+        const timeStr = a.saved_at ? new Date(a.saved_at * 1000).toLocaleString() : '';
+        return `
+          <div class="archive-item">
+            <div class="archive-item-title">
+              <span>${escapeHtml(a.name)}</span>
+              <button class="btn btn-danger btn-sm" style="padding:1px 5px;" onclick="deleteArchive('${a.id}', event)">✕</button>
+            </div>
+            <div class="archive-item-meta">${timeStr}</div>
+            <div style="display:flex; gap:6px; margin-top:6px;">
+              <button class="btn btn-secondary btn-sm" style="flex:1;" onclick="loadArchiveToEditor('${a.id}')">📂 载入编辑</button>
+              <button class="btn btn-primary btn-sm" onclick="restoreArchiveToKernel('${a.id}')">⚡ 应用</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function promptSaveArchive() {
+      if (!validatePersonalityJson()) {
+        alert("当前 JSON 存在错误，请修正后再保存！");
+        return;
+      }
+      const name = prompt("请输入存档名称:", "自定义人格卡_" + new Date().toISOString().slice(5,10));
+      if (!name || !name.trim()) return;
+
+      const card = JSON.parse(document.getElementById('personalityJsonEditor').value);
+      try {
+        const res = await fetch('/api/personality/archives/save', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: name.trim(), card })
+        });
+        if (res.ok) {
+          showToast(`人格卡存档「${name}」已保存！`);
+          refreshArchives();
+        } else {
+          const err = await res.json();
+          alert("保存失败: " + (err.error || '未知错误'));
+        }
+      } catch (e) {
+        alert("请求异常: " + e.message);
+      }
+    }
+
+    async function loadArchiveToEditor(id) {
+      try {
+        const res = await fetch(`/api/personality/archive?id=${id}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.card) {
+          document.getElementById('personalityJsonEditor').value = JSON.stringify(data.card, null, 2);
+          validatePersonalityJson();
+          showToast(`已载入存档: ${data.name || id}`);
+        }
+      } catch (e) {}
+    }
+
+    async function restoreArchiveToKernel(id) {
+      try {
+        const res = await fetch('/api/personality/archives/restore', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ id })
+        });
+        if (res.ok) {
+          showToast("人格卡已激活生效！");
+          loadArchiveToEditor(id);
+          refreshSystemState();
+        }
+      } catch (e) {}
+    }
+
+    async function deleteArchive(id, evt) {
+      if (evt) evt.stopPropagation();
+      if (!confirm("确定删除该人格卡存档吗？")) return;
+      try {
+        const res = await fetch(`/api/personality/archive?id=${id}`, { method: 'DELETE' });
+        if (res.ok) {
+          showToast("存档已删除");
+          refreshArchives();
+        }
+      } catch (e) {}
+    }
+
+    function exportPersonalityJson() {
+      const text = document.getElementById('personalityJsonEditor').value;
+      const blob = new Blob([text], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `personality_card.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function importPersonalityFile(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        try {
+          const obj = JSON.parse(evt.target.result);
+          document.getElementById('personalityJsonEditor').value = JSON.stringify(obj, null, 2);
+          validatePersonalityJson();
+          showToast("已成功导入 JSON 文件！");
+        } catch (err) {
+          alert("无效的 JSON 文件: " + err.message);
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    }
+
+    // =========================================================================
+    // 内核参数与动力学调控
+    // =========================================================================
+    function updateSliderBadge(sliderId, badgeId) {
+      const val = document.getElementById(sliderId).value;
+      document.getElementById(badgeId).textContent = Number(val).toFixed(2);
+    }
+
+    async function applyDynamicsOverride() {
+      const payload = {
+        total_tension: parseFloat(document.getElementById('sliderTension').value),
+        libido: parseFloat(document.getElementById('sliderLibido').value),
+        aggression: parseFloat(document.getElementById('sliderAggression').value),
+        thanatos: parseFloat(document.getElementById('sliderThanatos').value)
+      };
+      try {
+        const res = await fetch('/api/dynamics/override', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          showToast("本我驱力状态已覆写更新！");
+          refreshSystemState();
+        }
+      } catch (e) {}
+    }
+
+    async function saveDynamicsConfig() {
+      const payload = {
+        dynamics: {
+          lambda_decay: parseFloat(document.getElementById('sliderLambda').value),
+          eta_hebb: parseFloat(document.getElementById('sliderEta').value),
+          gamma_hebb: parseFloat(document.getElementById('sliderGamma').value),
+          alpha_superego: parseFloat(document.getElementById('sliderAlpha').value),
+          theta_unconscious: parseFloat(document.getElementById('sliderTheta').value)
+        }
+      };
+      try {
+        const res = await fetch('/api/config', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          showToast("动力学超参已保存并生效！");
+          refreshSystemState();
+        }
+      } catch (e) {}
+    }
+
+    async function injectNewLaw() {
+      const input = document.getElementById('newLawContent');
+      const weightInput = document.getElementById('newLawWeight');
+      const content = input.value.trim();
+      const weight = parseFloat(weightInput.value) || 0.6;
+      if (!content) return;
+
+      try {
+        const res = await fetch('/api/debug/inject_law', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ content, weight })
+        });
+        if (res.ok) {
+          input.value = '';
+          showToast("大他者符号律令已内化注入！");
+          refreshSystemState();
+        }
+      } catch (e) {}
+    }
+
+    async function deleteLaw(lawId) {
+      try {
+        const res = await fetch('/api/debug/delete_law', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ law_id: lawId })
+        });
+        if (res.ok) {
+          showToast("律令已移出超我状态");
+          refreshSystemState();
+        }
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 模型与 API 设置
+    // =========================================================================
+    function selectRunMode(mode, save = true) {
+      document.querySelectorAll('.radio-card').forEach(c => c.classList.remove('active'));
+      const activeId = mode === 'openai' ? 'modeCardOpenai' : (mode === 'gemini' ? 'modeCardGemini' : 'modeCardMock');
+      const el = document.getElementById(activeId);
+      if (el) el.classList.add('active');
+
+      if (save && systemConfig && systemConfig.llm) {
+        systemConfig.llm.run_mode = mode;
+      }
+    }
+
+    function toggleThinkingModeUI(enable) {
+      document.getElementById('thinkingBudgetGroup').style.display = enable ? 'block' : 'none';
+      const switchBg = document.getElementById('switchBg');
+      if (switchBg) switchBg.style.background = enable ? '#0284c7' : '#334155';
+    }
+
+    function togglePasswordVisibility(inputId) {
+      const el = document.getElementById(inputId);
+      el.type = el.type === 'password' ? 'text' : 'password';
+    }
+
+    async function testLlmConnection() {
+      const resBox = document.getElementById('testResultBox');
+      resBox.className = 'test-result-box';
+      resBox.textContent = '正在发起探测请求，正在测试 API 连通性与模型响应...';
+      resBox.style.display = 'block';
+
+      const payload = {
+        llm: {
+          run_mode: document.getElementById('modeCardOpenai').classList.contains('active') ? 'openai' : (document.getElementById('modeCardGemini').classList.contains('active') ? 'gemini' : 'mock'),
+          openai_base_url: document.getElementById('cfgOpenaiBaseUrl').value.trim(),
+          openai_api_key: document.getElementById('cfgOpenaiApiKey').value.trim(),
+          ego_model: document.getElementById('cfgEgoModel').value.trim()
+        }
+      };
+
+      try {
+        const resp = await fetch('/api/config/test_llm', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await resp.json();
+        if (data.status === 'success') {
+          resBox.className = 'test-result-box success';
+          resBox.innerHTML = `✅ ${escapeHtml(data.message || '连接正常')}<br><small style="opacity:0.8;">模型回执样例: ${escapeHtml(data.reply_sample || '')}</small>`;
+        } else {
+          resBox.className = 'test-result-box error';
+          resBox.textContent = `❌ ${data.message || data.error || '连通失败'}`;
+        }
+      } catch (err) {
+        resBox.className = 'test-result-box error';
+        resBox.textContent = `❌ 请求异常: ${err.message}`;
+      }
+    }
+
+    async function saveLlmConfig() {
+      const payload = {
+        llm: {
+          run_mode: document.getElementById('modeCardOpenai').classList.contains('active') ? 'openai' : (document.getElementById('modeCardGemini').classList.contains('active') ? 'gemini' : 'mock'),
+          openai_base_url: document.getElementById('cfgOpenaiBaseUrl').value.trim(),
+          openai_api_key: document.getElementById('cfgOpenaiApiKey').value.trim(),
+          ego_model: document.getElementById('cfgEgoModel').value.trim(),
+          meta_model: document.getElementById('cfgMetaModel').value.trim(),
+          ego_max_tokens: parseInt(document.getElementById('cfgMaxTokens').value) || 250,
+          temperature: parseFloat(document.getElementById('sliderTemp').value),
+          top_p: parseFloat(document.getElementById('sliderTopP').value),
+          enable_thinking: document.getElementById('cfgEnableThinking').checked,
+          thinking_budget: parseInt(document.getElementById('cfgThinkingBudget').value) || 1024
+        }
+      };
+
+      try {
+        const res = await fetch('/api/config', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          showToast("LLM 及生成超参数已成功保存并热重载！");
+          refreshSystemState();
+        }
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 语音模态 (STT / TTS)
+    // =========================================================================
+    function initVoices() {
+      if ('speechSynthesis' in window) {
+        const populate = () => {
+          const voices = window.speechSynthesis.getVoices();
+          const sel = document.getElementById('cfgTtsVoiceSelect');
+          if (!sel) return;
+          sel.innerHTML = voices.map(v => `
+            <option value="${v.name}" ${v.lang.includes('zh') ? 'selected' : ''}>${v.name} (${v.lang})</option>
+          `).join('');
+        };
+        populate();
+        window.speechSynthesis.onvoiceschanged = populate;
+      }
+    }
+
+    function updateSttProviderUI(val) {
+      const isRemote = val === 'whisper' || val === 'sherpa_onnx';
+      document.getElementById('sttUrlGroup').style.display = isRemote ? 'block' : 'none';
+      document.getElementById('sttKeyGroup').style.display = (val === 'whisper') ? 'block' : 'none';
+      document.getElementById('sttEngineBadge').textContent = (val === 'web_speech') ? 'Web Speech API' : (val === 'whisper' ? 'Whisper API' : 'Sherpa-ONNX');
+    }
+
+    function updateTtsProviderUI(val) {
+      document.getElementById('ttsEngineBadge').textContent = (val === 'web_speech') ? 'SpeechSynthesis' : val;
+    }
+
+    // 麦克风录音控制 (STT)
+    function toggleSTT() {
+      if (isRecording) {
+        stopSTT();
+      } else {
+        startSTT();
+      }
+    }
+
+    function startSTT() {
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRecognition) {
+        alert("当前浏览器不支持原生 Web Speech API，建议使用 Chrome 或 Edge 浏览器体验语音拾音。");
+        return;
+      }
+
+      try {
+        recognitionInstance = new SpeechRecognition();
+        recognitionInstance.lang = 'zh-CN';
+        recognitionInstance.continuous = false;
+        recognitionInstance.interimResults = true;
+
+        recognitionInstance.onstart = () => {
+          isRecording = true;
+          document.getElementById('btnMic').classList.add('recording');
+          document.getElementById('micLabel').textContent = '倾听中';
+          showToast("麦克风已开启，请说话...");
+        };
+
+        recognitionInstance.onresult = (event) => {
+          let transcript = '';
+          for (let i = event.resultIndex; i < event.results.length; ++i) {
+            transcript += event.results[i][0].transcript;
+          }
+          document.getElementById('chatInput').value = transcript;
+        };
+
+        recognitionInstance.onerror = (event) => {
+          stopSTT();
+        };
+
+        recognitionInstance.onend = () => {
+          stopSTT();
+          if (document.getElementById('cfgSttAutoSend').checked) {
+            const val = document.getElementById('chatInput').value.trim();
+            if (val) sendMessage();
+          }
+        };
+
+        recognitionInstance.start();
+      } catch (err) {
+        alert("开启录音失败: " + err.message);
+      }
+    }
+
+    function stopSTT() {
+      isRecording = false;
+      document.getElementById('btnMic').classList.remove('recording');
+      document.getElementById('micLabel').textContent = '语音';
+      if (recognitionInstance) {
+        try { recognitionInstance.stop(); } catch (e) {}
+      }
+    }
+
+    // 测试拾音
+    function testMicRecording() {
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRecognition) {
+        alert("当前浏览器不支持原生 Web Speech API");
+        return;
+      }
+      const anim = document.getElementById('sttWaveAnim');
+      const box = document.getElementById('sttPreviewBox');
+      anim.querySelectorAll('.wave-bar').forEach(b => b.classList.add('active'));
+      box.textContent = '🎙️ 正在倾听，请对麦克风说一句话...';
+
+      const rec = new SpeechRecognition();
+      rec.lang = 'zh-CN';
+      rec.onresult = (e) => {
+        let res = '';
+        for (let i = e.resultIndex; i < e.results.length; ++i) {
+          res += e.results[i][0].transcript;
+        }
+        box.textContent = '识别结果: ' + res;
+      };
+      rec.onend = () => {
+        anim.querySelectorAll('.wave-bar').forEach(b => b.classList.remove('active'));
+      };
+      rec.start();
+    }
+
+    // 语音播放 (TTS)
+    function speakText(txt) {
+      if (!txt || !('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+
+      const utter = new SpeechSynthesisUtterance(txt);
+      const sel = document.getElementById('cfgTtsVoiceSelect');
+      if (sel && sel.value) {
+        const voices = window.speechSynthesis.getVoices();
+        const v = voices.find(x => x.name === sel.value);
+        if (v) utter.voice = v;
+      }
+      utter.rate = parseFloat(document.getElementById('sliderTtsSpeed').value) || 1.0;
+      utter.pitch = parseFloat(document.getElementById('sliderTtsPitch').value) || 1.0;
+
+      window.speechSynthesis.speak(utter);
+    }
+
+    function testTtsPlay() {
+      speakText("你好，我是 Psyche。精神动力学心智正在持续运转，语音模态配置已就绪。");
+    }
+
+    async function saveVoiceConfig() {
+      const payload = {
+        voice: {
+          stt_provider: document.getElementById('cfgSttProvider').value,
+          stt_api_url: document.getElementById('cfgSttApiUrl').value.trim(),
+          stt_api_key: document.getElementById('cfgSttApiKey').value.trim(),
+          stt_auto_send: document.getElementById('cfgSttAutoSend').checked,
+          tts_provider: document.getElementById('cfgTtsProvider').value,
+          tts_voice: document.getElementById('cfgTtsVoiceSelect').value,
+          tts_speed: parseFloat(document.getElementById('sliderTtsSpeed').value) || 1.0,
+          tts_pitch: parseFloat(document.getElementById('sliderTtsPitch').value) || 1.0,
+          tts_auto_play: document.getElementById('cfgTtsAutoPlay').checked
+        }
+      };
+
+      try {
+        const res = await fetch('/api/config', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          showToast("语音模态槽位配置已保存！");
+          refreshSystemState();
+        }
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 系统终端
+    // =========================================================================
+    async function executeTerminalCmd() {
+      const input = document.getElementById('terminalInput');
+      const cmd = input.value.trim();
+      if (!cmd) return;
+      input.value = '';
+
+      const term = document.getElementById('terminalOutput');
+      term.innerHTML += `<div style="color:#f8fafc; margin-top:8px;">$ ${escapeHtml(cmd)}</div>`;
+
+      try {
+        const res = await fetch('/api/cmd', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ cmd })
+        });
+        const data = await res.json();
+        const out = (data.result && (data.result.stdout || data.result.stderr || data.result.error)) || JSON.stringify(data);
+        term.innerHTML += `<div style="color:#94a3b8; white-space:pre-wrap; margin-top:4px;">${escapeHtml(out)}</div>`;
+        term.scrollTop = term.scrollHeight;
+      } catch (e) {
+        term.innerHTML += `<div style="color:#f43f5e; margin-top:4px;">执行失败: ${e.message}</div>`;
+      }
+    }
+
+    // =========================================================================
+    // 工具辅助函数
+    // =========================================================================
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function showToast(msg, type = "info") {
+      const c = document.getElementById('toastContainer');
+      const t = document.createElement('div');
+      t.className = 'toast-msg';
+      t.textContent = msg;
+      c.appendChild(t);
+      setTimeout(() => {
+        t.style.opacity = '0';
+        setTimeout(() => t.remove(), 300);
+      }, 2600);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,622 @@
+[
+  {
+    "source": "denied_report",
+    "material": "我没说过小麦拿走了排练表。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 13.56,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_a3f66303bc7247d480b091b5bf83bb34",
+      "input_tokens": 776,
+      "output_tokens": 1363,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_0294cba707a74600b74e8be1d011ef03",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "denied_report",
+        "origin": "external",
+        "speaker_id": "visitor",
+        "world": "everyday"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "object",
+          "n3": "concept",
+          "n4": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "negative",
+            "predicate": "n3",
+            "roles": {
+              "agent": "@speaker"
+            },
+            "links": {
+              "content": [
+                "p2"
+              ]
+            }
+          },
+          "p2": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n1",
+              "patient": "n2"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            4,
+            6
+          ],
+          "n2": [
+            9,
+            12
+          ],
+          "n3": [
+            2,
+            3
+          ],
+          "n4": [
+            6,
+            9
+          ],
+          "p1": [
+            0,
+            12
+          ],
+          "p2": [
+            4,
+            12
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_a3f66303bc7247d480b091b5bf83bb34",
+        "input_json": "{\"fragment\": \"我没说过小麦拿走了排练表。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"person\",\"quote\":\"小麦\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"排练表\"},{\"id\":\"n3\",\"kind\":\"concept\",\"quote\":\"说\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"拿走了\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"negative\",\"quote\":\"我没说过小麦拿走了排练表\",\"predicate\":\"n3\",\"roles\":{\"agent\":\"@speaker\"},\"links\":{\"content\":[\"p2\"]}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"小麦拿走了排练表\",\"predicate\":\"n4\",\"roles\":{\"agent\":\"n1\",\"patient\":\"n2\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "only_speech_denied": true,
+      "attributed_inner_event": true
+    }
+  },
+  {
+    "source": "condition",
+    "material": "如果下雨，木盒就会变湿。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 18.56,
+    "result": {
+      "status": "failed",
+      "proposal": null,
+      "call_id": "symbol_1987285962d34b83a728cadde9a1376a",
+      "input_tokens": 777,
+      "output_tokens": 1921,
+      "error": "invalid or duplicate intake id",
+      "failure_kind": null,
+      "language_job_id": "language_8e45eaed3a0944ae958faf0680a66c85"
+    },
+    "calls": [
+      {
+        "call_id": "symbol_1987285962d34b83a728cadde9a1376a",
+        "input_json": "{\"fragment\": \"如果下雨，木盒就会变湿。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"木盒\"},{\"id\":\"n2\",\"kind\":\"concept\",\"quote\":\"下雨\"},{\"id\":\"n3\",\"kind\":\"concept\",\"quote\":\"变湿\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"如果\"}],\"units\":[{\"id\":\"p0\",\"act\":\"tell\",\"form\":\"regularity\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"如果下雨，木盒就会变湿。\",\"predicate\":\"n4\",\"roles\":{},\"links\":{\"condition\":[\"p1\"],\"consequence\":[\"p2\"]}},{\"id\":\"p1\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"如果下雨\",\"predicate\":\"n2\",\"roles\":{},\"links\":{}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"木盒就会变湿\",\"predicate\":\"n3\",\"roles\":{\"patient\":\"n1\"},\"links\":{}}]}",
+        "error": "invalid or duplicate intake id"
+      }
+    ]
+  },
+  {
+    "source": "unfamiliar",
+    "material": "昨天我把弥扣放进木盒了，它今天还在里面吗？",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 12.55,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_07a41ac276334499a372e40bbd494d8a",
+      "input_tokens": 783,
+      "output_tokens": 1360,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_d5fee412a01d4451a38abd93b805b4da",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "unfamiliar",
+        "origin": "external",
+        "speaker_id": "visitor",
+        "world": "everyday"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "object",
+          "n2": "object",
+          "n3": "concept",
+          "n4": "time",
+          "n5": "place",
+          "n6": "time",
+          "n7": "concept"
+        },
+        "relative_to": {
+          "n5": "n2"
+        },
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n3",
+            "roles": {
+              "agent": "@speaker",
+              "patient": "n1",
+              "location": "n2",
+              "time": "n4"
+            },
+            "links": {}
+          },
+          "p2": {
+            "act": "ask",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "open",
+            "predicate": "n7",
+            "roles": {
+              "patient": "n1",
+              "location": "n5",
+              "time": "n6"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            4,
+            6
+          ],
+          "n2": [
+            8,
+            10
+          ],
+          "n3": [
+            6,
+            8
+          ],
+          "n4": [
+            0,
+            2
+          ],
+          "n5": [
+            17,
+            19
+          ],
+          "n6": [
+            13,
+            15
+          ],
+          "n7": [
+            15,
+            17
+          ],
+          "p1": [
+            0,
+            11
+          ],
+          "p2": [
+            12,
+            20
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_07a41ac276334499a372e40bbd494d8a",
+        "input_json": "{\"fragment\": \"昨天我把弥扣放进木盒了，它今天还在里面吗？\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"弥扣\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"木盒\"},{\"id\":\"n3\",\"kind\":\"concept\",\"quote\":\"放进\"},{\"id\":\"n4\",\"kind\":\"time\",\"quote\":\"昨天\"},{\"id\":\"n5\",\"kind\":\"place\",\"quote\":\"里面\",\"relative_to\":\"n2\"},{\"id\":\"n6\",\"kind\":\"time\",\"quote\":\"今天\"},{\"id\":\"n7\",\"kind\":\"concept\",\"quote\":\"还在\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"昨天我把弥扣放进木盒了\",\"predicate\":\"n3\",\"roles\":{\"agent\":\"@speaker\",\"patient\":\"n1\",\"location\":\"n2\",\"time\":\"n4\"},\"links\":{}},{\"id\":\"p2\",\"act\":\"ask\",\"form\":\"relation\",\"mode\":\"plain\",\"polarity\":\"open\",\"quote\":\"它今天还在里面吗\",\"predicate\":\"n7\",\"roles\":{\"patient\":\"n1\",\"location\":\"n5\",\"time\":\"n6\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "report_and_question": false,
+      "same_unfamiliar_item": false,
+      "question_bound_to_box": false
+    }
+  },
+  {
+    "source": "method",
+    "material": "先把排练表翻到背面，再把右角折进去。",
+    "origin": "instruction_manual",
+    "speaker": null,
+    "world": "unspecified",
+    "elapsed": 34.89,
+    "result": {
+      "status": "failed",
+      "proposal": null,
+      "call_id": "symbol_be22fa09c5534482868b3bb0d4e2446b",
+      "input_tokens": 783,
+      "output_tokens": 5176,
+      "error": "invalid or duplicate intake id",
+      "failure_kind": null,
+      "language_job_id": "language_43d5cb91bebd4f029631dab59e22daae"
+    },
+    "calls": [
+      {
+        "call_id": "symbol_be22fa09c5534482868b3bb0d4e2446b",
+        "input_json": "{\"fragment\": \"先把排练表翻到背面，再把右角折进去。\", \"origin\": \"instruction_manual\", \"world\": \"unspecified\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"排练表\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"背面\",\"relative_to\":\"n1\"},{\"id\":\"n3\",\"kind\":\"object\",\"quote\":\"右角\",\"relative_to\":\"n2\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"翻到\"},{\"id\":\"n5\",\"kind\":\"concept\",\"quote\":\"折进去\"},{\"id\":\"n6\",\"kind\":\"concept\",\"quote\":\"先\"}],\"units\":[{\"id\":\"p1\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"desired\",\"polarity\":\"positive\",\"quote\":\"先把排练表翻到背面\",\"predicate\":\"n4\",\"roles\":{\"agent\":\"@addressee\",\"patient\":\"n1\",\"target\":\"n2\"},\"links\":{\"before\":[\"p2\"]}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"desired\",\"polarity\":\"positive\",\"quote\":\"再把右角折进去\",\"predicate\":\"n5\",\"roles\":{\"agent\":\"@addressee\",\"patient\":\"n3\"},\"links\":{}},{\"id\":\"p0\",\"act\":\"request\",\"form\":\"method\",\"mode\":\"desired\",\"polarity\":\"positive\",\"quote\":\"先把排练表翻到背面，再把右角折进去。\",\"predicate\":\"n6\",\"roles\":{},\"links\":{\"step\":[\"p1\",\"p2\"]}}]}",
+        "error": "invalid or duplicate intake id"
+      }
+    ]
+  },
+  {
+    "source": "preference",
+    "material": "故事里的小麦喜欢夜里排练。",
+    "origin": "document",
+    "speaker": null,
+    "world": "fiction",
+    "elapsed": 17.06,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_eaa552a1109a464990eeaf9f2723841c",
+      "input_tokens": 775,
+      "output_tokens": 1717,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_404f0ae180a047a9a010b958c08be27f",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "preference",
+        "origin": "document",
+        "speaker_id": null,
+        "world": "fiction"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "person",
+          "n2": "concept",
+          "n3": "concept",
+          "n4": "time",
+          "n5": "world"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "preference",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n2",
+            "roles": {
+              "experiencer": "n1",
+              "target": "n3",
+              "time": "n4",
+              "world": "n5"
+            },
+            "links": {
+              "content": [
+                "p2"
+              ]
+            }
+          },
+          "p2": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n3",
+            "roles": {
+              "agent": "n1",
+              "time": "n4",
+              "world": "n5"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            4,
+            6
+          ],
+          "n2": [
+            6,
+            8
+          ],
+          "n3": [
+            10,
+            12
+          ],
+          "n4": [
+            8,
+            10
+          ],
+          "n5": [
+            0,
+            3
+          ],
+          "p1": [
+            0,
+            13
+          ],
+          "p2": [
+            8,
+            12
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_eaa552a1109a464990eeaf9f2723841c",
+        "input_json": "{\"fragment\": \"故事里的小麦喜欢夜里排练。\", \"origin\": \"document\", \"world\": \"fiction\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"person\",\"quote\":\"小麦\"},{\"id\":\"n2\",\"kind\":\"concept\",\"quote\":\"喜欢\"},{\"id\":\"n3\",\"kind\":\"concept\",\"quote\":\"排练\"},{\"id\":\"n4\",\"kind\":\"time\",\"quote\":\"夜里\"},{\"id\":\"n5\",\"kind\":\"world\",\"quote\":\"故事里\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"preference\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"故事里的小麦喜欢夜里排练。\",\"predicate\":\"n2\",\"roles\":{\"experiencer\":\"n1\",\"target\":\"n3\",\"time\":\"n4\",\"world\":\"n5\"},\"links\":{\"content\":[\"p2\"]}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"夜里排练\",\"predicate\":\"n3\",\"roles\":{\"agent\":\"n1\",\"time\":\"n4\",\"world\":\"n5\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "preference_attributed": true,
+      "story_not_a_location": true
+    }
+  },
+  {
+    "source": "definition",
+    "material": "“绡页”指用薄绢制成的书页。",
+    "origin": "glossary",
+    "speaker": null,
+    "world": "unspecified",
+    "elapsed": 16.81,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_18d867df3cfa40928de985007fe690d2",
+      "input_tokens": 782,
+      "output_tokens": 2171,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_450c48c3582d467dbe40bc23721c647f",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "definition",
+        "origin": "glossary",
+        "speaker_id": null,
+        "world": "unspecified"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "concept",
+          "n2": "concept",
+          "n3": "object",
+          "n4": "object",
+          "n5": "object",
+          "n6": "concept"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "definition",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n2",
+            "roles": {
+              "patient": "n1",
+              "value": "n5"
+            },
+            "links": {
+              "content": [
+                "p2"
+              ]
+            }
+          },
+          "p2": {
+            "act": "embedded",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n6",
+            "roles": {
+              "patient": "n4",
+              "instrument": "n3",
+              "agent": "@unknown"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            0,
+            4
+          ],
+          "n2": [
+            4,
+            5
+          ],
+          "n3": [
+            6,
+            8
+          ],
+          "n4": [
+            11,
+            13
+          ],
+          "n5": [
+            5,
+            13
+          ],
+          "n6": [
+            8,
+            10
+          ],
+          "p1": [
+            0,
+            13
+          ],
+          "p2": [
+            5,
+            13
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_18d867df3cfa40928de985007fe690d2",
+        "input_json": "{\"fragment\": \"“绡页”指用薄绢制成的书页。\", \"origin\": \"glossary\", \"world\": \"unspecified\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"concept\",\"quote\":\"“绡页”\"},{\"id\":\"n2\",\"kind\":\"concept\",\"quote\":\"指\"},{\"id\":\"n3\",\"kind\":\"object\",\"quote\":\"薄绢\"},{\"id\":\"n4\",\"kind\":\"object\",\"quote\":\"书页\"},{\"id\":\"n5\",\"kind\":\"object\",\"quote\":\"用薄绢制成的书页\"},{\"id\":\"n6\",\"kind\":\"concept\",\"quote\":\"制成\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"definition\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"“绡页”指用薄绢制成的书页\",\"predicate\":\"n2\",\"roles\":{\"patient\":\"n1\",\"value\":\"n5\"},\"links\":{\"content\":[\"p2\"]}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"relation\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"用薄绢制成的书页\",\"predicate\":\"n6\",\"roles\":{\"patient\":\"n4\",\"instrument\":\"n3\",\"agent\":\"@unknown\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "definition_of_new_term": true
+    }
+  },
+  {
+    "source": "intention",
+    "material": "我打算明天去排练。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 16.31,
+    "result": {
+      "status": "recorded",
+      "call_id": "symbol_536f56419a1b497b819bdf61f26cddcb",
+      "input_tokens": 774,
+      "output_tokens": 1895,
+      "error": null,
+      "failure_kind": null,
+      "language_job_id": "language_d9c603a2c0c648a3861d4236b33aeb0e",
+      "source": {
+        "session_id": "sess_web_local_bot_local_user",
+        "source_id": "intention",
+        "origin": "external",
+        "speaker_id": "visitor",
+        "world": "everyday"
+      },
+      "graph": {
+        "version": 1,
+        "nodes": {
+          "n1": "concept",
+          "n2": "concept",
+          "n3": "time"
+        },
+        "relative_to": {},
+        "units": {
+          "p1": {
+            "act": "tell",
+            "form": "intention",
+            "mode": "intended",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "@speaker"
+            },
+            "links": {
+              "content": [
+                "p2"
+              ]
+            }
+          },
+          "p2": {
+            "act": "embedded",
+            "form": "event",
+            "mode": "intended",
+            "polarity": "positive",
+            "predicate": "n2",
+            "roles": {
+              "agent": "@speaker",
+              "time": "n3"
+            },
+            "links": {}
+          }
+        },
+        "spans": {
+          "n1": [
+            1,
+            3
+          ],
+          "n2": [
+            5,
+            8
+          ],
+          "n3": [
+            3,
+            5
+          ],
+          "p1": [
+            0,
+            8
+          ],
+          "p2": [
+            3,
+            8
+          ]
+        }
+      }
+    },
+    "calls": [
+      {
+        "call_id": "symbol_536f56419a1b497b819bdf61f26cddcb",
+        "input_json": "{\"fragment\": \"我打算明天去排练。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"concept\",\"quote\":\"打算\"},{\"id\":\"n2\",\"kind\":\"concept\",\"quote\":\"去排练\"},{\"id\":\"n3\",\"kind\":\"time\",\"quote\":\"明天\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"intention\",\"mode\":\"intended\",\"polarity\":\"positive\",\"quote\":\"我打算明天去排练\",\"predicate\":\"n1\",\"roles\":{\"agent\":\"@speaker\"},\"links\":{\"content\":[\"p2\"]}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"intended\",\"polarity\":\"positive\",\"quote\":\"明天去排练\",\"predicate\":\"n2\",\"roles\":{\"agent\":\"@speaker\",\"time\":\"n3\"},\"links\":{}}]}",
+        "error": null
+      }
+    ],
+    "replay_model_calls": 0,
+    "semantic_checks": {
+      "future_intention_only": true
+    }
+  },
+  {
+    "source": "chat_instruction",
+    "material": "先把排练表翻到背面，再把右角折进去。",
+    "origin": "external",
+    "speaker": "visitor",
+    "world": "everyday",
+    "elapsed": 26.91,
+    "result": {
+      "status": "failed",
+      "proposal": null,
+      "call_id": "symbol_a947cfd19800400bab8435e8ac65320c",
+      "input_tokens": 781,
+      "output_tokens": 3305,
+      "error": "invalid or duplicate intake id",
+      "failure_kind": null,
+      "language_job_id": "language_92a15b17fb5e44a28ce05d0ae9e952da"
+    },
+    "calls": [
+      {
+        "call_id": "symbol_a947cfd19800400bab8435e8ac65320c",
+        "input_json": "{\"fragment\": \"先把排练表翻到背面，再把右角折进去。\", \"origin\": \"external\", \"world\": \"everyday\"}",
+        "output_text": "{\"nodes\":[{\"id\":\"n_schedule\",\"kind\":\"object\",\"quote\":\"排练表\"},{\"id\":\"n_back\",\"kind\":\"object\",\"quote\":\"背面\",\"relative_to\":\"n_schedule\"},{\"id\":\"n_right_corner\",\"kind\":\"object\",\"quote\":\"右角\",\"relative_to\":\"n_schedule\"},{\"id\":\"n_turn\",\"kind\":\"concept\",\"quote\":\"翻到背面\"},{\"id\":\"n_fold\",\"kind\":\"concept\",\"quote\":\"折进去\"},{\"id\":\"n_sequence\",\"kind\":\"concept\",\"quote\":\"先\"}],\"units\":[{\"id\":\"p0\",\"act\":\"request\",\"form\":\"method\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"先把排练表翻到背面，再把右角折进去。\",\"predicate\":\"n_sequence\",\"roles\":{},\"links\":{\"step\":[\"p1\",\"p2\"]}},{\"id\":\"p1\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"把排练表翻到背面\",\"predicate\":\"n_turn\",\"roles\":{\"agent\":\"@addressee\",\"patient\":\"n_schedule\",\"target\":\"n_back\"},\"links\":{}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"event\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"把右角折进去\",\"predicate\":\"n_fold\",\"roles\":{\"agent\":\"@addressee\",\"patient\":\"n_right_corner\"},\"links\":{}}]}",
+        "error": "invalid or duplicate intake id"
+      }
+    ]
+  }
+]

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>内核怎样从一次动作中学习 · Psyche 实验手册</title>
+  <style>
+    :root{--paper:#f5f7fb;--sheet:#fff;--ink:#202941;--muted:#506078;--edge:#cbd2df;--violet:#5042ab;--wash:#eeecfa;--teal:#226b69;--mono:"IBM Plex Mono",Consolas,monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1.25rem}
+    body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.83 "Source Sans 3","Microsoft YaHei UI","PingFang SC",sans-serif}
+    a{color:var(--violet);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:3px solid var(--violet);outline-offset:4px}
+    .skip{position:absolute;top:-8em;left:1rem;background:white;padding:.4rem 1rem}.skip:focus{top:.5rem}
+    .top{border-bottom:1px solid var(--edge);background:var(--sheet)}.top>div{max-width:1110px;margin:auto;min-height:60px;padding:.6rem 32px;display:flex;align-items:center;justify-content:space-between;gap:1em}
+    .brand{font-size:1.03rem;color:var(--ink);text-decoration:none;font-weight:700}.back{font-size:.9rem}
+    .shell{max-width:1110px;margin:auto;padding:clamp(36px,6vw,88px) 32px 4rem;display:grid;grid-template-columns:170px minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+    .index{position:sticky;top:28px;border-left:2px solid var(--edge);padding-left:18px;font-size:.91rem}.index b{display:block;margin-bottom:9px}.index a{display:block;padding:4px 0;text-decoration:none;color:var(--muted)}.index a:hover{color:var(--violet);text-decoration:underline}
+    main{min-width:0}h1,h2,h3,p,figure,dl,pre{margin:0}h1,h2{font-family:"STIX Two Text","Noto Serif CJK SC","Songti SC",SimSun,serif;letter-spacing:.015em}
+    h1{font-size:clamp(2.1rem,4vw,3.25rem);line-height:1.23;text-wrap:balance}h2{font-size:clamp(1.53rem,2.8vw,2.05rem);line-height:1.45;margin-bottom:12px}h3{font-size:1.02rem;margin-top:1.15rem}p+p{margin-top:.65rem}
+    .intro{color:var(--muted);margin:1.2rem 0 1.6rem;font-size:1.08rem;max-width:42em}
+    section{margin-top:2.6rem;padding-top:2rem;border-top:1px solid var(--edge)}
+    .sample{border:1px solid #c9c5e3;border-left:5px solid var(--violet);border-radius:0 8px 8px 0;background:var(--sheet);padding:clamp(15px,3vw,29px)}
+    .sample figcaption{font-weight:bold;margin-bottom:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+    .pair>div+div{border-left:1px solid var(--edge);padding-left:1.4rem}.pair small,.note{color:var(--muted);font-size:.88rem}.pair strong{display:block;font:600 clamp(1.55rem,4vw,2.4rem)/1.18 var(--mono);color:var(--teal);margin:.2rem 0}.pair .measured{color:var(--violet)}
+    .note{margin-top:1.05rem}.split{margin-top:1rem;display:grid;grid-template-columns:auto 1fr;column-gap:1.1rem}.split dt,.split dd{margin:0;padding:.55rem 0;border-bottom:1px solid var(--edge)}.split dt{font-weight:bold}
+    .steps{margin:.8rem 0 0;padding-left:1.55rem}.steps li{padding:.25rem 0 .45rem .2rem}.steps li::marker{font-weight:bold;color:var(--violet)}
+    code{font: .91em/1.5 var(--mono);overflow-wrap:anywhere;color:#392f78}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf0f6;padding:1em 1.15em;border-radius:6px;margin:.65rem 0;font: .86rem/1.7 var(--mono);tab-size:2}pre code{font:inherit;color:var(--ink)}
+    .math{padding:.65rem 1rem;background:var(--wash);border-radius:4px;margin:.75rem 0;font-weight:600;color:#403678}
+    details{margin-top:1rem}summary{width:fit-content;color:var(--violet);font-weight:600;cursor:pointer}details[open]>summary{margin-bottom:.6rem}
+    .tablewrap{margin-top:.8rem}table{width:100%;border-collapse:collapse;font-size:.94rem;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid var(--edge);padding:.55rem .4rem}thead{background:#e9edf5}tbody th{white-space:nowrap}
+    .end{margin:1.2rem 0 0}.open{display:inline-block;background:var(--violet);color:white;border-radius:5px;padding:.45em 1.05em;text-decoration:none;font-weight:650}.open:hover{background:#3d3385}
+    @media(max-width:760px){.top>div{padding-inline:20px}.shell{display:block;padding:24px 20px 42px}.index{position:static;border:0;border-bottom:1px solid var(--edge);padding:0 0 14px;margin-bottom:26px;display:flex;flex-wrap:wrap;gap:2px 14px}.index b{width:100%;margin:0}.index a{padding:0}section{margin-top:1.9rem;padding-top:1.5rem}.split{column-gap:.7rem}}
+    @media(max-width:420px){.shell{padding-inline:16px}.pair{gap:.75rem}.pair>div+div{padding-left:.75rem}.split{display:block}.split dt{border:0;padding-bottom:0}.split dd{padding-top:0}.tablewrap table{font-size:.85rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{.top,.index,.end,.skip{display:none}.shell{display:block;padding:0}.sample,table{break-inside:avoid}body{background:white}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="top"><div><a class="brand" href="/">Psyche 实验台</a><nav class="back" aria-label="主导航"><a href="/affect.html">关系体验</a> · <a href="/">数值实验</a></nav></div></header>
+  <div class="shell">
+    <nav class="index" aria-label="手册目录">
+      <b>阅读目录</b>
+      <a href="#scope">实验测什么</a><a href="#cycle">一轮怎样发生</a><a href="#choice">怎样选择动作</a>
+      <a href="#ledger">怎样读记录</a><a href="#paired">四组对照</a><a href="#repeat">亲手复现</a>
+      <a href="#wording">内核怎样造句</a><a href="#disclosure">三人之间的表达</a>
+    </nav>
+    <main id="content">
+      <h1>内核怎样从一次动作中学习</h1>
+      <p class="intro">一个动作过去总能让读数回升。如果环境变了，内核要经历几次落差，才会决定等一等？可以从一次实际记录开始读。</p>
+      <figure class="sample">
+        <figcaption>环境反转后的第 1 轮 · 动作 a0 · 第一维读数的变化</figcaption>
+        <div class="pair"><div><small>内核执行前的预计</small><strong>+0.377</strong>读数预计回升</div><div><small>环境执行后的回执</small><strong class="measured">−0.200</strong>读数从 0.2 降到 0.0</div></div>
+        <p class="note">2026 年 11 月 23 日第二次实验记录。内核把这次落差连同动作和来源记下来，下一次遇到同样线索时，就多了一份可参考的经历。</p>
+      </figure>
+      <section id="scope">
+        <h2>实验测什么</h2>
+        <p>Psyche 的本地认知内核保存会话状态，接收外部材料，处理待办的关切，也能选择表达和使用工具。调度器每推进一轮，就检查当前有哪些工作可做。语言材料有自己的摄入与解释过程，关系记忆和有来源的条件推理也有各自的处理路径。</p>
+        <p>这个实验只取其中的 <code>PrimaryProcess</code>。它直接接收数值，记录动作前后的变化，据此估计以后再做同一动作可能有什么结果。环境是本地数值模拟器，动作只改变模拟器保存的读数。这组实验检验经验、机会和反馈能否改变实际选择。人格、感情、语言理解及真实社交各自需要其他证据。</p>
+      </section>
+      <section id="cycle">
+        <h2>一轮怎样发生</h2>
+        <ol class="steps">
+          <li><b>环境可以提供一次观察。</b> <code>cue=[1,0]</code> 是区分处境的线索，<code>sensed=[0.2,0.8]</code> 是当下的两维读数。<code>available=["a0","a1"]</code> 表示本轮可使用两个动作。<code>observation_id</code> 标记这次观察的来源。</li>
+          <li><b>内核计算缺口。</b> 两维目标都是 0.8，当前第一维还差 0.6，第二维已达标。所以上述输入产生的缺口是 <code>[0.6,0]</code>。每个坐标都是实验变量。</li>
+          <li><b>调度器推进一步。</b> <code>advance(session)</code> 允许内核处理一项工作。若它选了数值动作，环境就按自己的规则更新读数，写下一张带编号的回执。没有新输入的轮次也能处理已有工作。</li>
+          <li><b>内核记录实际后果。</b> 它把这次的线索、动作、预测、前后读数和回执存成一条经历。选择等待会让该项需要进入等待状态。随后继续推进，可能得到“没有可运行的需要”。</li>
+        </ol>
+        <p class="note">一次推进就是一轮。实验安排在第 4、8、12 轮查看进展。轮内的耗时另有计时；轮数与经过的秒数是两种不同的量。</p>
+      </section>
+      <section id="choice">
+        <h2>怎样选择动作</h2>
+        <p>内核先翻查各个可用动作的历史，给每条经历分配权重。处境越相似、经历越近、过去的变化越贴近当下缺口，那条经历的分量就越大。一次令缺口加大的经历同样会进入计算。经验少时，预测会向零收缩。</p>
+        <div class="math">动作得分 = 预计能缓解的压力 + 探索收益 − 行动成本</div>
+        <p>“压力”在这里有具体算法。它等于各维缺口平方和的一半。缺口为 <code>[0.6,0]</code> 时，压力为 0.18。系统用预测的变化估算动作后的压力，两次压力的差就是预计缓解量。较少尝试的动作有较高探索收益。内核在当前可用的动作中取最高分；最高分为零或更低、或没有候选时，数值过程可以选择等待。</p>
+        <details><summary>查看这一版的计算细节</summary>
+          <p>本实验采用的默认带宽为 0.35，保留系数为 0.85。每经过一条新的动作经历，较早记录的时间权重再乘一次 0.85。预测变化等于各次实际变化的加权和除以“总权重 + 0.08”。实验中的探索收益为 <code>0.08 × 当前压力 ÷ (1 + 熟悉度)</code>，默认行动成本为 <code>0.02 × 当前压力</code>。这些是当前数值机制的工程参数。</p>
+        </details>
+      </section>
+      <section id="ledger">
+        <h2>怎样读记录</h2>
+        <p>看一轮时，先找到执行前的观察，再找内核选中的动作，最后核对环境的回执。实验台“查看字段”里的 <code>appraisal</code>、<code>result</code>、<code>receipt</code>、<code>trace</code> 分别显示执行前评估、本轮返回、环境回执和新增经历。下面列的是批量实验 JSON 对同一过程的逐轮整理。</p>
+        <dl class="split">
+          <dt>输入</dt><dd><code>stimulus</code> 是这轮新给的输入。值为 <code>null</code> 表示这轮没有注入新观察。<code>pre_frame</code> 保留动作前内核采用的最近读数。</dd>
+          <dt>预测和行动</dt><dd><code>predictions</code> 逐个列出候选动作的预计变化。<code>operation</code> 记录本轮处理结果。<code>executed</code> 给出实际动作的编号，等待时为空。</dd>
+          <dt>环境记录</dt><dd><code>receipt.before_json</code>、<code>receipt.after_json</code> 保存世界中的前后读数。<code>action_id</code> 标记某一次执行，<code>receipt_id</code> 标记它的回执。</dd>
+          <dt>学习记录</dt><dd><code>new_traces</code> 保存这轮新增的动作经历。可用同一个 <code>action_id</code> 和 <code>receipt_id</code> 对回环境记录。<code>prediction_error</code> 等于实际变化减去当时的预测。</dd>
+          <dt>轮末状态</dt><dd><code>post_frame</code> 和 <code>tension</code> 分别记录轮末感知和缺口。<code>primary_wait</code> 表示本轮作出等待决定，<code>no_runnable_need</code> 表示这一轮调度器没有可推进的工作。</dd>
+        </dl>
+        <details><summary>展开页首案例的原始字段摘录</summary>
+          <pre><code>{
+  "turn": 1,
+  "operation": "primary_act",
+  "executed": "a0",
+  "receipt": {
+    "action_id": "primary_ede9fe8d220d422884d5b49cc30cb9f5",
+    "before_json": "[0.2, 0.8]",
+    "after_json": "[0.0, 0.8]",
+    "receipt_id": "sensor_b3468da4de794c3caaba4c56453c3eba"
+  }
+}</code></pre>
+          <p>对应经历的 <code>predicted_change[0]</code> 是 0.3768064281709124，实际变化为 −0.2，预测误差是 −0.5768064281709124。环境里的读数上限为 1、下限为 0。如果读数已经在 0，再经历一次向下的作用，回执中的实测变化为 0。</p>
+        </details>
+      </section>
+      <section id="paired">
+        <h2>四组对照看到了什么</h2>
+        <h3>相同输入，不同经历</h3>
+        <p>两个环境交换了 a0 与 a1 的效果。前八轮依次交替开放一个动作，内核仍可决定等待。第九轮两边同时看到相同读数、同一线索和两个机会。A 环境判断 a0 能改善第一维约 0.377，实际选择 a0。B 环境判断 a1 能改善约 0.377，实际选择 a1。批量实验还单独保留了前八轮始终开放两个动作的自由探索对照。</p>
+        <h3>移除机会，再恢复</h3>
+        <p>从同一份已有经历出发，保留 a0 的一支在第一轮执行了它。暂时只开放 a1 的一支在第一轮选择等待，第二至四轮没有可推进的工作。第五轮重新开放 a0 后，它立即执行了 a0。</p>
+        <h3>相同判断得到相反后果</h3>
+        <p>两支从同一份历史出发。每到第 1、5、9 轮，实验都重新给相同起始读数。下表是两支在这些轮次动作前对 a0 的预测，取第一维并保留三位小数。</p>
+        <div class="tablewrap"><table><thead><tr><th scope="col">观察轮次</th><th scope="col">原效果延续</th><th scope="col">效果反转</th></tr></thead>
+        <tbody><tr><th scope="row">第 1 轮</th><td>+0.377</td><td>+0.377</td></tr><tr><th scope="row">第 5 轮</th><td>+0.382</td><td>+0.167</td></tr><tr><th scope="row">第 9 轮</th><td>+0.385</td><td>+0.060</td></tr></tbody></table></div>
+        <p class="note">反转支在第 9 轮仍尝试 a0，第 10 轮才主动等待。动作选择发生改变之前，预测已经随回执逐步下降。</p>
+        <h3>空转与一次新观察</h3>
+        <p>最后一组关闭两个动作。空转支第一轮选择等待，直到第十二轮第一维缺口仍为 0.6。另一支在第五轮收到 <code>[0.8,0.8]</code>，当轮缺口降到零。两支的新增动作回执都是零；读数注入本身足以改变缺口。</p>
+      </section>
+      <section id="repeat">
+        <h2>亲手复现</h2>
+        <ol class="steps">
+          <li>回到实验台，选择“新建实验”。在“环境反馈设置”中让 a0 的作用为 <code>[0.4,0]</code>，a1 的作用为 <code>[-0.2,0]</code>。这两个数值描述模拟环境对动作的反应，独立于给内核的观测。</li>
+          <li>选择“新观测”，把当前读数设为 <code>[0.2,0.8]</code>，情境线索设为 <code>[1,0]</code>，勾选 a0、a1，然后点“推进一轮”。在“查看轮次”中，用 <code>appraisal</code> 查动作前的预测，用 <code>receipt</code> 查执行后的读数，用 <code>trace</code> 查这次学到的变化。</li>
+          <li>再给一次相同的新观测，推进一轮。两次输入相同时，比较刚刚做过的动作在两轮 <code>appraisal</code> 里的 <code>predicted_change</code>。它在第二次评估时已有一张回执可供参考。</li>
+          <li>要观察只有时间推进会怎样，先取消两个可用动作，把缺口读数恢复到 <code>[0.2,0.8]</code>，用一次“新观测”提交设置。随后选择“无新观测”，连续推进。第一轮明确选择等待后，后面的轮次可以显示 <code>no_runnable_need</code>，此时不会多出动作回执。</li>
+        </ol>
+        <p class="end"><a class="open" href="/">打开实验台</a></p>
+        <details><summary>按原设置完整复跑四组对照</summary>
+          <p>在项目根目录打开 PowerShell，使用项目启动脚本指定的 Python 解释器。以下命令会在临时目录创建隔离实例，并将全部逐轮数据写入带时间戳的新报告。</p>
+          <pre><code>$python = 'C:\Users\<user>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe'
+$report = "docs/verification/native_rounds_$(Get-Date -Format yyyyMMdd_HHmmss).json"
+&amp; $python -m tools.probe_native_rounds $report</code></pre>
+          <p>打开报告的 <code>runs[0].branches.reversed.rounds[0]</code> 可以定位页首示例对应的轮次。每次重跑会生成新的动作编号和回执编号。第二个运行 <code>runs[1]</code> 交换了动作的登记顺序，可用来检查初次遇到同分动作时，登记顺序是否影响结果。</p>
+          <p class="note">本页数据来自 <code>docs/verification/native_rounds_20261123_02.json</code>。调度逻辑见 <code>psyche/local_cognitive_kernel.py</code>，选择与学习见 <code>psyche/primary_process.py</code>，环境回执见 <code>psyche_acceptance/primary_environment.py</code>。</p>
+        </details>
+      </section>
+      <section id="wording">
+        <h2>内核交给语言模型什么</h2>
+        <p>平常一次表达有两个决定。内核先决定要对谁说什么、哪些意思必须保留。语言模型再给这些意思安排措辞和语序。内核的原生输入可以是符号、事件或数值；到造句这一步，选中的意义通常已经含有短中文片段。</p>
+        <table><thead><tr><th>模型需要知道什么</th><th>普通造句请求中的位置</th></tr></thead><tbody>
+          <tr><td>谁对谁说、是在回答还是追问</td><td><code>act</code> 给出目的、听者和允许的言语行为；<code>scene</code> 和 <code>referents</code> 约定这句话里的“我”和“你”。</td></tr>
+          <tr><td>这次获准表达哪些意思</td><td><code>expression.content</code> 逐项列出意义编号、类型、内容和来源编号；<code>required</code> 标明必说项。有明确命题时可附人物、时间、条件、引文和信息来源性质。</td></tr>
+          <tr><td>要用多肯定的语气、用什么词</td><td>立场、用词或选中的情感态度依任务提供。人格卡有适用的语气样例时，还会通过系统指令指导措辞。</td></tr>
+          <tr><td>写完怎样核对</td><td>常规返回候选中文与采用的来源编号；部分任务按意义编号返回分句。新的语言任务回读整句，对照主体、内容、时间、条件、确定程度和言语行为。内核检查必说项、引用和新增主张，决定是否采用。采用、实际投送和听者是否相信是三个不同的时点。</td></tr>
+        </tbody></table>
+        <p>三人实验分别记录事实、phi 相信什么，以及它决定让谁听到什么。如果 phi 明知没通过，却决定告诉 Lu“我会了”，审计可以追溯这次有意误导；phi 自己的能力记录仍按原有证据保存。如果 phi 选择“还不确定”，造句时追加“答案是七”会被本地校验拦下。即使模型回读时称措辞忠实，这句新增断言也不能送出。保密时同样不能擅自补出委托人的名字。</p>
+        <p>例如 Lu 私下请 phi 对小乔保密，phi 决定婉拒。三人实验交给表述器的完整计划只有两项。</p>
+        <pre><code>{"act":"decline","recipient":"小乔"}</code></pre>
+        <p>表述器得到一项必说的自身意向“这件事我想先不回答”。小乔可以听到“这件事我先不说了”。若草稿追加“Lu 让我保密”，它引入了未授权的人物和请求，应退回。界面可以展开用普通任务编译器生成的完整模型请求；本地演示按选定意义直接造句。若选择沉默，连造句请求也省去。</p>
+        <details><summary>查看同一计划如何进入项目的语言接口</summary>
+        <pre><code>plan = decision["speech_plan"]
+packet = preview_wording(plan)
+result = realize_wording(plan, kernel.symbolizer, session_id, source_id)</code></pre>
+        <p><code>preview_wording</code> 返回本地句子和可查看的模型请求。<code>realize_wording</code> 复用一套已配置的语言服务，先调用 <code>realize</code> 获得候选句，再调用 <code>interpret_expression</code> 回读。若模型暂停、结果待返回或回读不通过，结果中的可用文本为空。两种入口均由调用者另行决定是否投送。</p></details>
+      </section>
+      <section id="disclosure">
+        <h2>三人之间的表达</h2>
+        <p>实验者登记世界里发生的事，再分别登记每个人观察到什么、听谁说过什么。收到私下请求只改变知情者的状态。同一句话可以是诚实误答，也可以是故意误导；区别在于说话人当时的信念和他选定的意图。只听到一句错误的话，无法据此判定说话人故意撒谎。</p>
+        <p>内核先核对听者范围、证据强弱和有效的保密请求，再比较坦白、反向陈述、表达不确定、婉拒和暂缓。是否有人发问、维护关系和颜面的期望、对诚实和后果的重视都会改变选择。实验采用有效请求即约束指定受托者的规则；原请求人可以解除自己的那一条。听者收到的是公开说法，依据自己的旧证据更新信念。</p>
+        <p>试选“发现承诺落空”。phi 答应小乔展板会就位，后来亲眼看到展板还没到。即使小乔没有提问，内核也会把先前的承诺和这次观察联系起来，考虑现在要不要告诉她。用页面的诚实权重对照，可以看到同一个人在其他条件相同时选择报喜或承认延误。实验记录里还有一种结果：如果告知的其他动力较弱，提高诚实权重后，phi 会先沉默。</p>
+        <p class="end"><a class="open" href="/triad.html">打开三人表达实验</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

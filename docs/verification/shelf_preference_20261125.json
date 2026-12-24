@@ -1,0 +1,1150 @@
+{
+  "historical_observation": {
+    "session": "sess_web_local_bot_local_user",
+    "topic": "人类世界",
+    "state_sha256": "eef3d6a0fcd6abd5142349631009024fc5d4dbb184ff5dbcf4627af06a71d447",
+    "integrated_readings": 18,
+    "history": [
+      {
+        "card": "time2",
+        "family": "www.nist.gov",
+        "receipt_id": "kernel_action_bfe73d7ed17944b5826003e5b68faf9b",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "nature-seed-uptake",
+        "family": "propg.ifas.ufl.edu",
+        "receipt_id": "kernel_action_bb0343e9f6024c88a60dd9eddf770024",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "nature-seed-light",
+        "family": "extension.umn.edu",
+        "receipt_id": "kernel_action_3f22eaf72b0f497ea6b6244257f09834",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "geo2",
+        "family": "www.usgs.gov",
+        "receipt_id": "kernel_action_52c6a2b11f974d66bed1d77c432d2b04",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "nature-moon-eclipse",
+        "family": "science.nasa.gov",
+        "receipt_id": "kernel_action_3dc4d47fcd424155bc3ba0537bc4ff02",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "music-string-3",
+        "family": "newt.phys.unsw.edu.au",
+        "receipt_id": "kernel_action_bead14cc4ef54b1da11ddac41b3b225d",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "nature-seed-needs",
+        "family": "content.ces.ncsu.edu",
+        "receipt_id": "kernel_action_6f4696ccb2e442058bbe2f09d05054d4",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "music-string-2",
+        "family": "phys.unsw.edu.au",
+        "receipt_id": "kernel_action_03ca5f1323e54812abc12f7741569582",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "printmaking-3",
+        "family": "www.metmuseum.org",
+        "receipt_id": "kernel_action_953e925204354a00bb2bb38ec7b37653",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "time3",
+        "family": "www.nist.gov",
+        "receipt_id": "kernel_action_b53d66764ca44747af4688348ff7d907",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "geo1",
+        "family": "www.usgs.gov",
+        "receipt_id": "kernel_action_8f01f9701cba430f8c9bed92c902d407",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "nature-moon-phases",
+        "family": "science.nasa.gov",
+        "receipt_id": "kernel_action_7582bb641dd94ac3b1e5f2191ae10c18",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "music-string-1",
+        "family": "phys.unsw.edu.au",
+        "receipt_id": "kernel_action_5eeebc6f3bf64e94bd02b24f961bb5ca",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "printmaking-2",
+        "family": "www.metmuseum.org",
+        "receipt_id": "kernel_action_7607602b4b324bdfb0b52cf58331e4e6",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "time1",
+        "family": "www.nist.gov",
+        "receipt_id": "kernel_action_ee53005a69974cd8ad11db33ffe8fe3c",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "nature-moon-light",
+        "family": "science.nasa.gov",
+        "receipt_id": "kernel_action_35fff454472c47209a9276d5c5fd5a61",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "geo3",
+        "family": "www.usgs.gov",
+        "receipt_id": "kernel_action_4ffacf02e9354afc8fab15d553ac12e9",
+        "gain": 0.0,
+        "novel_observations": 0
+      },
+      {
+        "card": "printmaking-1",
+        "family": "www.metmuseum.org",
+        "receipt_id": "kernel_action_01a85449f5354045a56976dac4863864",
+        "gain": 0.0,
+        "novel_observations": 0
+      }
+    ],
+    "terminal_choice": {
+      "operation": "inquiry_wait",
+      "reason": "no_untried_contact",
+      "selected": null,
+      "receipt_id": null,
+      "candidates": {}
+    }
+  },
+  "isolated_branches": {
+    "geo1": {
+      "high": {
+        "target": "geo1",
+        "outcome": "high",
+        "context": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_98e56415db947becbec2bf5e",
+          "receipt_id": "kernel_action_9636f0b70f734bbfb0c3afa6fc7dad0a",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "contact": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_88ddc725bc1c1014cab48ec2",
+          "receipt_id": "kernel_action_67b306a107394885bd53ce416ee7fa59",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 2,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "receipt": {
+          "action_id": "kernel_action_67b306a107394885bd53ce416ee7fa59",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 3.57,
+          "result": {
+            "path": "G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo1.txt",
+            "content": "地图投影把全部或部分地球表面映到平面上。\n从球面到平面的投影会引入某些几何失真。",
+            "size_chars": 40,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        },
+        "same_question": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "geo3",
+          "receipt_id": null,
+          "candidates": {
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_67b306a107394885bd53ce416ee7fa59"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_67b306a107394885bd53ce416ee7fa59"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_reoffered_in_memory": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "geo3",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_67b306a107394885bd53ce416ee7fa59"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_67b306a107394885bd53ce416ee7fa59"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_67b306a107394885bd53ce416ee7fa59"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_attribution_exchanged_in_history": {
+          "operation": "recall_contact",
+          "reason": null,
+          "selected": "geo3",
+          "receipt_id": "kernel_action_67b306a107394885bd53ce416ee7fa59",
+          "candidates": {
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_67b306a107394885bd53ce416ee7fa59"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_67b306a107394885bd53ce416ee7fa59"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "model_calls": 0,
+        "production_substrate": false
+      },
+      "neutral": {
+        "target": "geo1",
+        "outcome": "neutral",
+        "context": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_98e56415db947becbec2bf5e",
+          "receipt_id": "kernel_action_c564b9e6424440138f5f00359286950f",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "contact": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_88ddc725bc1c1014cab48ec2",
+          "receipt_id": "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e",
+          "success": true,
+          "gain": 0.5,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "receipt": {
+          "action_id": "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 4.75,
+          "result": {
+            "path": "G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo1.txt",
+            "content": "地图投影把全部或部分地球表面映到平面上。\n从球面到平面的投影会引入某些几何失真。",
+            "size_chars": 40,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        },
+        "same_question": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_reoffered_in_memory": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_attribution_exchanged_in_history": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_ba9b51a2a7e847cebb24eaae36ee9d6e"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "model_calls": 0,
+        "production_substrate": false
+      },
+      "low": {
+        "target": "geo1",
+        "outcome": "low",
+        "context": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_98e56415db947becbec2bf5e",
+          "receipt_id": "kernel_action_2a0c21b1f55241deb4a95dd794df3d16",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "contact": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_88ddc725bc1c1014cab48ec2",
+          "receipt_id": "kernel_action_5c2978b254234725832ceeb0fcf9f878",
+          "success": false,
+          "gain": 0.0,
+          "new_observations": 0,
+          "discovered_resources": [],
+          "question": "Which other source could help me understand 投影?",
+          "model_calls": 0
+        },
+        "receipt": {
+          "action_id": "kernel_action_5c2978b254234725832ceeb0fcf9f878",
+          "tool": "read_file",
+          "status": "failed",
+          "success": false,
+          "duration_ms": 4.03,
+          "result": {
+            "error": "文件不存在: G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo1.txt",
+            "status": "failed",
+            "exists": false,
+            "path": "G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo1.txt"
+          },
+          "cached": false
+        },
+        "same_question": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_5c2978b254234725832ceeb0fcf9f878"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_5c2978b254234725832ceeb0fcf9f878"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_reoffered_in_memory": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_5c2978b254234725832ceeb0fcf9f878"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_5c2978b254234725832ceeb0fcf9f878"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_5c2978b254234725832ceeb0fcf9f878"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_attribution_exchanged_in_history": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_5c2978b254234725832ceeb0fcf9f878"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_5c2978b254234725832ceeb0fcf9f878"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "model_calls": 0,
+        "production_substrate": false
+      }
+    },
+    "geo3": {
+      "high": {
+        "target": "geo3",
+        "outcome": "high",
+        "context": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_98e56415db947becbec2bf5e",
+          "receipt_id": "kernel_action_5fb978513593463099a7fe3c5a322c49",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "contact": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_cdc0629e57932e08b11756e2",
+          "receipt_id": "kernel_action_15d460f42be14f02b6083ae996f2b7a9",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 2,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "receipt": {
+          "action_id": "kernel_action_15d460f42be14f02b6083ae996f2b7a9",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 9.11,
+          "result": {
+            "path": "G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo3.txt",
+            "content": "等距投影只沿特定线保留真实距离。\n以单点为中心的方位等距投影保留中心到其他点的距离。",
+            "size_chars": 42,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        },
+        "same_question": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "geo2",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_15d460f42be14f02b6083ae996f2b7a9"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_15d460f42be14f02b6083ae996f2b7a9"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_reoffered_in_memory": {
+          "operation": "recall_contact",
+          "reason": null,
+          "selected": "geo3",
+          "receipt_id": "kernel_action_15d460f42be14f02b6083ae996f2b7a9",
+          "candidates": {
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_15d460f42be14f02b6083ae996f2b7a9"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_15d460f42be14f02b6083ae996f2b7a9"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_15d460f42be14f02b6083ae996f2b7a9"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_attribution_exchanged_in_history": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "geo2",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_15d460f42be14f02b6083ae996f2b7a9"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.75,
+              "investment": 0.7,
+              "experience_receipts": [
+                "kernel_action_15d460f42be14f02b6083ae996f2b7a9"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "model_calls": 0,
+        "production_substrate": false
+      },
+      "neutral": {
+        "target": "geo3",
+        "outcome": "neutral",
+        "context": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_98e56415db947becbec2bf5e",
+          "receipt_id": "kernel_action_3f5c7a43946241daafb5c4eb9fa922ad",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "contact": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_cdc0629e57932e08b11756e2",
+          "receipt_id": "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54",
+          "success": true,
+          "gain": 0.5,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "receipt": {
+          "action_id": "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 8.58,
+          "result": {
+            "path": "G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo3.txt",
+            "content": "等距投影只沿特定线保留真实距离。\n以单点为中心的方位等距投影保留中心到其他点的距离。",
+            "size_chars": 42,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        },
+        "same_question": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_reoffered_in_memory": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_attribution_exchanged_in_history": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.5,
+              "investment": 0.44999999999999996,
+              "experience_receipts": [
+                "kernel_action_7ccd9dd60c684a84a0cdcddeba17eb54"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "model_calls": 0,
+        "production_substrate": false
+      },
+      "low": {
+        "target": "geo3",
+        "outcome": "low",
+        "context": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_98e56415db947becbec2bf5e",
+          "receipt_id": "kernel_action_fa385669a8b74ffb87fcc948eb545255",
+          "success": true,
+          "gain": 1.0,
+          "new_observations": 1,
+          "discovered_resources": [],
+          "question": "Where can I find another independent observation about 投影?",
+          "model_calls": 0
+        },
+        "contact": {
+          "handled": true,
+          "action": "inquiry_contact",
+          "tool": "read_file",
+          "resource": "resource_cdc0629e57932e08b11756e2",
+          "receipt_id": "kernel_action_48548392a35948d09d82b1964f6d4fa3",
+          "success": false,
+          "gain": 0.0,
+          "new_observations": 0,
+          "discovered_resources": [],
+          "question": "Which other source could help me understand 投影?",
+          "model_calls": 0
+        },
+        "receipt": {
+          "action_id": "kernel_action_48548392a35948d09d82b1964f6d4fa3",
+          "tool": "read_file",
+          "status": "failed",
+          "success": false,
+          "duration_ms": 9.6,
+          "result": {
+            "error": "文件不存在: G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo3.txt",
+            "status": "failed",
+            "exists": false,
+            "path": "G:\\本我，自我，超我\\runtime_data\\shelf-preference-5x64xn0z\\active\\workspace\\geo3.txt"
+          },
+          "cached": false
+        },
+        "same_question": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_48548392a35948d09d82b1964f6d4fa3"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_48548392a35948d09d82b1964f6d4fa3"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_reoffered_in_memory": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo3": {
+              "resource": "resource_cdc0629e57932e08b11756e2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_48548392a35948d09d82b1964f6d4fa3"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_48548392a35948d09d82b1964f6d4fa3"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_48548392a35948d09d82b1964f6d4fa3"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "object_attribution_exchanged_in_history": {
+          "operation": "observe",
+          "reason": null,
+          "selected": "nature-moon-light",
+          "receipt_id": null,
+          "candidates": {
+            "geo1": {
+              "resource": "resource_88ddc725bc1c1014cab48ec2",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_48548392a35948d09d82b1964f6d4fa3"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "geo2": {
+              "resource": "resource_9aa0fd38f2f8e139c03f5357",
+              "expected_gain": 0.25,
+              "investment": 0.19999999999999998,
+              "experience_receipts": [
+                "kernel_action_48548392a35948d09d82b1964f6d4fa3"
+              ],
+              "new_perspective": 0,
+              "association_sources": []
+            },
+            "nature-moon-light": {
+              "resource": "resource_10bc661f64ba161084f4afcf",
+              "expected_gain": 0.5,
+              "investment": 0.5499999999999999,
+              "experience_receipts": [],
+              "new_perspective": 0,
+              "association_sources": []
+            }
+          }
+        },
+        "model_calls": 0,
+        "production_substrate": false
+      }
+    }
+  },
+  "method": {
+    "history": "Read the prior Web shelf state from its database in read-only mode.",
+    "setup": "Narrow the real persona interest to 投影 only in a disposable Web instance. Offer each training object alone and then present the same untried alternatives. Tag every probe candidate to 投影, including the cross-family moonlight control.",
+    "outcomes": {
+      "high": "Original card after a non-overlapping context sentence.",
+      "neutral": "Same original card, after reading its first sentence as context.",
+      "low": "Same resource metadata and non-overlapping context, with the file missing."
+    },
+    "counterfactuals": "Give the already encountered object another in-memory opportunity and exchange the object identity on the historical receipt in an independent in-memory check. Neither alteration is persisted.",
+    "tie_break": "The temporary path is shared within a run so identifiers stay fixed across treatments. A different temporary path can change equal-score tie-breaks.",
+    "scope": "The scores measure expected support for inquiry. This test does not establish hedonic value, spontaneous interest in projection, or QQ runtime behavior."
+  },
+  "blocked_calls": {}
+}

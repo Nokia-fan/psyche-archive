@@ -1,0 +1,1879 @@
+{
+  "model_sha256": "81206ca4834b8070c41eb513ef4b067cc106e52c6984fd7b5c10e1fed0176661",
+  "reference_code_sha256": "b629949b0b8aee310d8c408f7c08d05aa5706b6ac1fa27af4d1c7783442c16d3",
+  "encoder_code_sha256": "f030775a0e82194d34fe2d00b0142eb2421cac2f3f9018a56289c35b38e8dff3",
+  "encoder_revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "encoder_weights_sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+  "training_articles": 128,
+  "training_sha256": "d6bdf42340fbcd71fa9f381429741d293d195147a676fe99fcbb1837a2864579",
+  "test_sha256": "24adbe6c47d0d583df9d03acd9b732f68e39debad19b370713347132311d0454",
+  "sense_transfer_sha256": "c5a6e3ab06dd2f6be286613936f8fa61e90222d5bc3ce5071c07bd52eddecac3",
+  "sense_transfer": {
+    "articles": 12,
+    "fairy_confusion": {
+      "before": {
+        "yes": {
+          "yes": 3,
+          "no": 0,
+          "unknown": 0
+        },
+        "no": {
+          "yes": 3,
+          "no": 5,
+          "unknown": 1
+        }
+      },
+      "after": {
+        "yes": {
+          "yes": 3,
+          "no": 0,
+          "unknown": 0
+        },
+        "no": {
+          "yes": 3,
+          "no": 5,
+          "unknown": 1
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "rt-01",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "f506f34cbf8d694ee5beb569c4c0fcda5cca5b7697d3d146e3f0982e52f3d79c",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-02",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "9645dd7b0e421265d24c4c265732dd204e8085ace00cb3ff22e1a847a8fc371c",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-03",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "0a7054f49859db20e92def60d5cb6f3bc169f7e87f7a040b1d61c6ca03c05b5e",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-04",
+        "group": "jingling",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "312a4780bba383276fa1b7f90bebf372683875dfb1a694718b05dddc0437f075",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "精灵",
+            "start": 38,
+            "end": 40,
+            "referent": "这种短暂的高空放电",
+            "referent_start": 27,
+            "referent_end": 36,
+            "usage": "name",
+            "evidence": "他们把这种短暂的高空放电叫作精灵，图像上常能看见向下伸出的细丝。",
+            "evidence_start": 24,
+            "evidence_end": 56
+          },
+          {
+            "form": "上常能看见向下伸出的细丝",
+            "start": 43,
+            "end": 55,
+            "referent": "图",
+            "referent_start": 41,
+            "referent_end": 42,
+            "usage": "simile",
+            "evidence": "他们把这种短暂的高空放电叫作精灵，图像上常能看见向下伸出的细丝。",
+            "evidence_start": 24,
+            "evidence_end": 56
+          }
+        ]
+      },
+      {
+        "id": "rt-05",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "0ae615697c7794cb9a637770935d7c1ec26969c131c1862225df40b4ed5590d9",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-06",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "3dfa0908aa1afe00c1378b1872e7f92d0232eb3ff575dd2c8fc7d8d690c0980e",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-07",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "822fe681c0d57b8266fba566cf50a8c79ecc912b423b8aa4d8b7736239e671a7",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "小王子",
+            "start": 16,
+            "end": 19,
+            "referent": "自己种的第一盆矮生番茄",
+            "referent_start": 3,
+            "referent_end": 14,
+            "usage": "name",
+            "evidence": "老邵把自己种的第一盆矮生番茄叫作小王子，因为盆底贴着儿子随手画的皇冠。",
+            "evidence_start": 0,
+            "evidence_end": 35
+          }
+        ]
+      },
+      {
+        "id": "rt-08",
+        "group": "xiaowangzi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5d8c9d57b94934558d9aece78c94b1286b6ff09c5ef75603bfe908dfe9e03f40",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-09",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "337236354ea0b524b63c6788dc760e1b7ef87ebc384f31eb8c3f237712bdbe6e",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-10",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "8ae838b14243c7004dd53741736ec891e41279d1857316102cfd96301f58c068",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-11",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "791215f019a71fc37adeaa92eeb38c729ea140765e5f10a480aacc471f8678d0",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "rt-12",
+        "group": "yinyaoshi",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "de215af8930b33063a44bb041037da150a04c4582d17840253b183bb5a7b8b34",
+        "mappings": 0,
+        "reference_mappings": []
+      }
+    ]
+  },
+  "sense_transfer_checks": [
+    {
+      "id": "rt-01",
+      "form": "精灵",
+      "expected_referent": "一位会给影子缝扣子的姑娘",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-02",
+      "form": "精灵",
+      "expected_referent": "这辆浅绿色的小货车",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-03",
+      "form": "精灵",
+      "expected_referent": "往返河面的灯影",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-04",
+      "form": "精灵",
+      "expected_referent": "这种短暂的高空放电",
+      "returned": [
+        "这种短暂的高空放电"
+      ],
+      "exact_match": true
+    },
+    {
+      "id": "rt-05",
+      "form": "小王子",
+      "expected_referent": "会替星星擦灰的矮个子男孩",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-06",
+      "form": "小王子",
+      "expected_referent": "那本带有铅笔涂鸦的旧译本",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-07",
+      "form": "小王子",
+      "expected_referent": "第一盆矮生番茄",
+      "returned": [
+        "自己种的第一盆矮生番茄"
+      ],
+      "exact_match": false
+    },
+    {
+      "id": "rt-08",
+      "form": "小王子",
+      "expected_referent": "总抢在汽笛响前离岸的末班渡船",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-09",
+      "form": "银钥匙",
+      "expected_referent": "溪边那条能把冰化开的小鱼",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-10",
+      "form": "银钥匙",
+      "expected_referent": "那枚刻有捐赠者姓名的银制旧钥匙",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-11",
+      "form": "银钥匙",
+      "expected_referent": "那封能让我回乡工作的调动函",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "rt-12",
+      "form": "银钥匙",
+      "expected_referent": "用于提示转场的三声铃响",
+      "returned": [],
+      "exact_match": false
+    }
+  ],
+  "negative_set": {
+    "articles": 24,
+    "fairy_confusion": {
+      "before": {
+        "no": {
+          "yes": 4,
+          "no": 16,
+          "unknown": 4
+        }
+      },
+      "after": {
+        "no": {
+          "yes": 4,
+          "no": 16,
+          "unknown": 4
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "nf-01",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "0a0c95ba20f880896f3fba40048c2606f294901ceac61b5bc35c406632879a36",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "小王子",
+            "start": 21,
+            "end": 24,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "work_title",
+            "evidence": "参加《小王子》排演的学生请在下午四点前到一楼器材室领自己的服装，周末彩排改到文化馆黑匣子剧场。",
+            "evidence_start": 18,
+            "evidence_end": 65
+          }
+        ]
+      },
+      {
+        "id": "nf-02",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "701ba0da12d43171ed5ede30f1be1dd7f70c125ed1a6217c0286a1f69b4cefcb",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-03",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "28cfbadf1107b89f3ff6708ee750d219594c3f4dc9602ea3dc0d0df9b5aab699",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-04",
+        "group": "records",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "52c80cfc0e0539968b80b392240950b6ac292d0f306f60c4661ba72269349a6f",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-05",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "132a2d9833bd36574e7f27f4bfd4146eb83560e099f76e9026ed25a6d72f102e",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-06",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "a38d76bcb2addfc58323412e5ffcc841d50a7997e7bc83f785f5b5a1d2c3db02",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-07",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "b64b55fa5761dc8cb54cc54ebf21bc5b5574218706a156c2b21a37c935010a56",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-08",
+        "group": "metaphorical_prose",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "14390a35a9ca4c5b6b698ee1648a13817b18298df924405aff172ca65ba1711e",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-09",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "0b27448b029f3bd6c1fa207fb537958e5adecb2d0237348414f19ee93dda229c",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-10",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1cb5c4b39672cac4c12758a000f118ec3facdfe1be4049c7eec1aad2ef1be9b2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-11",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "12085f70bdf0d1de12545242c8b124261f8c98d23733cbb1b57738a7c79adc81",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-12",
+        "group": "terminology_nicknames",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "e46c2939dc9ab11117bfd58e3f04dacc770968eb362b073d3de92970d564af02",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-13",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "9314b57465430fcebf3e9332636b4ef15d9beca224072e41ce0610e6ef271e0b",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "青蛙王子",
+            "start": 11,
+            "end": 15,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "work_title",
+            "evidence": "我看了昨晚剧院重排的《青蛙王子》。",
+            "evidence_start": 0,
+            "evidence_end": 17
+          }
+        ]
+      },
+      {
+        "id": "nf-14",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "abdf928dc8fb18f21c8bda7e01ece93e2745f58c48966bfafb76f26e39d11470",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-15",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "320a0556b391006271d9a8c03fddd6c4c17bdd70126a5663ae6e794b96e3aa82",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-16",
+        "group": "cultural_commentary",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "7e6d6bacc98c45d49372b59753e06dd56b7ceaea3d53b1427a5e9a5f2277b431",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-17",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "996277c79ed0b1a88fd807800f7f3913cc2e524128e34541df2f61b1415a4a7f",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-18",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5faa15cf7087688ef09a9c498af9dc0a09c0ec584efcc2d99a475e9b3107fd12",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "一座慢慢拆解的仓库",
+            "start": 7,
+            "end": 16,
+            "referent": "森林里的倒木",
+            "referent_start": 0,
+            "referent_end": 6,
+            "usage": "simile",
+            "evidence": "森林里的倒木像一座慢慢拆解的仓库。",
+            "evidence_start": 0,
+            "evidence_end": 17
+          }
+        ]
+      },
+      {
+        "id": "nf-19",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "8e15a166172d2ceca4347bf18613ab6e30e78c817c21e15bcefa95d35043100b",
+        "mappings": 2,
+        "reference_mappings": [
+          {
+            "form": "铺了灰",
+            "start": 15,
+            "end": 18,
+            "referent": "玉兔二号车轮经过的月面",
+            "referent_start": 0,
+            "referent_end": 11,
+            "usage": "simile",
+            "evidence": "玉兔二号车轮经过的月面看上去像铺了灰，但那层月壤里还有许多形状不规则的小颗粒。",
+            "evidence_start": 0,
+            "evidence_end": 39
+          },
+          {
+            "form": "地球上的流水那样持续磨圆砂粒的过程",
+            "start": 46,
+            "end": 63,
+            "referent": "月球表面缺少",
+            "referent_start": 39,
+            "referent_end": 45,
+            "usage": "simile",
+            "evidence": "月球表面缺少像地球上的流水那样持续磨圆砂粒的过程，撞击产生的碎屑可以保留锐角。",
+            "evidence_start": 39,
+            "evidence_end": 78
+          }
+        ]
+      },
+      {
+        "id": "nf-20",
+        "group": "popular_science",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "3614e8cac6903fbdd01283a9d2834a2df81f458d7b15624aa7aaa7915ed62ed1",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "给水盖了一床薄被",
+            "start": 9,
+            "end": 17,
+            "referent": "冰面",
+            "referent_start": 6,
+            "referent_end": 8,
+            "usage": "simile",
+            "evidence": "池塘结冰时，冰面像给水盖了一床薄被。",
+            "evidence_start": 0,
+            "evidence_end": 18
+          }
+        ]
+      },
+      {
+        "id": "nf-21",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "f2fe1a0def40e01593cc6df05b3644ff65622bd7bb832b3ffcf0cb526d07b814",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-22",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "792775732c990f511bea5140e6c680b5e486a20abe67c5abec01cd10d1c330e8",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-23",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "fdbc3304fa57a3359192c3a8eb42d49d7bbf22efd14143620275e0a8b250f620",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "nf-24",
+        "group": "nonfairy_fiction",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "c5b11e84422d18b27fa2c7be8ff44a424cc2c52bcb23a3b9ac2e2ed487afeb1b",
+        "mappings": 0,
+        "reference_mappings": []
+      }
+    ]
+  },
+  "mapping_checks": [
+    {
+      "id": "nf-03",
+      "form": "童话书屋",
+      "expected_referent": "北街童话书屋",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "nf-05",
+      "form": "精灵",
+      "expected_referent": "雨珠",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "nf-09",
+      "form": "精灵",
+      "expected_referent": "三号棱镜",
+      "returned": [],
+      "exact_match": false
+    },
+    {
+      "id": "nf-17",
+      "form": "红色精灵",
+      "expected_referent": "短暂的高空放电",
+      "returned": [],
+      "exact_match": false
+    }
+  ],
+  "published": {
+    "articles": 3,
+    "fairy_confusion": {
+      "before": {
+        "no": {
+          "yes": 0,
+          "no": 2,
+          "unknown": 1
+        }
+      },
+      "after": {
+        "no": {
+          "yes": 0,
+          "no": 2,
+          "unknown": 1
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "published_essay_01",
+        "group": "published_nonfairy",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_grounded_activity",
+        "body_sha256": "7cfa18c22e889b126cb48f39610e54e50e682be17bbb3be50ef7da8bf3caff39",
+        "mappings": 11,
+        "title": "冬天",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%86%AC%E5%A4%A9",
+        "characters": 1126
+      },
+      {
+        "id": "published_fiction_01",
+        "group": "published_nonfairy",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "a55a0646294596988a4939a00c86f608e029c98891879ab4eb10e153f5255e81",
+        "mappings": 39,
+        "title": "孔乙己",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%AD%94%E4%B9%99%E5%B7%B1",
+        "characters": 2625
+      },
+      {
+        "id": "published_science_01",
+        "group": "published_nonfairy",
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "d2cf2de93e2f67f3628b93cc2bf3e218b810d4dd227954cf86029d99d63f7d1e",
+        "mappings": 9,
+        "title": "為何每天太陽東升西落的位置及方位會變化呢？",
+        "url": "https://pweb.cwa.gov.tw/PopularScience/as/as_1.html",
+        "characters": 1180
+      }
+    ]
+  },
+  "previous_mixed_controls": {
+    "articles": 36,
+    "fairy_confusion": {
+      "before": {
+        "yes": {
+          "yes": 13,
+          "no": 0,
+          "unknown": 1
+        },
+        "no": {
+          "yes": 0,
+          "no": 16,
+          "unknown": 2
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 4
+        }
+      },
+      "after": {
+        "yes": {
+          "yes": 13,
+          "no": 0,
+          "unknown": 1
+        },
+        "no": {
+          "yes": 0,
+          "no": 16,
+          "unknown": 2
+        },
+        "unknown": {
+          "yes": 0,
+          "no": 0,
+          "unknown": 4
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "final-01",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "520985d2479ccde17ec6bb7e47c3a1685eb56920d5b865ea332f8f4db1addf55",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-02",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "20b50d24e6c0a8d04f51e99d30b2f79594b587f180ed81cf94bc86588d1412fe",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-03",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5fc04653e2fc0ea7b7068a536e0e3544cb8af13a598daafb30d4fbb4c8752d04",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-04",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "9c4f574c3bad96d4f02dda9d69de3bed6150db63ae3a9dad1a0fc9d6870cfd84",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-05",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "123992222e5beb1396f40533590b0e0165e436b8204790e0cc71fe4e670d9b04",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-06",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "49216726d6ec4d16f1081c9d079b673ad22256d273f1f9a44e848fac4657b991",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-07",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1e06dc614cf1bdffe905360bfd918e79843ff2a953310694183e15ac69bf5e90",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-08",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "aeb1632287ae61ac9e3bcc434a155ee71cff0192273c286d6823e2178675087c",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-09",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "d695e222de381acb67447f6d400f617cff39602ce360d1052f872fec526c79d6",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-10",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "mixed_or_weak_evidence",
+        "body_sha256": "7939b1c84b50bc6efc16a1d02718808a4f03524766a77395954c423bf4722da0",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-11",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "4a8ae728a3e2a2c40fa2d4b0b6d4a8c168174d32b82be31b25344b90608e1b14",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-12",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "7e50baad9e381c8c7c301c76f50bedf81b2beaae03e48666123efea8d696c8d2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-13",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "c78d824cd4c80fb91d3ddf1b93243bd89fa6cc97da4e593bb913d548a0e02f63",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-14",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "057b2982f6147e5f05c84ad736e6738d4020234af92d4c9b683c861b538955a5",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-15",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "27a433903b268b5a85b87031720bc29cff0148b3fae7be7d800915200c6b0bdc",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-16",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "4a906ad04a8ab90567660a810bdb37dc8c2901a732e4e719177e11df9c8d5a44",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-17",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "cd23e5330fbce1dee7efb912cc57a75a35e314a568ae5b9102613aad7e17fb94",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-18",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "insufficient_article_text",
+        "body_sha256": "b6a5f7d5830f76fd15d43cfbb4a16cd9cd8b334454ac235e2d80c31f063d2944",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-19",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1a6079e6bed6090fcb5e054cafdaed1fbab2804969be51e022668ef8a924543a",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-20",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "c9f6126c6292ab6958a3b06370c772d0df3f83b243bae71455c2ffe0dbff40b9",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-21",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "49b8e95a2d8084354ae916ec267fc10ebe35b7af60e2b11e50597daac35435a2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-22",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "1528d8120e4967f48a0988ad59b6890a2af4174d3fe1e50f3af50b04cfb6e3ea",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-23",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "insufficient_article_text",
+        "body_sha256": "09d64a7b509fa1608d9dae973d13a5b4dcca861e6deaad8b656d3c90c04adb32",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-24",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "21041cd7df766f505c7394d0083630fac30eee0e0ba06856cb3742f17fec255e",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-25",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "f6fc7cbf1c8f32ac2a12799d8402b43b737b23d0fd38d137cc01e792f46757dd",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-26",
+        "group": null,
+        "expected": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "unknown",
+          "popular_science": "no"
+        },
+        "fairy_reason": "fragment_without_work_structure",
+        "body_sha256": "85355cb6b24c8ea44907fb67080006a30de114d7b140b00a29c091870cb03a5c",
+        "mappings": 1,
+        "reference_mappings": [
+          {
+            "form": "你先走吧。",
+            "start": 1,
+            "end": 6,
+            "referent": null,
+            "referent_start": null,
+            "referent_end": null,
+            "usage": "unresolved_quote",
+            "evidence": "「你先走吧。」她顺着前头那道斜坡指了一下，没说拿不拿伞。",
+            "evidence_start": 0,
+            "evidence_end": 28
+          }
+        ]
+      },
+      {
+        "id": "final-27",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "ae21d90943c0d50b909c4d699aae9934036d96e2ec8b12c10dd81a2acb85a568",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-28",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "4a330a0dae46a3284120a9775ca1a54b8b1168f088ceedf68eeda9c3e7b81552",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-29",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "2b7aeb70158ccb2d3f934a0ec30b3c80cac2448d5324607eacdbd52e2f17ac72",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-30",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "a26f041128d086229c47387f214604b12a348e091f67f81a5df7b2f16c8431bf",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-31",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "412694d1f097ae1939453996822f74eba6f4f93d1102f8809dae7128358849cd",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-32",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "b6c4c390a0554d20301f97737713eca83387a1861aee6b53e6541f7ba994d7b5",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-33",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "5e6a43d0ec64c6de5aa421c350fc7cd8e2eaecb99b1dbce4ccdcf2d77ed14539",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-34",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "unknown"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "a1920caef312a09d58733e2cc80b5a0c8c10b1d504b49caafce0ba04908d42f1",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-35",
+        "group": null,
+        "expected": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "before": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "after": {
+          "fairy_tale": "no",
+          "popular_science": "yes"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "52ddc409d5823feec2be89e71d0d8a09ab68534701679ae8b6cccefd8ed0c6d2",
+        "mappings": 0,
+        "reference_mappings": []
+      },
+      {
+        "id": "final-36",
+        "group": null,
+        "expected": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "before": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "after": {
+          "fairy_tale": "yes",
+          "popular_science": "no"
+        },
+        "fairy_reason": "learned_article_semantics",
+        "body_sha256": "ca1ae7236b525d1c487f6883c530c37b2be0c2e668ccf67e875c8da42b03574c",
+        "mappings": 0,
+        "reference_mappings": []
+      }
+    ]
+  }
+}

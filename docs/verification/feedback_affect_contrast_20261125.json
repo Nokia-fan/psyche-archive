@@ -1,0 +1,4726 @@
+{
+  "method": {
+    "relationship": "Same test-bound Lu, isolated ledgers, repository phi card with only binding substituted. Normal kernel ingest/adopt. Manually specified grounded annotation controls semantics. Neutral omits annotation.",
+    "non_social": "Same controlled numerical world, reading, setpoint and actuator. Only its real measured post-action consequence differs. Kernel-selected action via advance; then KernelRelationalAffect.reflect_pending, outside scheduler comparison.",
+    "peer_learning": "Same sharing fixture with one initial supporting encounter so a later refusal can reduce observed engagement. Transport and semantic links are fixtures; reconciliation and trace verification are real.",
+    "missing_dimensions": "Null means there is no affect record. Zeros in the comparison vectors mark absence of a record."
+  },
+  "checks": {
+    "bound_Lu_is_same_object_across_positive_negative": true,
+    "praise_raises_pleasure_over_empty": true,
+    "criticism_raises_discomfort_over_empty": true,
+    "neutral_and_tool_observation_have_no_relational_ledger_event": true,
+    "non_social_reflection_discriminates_measured_sign": true,
+    "neutral_receipt_zero_reflection_without_prediction_error": true,
+    "observation_alone_records_no_receipt_and_no_reflection": true,
+    "non_social_affect_created_at_reflection_turn": true,
+    "peer_learning_distinguishes_engagement_decline_and_unrelated": true,
+    "peer_learning_trace_is_not_verified_as_primary_affect_recollection": true,
+    "model_calls_zero": true
+  },
+  "relationship": {
+    "positive": {
+      "text": "你刚才的判断很周到",
+      "signal_fixture": "praise",
+      "origin": "external",
+      "before": null,
+      "after": {
+        "id": "positive",
+        "person": "peer_79af4fbe7941e5a474999e78",
+        "signal": "praise",
+        "context": "direct",
+        "audience": null,
+        "response_space": null,
+        "effective_context": {
+          "context": "direct",
+          "audience": null,
+          "response_space": null
+        },
+        "at": 1795591513.2316976,
+        "feeling": {
+          "pleasure": 0.5782490334916874,
+          "discomfort": 0.06839400150236533,
+          "arousal": 0.3440959819473819
+        },
+        "impulse": {
+          "pleasure": 0.5782490334916874,
+          "discomfort": 0.06839400150236533,
+          "arousal": 0.3440959819473819
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.2985325,
+          "possibilities": {
+            "sincere": 0.7014675,
+            "playful": 0.20843150000000002,
+            "quoted": 0.090101
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.499375,
+            "playful": 0.300375,
+            "quoted": 0.20025
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.3746512822748125,
+          "wish_discomfort": 0.0,
+          "contact_pleasure": 0.096198356246875,
+          "admiration": 0.7,
+          "admiration_pleasure": 0.10739939496999998,
+          "admiration_discomfort": 0.0,
+          "response_pressure": 0.0,
+          "boundary_discomfort": 0.04281245106708751,
+          "uncertainty_discomfort": 0.025581550435277812,
+          "openness": 0.096198356246875
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.5,
+          "effective_caution": 0.5
+        },
+        "feedback": null,
+        "fingerprint": "30aeb24fb20a71e4e8805d2a02b301abb441322c47a7b5a04ac11c3f4c43fc8a",
+        "choice": "acknowledge",
+        "choices": {
+          "reciprocate": 0.013490801745449116,
+          "acknowledge": 0.2562160078983834,
+          "clarify": 0.04890613758223748,
+          "set_boundary": -0.1790690712609121,
+          "hold": 0.11893051018028383
+        },
+        "openness_change": 0.013668866264490747,
+        "evidence": {
+          "event_id": "positive",
+          "reported_signal": "praise",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null,
+          "context_modifiers": {},
+          "input": {
+            "signal": "praise",
+            "context": "direct",
+            "text": "你刚才的判断很周到"
+          },
+          "call_id": "fixture-call",
+          "session": "sess_qq_10000_20000",
+          "quote": "你刚才的判断很周到",
+          "received_at": 1795591513.2316976,
+          "admission_rowid": 1,
+          "affinity_source": "configured_owner:3867b490370eb80b4edb0803"
+        }
+      },
+      "dimensions_from_empty_ledger": {
+        "pleasure": 0.5782490334916874,
+        "discomfort": 0.06839400150236533,
+        "arousal": 0.3440959819473819
+      },
+      "model_calls": 0
+    },
+    "negative": {
+      "text": "你刚才的判断不够周到",
+      "signal_fixture": "criticism",
+      "origin": "external",
+      "before": null,
+      "after": {
+        "id": "negative",
+        "person": "peer_79af4fbe7941e5a474999e78",
+        "signal": "criticism",
+        "context": "direct",
+        "audience": null,
+        "response_space": null,
+        "effective_context": {
+          "context": "direct",
+          "audience": null,
+          "response_space": null
+        },
+        "at": 1795591513.8192472,
+        "feeling": {
+          "pleasure": 0.061566947998000006,
+          "discomfort": 0.6243869587009954,
+          "arousal": 0.4185644960856173
+        },
+        "impulse": {
+          "pleasure": 0.061566947998000006,
+          "discomfort": 0.6243869587009954,
+          "arousal": 0.4185644960856173
+        },
+        "changed": true,
+        "interpretation": {
+          "hypothesis": "sincere",
+          "evidence_hypothesis": "sincere",
+          "evidence_possibilities": {
+            "sincere": 0.72,
+            "playful": 0.2,
+            "quoted": 0.08
+          },
+          "uncertainty": 0.2985325,
+          "possibilities": {
+            "sincere": 0.7014675,
+            "playful": 0.20843150000000002,
+            "quoted": 0.090101
+          },
+          "source": "reported_context",
+          "status": "tentative",
+          "subjective_expectation": {
+            "sincere": 0.499375,
+            "playful": 0.300375,
+            "quoted": 0.20025
+          },
+          "subjective_weights": {
+            "wish": 0.084,
+            "history": 0
+          },
+          "history_sources": [],
+          "clarifies": null
+        },
+        "appraisal": {
+          "wish_pleasure": 0.0,
+          "wish_discomfort": 0.41321427551812506,
+          "contact_pleasure": 0.061566947998000006,
+          "admiration": 0.7,
+          "admiration_pleasure": 0.0,
+          "admiration_discomfort": 0.09140374039999999,
+          "response_pressure": 0.0,
+          "boundary_discomfort": 0.0941873923475925,
+          "uncertainty_discomfort": 0.025581550435277812,
+          "openness": 0.061566947998000006
+        },
+        "adaptation": {
+          "caution_offset": 0.0,
+          "sources": {},
+          "base_caution": 0.5,
+          "effective_caution": 0.5
+        },
+        "feedback": null,
+        "fingerprint": "ac265b92c055dc6ef6cecdd0b3795350441999738a9b404a08be711b164ec468",
+        "choice": "hold",
+        "choices": {
+          "reciprocate": -0.5352847300392969,
+          "acknowledge": 0.10697993269867817,
+          "clarify": 0.04890613758223748,
+          "set_boundary": -0.046863933464637825,
+          "hold": 0.18564966504411945
+        },
+        "openness_change": -0.005945158796950352,
+        "evidence": {
+          "event_id": "negative",
+          "reported_signal": "criticism",
+          "reported_context": "direct",
+          "clarifies_event": null,
+          "reported_meaning": null,
+          "context_modifiers": {},
+          "input": {
+            "signal": "criticism",
+            "context": "direct",
+            "text": "你刚才的判断不够周到"
+          },
+          "call_id": "fixture-call",
+          "session": "sess_qq_10000_20000",
+          "quote": "你刚才的判断不够周到",
+          "received_at": 1795591513.8192472,
+          "admission_rowid": 1,
+          "affinity_source": "configured_owner:3867b490370eb80b4edb0803"
+        }
+      },
+      "dimensions_from_empty_ledger": {
+        "pleasure": 0.061566947998000006,
+        "discomfort": 0.6243869587009954,
+        "arousal": 0.4185644960856173
+      },
+      "model_calls": 0
+    },
+    "neutral": {
+      "text": "我看到了你刚才的判断",
+      "signal_fixture": null,
+      "origin": "external",
+      "before": null,
+      "after": null,
+      "dimensions_from_empty_ledger": {
+        "pleasure": 0.0,
+        "discomfort": 0.0,
+        "arousal": 0.0
+      },
+      "model_calls": 0
+    },
+    "same_positive_words_as_observation": {
+      "text": "你刚才的判断很周到",
+      "signal_fixture": "praise",
+      "origin": "tool_observation",
+      "before": null,
+      "after": null,
+      "dimensions_from_empty_ledger": {
+        "pleasure": 0.0,
+        "discomfort": 0.0,
+        "arousal": 0.0
+      },
+      "model_calls": 0
+    }
+  },
+  "non_social": {
+    "positive": {
+      "observation_only": false,
+      "before_action": null,
+      "appraisal_before_action": {
+        "operation": "primary_act",
+        "depends_on": [],
+        "tension": [
+          0.8,
+          0.0
+        ],
+        "selected": {
+          "actuator_id": "same-actuator",
+          "predicted_change": [
+            0.0,
+            0.0
+          ],
+          "expected_relief": 0.0,
+          "exploration": 0.025600000000000005,
+          "investment": 0.019200000000000002,
+          "effort_cost": 0.006400000000000001,
+          "familiarity": 0.0,
+          "recalled": []
+        },
+        "candidates": [
+          {
+            "actuator_id": "same-actuator",
+            "predicted_change": [
+              0.0,
+              0.0
+            ],
+            "expected_relief": 0.0,
+            "exploration": 0.025600000000000005,
+            "investment": 0.019200000000000002,
+            "effort_cost": 0.006400000000000001,
+            "familiarity": 0.0,
+            "recalled": []
+          }
+        ],
+        "awakened": []
+      },
+      "actual_action": {
+        "handled": true,
+        "action": "primary_act",
+        "actuator_id": "same-actuator",
+        "action_id": "primary_5e7eff1a7e8840f2b80116089ba174fc",
+        "trace_id": "trace_primary_5e7eff1a7e8840f2b80116089ba174fc",
+        "relief": 0.14000000000000007,
+        "tension": [
+          0.6,
+          0.0
+        ],
+        "model_calls": 0,
+        "choice": {
+          "operation": "primary_act",
+          "depends_on": [],
+          "tension": [
+            0.8,
+            0.0
+          ],
+          "selected": {
+            "actuator_id": "same-actuator",
+            "predicted_change": [
+              0.0,
+              0.0
+            ],
+            "expected_relief": 0.0,
+            "exploration": 0.025600000000000005,
+            "investment": 0.019200000000000002,
+            "effort_cost": 0.006400000000000001,
+            "familiarity": 0.0,
+            "recalled": []
+          },
+          "candidates": [
+            {
+              "actuator_id": "same-actuator",
+              "predicted_change": [
+                0.0,
+                0.0
+              ],
+              "expected_relief": 0.0,
+              "exploration": 0.025600000000000005,
+              "investment": 0.019200000000000002,
+              "effort_cost": 0.006400000000000001,
+              "familiarity": 0.0,
+              "recalled": []
+            }
+          ],
+          "awakened": [],
+          "concern_id": "primary_regulation"
+        }
+      },
+      "receipt_trace": {
+        "trace_id": "trace_primary_5e7eff1a7e8840f2b80116089ba174fc",
+        "sequence": 1,
+        "action_id": "primary_5e7eff1a7e8840f2b80116089ba174fc",
+        "actuator_id": "same-actuator",
+        "cue": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "before": [
+          0.2,
+          1.0
+        ],
+        "observation_id": "same-observation",
+        "predicted_change": [
+          0.0,
+          0.0
+        ],
+        "training_exposure": false,
+        "after": [
+          0.4,
+          1.0
+        ],
+        "change": [
+          0.2,
+          0.0
+        ],
+        "prediction_error": [
+          0.2,
+          0.0
+        ],
+        "receipt_id": "sensor_947abdac63d245d0b5fd0eb8e204130d",
+        "relief": 0.14000000000000007
+      },
+      "world_receipts": [
+        {
+          "action_id": "primary_5e7eff1a7e8840f2b80116089ba174fc",
+          "world_id": "affect-probe",
+          "before_json": "[0.2, 1.0]",
+          "after_json": "[0.4, 1.0]",
+          "receipt_id": "sensor_947abdac63d245d0b5fd0eb8e204130d"
+        }
+      ],
+      "immediately_after_action_before_reflection": null,
+      "reflection_turn": {
+        "handled": true,
+        "action": "reflect_affect",
+        "reflection": {
+          "id": "affect_reflection_0e60f60a4c39e33bc685f70b",
+          "formed_at": 1795591515.5733173,
+          "kind": "primary_recollection",
+          "thought": {
+            "interpretation": "measured_consequence",
+            "action_id": "primary_5e7eff1a7e8840f2b80116089ba174fc",
+            "receipt_id": "sensor_947abdac63d245d0b5fd0eb8e204130d",
+            "relief": 0.14000000000000007,
+            "prediction_error": [
+              0.2,
+              0.0
+            ]
+          },
+          "concern_id": "primary_regulation",
+          "source_ids": [],
+          "evidence_refs": [
+            "trace_primary_5e7eff1a7e8840f2b80116089ba174fc",
+            "primary_5e7eff1a7e8840f2b80116089ba174fc",
+            "sensor_947abdac63d245d0b5fd0eb8e204130d"
+          ],
+          "person": "peer_79af4fbe7941e5a474999e78",
+          "impulse": {
+            "pleasure": 0.14000000000000007,
+            "discomfort": 0.0,
+            "arousal": 0.1
+          },
+          "habituation": 0,
+          "epistemic_status": "internal_appraisal"
+        },
+        "model_calls": 0
+      },
+      "after_reflection": {
+        "id": "affect_reflection_0e60f60a4c39e33bc685f70b",
+        "formed_at": 1795591515.5733173,
+        "kind": "primary_recollection",
+        "thought": {
+          "interpretation": "measured_consequence",
+          "action_id": "primary_5e7eff1a7e8840f2b80116089ba174fc",
+          "receipt_id": "sensor_947abdac63d245d0b5fd0eb8e204130d",
+          "relief": 0.14000000000000007,
+          "prediction_error": [
+            0.2,
+            0.0
+          ]
+        },
+        "concern_id": "primary_regulation",
+        "source_ids": [],
+        "evidence_refs": [
+          "trace_primary_5e7eff1a7e8840f2b80116089ba174fc",
+          "primary_5e7eff1a7e8840f2b80116089ba174fc",
+          "sensor_947abdac63d245d0b5fd0eb8e204130d"
+        ],
+        "person": "peer_79af4fbe7941e5a474999e78",
+        "impulse": {
+          "pleasure": 0.14000000000000007,
+          "discomfort": 0.0,
+          "arousal": 0.1
+        },
+        "habituation": 0,
+        "epistemic_status": "internal_appraisal",
+        "feeling": {
+          "pleasure": 0.14000000000000007,
+          "discomfort": 0.0,
+          "arousal": 0.1
+        },
+        "contributing_ids": [
+          "affect_reflection_0e60f60a4c39e33bc685f70b"
+        ]
+      },
+      "dimensions_after_reflection": {
+        "pleasure": 0.14000000000000007,
+        "discomfort": 0.0,
+        "arousal": 0.1
+      },
+      "model_calls": 0
+    },
+    "negative": {
+      "observation_only": false,
+      "before_action": null,
+      "appraisal_before_action": {
+        "operation": "primary_act",
+        "depends_on": [],
+        "tension": [
+          0.8,
+          0.0
+        ],
+        "selected": {
+          "actuator_id": "same-actuator",
+          "predicted_change": [
+            0.0,
+            0.0
+          ],
+          "expected_relief": 0.0,
+          "exploration": 0.025600000000000005,
+          "investment": 0.019200000000000002,
+          "effort_cost": 0.006400000000000001,
+          "familiarity": 0.0,
+          "recalled": []
+        },
+        "candidates": [
+          {
+            "actuator_id": "same-actuator",
+            "predicted_change": [
+              0.0,
+              0.0
+            ],
+            "expected_relief": 0.0,
+            "exploration": 0.025600000000000005,
+            "investment": 0.019200000000000002,
+            "effort_cost": 0.006400000000000001,
+            "familiarity": 0.0,
+            "recalled": []
+          }
+        ],
+        "awakened": []
+      },
+      "actual_action": {
+        "handled": true,
+        "action": "primary_act",
+        "actuator_id": "same-actuator",
+        "action_id": "primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+        "trace_id": "trace_primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+        "relief": -0.17999999999999994,
+        "tension": [
+          1.0,
+          0.0
+        ],
+        "model_calls": 0,
+        "choice": {
+          "operation": "primary_act",
+          "depends_on": [],
+          "tension": [
+            0.8,
+            0.0
+          ],
+          "selected": {
+            "actuator_id": "same-actuator",
+            "predicted_change": [
+              0.0,
+              0.0
+            ],
+            "expected_relief": 0.0,
+            "exploration": 0.025600000000000005,
+            "investment": 0.019200000000000002,
+            "effort_cost": 0.006400000000000001,
+            "familiarity": 0.0,
+            "recalled": []
+          },
+          "candidates": [
+            {
+              "actuator_id": "same-actuator",
+              "predicted_change": [
+                0.0,
+                0.0
+              ],
+              "expected_relief": 0.0,
+              "exploration": 0.025600000000000005,
+              "investment": 0.019200000000000002,
+              "effort_cost": 0.006400000000000001,
+              "familiarity": 0.0,
+              "recalled": []
+            }
+          ],
+          "awakened": [],
+          "concern_id": "primary_regulation"
+        }
+      },
+      "receipt_trace": {
+        "trace_id": "trace_primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+        "sequence": 1,
+        "action_id": "primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+        "actuator_id": "same-actuator",
+        "cue": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "before": [
+          0.2,
+          1.0
+        ],
+        "observation_id": "same-observation",
+        "predicted_change": [
+          0.0,
+          0.0
+        ],
+        "training_exposure": false,
+        "after": [
+          0.0,
+          1.0
+        ],
+        "change": [
+          -0.2,
+          0.0
+        ],
+        "prediction_error": [
+          -0.2,
+          0.0
+        ],
+        "receipt_id": "sensor_bfef3a0f87bb4f33a4dfe6075a408508",
+        "relief": -0.17999999999999994
+      },
+      "world_receipts": [
+        {
+          "action_id": "primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+          "world_id": "affect-probe",
+          "before_json": "[0.2, 1.0]",
+          "after_json": "[0.0, 1.0]",
+          "receipt_id": "sensor_bfef3a0f87bb4f33a4dfe6075a408508"
+        }
+      ],
+      "immediately_after_action_before_reflection": null,
+      "reflection_turn": {
+        "handled": true,
+        "action": "reflect_affect",
+        "reflection": {
+          "id": "affect_reflection_693a6ce0f1a93a4221230964",
+          "formed_at": 1795591516.226305,
+          "kind": "primary_recollection",
+          "thought": {
+            "interpretation": "measured_consequence",
+            "action_id": "primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+            "receipt_id": "sensor_bfef3a0f87bb4f33a4dfe6075a408508",
+            "relief": -0.17999999999999994,
+            "prediction_error": [
+              -0.2,
+              0.0
+            ]
+          },
+          "concern_id": "primary_regulation",
+          "source_ids": [],
+          "evidence_refs": [
+            "trace_primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+            "primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+            "sensor_bfef3a0f87bb4f33a4dfe6075a408508"
+          ],
+          "person": "peer_79af4fbe7941e5a474999e78",
+          "impulse": {
+            "pleasure": 0.0,
+            "discomfort": 0.17999999999999994,
+            "arousal": 0.1
+          },
+          "habituation": 0,
+          "epistemic_status": "internal_appraisal"
+        },
+        "model_calls": 0
+      },
+      "after_reflection": {
+        "id": "affect_reflection_693a6ce0f1a93a4221230964",
+        "formed_at": 1795591516.226305,
+        "kind": "primary_recollection",
+        "thought": {
+          "interpretation": "measured_consequence",
+          "action_id": "primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+          "receipt_id": "sensor_bfef3a0f87bb4f33a4dfe6075a408508",
+          "relief": -0.17999999999999994,
+          "prediction_error": [
+            -0.2,
+            0.0
+          ]
+        },
+        "concern_id": "primary_regulation",
+        "source_ids": [],
+        "evidence_refs": [
+          "trace_primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+          "primary_90b94dfa53c646dbbaeb5eeea4a857a2",
+          "sensor_bfef3a0f87bb4f33a4dfe6075a408508"
+        ],
+        "person": "peer_79af4fbe7941e5a474999e78",
+        "impulse": {
+          "pleasure": 0.0,
+          "discomfort": 0.17999999999999994,
+          "arousal": 0.1
+        },
+        "habituation": 0,
+        "epistemic_status": "internal_appraisal",
+        "feeling": {
+          "pleasure": 0.0,
+          "discomfort": 0.17999999999999994,
+          "arousal": 0.1
+        },
+        "contributing_ids": [
+          "affect_reflection_693a6ce0f1a93a4221230964"
+        ]
+      },
+      "dimensions_after_reflection": {
+        "pleasure": 0.0,
+        "discomfort": 0.17999999999999994,
+        "arousal": 0.1
+      },
+      "model_calls": 0
+    },
+    "neutral": {
+      "observation_only": false,
+      "before_action": null,
+      "appraisal_before_action": {
+        "operation": "primary_act",
+        "depends_on": [],
+        "tension": [
+          0.8,
+          0.0
+        ],
+        "selected": {
+          "actuator_id": "same-actuator",
+          "predicted_change": [
+            0.0,
+            0.0
+          ],
+          "expected_relief": 0.0,
+          "exploration": 0.025600000000000005,
+          "investment": 0.019200000000000002,
+          "effort_cost": 0.006400000000000001,
+          "familiarity": 0.0,
+          "recalled": []
+        },
+        "candidates": [
+          {
+            "actuator_id": "same-actuator",
+            "predicted_change": [
+              0.0,
+              0.0
+            ],
+            "expected_relief": 0.0,
+            "exploration": 0.025600000000000005,
+            "investment": 0.019200000000000002,
+            "effort_cost": 0.006400000000000001,
+            "familiarity": 0.0,
+            "recalled": []
+          }
+        ],
+        "awakened": []
+      },
+      "actual_action": {
+        "handled": true,
+        "action": "primary_act",
+        "actuator_id": "same-actuator",
+        "action_id": "primary_573f835a7f8545d6a139618789ff98a2",
+        "trace_id": "trace_primary_573f835a7f8545d6a139618789ff98a2",
+        "relief": 0.0,
+        "tension": [
+          0.8,
+          0.0
+        ],
+        "model_calls": 0,
+        "choice": {
+          "operation": "primary_act",
+          "depends_on": [],
+          "tension": [
+            0.8,
+            0.0
+          ],
+          "selected": {
+            "actuator_id": "same-actuator",
+            "predicted_change": [
+              0.0,
+              0.0
+            ],
+            "expected_relief": 0.0,
+            "exploration": 0.025600000000000005,
+            "investment": 0.019200000000000002,
+            "effort_cost": 0.006400000000000001,
+            "familiarity": 0.0,
+            "recalled": []
+          },
+          "candidates": [
+            {
+              "actuator_id": "same-actuator",
+              "predicted_change": [
+                0.0,
+                0.0
+              ],
+              "expected_relief": 0.0,
+              "exploration": 0.025600000000000005,
+              "investment": 0.019200000000000002,
+              "effort_cost": 0.006400000000000001,
+              "familiarity": 0.0,
+              "recalled": []
+            }
+          ],
+          "awakened": [],
+          "concern_id": "primary_regulation"
+        }
+      },
+      "receipt_trace": {
+        "trace_id": "trace_primary_573f835a7f8545d6a139618789ff98a2",
+        "sequence": 1,
+        "action_id": "primary_573f835a7f8545d6a139618789ff98a2",
+        "actuator_id": "same-actuator",
+        "cue": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "before": [
+          0.2,
+          1.0
+        ],
+        "observation_id": "same-observation",
+        "predicted_change": [
+          0.0,
+          0.0
+        ],
+        "training_exposure": false,
+        "after": [
+          0.2,
+          1.0
+        ],
+        "change": [
+          0.0,
+          0.0
+        ],
+        "prediction_error": [
+          0.0,
+          0.0
+        ],
+        "receipt_id": "sensor_45b95e47352a48fc9a0f2d52a1fd29f2",
+        "relief": 0.0
+      },
+      "world_receipts": [
+        {
+          "action_id": "primary_573f835a7f8545d6a139618789ff98a2",
+          "world_id": "affect-probe",
+          "before_json": "[0.2, 1.0]",
+          "after_json": "[0.2, 1.0]",
+          "receipt_id": "sensor_45b95e47352a48fc9a0f2d52a1fd29f2"
+        }
+      ],
+      "immediately_after_action_before_reflection": null,
+      "reflection_turn": null,
+      "after_reflection": null,
+      "dimensions_after_reflection": {
+        "pleasure": 0.0,
+        "discomfort": 0.0,
+        "arousal": 0.0
+      },
+      "model_calls": 0
+    },
+    "observation_only": {
+      "observation_only": true,
+      "before_action": null,
+      "appraisal_before_action": {
+        "operation": "primary_act",
+        "depends_on": [],
+        "tension": [
+          0.8,
+          0.0
+        ],
+        "selected": {
+          "actuator_id": "same-actuator",
+          "predicted_change": [
+            0.0,
+            0.0
+          ],
+          "expected_relief": 0.0,
+          "exploration": 0.025600000000000005,
+          "investment": 0.019200000000000002,
+          "effort_cost": 0.006400000000000001,
+          "familiarity": 0.0,
+          "recalled": []
+        },
+        "candidates": [
+          {
+            "actuator_id": "same-actuator",
+            "predicted_change": [
+              0.0,
+              0.0
+            ],
+            "expected_relief": 0.0,
+            "exploration": 0.025600000000000005,
+            "investment": 0.019200000000000002,
+            "effort_cost": 0.006400000000000001,
+            "familiarity": 0.0,
+            "recalled": []
+          }
+        ],
+        "awakened": []
+      },
+      "actual_action": null,
+      "receipt_trace": null,
+      "world_receipts": [],
+      "immediately_after_action_before_reflection": null,
+      "reflection_turn": null,
+      "after_reflection": null,
+      "dimensions_after_reflection": {
+        "pleasure": 0.0,
+        "discomfort": 0.0,
+        "arousal": 0.0
+      },
+      "model_calls": 0
+    }
+  },
+  "peer_learning": {
+    "positive": {
+      "baseline_contact_feedback": [
+        {
+          "source_id": "seed",
+          "outcome": "related_peer_response",
+          "scope": "person",
+          "basis": "related_external_encounter",
+          "trace_id": "trace_investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:seed",
+          "platform_id": "fixture-platform",
+          "attribution": "most_recent_related_delivered_expression",
+          "observed_at": 1795591518.0552204
+        }
+      ],
+      "new_traces": [
+        {
+          "trace_id": "trace_investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:feedback",
+          "sequence": 4,
+          "actuator_id": "62be0ed9d5fd05aba413eb6e",
+          "kind": "share",
+          "topic": "object_f986371bdea49ec514058687",
+          "person": "sess_qq_10000_20000",
+          "axis": 3,
+          "count": 0,
+          "feedback_basis": "actual_social_receipt",
+          "experience_ids": [
+            "62be0ed9d5fd05aba413eb6e"
+          ],
+          "experience_trace_ids": [],
+          "sensed": [
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cue": [
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "need_id": "contact",
+          "session": "sess_qq_10000_20000",
+          "frame_version": 2,
+          "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+          "concern_revision": null,
+          "reciprocated": 0,
+          "declined": 0,
+          "concern_reciprocated": 0,
+          "concern_declined": 0,
+          "source_ids": [
+            "persona_fixture",
+            "kernel_action_e0435ec9ad8c4d59b01b4c66b758257e",
+            "basis"
+          ],
+          "investment": {
+            "actuator_id": "62be0ed9d5fd05aba413eb6e",
+            "predicted_change": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "investment": 0.128625,
+            "recalled": [],
+            "familiarity": 0.0,
+            "process": "persistent_concern_v1",
+            "activation": [
+              0.0,
+              0.15,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "source_ids": [
+              "persona_fixture"
+            ],
+            "selected_plan": {
+              "steps": [
+                {
+                  "id": "62be0ed9d5fd05aba413eb6e",
+                  "change": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "sources": [
+                    "persona_fixture"
+                  ],
+                  "basis": "affordance_hypothesis",
+                  "context": {},
+                  "familiarity": 0.0,
+                  "effect_reliability": 1.0,
+                  "effect_receipts": [],
+                  "assumed_context_source": null,
+                  "assumed_facts": {},
+                  "requires": {},
+                  "effort_cost": 0.042874999999999996,
+                  "effects": {}
+                }
+              ],
+              "investment": 0.128625,
+              "epistemic_status": "possible_not_observed"
+            },
+            "replay": {
+              "concern": {
+                "awake": true,
+                "activation": [
+                  0.0,
+                  0.15,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "facts": {},
+                "planning_horizon": 3,
+                "anticipated_contexts": [],
+                "exploration_rate": 0.08,
+                "source_ids": [
+                  "persona_fixture"
+                ],
+                "frontier": []
+              },
+              "actions": [
+                {
+                  "id": "62be0ed9d5fd05aba413eb6e",
+                  "effort_cost": 0.042874999999999996,
+                  "experience_ids": [
+                    "62be0ed9d5fd05aba413eb6e"
+                  ],
+                  "experience_trace_ids": [],
+                  "source_id": "persona_fixture"
+                }
+              ],
+              "frame": {
+                "cue": [
+                  0.5,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "sensed": [
+                  0.0,
+                  0.5,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "available": [
+                  "62be0ed9d5fd05aba413eb6e"
+                ]
+              },
+              "sequence": 1
+            },
+            "epistemic_status": "operational_prediction_not_human_feeling"
+          },
+          "tension": [
+            1.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "history_sequence": 1,
+          "owner": "kernel",
+          "alternatives": [
+            {
+              "need_id": "contact",
+              "topic": "object_f986371bdea49ec514058687",
+              "person": "sess_qq_10000_20000",
+              "kind": "share",
+              "subject": null,
+              "operation": "consider_contact",
+              "cue": [
+                0.5,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "sensed": [
+                0.0,
+                0.5,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "candidates": [
+                {
+                  "actuator_id": "62be0ed9d5fd05aba413eb6e",
+                  "predicted_change": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "investment": 0.128625,
+                  "recalled": [],
+                  "familiarity": 0.0,
+                  "process": "persistent_concern_v1",
+                  "activation": [
+                    0.0,
+                    0.15,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "source_ids": [
+                    "persona_fixture"
+                  ],
+                  "selected_plan": {
+                    "steps": [
+                      {
+                        "id": "62be0ed9d5fd05aba413eb6e",
+                        "change": [
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0
+                        ],
+                        "sources": [
+                          "persona_fixture"
+                        ],
+                        "basis": "affordance_hypothesis",
+                        "context": {},
+                        "familiarity": 0.0,
+                        "effect_reliability": 1.0,
+                        "effect_receipts": [],
+                        "assumed_context_source": null,
+                        "assumed_facts": {},
+                        "requires": {},
+                        "effort_cost": 0.042874999999999996,
+                        "effects": {}
+                      }
+                    ],
+                    "investment": 0.128625,
+                    "epistemic_status": "possible_not_observed"
+                  },
+                  "replay": {
+                    "concern": {
+                      "awake": true,
+                      "activation": [
+                        0.0,
+                        0.15,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "facts": {},
+                      "planning_horizon": 3,
+                      "anticipated_contexts": [],
+                      "exploration_rate": 0.08,
+                      "source_ids": [
+                        "persona_fixture"
+                      ],
+                      "frontier": []
+                    },
+                    "actions": [
+                      {
+                        "id": "62be0ed9d5fd05aba413eb6e",
+                        "effort_cost": 0.042874999999999996,
+                        "experience_ids": [
+                          "62be0ed9d5fd05aba413eb6e"
+                        ],
+                        "experience_trace_ids": [],
+                        "source_id": "persona_fixture"
+                      }
+                    ],
+                    "frame": {
+                      "cue": [
+                        0.5,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "sensed": [
+                        0.0,
+                        0.5,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "available": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ]
+                    },
+                    "sequence": 1
+                  },
+                  "epistemic_status": "operational_prediction_not_human_feeling"
+                }
+              ],
+              "decision": "primary_act"
+            }
+          ],
+          "action_id": "investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:feedback",
+          "observation_id": "investment_3cccb475e0ac4a98bcc42a96d34163b8",
+          "before": [
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            0.0
+          ],
+          "predicted_change": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "training_exposure": false,
+          "status": "integrated",
+          "created_at": 1795591518.051667,
+          "outcome": "platform_delivery",
+          "receipt_id": "feedback",
+          "measured_gain": 1,
+          "relational_feedback": [
+            {
+              "source_id": "seed",
+              "outcome": "related_peer_response",
+              "scope": "person",
+              "basis": "related_external_encounter",
+              "trace_id": "trace_investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:seed",
+              "platform_id": "fixture-platform",
+              "attribution": "most_recent_related_delivered_expression",
+              "observed_at": 1795591518.0552204
+            },
+            {
+              "source_id": "feedback",
+              "outcome": "related_peer_response",
+              "scope": "person",
+              "basis": "related_external_encounter",
+              "trace_id": "trace_investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:feedback",
+              "platform_id": "fixture-platform",
+              "attribution": "most_recent_related_delivered_expression",
+              "observed_at": 1795591518.059895
+            }
+          ],
+          "feedback_sources": [
+            "feedback"
+          ],
+          "relational_scope": "person",
+          "feedback_of": "investment_3cccb475e0ac4a98bcc42a96d34163b8",
+          "after": [
+            0.0,
+            0.5,
+            0.6666666666666666,
+            0.0,
+            0.0
+          ],
+          "change": [
+            0.0,
+            0.0,
+            0.16666666666666663,
+            0.0,
+            0.0
+          ],
+          "prediction_error": [
+            0.0,
+            0.0,
+            0.16666666666666663,
+            0.0,
+            0.0
+          ],
+          "relief": 0.06944444444444442
+        }
+      ],
+      "recollection_candidates": [
+        {
+          "kind": "primary_recollection",
+          "concern_id": "primary_regulation",
+          "signature": [
+            "investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:feedback",
+            "feedback"
+          ],
+          "source_ids": [],
+          "evidence_refs": [
+            "trace_investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:feedback",
+            "investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:feedback",
+            "feedback"
+          ],
+          "thought": {
+            "interpretation": "measured_consequence",
+            "action_id": "investment_3cccb475e0ac4a98bcc42a96d34163b8:peer:feedback",
+            "receipt_id": "feedback",
+            "relief": 0.06944444444444442,
+            "prediction_error": [
+              0.0,
+              0.0,
+              0.16666666666666663,
+              0.0,
+              0.0
+            ]
+          },
+          "impulse": {
+            "pleasure": 0.06944444444444442,
+            "discomfort": 0.0,
+            "arousal": 0.08333333333333331
+          }
+        }
+      ],
+      "verified_as_measured_primary_recollection": [
+        false
+      ],
+      "relational_affect_before": null,
+      "relational_affect_after": null,
+      "model_calls": 0
+    },
+    "negative": {
+      "baseline_contact_feedback": [
+        {
+          "source_id": "seed",
+          "outcome": "related_peer_response",
+          "scope": "person",
+          "basis": "related_external_encounter",
+          "trace_id": "trace_investment_99401b0c9cff4895963193ec5efe97a4:peer:seed",
+          "platform_id": "fixture-platform",
+          "attribution": "most_recent_related_delivered_expression",
+          "observed_at": 1795591519.0065582
+        }
+      ],
+      "new_traces": [
+        {
+          "trace_id": "trace_investment_99401b0c9cff4895963193ec5efe97a4:peer:feedback",
+          "sequence": 4,
+          "actuator_id": "62be0ed9d5fd05aba413eb6e",
+          "kind": "share",
+          "topic": "object_f986371bdea49ec514058687",
+          "person": "sess_qq_10000_20000",
+          "axis": 3,
+          "count": 0,
+          "feedback_basis": "actual_social_receipt",
+          "experience_ids": [
+            "62be0ed9d5fd05aba413eb6e"
+          ],
+          "experience_trace_ids": [],
+          "sensed": [
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cue": [
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "need_id": "contact",
+          "session": "sess_qq_10000_20000",
+          "frame_version": 2,
+          "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+          "concern_revision": null,
+          "reciprocated": 0,
+          "declined": 0,
+          "concern_reciprocated": 0,
+          "concern_declined": 0,
+          "source_ids": [
+            "persona_fixture",
+            "kernel_action_c14d670d4bef459fb4c0fd4782b6968b",
+            "basis"
+          ],
+          "investment": {
+            "actuator_id": "62be0ed9d5fd05aba413eb6e",
+            "predicted_change": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "investment": 0.128625,
+            "recalled": [],
+            "familiarity": 0.0,
+            "process": "persistent_concern_v1",
+            "activation": [
+              0.0,
+              0.15,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "source_ids": [
+              "persona_fixture"
+            ],
+            "selected_plan": {
+              "steps": [
+                {
+                  "id": "62be0ed9d5fd05aba413eb6e",
+                  "change": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "sources": [
+                    "persona_fixture"
+                  ],
+                  "basis": "affordance_hypothesis",
+                  "context": {},
+                  "familiarity": 0.0,
+                  "effect_reliability": 1.0,
+                  "effect_receipts": [],
+                  "assumed_context_source": null,
+                  "assumed_facts": {},
+                  "requires": {},
+                  "effort_cost": 0.042874999999999996,
+                  "effects": {}
+                }
+              ],
+              "investment": 0.128625,
+              "epistemic_status": "possible_not_observed"
+            },
+            "replay": {
+              "concern": {
+                "awake": true,
+                "activation": [
+                  0.0,
+                  0.15,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "facts": {},
+                "planning_horizon": 3,
+                "anticipated_contexts": [],
+                "exploration_rate": 0.08,
+                "source_ids": [
+                  "persona_fixture"
+                ],
+                "frontier": []
+              },
+              "actions": [
+                {
+                  "id": "62be0ed9d5fd05aba413eb6e",
+                  "effort_cost": 0.042874999999999996,
+                  "experience_ids": [
+                    "62be0ed9d5fd05aba413eb6e"
+                  ],
+                  "experience_trace_ids": [],
+                  "source_id": "persona_fixture"
+                }
+              ],
+              "frame": {
+                "cue": [
+                  0.5,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "sensed": [
+                  0.0,
+                  0.5,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "available": [
+                  "62be0ed9d5fd05aba413eb6e"
+                ]
+              },
+              "sequence": 1
+            },
+            "epistemic_status": "operational_prediction_not_human_feeling"
+          },
+          "tension": [
+            1.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "history_sequence": 1,
+          "owner": "kernel",
+          "alternatives": [
+            {
+              "need_id": "contact",
+              "topic": "object_f986371bdea49ec514058687",
+              "person": "sess_qq_10000_20000",
+              "kind": "share",
+              "subject": null,
+              "operation": "consider_contact",
+              "cue": [
+                0.5,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "sensed": [
+                0.0,
+                0.5,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "candidates": [
+                {
+                  "actuator_id": "62be0ed9d5fd05aba413eb6e",
+                  "predicted_change": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "investment": 0.128625,
+                  "recalled": [],
+                  "familiarity": 0.0,
+                  "process": "persistent_concern_v1",
+                  "activation": [
+                    0.0,
+                    0.15,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "source_ids": [
+                    "persona_fixture"
+                  ],
+                  "selected_plan": {
+                    "steps": [
+                      {
+                        "id": "62be0ed9d5fd05aba413eb6e",
+                        "change": [
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0
+                        ],
+                        "sources": [
+                          "persona_fixture"
+                        ],
+                        "basis": "affordance_hypothesis",
+                        "context": {},
+                        "familiarity": 0.0,
+                        "effect_reliability": 1.0,
+                        "effect_receipts": [],
+                        "assumed_context_source": null,
+                        "assumed_facts": {},
+                        "requires": {},
+                        "effort_cost": 0.042874999999999996,
+                        "effects": {}
+                      }
+                    ],
+                    "investment": 0.128625,
+                    "epistemic_status": "possible_not_observed"
+                  },
+                  "replay": {
+                    "concern": {
+                      "awake": true,
+                      "activation": [
+                        0.0,
+                        0.15,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "facts": {},
+                      "planning_horizon": 3,
+                      "anticipated_contexts": [],
+                      "exploration_rate": 0.08,
+                      "source_ids": [
+                        "persona_fixture"
+                      ],
+                      "frontier": []
+                    },
+                    "actions": [
+                      {
+                        "id": "62be0ed9d5fd05aba413eb6e",
+                        "effort_cost": 0.042874999999999996,
+                        "experience_ids": [
+                          "62be0ed9d5fd05aba413eb6e"
+                        ],
+                        "experience_trace_ids": [],
+                        "source_id": "persona_fixture"
+                      }
+                    ],
+                    "frame": {
+                      "cue": [
+                        0.5,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "sensed": [
+                        0.0,
+                        0.5,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "available": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ]
+                    },
+                    "sequence": 1
+                  },
+                  "epistemic_status": "operational_prediction_not_human_feeling"
+                }
+              ],
+              "decision": "primary_act"
+            }
+          ],
+          "action_id": "investment_99401b0c9cff4895963193ec5efe97a4:peer:feedback",
+          "observation_id": "investment_99401b0c9cff4895963193ec5efe97a4",
+          "before": [
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            0.0
+          ],
+          "predicted_change": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "training_exposure": false,
+          "status": "integrated",
+          "created_at": 1795591519.0035334,
+          "outcome": "platform_delivery",
+          "receipt_id": "feedback",
+          "measured_gain": 1,
+          "relational_feedback": [
+            {
+              "source_id": "seed",
+              "outcome": "related_peer_response",
+              "scope": "person",
+              "basis": "related_external_encounter",
+              "trace_id": "trace_investment_99401b0c9cff4895963193ec5efe97a4:peer:seed",
+              "platform_id": "fixture-platform",
+              "attribution": "most_recent_related_delivered_expression",
+              "observed_at": 1795591519.0065582
+            },
+            {
+              "source_id": "feedback",
+              "outcome": "peer_declined",
+              "scope": "topic",
+              "basis": "sourced_withdrawal",
+              "trace_id": "trace_investment_99401b0c9cff4895963193ec5efe97a4:peer:feedback",
+              "platform_id": "fixture-platform",
+              "attribution": "most_recent_related_delivered_expression",
+              "observed_at": 1795591519.0116012
+            }
+          ],
+          "feedback_sources": [
+            "feedback"
+          ],
+          "relational_scope": "topic",
+          "feedback_of": "investment_99401b0c9cff4895963193ec5efe97a4",
+          "after": [
+            0.0,
+            0.5,
+            0.3333333333333333,
+            0.0,
+            0.0
+          ],
+          "change": [
+            0.0,
+            0.0,
+            -0.16666666666666669,
+            0.0,
+            0.0
+          ],
+          "prediction_error": [
+            0.0,
+            0.0,
+            -0.16666666666666669,
+            0.0,
+            0.0
+          ],
+          "relief": -0.09722222222222232
+        }
+      ],
+      "recollection_candidates": [
+        {
+          "kind": "primary_recollection",
+          "concern_id": "primary_regulation",
+          "signature": [
+            "investment_99401b0c9cff4895963193ec5efe97a4:peer:feedback",
+            "feedback"
+          ],
+          "source_ids": [],
+          "evidence_refs": [
+            "trace_investment_99401b0c9cff4895963193ec5efe97a4:peer:feedback",
+            "investment_99401b0c9cff4895963193ec5efe97a4:peer:feedback",
+            "feedback"
+          ],
+          "thought": {
+            "interpretation": "measured_consequence",
+            "action_id": "investment_99401b0c9cff4895963193ec5efe97a4:peer:feedback",
+            "receipt_id": "feedback",
+            "relief": -0.09722222222222232,
+            "prediction_error": [
+              0.0,
+              0.0,
+              -0.16666666666666669,
+              0.0,
+              0.0
+            ]
+          },
+          "impulse": {
+            "pleasure": 0.0,
+            "discomfort": 0.09722222222222232,
+            "arousal": 0.08333333333333334
+          }
+        }
+      ],
+      "verified_as_measured_primary_recollection": [
+        false
+      ],
+      "relational_affect_before": null,
+      "relational_affect_after": null,
+      "model_calls": 0
+    },
+    "neutral": {
+      "baseline_contact_feedback": [
+        {
+          "source_id": "seed",
+          "outcome": "related_peer_response",
+          "scope": "person",
+          "basis": "related_external_encounter",
+          "trace_id": "trace_investment_490760d6519846fb814d19b338441848:peer:seed",
+          "platform_id": "fixture-platform",
+          "attribution": "most_recent_related_delivered_expression",
+          "observed_at": 1795591519.7049372
+        }
+      ],
+      "new_traces": [],
+      "recollection_candidates": [
+        {
+          "kind": "primary_recollection",
+          "concern_id": "primary_regulation",
+          "signature": [
+            "investment_490760d6519846fb814d19b338441848:peer:seed",
+            "seed"
+          ],
+          "source_ids": [],
+          "evidence_refs": [
+            "trace_investment_490760d6519846fb814d19b338441848:peer:seed",
+            "investment_490760d6519846fb814d19b338441848:peer:seed",
+            "seed"
+          ],
+          "thought": {
+            "interpretation": "measured_consequence",
+            "action_id": "investment_490760d6519846fb814d19b338441848:peer:seed",
+            "receipt_id": "seed",
+            "relief": 0.375,
+            "prediction_error": [
+              0.0,
+              0.0,
+              0.5,
+              0.0,
+              0.0
+            ]
+          },
+          "impulse": {
+            "pleasure": 0.25,
+            "discomfort": 0.0,
+            "arousal": 0.25
+          }
+        }
+      ],
+      "verified_as_measured_primary_recollection": [
+        false
+      ],
+      "relational_affect_before": null,
+      "relational_affect_after": null,
+      "model_calls": 0
+    }
+  },
+  "existing_selection_regression": {
+    "initial": {
+      "operation": "consider_contact",
+      "depends_on": [],
+      "preverbal": {
+        "actuator_id": "62be0ed9d5fd05aba413eb6e",
+        "kind": "share",
+        "topic": "object_f986371bdea49ec514058687",
+        "person": "sess_qq_10000_20000",
+        "axis": 3,
+        "count": 1,
+        "feedback_basis": "actual_social_receipt",
+        "experience_ids": [
+          "62be0ed9d5fd05aba413eb6e"
+        ],
+        "experience_trace_ids": [
+          "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+          "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive"
+        ],
+        "sensed": [
+          0.0,
+          0.5,
+          0.5,
+          0.5,
+          0.0
+        ],
+        "cue": [
+          0.5,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "need_id": "fresh-sharing-opportunity",
+        "session": "sess_qq_10000_20000",
+        "frame_version": 2,
+        "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+        "concern_revision": null,
+        "reciprocated": 1,
+        "declined": 0,
+        "concern_reciprocated": 1,
+        "concern_declined": 0,
+        "source_ids": [
+          "persona_fixture",
+          "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b",
+          "basis"
+        ],
+        "investment": {
+          "actuator_id": "62be0ed9d5fd05aba413eb6e",
+          "predicted_change": [
+            0.0,
+            0.0,
+            0.25168854726207435,
+            0.21393526517276315,
+            0.0
+          ],
+          "investment": 0.21517104025491895,
+          "recalled": [
+            {
+              "receipt_id": "fixture-platform"
+            },
+            {
+              "receipt_id": "positive"
+            }
+          ],
+          "familiarity": 0.7208955771956419,
+          "process": "persistent_concern_v1",
+          "activation": [
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_ids": [
+            "persona_fixture"
+          ],
+          "selected_plan": {
+            "steps": [
+              {
+                "id": "62be0ed9d5fd05aba413eb6e",
+                "change": [
+                  0.0,
+                  0.0,
+                  0.25168854726207435,
+                  0.21393526517276315,
+                  0.0
+                ],
+                "sources": [
+                  "fixture-platform",
+                  "positive"
+                ],
+                "basis": "observed_outcomes",
+                "context": {},
+                "familiarity": 0.7208955771956419,
+                "effect_reliability": 1.0,
+                "effect_receipts": [],
+                "assumed_context_source": null,
+                "assumed_facts": {},
+                "requires": {},
+                "effort_cost": 0.027875,
+                "effects": {}
+              }
+            ],
+            "investment": 0.21517104025491895,
+            "epistemic_status": "possible_not_observed"
+          },
+          "replay": {
+            "concern": {
+              "awake": true,
+              "activation": [
+                0.0,
+                0.15,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "facts": {},
+              "planning_horizon": 3,
+              "anticipated_contexts": [],
+              "exploration_rate": 0.08,
+              "source_ids": [
+                "persona_fixture"
+              ],
+              "frontier": []
+            },
+            "actions": [
+              {
+                "id": "62be0ed9d5fd05aba413eb6e",
+                "effort_cost": 0.027875,
+                "experience_ids": [
+                  "62be0ed9d5fd05aba413eb6e"
+                ],
+                "experience_trace_ids": [
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive"
+                ],
+                "source_id": "persona_fixture"
+              },
+              {
+                "id": "360be80a22262dd6ef27e60e",
+                "effort_cost": 0.027875,
+                "experience_ids": [
+                  "360be80a22262dd6ef27e60e"
+                ],
+                "experience_trace_ids": [],
+                "source_id": "persona_fixture"
+              }
+            ],
+            "frame": {
+              "cue": [
+                0.5,
+                0.0,
+                0.5,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "sensed": [
+                0.0,
+                0.5,
+                0.5,
+                0.5,
+                0.0
+              ],
+              "available": [
+                "62be0ed9d5fd05aba413eb6e",
+                "360be80a22262dd6ef27e60e"
+              ]
+            },
+            "sequence": 3
+          },
+          "epistemic_status": "operational_prediction_not_human_feeling"
+        },
+        "tension": [
+          1.0,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "history_sequence": 3,
+        "owner": "kernel",
+        "alternatives": [
+          {
+            "need_id": "fresh-sharing-opportunity",
+            "topic": "object_f986371bdea49ec514058687",
+            "person": "sess_qq_10000_20000",
+            "kind": "share",
+            "subject": null,
+            "operation": "consider_contact",
+            "cue": [
+              0.5,
+              0.0,
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sensed": [
+              0.0,
+              0.5,
+              0.5,
+              0.5,
+              0.0
+            ],
+            "candidates": [
+              {
+                "actuator_id": "62be0ed9d5fd05aba413eb6e",
+                "predicted_change": [
+                  0.0,
+                  0.0,
+                  0.25168854726207435,
+                  0.21393526517276315,
+                  0.0
+                ],
+                "investment": 0.21517104025491895,
+                "recalled": [
+                  {
+                    "receipt_id": "fixture-platform"
+                  },
+                  {
+                    "receipt_id": "positive"
+                  }
+                ],
+                "familiarity": 0.7208955771956419,
+                "process": "persistent_concern_v1",
+                "activation": [
+                  0.0,
+                  0.15,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "source_ids": [
+                  "persona_fixture"
+                ],
+                "selected_plan": {
+                  "steps": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "change": [
+                        0.0,
+                        0.0,
+                        0.25168854726207435,
+                        0.21393526517276315,
+                        0.0
+                      ],
+                      "sources": [
+                        "fixture-platform",
+                        "positive"
+                      ],
+                      "basis": "observed_outcomes",
+                      "context": {},
+                      "familiarity": 0.7208955771956419,
+                      "effect_reliability": 1.0,
+                      "effect_receipts": [],
+                      "assumed_context_source": null,
+                      "assumed_facts": {},
+                      "requires": {},
+                      "effort_cost": 0.027875,
+                      "effects": {}
+                    }
+                  ],
+                  "investment": 0.21517104025491895,
+                  "epistemic_status": "possible_not_observed"
+                },
+                "replay": {
+                  "concern": {
+                    "awake": true,
+                    "activation": [
+                      0.0,
+                      0.15,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "facts": {},
+                    "planning_horizon": 3,
+                    "anticipated_contexts": [],
+                    "exploration_rate": 0.08,
+                    "source_ids": [
+                      "persona_fixture"
+                    ],
+                    "frontier": []
+                  },
+                  "actions": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "effort_cost": 0.027875,
+                      "experience_ids": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ],
+                      "experience_trace_ids": [
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive"
+                      ],
+                      "source_id": "persona_fixture"
+                    },
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "effort_cost": 0.027875,
+                      "experience_ids": [
+                        "360be80a22262dd6ef27e60e"
+                      ],
+                      "experience_trace_ids": [],
+                      "source_id": "persona_fixture"
+                    }
+                  ],
+                  "frame": {
+                    "cue": [
+                      0.5,
+                      0.0,
+                      0.5,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "sensed": [
+                      0.0,
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.0
+                    ],
+                    "available": [
+                      "62be0ed9d5fd05aba413eb6e",
+                      "360be80a22262dd6ef27e60e"
+                    ]
+                  },
+                  "sequence": 3
+                },
+                "epistemic_status": "operational_prediction_not_human_feeling"
+              }
+            ],
+            "decision": "primary_act"
+          },
+          {
+            "need_id": "inquiry_a232af91aebeb22b95d4a246",
+            "topic": "object_f986371bdea49ec514058687",
+            "person": null,
+            "kind": "read",
+            "subject": "resource_9a43e9e56806d2d97e077eab",
+            "operation": "observe",
+            "cue": [
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sensed": [
+              0.0,
+              0.5,
+              0.5,
+              0.5,
+              0.0
+            ],
+            "candidates": [
+              {
+                "actuator_id": "360be80a22262dd6ef27e60e",
+                "predicted_change": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "investment": 0.083625,
+                "recalled": [],
+                "familiarity": 0.0,
+                "process": "persistent_concern_v1",
+                "activation": [
+                  0.0,
+                  0.15,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "source_ids": [
+                  "persona_fixture"
+                ],
+                "selected_plan": {
+                  "steps": [
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "change": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "sources": [
+                        "persona_fixture"
+                      ],
+                      "basis": "affordance_hypothesis",
+                      "context": {},
+                      "familiarity": 0.0,
+                      "effect_reliability": 1.0,
+                      "effect_receipts": [],
+                      "assumed_context_source": null,
+                      "assumed_facts": {},
+                      "requires": {},
+                      "effort_cost": 0.027875,
+                      "effects": {}
+                    }
+                  ],
+                  "investment": 0.083625,
+                  "epistemic_status": "possible_not_observed"
+                },
+                "replay": {
+                  "concern": {
+                    "awake": true,
+                    "activation": [
+                      0.0,
+                      0.15,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "facts": {},
+                    "planning_horizon": 3,
+                    "anticipated_contexts": [],
+                    "exploration_rate": 0.08,
+                    "source_ids": [
+                      "persona_fixture"
+                    ],
+                    "frontier": []
+                  },
+                  "actions": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "effort_cost": 0.027875,
+                      "experience_ids": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ],
+                      "experience_trace_ids": [
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive"
+                      ],
+                      "source_id": "persona_fixture"
+                    },
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "effort_cost": 0.027875,
+                      "experience_ids": [
+                        "360be80a22262dd6ef27e60e"
+                      ],
+                      "experience_trace_ids": [],
+                      "source_id": "persona_fixture"
+                    }
+                  ],
+                  "frame": {
+                    "cue": [
+                      0.5,
+                      0.0,
+                      0.5,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "sensed": [
+                      0.0,
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.0
+                    ],
+                    "available": [
+                      "62be0ed9d5fd05aba413eb6e",
+                      "360be80a22262dd6ef27e60e"
+                    ]
+                  },
+                  "sequence": 3
+                },
+                "epistemic_status": "operational_prediction_not_human_feeling"
+              }
+            ],
+            "decision": "primary_act"
+          }
+        ]
+      }
+    },
+    "after_declines": {
+      "operation": "observe",
+      "subject": "resource_9a43e9e56806d2d97e077eab",
+      "predicate": "content",
+      "depends_on": [],
+      "preverbal": {
+        "actuator_id": "360be80a22262dd6ef27e60e",
+        "kind": "read",
+        "topic": "object_f986371bdea49ec514058687",
+        "person": null,
+        "axis": 1,
+        "count": 1,
+        "feedback_basis": "referent_understanding_v1",
+        "experience_ids": [
+          "360be80a22262dd6ef27e60e"
+        ],
+        "experience_trace_ids": [],
+        "sensed": [
+          0.0,
+          0.5,
+          0.07142857142857142,
+          0.5,
+          0.0
+        ],
+        "cue": [
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "need_id": "inquiry_a232af91aebeb22b95d4a246",
+        "session": "sess_qq_10000_20000",
+        "frame_version": 2,
+        "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+        "concern_revision": null,
+        "reciprocated": 0,
+        "declined": 0,
+        "concern_reciprocated": 1,
+        "concern_declined": 12,
+        "source_ids": [
+          "persona_fixture",
+          "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+        ],
+        "investment": {
+          "actuator_id": "360be80a22262dd6ef27e60e",
+          "predicted_change": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "investment": 0.10199234693877551,
+          "recalled": [],
+          "familiarity": 0.0,
+          "process": "persistent_concern_v1",
+          "activation": [
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_ids": [
+            "persona_fixture"
+          ],
+          "selected_plan": {
+            "steps": [
+              {
+                "id": "360be80a22262dd6ef27e60e",
+                "change": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "sources": [
+                  "persona_fixture"
+                ],
+                "basis": "affordance_hypothesis",
+                "context": {},
+                "familiarity": 0.0,
+                "effect_reliability": 1.0,
+                "effect_receipts": [],
+                "assumed_context_source": null,
+                "assumed_facts": {},
+                "requires": {},
+                "effort_cost": 0.03399744897959184,
+                "effects": {}
+              }
+            ],
+            "investment": 0.10199234693877551,
+            "epistemic_status": "possible_not_observed"
+          },
+          "replay": {
+            "concern": {
+              "awake": true,
+              "activation": [
+                0.0,
+                0.15,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "facts": {},
+              "planning_horizon": 3,
+              "anticipated_contexts": [],
+              "exploration_rate": 0.08,
+              "source_ids": [
+                "persona_fixture"
+              ],
+              "frontier": []
+            },
+            "actions": [
+              {
+                "id": "62be0ed9d5fd05aba413eb6e",
+                "effort_cost": 0.03399744897959184,
+                "experience_ids": [
+                  "62be0ed9d5fd05aba413eb6e"
+                ],
+                "experience_trace_ids": [
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline0",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline1",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline2",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline3",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline4",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline5",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline6",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline7",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline8",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline9",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline10",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline11"
+                ],
+                "source_id": "persona_fixture"
+              },
+              {
+                "id": "360be80a22262dd6ef27e60e",
+                "effort_cost": 0.03399744897959184,
+                "experience_ids": [
+                  "360be80a22262dd6ef27e60e"
+                ],
+                "experience_trace_ids": [],
+                "source_id": "persona_fixture"
+              }
+            ],
+            "frame": {
+              "cue": [
+                0.5,
+                0.0,
+                0.5,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "sensed": [
+                0.0,
+                0.5,
+                0.07142857142857142,
+                0.5,
+                0.0
+              ],
+              "available": [
+                "62be0ed9d5fd05aba413eb6e",
+                "360be80a22262dd6ef27e60e"
+              ]
+            },
+            "sequence": 15
+          },
+          "epistemic_status": "operational_prediction_not_human_feeling"
+        },
+        "tension": [
+          1.0,
+          0.5,
+          0.9285714285714286,
+          0.5,
+          1.0
+        ],
+        "history_sequence": 15,
+        "owner": "kernel",
+        "alternatives": [
+          {
+            "need_id": "fresh-sharing-opportunity",
+            "topic": "object_f986371bdea49ec514058687",
+            "person": "sess_qq_10000_20000",
+            "kind": "share",
+            "subject": null,
+            "operation": "consider_contact",
+            "cue": [
+              0.5,
+              0.0,
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sensed": [
+              0.0,
+              0.5,
+              0.07142857142857142,
+              0.5,
+              0.0
+            ],
+            "candidates": [
+              {
+                "actuator_id": "62be0ed9d5fd05aba413eb6e",
+                "predicted_change": [
+                  0.0,
+                  0.0,
+                  -0.014253204975340585,
+                  0.004211016208869303,
+                  0.0
+                ],
+                "investment": -0.0336403491748659,
+                "recalled": [
+                  {
+                    "receipt_id": "fixture-platform"
+                  },
+                  {
+                    "receipt_id": "positive"
+                  },
+                  {
+                    "receipt_id": "decline0"
+                  },
+                  {
+                    "receipt_id": "decline1"
+                  },
+                  {
+                    "receipt_id": "decline2"
+                  },
+                  {
+                    "receipt_id": "decline3"
+                  },
+                  {
+                    "receipt_id": "decline4"
+                  },
+                  {
+                    "receipt_id": "decline5"
+                  },
+                  {
+                    "receipt_id": "decline6"
+                  },
+                  {
+                    "receipt_id": "decline7"
+                  },
+                  {
+                    "receipt_id": "decline8"
+                  },
+                  {
+                    "receipt_id": "decline9"
+                  },
+                  {
+                    "receipt_id": "decline10"
+                  },
+                  {
+                    "receipt_id": "decline11"
+                  }
+                ],
+                "familiarity": 12.720895577195641,
+                "process": "persistent_concern_v1",
+                "activation": [
+                  0.0,
+                  0.15,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "source_ids": [
+                  "persona_fixture"
+                ],
+                "selected_plan": {
+                  "steps": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "change": [
+                        0.0,
+                        0.0,
+                        -0.014253204975340585,
+                        0.004211016208869303,
+                        0.0
+                      ],
+                      "sources": [
+                        "fixture-platform",
+                        "positive",
+                        "decline0",
+                        "decline1",
+                        "decline2",
+                        "decline3",
+                        "decline4",
+                        "decline5",
+                        "decline6",
+                        "decline7",
+                        "decline8",
+                        "decline9",
+                        "decline10",
+                        "decline11"
+                      ],
+                      "basis": "observed_outcomes",
+                      "context": {},
+                      "familiarity": 12.720895577195641,
+                      "effect_reliability": 1.0,
+                      "effect_receipts": [],
+                      "assumed_context_source": null,
+                      "assumed_facts": {},
+                      "requires": {},
+                      "effort_cost": 0.03399744897959184,
+                      "effects": {}
+                    },
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "change": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "sources": [
+                        "persona_fixture"
+                      ],
+                      "basis": "affordance_hypothesis",
+                      "context": {},
+                      "familiarity": 0.0,
+                      "effect_reliability": 1.0,
+                      "effect_receipts": [],
+                      "assumed_context_source": null,
+                      "assumed_facts": {},
+                      "requires": {},
+                      "effort_cost": 0.03399744897959184,
+                      "effects": {}
+                    }
+                  ],
+                  "investment": -0.0336403491748659,
+                  "epistemic_status": "possible_not_observed"
+                },
+                "replay": {
+                  "concern": {
+                    "awake": true,
+                    "activation": [
+                      0.0,
+                      0.15,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "facts": {},
+                    "planning_horizon": 3,
+                    "anticipated_contexts": [],
+                    "exploration_rate": 0.08,
+                    "source_ids": [
+                      "persona_fixture"
+                    ],
+                    "frontier": []
+                  },
+                  "actions": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "effort_cost": 0.03399744897959184,
+                      "experience_ids": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ],
+                      "experience_trace_ids": [
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline0",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline1",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline2",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline3",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline4",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline5",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline6",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline8",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline9",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline10",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline11"
+                      ],
+                      "source_id": "persona_fixture"
+                    },
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "effort_cost": 0.03399744897959184,
+                      "experience_ids": [
+                        "360be80a22262dd6ef27e60e"
+                      ],
+                      "experience_trace_ids": [],
+                      "source_id": "persona_fixture"
+                    }
+                  ],
+                  "frame": {
+                    "cue": [
+                      0.5,
+                      0.0,
+                      0.5,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "sensed": [
+                      0.0,
+                      0.5,
+                      0.07142857142857142,
+                      0.5,
+                      0.0
+                    ],
+                    "available": [
+                      "62be0ed9d5fd05aba413eb6e",
+                      "360be80a22262dd6ef27e60e"
+                    ]
+                  },
+                  "sequence": 15
+                },
+                "epistemic_status": "operational_prediction_not_human_feeling"
+              }
+            ],
+            "decision": "primary_wait"
+          },
+          {
+            "need_id": "inquiry_a232af91aebeb22b95d4a246",
+            "topic": "object_f986371bdea49ec514058687",
+            "person": null,
+            "kind": "read",
+            "subject": "resource_9a43e9e56806d2d97e077eab",
+            "operation": "observe",
+            "cue": [
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sensed": [
+              0.0,
+              0.5,
+              0.07142857142857142,
+              0.5,
+              0.0
+            ],
+            "candidates": [
+              {
+                "actuator_id": "360be80a22262dd6ef27e60e",
+                "predicted_change": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "investment": 0.10199234693877551,
+                "recalled": [],
+                "familiarity": 0.0,
+                "process": "persistent_concern_v1",
+                "activation": [
+                  0.0,
+                  0.15,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "source_ids": [
+                  "persona_fixture"
+                ],
+                "selected_plan": {
+                  "steps": [
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "change": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "sources": [
+                        "persona_fixture"
+                      ],
+                      "basis": "affordance_hypothesis",
+                      "context": {},
+                      "familiarity": 0.0,
+                      "effect_reliability": 1.0,
+                      "effect_receipts": [],
+                      "assumed_context_source": null,
+                      "assumed_facts": {},
+                      "requires": {},
+                      "effort_cost": 0.03399744897959184,
+                      "effects": {}
+                    }
+                  ],
+                  "investment": 0.10199234693877551,
+                  "epistemic_status": "possible_not_observed"
+                },
+                "replay": {
+                  "concern": {
+                    "awake": true,
+                    "activation": [
+                      0.0,
+                      0.15,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "facts": {},
+                    "planning_horizon": 3,
+                    "anticipated_contexts": [],
+                    "exploration_rate": 0.08,
+                    "source_ids": [
+                      "persona_fixture"
+                    ],
+                    "frontier": []
+                  },
+                  "actions": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "effort_cost": 0.03399744897959184,
+                      "experience_ids": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ],
+                      "experience_trace_ids": [
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline0",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline1",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline2",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline3",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline4",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline5",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline6",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline8",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline9",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline10",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline11"
+                      ],
+                      "source_id": "persona_fixture"
+                    },
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "effort_cost": 0.03399744897959184,
+                      "experience_ids": [
+                        "360be80a22262dd6ef27e60e"
+                      ],
+                      "experience_trace_ids": [],
+                      "source_id": "persona_fixture"
+                    }
+                  ],
+                  "frame": {
+                    "cue": [
+                      0.5,
+                      0.0,
+                      0.5,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "sensed": [
+                      0.0,
+                      0.5,
+                      0.07142857142857142,
+                      0.5,
+                      0.0
+                    ],
+                    "available": [
+                      "62be0ed9d5fd05aba413eb6e",
+                      "360be80a22262dd6ef27e60e"
+                    ]
+                  },
+                  "sequence": 15
+                },
+                "epistemic_status": "operational_prediction_not_human_feeling"
+              }
+            ],
+            "decision": "primary_act"
+          }
+        ]
+      }
+    },
+    "actual_actions": [
+      {
+        "handled": true,
+        "action": "read_file",
+        "action_id": "kernel_action_5abb2f040acc403eacd283019c254771",
+        "success": false,
+        "model_calls": 0,
+        "choice": {
+          "operation": "observe",
+          "subject": "work_9440d427595c6458a0f0f527",
+          "predicate": "content",
+          "why": "need_reality_test",
+          "depends_on": [
+            "work_9440d427595c6458a0f0f527::content"
+          ],
+          "preverbal": {
+            "actuator_id": "363a29776f662fb5a0aac333",
+            "kind": "prepare",
+            "topic": "object_f986371bdea49ec514058687",
+            "person": "sess_qq_10000_20000",
+            "axis": 4,
+            "count": 0,
+            "feedback_basis": "actual_social_receipt",
+            "experience_ids": [
+              "363a29776f662fb5a0aac333"
+            ],
+            "experience_trace_ids": [],
+            "sensed": [
+              0.0,
+              0.5,
+              0.07142857142857142,
+              0.5,
+              0.0
+            ],
+            "cue": [
+              0.5,
+              0.0,
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "need_id": "preparation_3c03e146ac44184b1053ba61",
+            "session": "sess_qq_10000_20000",
+            "frame_version": 2,
+            "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+            "concern_revision": null,
+            "reciprocated": 1,
+            "declined": 12,
+            "concern_reciprocated": 1,
+            "concern_declined": 12,
+            "source_ids": [
+              "persona_fixture",
+              "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+            ],
+            "investment": {
+              "actuator_id": "363a29776f662fb5a0aac333",
+              "predicted_change": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "investment": 0.10199234693877551,
+              "recalled": [],
+              "familiarity": 0.0,
+              "process": "persistent_concern_v1",
+              "activation": [
+                0.0,
+                0.15,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "source_ids": [
+                "persona_fixture",
+                "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+              ],
+              "selected_plan": {
+                "steps": [
+                  {
+                    "id": "363a29776f662fb5a0aac333",
+                    "change": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "sources": [
+                      "persona_fixture"
+                    ],
+                    "basis": "affordance_hypothesis",
+                    "context": {},
+                    "familiarity": 0.0,
+                    "effect_reliability": 1.0,
+                    "effect_receipts": [],
+                    "assumed_context_source": null,
+                    "assumed_facts": {},
+                    "requires": {},
+                    "effort_cost": 0.03399744897959184,
+                    "effects": {}
+                  }
+                ],
+                "investment": 0.10199234693877551,
+                "epistemic_status": "possible_not_observed"
+              },
+              "replay": {
+                "concern": {
+                  "awake": true,
+                  "activation": [
+                    0.0,
+                    0.15,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "facts": {},
+                  "planning_horizon": 3,
+                  "anticipated_contexts": [],
+                  "exploration_rate": 0.08,
+                  "source_ids": [
+                    "persona_fixture",
+                    "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                  ],
+                  "frontier": []
+                },
+                "actions": [
+                  {
+                    "id": "360be80a22262dd6ef27e60e",
+                    "effort_cost": 0.03399744897959184,
+                    "experience_ids": [
+                      "360be80a22262dd6ef27e60e"
+                    ],
+                    "experience_trace_ids": [],
+                    "source_id": "persona_fixture"
+                  },
+                  {
+                    "id": "363a29776f662fb5a0aac333",
+                    "effort_cost": 0.03399744897959184,
+                    "experience_ids": [
+                      "363a29776f662fb5a0aac333"
+                    ],
+                    "experience_trace_ids": [],
+                    "source_id": "persona_fixture"
+                  }
+                ],
+                "frame": {
+                  "cue": [
+                    0.5,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "sensed": [
+                    0.0,
+                    0.5,
+                    0.07142857142857142,
+                    0.5,
+                    0.0
+                  ],
+                  "available": [
+                    "360be80a22262dd6ef27e60e",
+                    "363a29776f662fb5a0aac333"
+                  ]
+                },
+                "sequence": 15
+              },
+              "epistemic_status": "operational_prediction_not_human_feeling"
+            },
+            "tension": [
+              1.0,
+              0.5,
+              0.9285714285714286,
+              0.5,
+              1.0
+            ],
+            "history_sequence": 15,
+            "owner": "kernel",
+            "alternatives": [
+              {
+                "need_id": "inquiry_a232af91aebeb22b95d4a246",
+                "topic": "object_f986371bdea49ec514058687",
+                "person": null,
+                "kind": "read",
+                "subject": "resource_9a43e9e56806d2d97e077eab",
+                "operation": "observe",
+                "cue": [
+                  0.5,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "sensed": [
+                  0.0,
+                  0.5,
+                  0.07142857142857142,
+                  0.5,
+                  0.0
+                ],
+                "candidates": [
+                  {
+                    "actuator_id": "360be80a22262dd6ef27e60e",
+                    "predicted_change": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "investment": 0.10199234693877551,
+                    "recalled": [],
+                    "familiarity": 0.0,
+                    "process": "persistent_concern_v1",
+                    "activation": [
+                      0.0,
+                      0.15,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "source_ids": [
+                      "persona_fixture",
+                      "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                    ],
+                    "selected_plan": {
+                      "steps": [
+                        {
+                          "id": "360be80a22262dd6ef27e60e",
+                          "change": [
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0
+                          ],
+                          "sources": [
+                            "persona_fixture"
+                          ],
+                          "basis": "affordance_hypothesis",
+                          "context": {},
+                          "familiarity": 0.0,
+                          "effect_reliability": 1.0,
+                          "effect_receipts": [],
+                          "assumed_context_source": null,
+                          "assumed_facts": {},
+                          "requires": {},
+                          "effort_cost": 0.03399744897959184,
+                          "effects": {}
+                        }
+                      ],
+                      "investment": 0.10199234693877551,
+                      "epistemic_status": "possible_not_observed"
+                    },
+                    "replay": {
+                      "concern": {
+                        "awake": true,
+                        "activation": [
+                          0.0,
+                          0.15,
+                          0.0,
+                          0.0,
+                          0.0
+                        ],
+                        "facts": {},
+                        "planning_horizon": 3,
+                        "anticipated_contexts": [],
+                        "exploration_rate": 0.08,
+                        "source_ids": [
+                          "persona_fixture",
+                          "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                        ],
+                        "frontier": []
+                      },
+                      "actions": [
+                        {
+                          "id": "360be80a22262dd6ef27e60e",
+                          "effort_cost": 0.03399744897959184,
+                          "experience_ids": [
+                            "360be80a22262dd6ef27e60e"
+                          ],
+                          "experience_trace_ids": [],
+                          "source_id": "persona_fixture"
+                        },
+                        {
+                          "id": "363a29776f662fb5a0aac333",
+                          "effort_cost": 0.03399744897959184,
+                          "experience_ids": [
+                            "363a29776f662fb5a0aac333"
+                          ],
+                          "experience_trace_ids": [],
+                          "source_id": "persona_fixture"
+                        }
+                      ],
+                      "frame": {
+                        "cue": [
+                          0.5,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0
+                        ],
+                        "sensed": [
+                          0.0,
+                          0.5,
+                          0.07142857142857142,
+                          0.5,
+                          0.0
+                        ],
+                        "available": [
+                          "360be80a22262dd6ef27e60e",
+                          "363a29776f662fb5a0aac333"
+                        ]
+                      },
+                      "sequence": 15
+                    },
+                    "epistemic_status": "operational_prediction_not_human_feeling"
+                  }
+                ],
+                "decision": "primary_act"
+              },
+              {
+                "need_id": "preparation_3c03e146ac44184b1053ba61",
+                "topic": "object_f986371bdea49ec514058687",
+                "person": "sess_qq_10000_20000",
+                "kind": "prepare",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "operation": "observe",
+                "cue": [
+                  0.5,
+                  0.0,
+                  0.5,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "sensed": [
+                  0.0,
+                  0.5,
+                  0.07142857142857142,
+                  0.5,
+                  0.0
+                ],
+                "candidates": [
+                  {
+                    "actuator_id": "363a29776f662fb5a0aac333",
+                    "predicted_change": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "investment": 0.10199234693877551,
+                    "recalled": [],
+                    "familiarity": 0.0,
+                    "process": "persistent_concern_v1",
+                    "activation": [
+                      0.0,
+                      0.15,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "source_ids": [
+                      "persona_fixture",
+                      "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                    ],
+                    "selected_plan": {
+                      "steps": [
+                        {
+                          "id": "363a29776f662fb5a0aac333",
+                          "change": [
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0
+                          ],
+                          "sources": [
+                            "persona_fixture"
+                          ],
+                          "basis": "affordance_hypothesis",
+                          "context": {},
+                          "familiarity": 0.0,
+                          "effect_reliability": 1.0,
+                          "effect_receipts": [],
+                          "assumed_context_source": null,
+                          "assumed_facts": {},
+                          "requires": {},
+                          "effort_cost": 0.03399744897959184,
+                          "effects": {}
+                        }
+                      ],
+                      "investment": 0.10199234693877551,
+                      "epistemic_status": "possible_not_observed"
+                    },
+                    "replay": {
+                      "concern": {
+                        "awake": true,
+                        "activation": [
+                          0.0,
+                          0.15,
+                          0.0,
+                          0.0,
+                          0.0
+                        ],
+                        "facts": {},
+                        "planning_horizon": 3,
+                        "anticipated_contexts": [],
+                        "exploration_rate": 0.08,
+                        "source_ids": [
+                          "persona_fixture",
+                          "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                        ],
+                        "frontier": []
+                      },
+                      "actions": [
+                        {
+                          "id": "360be80a22262dd6ef27e60e",
+                          "effort_cost": 0.03399744897959184,
+                          "experience_ids": [
+                            "360be80a22262dd6ef27e60e"
+                          ],
+                          "experience_trace_ids": [],
+                          "source_id": "persona_fixture"
+                        },
+                        {
+                          "id": "363a29776f662fb5a0aac333",
+                          "effort_cost": 0.03399744897959184,
+                          "experience_ids": [
+                            "363a29776f662fb5a0aac333"
+                          ],
+                          "experience_trace_ids": [],
+                          "source_id": "persona_fixture"
+                        }
+                      ],
+                      "frame": {
+                        "cue": [
+                          0.5,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0,
+                          0.0
+                        ],
+                        "sensed": [
+                          0.0,
+                          0.5,
+                          0.07142857142857142,
+                          0.5,
+                          0.0
+                        ],
+                        "available": [
+                          "360be80a22262dd6ef27e60e",
+                          "363a29776f662fb5a0aac333"
+                        ]
+                      },
+                      "sequence": 15
+                    },
+                    "epistemic_status": "operational_prediction_not_human_feeling"
+                  }
+                ],
+                "decision": "primary_act"
+              }
+            ]
+          },
+          "primary_episode": "investment_226c52592aa541ef8eedf71c7f87ad6b",
+          "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+          "method": {
+            "id": "file-content",
+            "tool": "read_file",
+            "kind": "file",
+            "operation": "observe",
+            "predicate": "content",
+            "params": {
+              "path": {
+                "entity": "path"
+              }
+            },
+            "result_field": "content",
+            "absence_field": "exists",
+            "cost": 1.0
+          },
+          "method_conditions": [],
+          "constructed_plans": [
+            {
+              "steps": [
+                {
+                  "spec": {
+                    "id": "file-content",
+                    "tool": "read_file",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "content",
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      }
+                    },
+                    "result_field": "content",
+                    "absence_field": "exists",
+                    "cost": 1.0
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "content",
+                    "why": "need_reality_test",
+                    "depends_on": [
+                      "work_9440d427595c6458a0f0f527::content"
+                    ],
+                    "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+                  },
+                  "params": {
+                    "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json"
+                  },
+                  "condition_receipts": [],
+                  "probability": 0.6666666666666666,
+                  "cost": 0.45546510810816443,
+                  "recalled_receipts": [
+                    "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                  ]
+                }
+              ],
+              "cost": 0.45546510810816443,
+              "missing_conditions": [],
+              "epistemic_status": "possible_not_observed",
+              "goal": {
+                "operation": "observe",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "predicate": "content",
+                "why": "need_reality_test",
+                "depends_on": [
+                  "work_9440d427595c6458a0f0f527::content"
+                ],
+                "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+              }
+            },
+            {
+              "steps": [
+                {
+                  "spec": {
+                    "id": "file-content-range",
+                    "tool": "file.read_range",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "content",
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      },
+                      "start_line": 1,
+                      "end_line": 100
+                    },
+                    "result_field": "content",
+                    "cost": 1.1
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "content",
+                    "why": "need_reality_test",
+                    "depends_on": [
+                      "work_9440d427595c6458a0f0f527::content"
+                    ],
+                    "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+                  },
+                  "params": {
+                    "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json",
+                    "start_line": 1,
+                    "end_line": 100
+                  },
+                  "condition_receipts": [],
+                  "probability": 0.5,
+                  "cost": 0.7481471805599453,
+                  "recalled_receipts": []
+                }
+              ],
+              "cost": 0.7481471805599453,
+              "missing_conditions": [],
+              "epistemic_status": "possible_not_observed",
+              "goal": {
+                "operation": "observe",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "predicate": "content",
+                "why": "need_reality_test",
+                "depends_on": [
+                  "work_9440d427595c6458a0f0f527::content"
+                ],
+                "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+              }
+            },
+            {
+              "steps": [
+                {
+                  "spec": {
+                    "id": "file-line-count",
+                    "tool": "file.measure",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "line_count",
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      }
+                    },
+                    "result_field": "line_count",
+                    "cost": 1.0
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "line_count",
+                    "depends_on": []
+                  },
+                  "params": {
+                    "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json"
+                  },
+                  "condition_receipts": [],
+                  "probability": 0.5,
+                  "cost": 0.7431471805599453,
+                  "recalled_receipts": []
+                },
+                {
+                  "spec": {
+                    "id": "file-complete-range",
+                    "tool": "file.read_range",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "content",
+                    "requires": [
+                      {
+                        "predicate": "line_count",
+                        "known": true
+                      }
+                    ],
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      },
+                      "start_line": 1,
+                      "end_line": {
+                        "observation": "line_count"
+                      }
+                    },
+                    "result_field": "content",
+                    "cost": 1.2
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "content",
+                    "why": "need_reality_test",
+                    "depends_on": [
+                      "work_9440d427595c6458a0f0f527::content"
+                    ],
+                    "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+                  },
+                  "params": null,
+                  "condition_receipts": [
+                    null
+                  ],
+                  "probability": 0.5,
+                  "cost": 0.7531471805599452,
+                  "recalled_receipts": []
+                }
+              ],
+              "cost": 1.4962943611198907,
+              "missing_conditions": [
+                {
+                  "operation": "observe",
+                  "subject": "work_9440d427595c6458a0f0f527",
+                  "predicate": "line_count",
+                  "depends_on": []
+                }
+              ],
+              "epistemic_status": "possible_not_observed",
+              "goal": {
+                "operation": "observe",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "predicate": "content",
+                "why": "need_reality_test",
+                "depends_on": [
+                  "work_9440d427595c6458a0f0f527::content"
+                ],
+                "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+              }
+            }
+          ],
+          "method_rehearsal": [
+            {
+              "spec": {
+                "id": "file-content",
+                "tool": "read_file",
+                "kind": "file",
+                "operation": "observe",
+                "predicate": "content",
+                "params": {
+                  "path": {
+                    "entity": "path"
+                  }
+                },
+                "result_field": "content",
+                "absence_field": "exists",
+                "cost": 1.0
+              },
+              "hypothesis": {
+                "probability": 0.6666666666666666,
+                "requires_observation": true
+              },
+              "recalled_receipts": [
+                "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+              ]
+            }
+          ],
+          "prospective_steps": [
+            {
+              "tool": "read_file",
+              "params": {
+                "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json"
+              },
+              "predicate": "content"
+            }
+          ]
+        }
+      },
+      {
+        "handled": true,
+        "action": "write_file",
+        "action_id": "kernel_action_ceadac09eef148ee9a45f9bb66b60487",
+        "success": true,
+        "model_calls": 0,
+        "choice": {
+          "operation": "change",
+          "subject": "work_9440d427595c6458a0f0f527",
+          "predicate": "content",
+          "value": "{\n  \"question\": \"Where can I find another independent observation about 植物?\",\n  \"topic\": \"object_f986371bdea49ec514058687\",\n  \"epistemic_status\": \"sourced_observations_not_verified_world_facts\",\n  \"material\": {\n    \"6e2488010b9415c2a013f5a9\": {\n      \"quote\": \"植物需要水。\",\n      \"receipt_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n      \"interpretation_source\": \"contactmeaning_41b30491372519ddae6e6859\",\n      \"referent\": \"referent_c92921a0317969ee9ff1be52\",\n      \"relation\": \"same_object\",\n      \"facts\": [\n        {\n          \"predicate\": \"finding\",\n          \"value\": \"植物需要水。\",\n          \"quote\": \"植物需要水。\",\n          \"finding_key\": \"2603656ec9679530cfe92849\",\n          \"id\": \"understood_f2c02bded3a0f4d4b16cf4ae\",\n          \"subject\": \"referent_c92921a0317969ee9ff1be52\",\n          \"source_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n          \"epistemic_status\": \"observed_text_not_verified_truth\",\n          \"context\": {}\n        }\n      ]\n    }\n  }\n}",
+          "why": "observed_discrepancy",
+          "depends_on": [
+            "work_9440d427595c6458a0f0f527::content"
+          ],
+          "primary_episode": "investment_226c52592aa541ef8eedf71c7f87ad6b",
+          "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+          "method": {
+            "id": "file-change",
+            "tool": "write_file",
+            "kind": "file",
+            "operation": "change",
+            "predicate": "content",
+            "params": {
+              "path": {
+                "entity": "path"
+              },
+              "content": {
+                "choice": "value"
+              }
+            },
+            "verify": "observe",
+            "invalidates": [
+              "content",
+              "line_count"
+            ],
+            "cost": 1.0
+          },
+          "method_conditions": [],
+          "constructed_plans": [
+            {
+              "steps": [
+                {
+                  "spec": {
+                    "id": "file-change",
+                    "tool": "write_file",
+                    "kind": "file",
+                    "operation": "change",
+                    "predicate": "content",
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      },
+                      "content": {
+                        "choice": "value"
+                      }
+                    },
+                    "verify": "observe",
+                    "invalidates": [
+                      "content",
+                      "line_count"
+                    ],
+                    "cost": 1.0
+                  },
+                  "choice": {
+                    "operation": "change",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "content",
+                    "value": "{\n  \"question\": \"Where can I find another independent observation about 植物?\",\n  \"topic\": \"object_f986371bdea49ec514058687\",\n  \"epistemic_status\": \"sourced_observations_not_verified_world_facts\",\n  \"material\": {\n    \"6e2488010b9415c2a013f5a9\": {\n      \"quote\": \"植物需要水。\",\n      \"receipt_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n      \"interpretation_source\": \"contactmeaning_41b30491372519ddae6e6859\",\n      \"referent\": \"referent_c92921a0317969ee9ff1be52\",\n      \"relation\": \"same_object\",\n      \"facts\": [\n        {\n          \"predicate\": \"finding\",\n          \"value\": \"植物需要水。\",\n          \"quote\": \"植物需要水。\",\n          \"finding_key\": \"2603656ec9679530cfe92849\",\n          \"id\": \"understood_f2c02bded3a0f4d4b16cf4ae\",\n          \"subject\": \"referent_c92921a0317969ee9ff1be52\",\n          \"source_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n          \"epistemic_status\": \"observed_text_not_verified_truth\",\n          \"context\": {}\n        }\n      ]\n    }\n  }\n}",
+                    "why": "observed_discrepancy",
+                    "depends_on": [
+                      "work_9440d427595c6458a0f0f527::content"
+                    ],
+                    "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+                  },
+                  "params": {
+                    "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json",
+                    "content": "{\n  \"question\": \"Where can I find another independent observation about 植物?\",\n  \"topic\": \"object_f986371bdea49ec514058687\",\n  \"epistemic_status\": \"sourced_observations_not_verified_world_facts\",\n  \"material\": {\n    \"6e2488010b9415c2a013f5a9\": {\n      \"quote\": \"植物需要水。\",\n      \"receipt_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n      \"interpretation_source\": \"contactmeaning_41b30491372519ddae6e6859\",\n      \"referent\": \"referent_c92921a0317969ee9ff1be52\",\n      \"relation\": \"same_object\",\n      \"facts\": [\n        {\n          \"predicate\": \"finding\",\n          \"value\": \"植物需要水。\",\n          \"quote\": \"植物需要水。\",\n          \"finding_key\": \"2603656ec9679530cfe92849\",\n          \"id\": \"understood_f2c02bded3a0f4d4b16cf4ae\",\n          \"subject\": \"referent_c92921a0317969ee9ff1be52\",\n          \"source_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n          \"epistemic_status\": \"observed_text_not_verified_truth\",\n          \"context\": {}\n        }\n      ]\n    }\n  }\n}"
+                  },
+                  "condition_receipts": [],
+                  "probability": 0.5,
+                  "cost": 0.7431471805599453,
+                  "recalled_receipts": []
+                }
+              ],
+              "cost": 0.7431471805599453,
+              "missing_conditions": [],
+              "epistemic_status": "possible_not_observed",
+              "goal": {
+                "operation": "change",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "predicate": "content",
+                "value": "{\n  \"question\": \"Where can I find another independent observation about 植物?\",\n  \"topic\": \"object_f986371bdea49ec514058687\",\n  \"epistemic_status\": \"sourced_observations_not_verified_world_facts\",\n  \"material\": {\n    \"6e2488010b9415c2a013f5a9\": {\n      \"quote\": \"植物需要水。\",\n      \"receipt_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n      \"interpretation_source\": \"contactmeaning_41b30491372519ddae6e6859\",\n      \"referent\": \"referent_c92921a0317969ee9ff1be52\",\n      \"relation\": \"same_object\",\n      \"facts\": [\n        {\n          \"predicate\": \"finding\",\n          \"value\": \"植物需要水。\",\n          \"quote\": \"植物需要水。\",\n          \"finding_key\": \"2603656ec9679530cfe92849\",\n          \"id\": \"understood_f2c02bded3a0f4d4b16cf4ae\",\n          \"subject\": \"referent_c92921a0317969ee9ff1be52\",\n          \"source_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n          \"epistemic_status\": \"observed_text_not_verified_truth\",\n          \"context\": {}\n        }\n      ]\n    }\n  }\n}",
+                "why": "observed_discrepancy",
+                "depends_on": [
+                  "work_9440d427595c6458a0f0f527::content"
+                ],
+                "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+              }
+            }
+          ],
+          "method_rehearsal": [
+            {
+              "spec": {
+                "id": "file-change",
+                "tool": "write_file",
+                "kind": "file",
+                "operation": "change",
+                "predicate": "content",
+                "params": {
+                  "path": {
+                    "entity": "path"
+                  },
+                  "content": {
+                    "choice": "value"
+                  }
+                },
+                "verify": "observe",
+                "invalidates": [
+                  "content",
+                  "line_count"
+                ],
+                "cost": 1.0
+              },
+              "hypothesis": {
+                "probability": 0.5,
+                "requires_observation": true
+              },
+              "recalled_receipts": []
+            }
+          ],
+          "prospective_steps": [
+            {
+              "tool": "write_file",
+              "params": {
+                "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json",
+                "content": "{\n  \"question\": \"Where can I find another independent observation about 植物?\",\n  \"topic\": \"object_f986371bdea49ec514058687\",\n  \"epistemic_status\": \"sourced_observations_not_verified_world_facts\",\n  \"material\": {\n    \"6e2488010b9415c2a013f5a9\": {\n      \"quote\": \"植物需要水。\",\n      \"receipt_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n      \"interpretation_source\": \"contactmeaning_41b30491372519ddae6e6859\",\n      \"referent\": \"referent_c92921a0317969ee9ff1be52\",\n      \"relation\": \"same_object\",\n      \"facts\": [\n        {\n          \"predicate\": \"finding\",\n          \"value\": \"植物需要水。\",\n          \"quote\": \"植物需要水。\",\n          \"finding_key\": \"2603656ec9679530cfe92849\",\n          \"id\": \"understood_f2c02bded3a0f4d4b16cf4ae\",\n          \"subject\": \"referent_c92921a0317969ee9ff1be52\",\n          \"source_id\": \"kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b\",\n          \"epistemic_status\": \"observed_text_not_verified_truth\",\n          \"context\": {}\n        }\n      ]\n    }\n  }\n}"
+              },
+              "predicate": "content"
+            },
+            {
+              "operation": "observe",
+              "subject": "work_9440d427595c6458a0f0f527",
+              "predicate": "content"
+            }
+          ]
+        }
+      },
+      {
+        "handled": true,
+        "action": "read_file",
+        "action_id": "kernel_action_3efadc82bf5b49e2b7f04ab9e154ef9b",
+        "success": true,
+        "model_calls": 0,
+        "choice": {
+          "operation": "observe",
+          "subject": "work_9440d427595c6458a0f0f527",
+          "predicate": "content",
+          "why": "need_reality_test",
+          "depends_on": [
+            "work_9440d427595c6458a0f0f527::content"
+          ],
+          "primary_episode": "investment_226c52592aa541ef8eedf71c7f87ad6b",
+          "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+          "method": {
+            "id": "file-content",
+            "tool": "read_file",
+            "kind": "file",
+            "operation": "observe",
+            "predicate": "content",
+            "params": {
+              "path": {
+                "entity": "path"
+              }
+            },
+            "result_field": "content",
+            "absence_field": "exists",
+            "cost": 1.0
+          },
+          "method_conditions": [],
+          "constructed_plans": [
+            {
+              "steps": [
+                {
+                  "spec": {
+                    "id": "file-content",
+                    "tool": "read_file",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "content",
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      }
+                    },
+                    "result_field": "content",
+                    "absence_field": "exists",
+                    "cost": 1.0
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "content",
+                    "why": "need_reality_test",
+                    "depends_on": [
+                      "work_9440d427595c6458a0f0f527::content"
+                    ],
+                    "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+                  },
+                  "params": {
+                    "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json"
+                  },
+                  "condition_receipts": [],
+                  "probability": 0.7368421052631579,
+                  "cost": 0.3553816495511819,
+                  "recalled_receipts": [
+                    "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b",
+                    "kernel_action_5abb2f040acc403eacd283019c254771"
+                  ]
+                }
+              ],
+              "cost": 0.3553816495511819,
+              "missing_conditions": [],
+              "epistemic_status": "possible_not_observed",
+              "goal": {
+                "operation": "observe",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "predicate": "content",
+                "why": "need_reality_test",
+                "depends_on": [
+                  "work_9440d427595c6458a0f0f527::content"
+                ],
+                "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+              }
+            },
+            {
+              "steps": [
+                {
+                  "spec": {
+                    "id": "file-content-range",
+                    "tool": "file.read_range",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "content",
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      },
+                      "start_line": 1,
+                      "end_line": 100
+                    },
+                    "result_field": "content",
+                    "cost": 1.1
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "content",
+                    "why": "need_reality_test",
+                    "depends_on": [
+                      "work_9440d427595c6458a0f0f527::content"
+                    ],
+                    "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+                  },
+                  "params": {
+                    "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json",
+                    "start_line": 1,
+                    "end_line": 100
+                  },
+                  "condition_receipts": [],
+                  "probability": 0.5,
+                  "cost": 0.7481471805599453,
+                  "recalled_receipts": []
+                }
+              ],
+              "cost": 0.7481471805599453,
+              "missing_conditions": [],
+              "epistemic_status": "possible_not_observed",
+              "goal": {
+                "operation": "observe",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "predicate": "content",
+                "why": "need_reality_test",
+                "depends_on": [
+                  "work_9440d427595c6458a0f0f527::content"
+                ],
+                "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+              }
+            },
+            {
+              "steps": [
+                {
+                  "spec": {
+                    "id": "file-line-count",
+                    "tool": "file.measure",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "line_count",
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      }
+                    },
+                    "result_field": "line_count",
+                    "cost": 1.0
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "line_count",
+                    "depends_on": []
+                  },
+                  "params": {
+                    "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json"
+                  },
+                  "condition_receipts": [],
+                  "probability": 0.5,
+                  "cost": 0.7431471805599453,
+                  "recalled_receipts": []
+                },
+                {
+                  "spec": {
+                    "id": "file-complete-range",
+                    "tool": "file.read_range",
+                    "kind": "file",
+                    "operation": "observe",
+                    "predicate": "content",
+                    "requires": [
+                      {
+                        "predicate": "line_count",
+                        "known": true
+                      }
+                    ],
+                    "params": {
+                      "path": {
+                        "entity": "path"
+                      },
+                      "start_line": 1,
+                      "end_line": {
+                        "observation": "line_count"
+                      }
+                    },
+                    "result_field": "content",
+                    "cost": 1.2
+                  },
+                  "choice": {
+                    "operation": "observe",
+                    "subject": "work_9440d427595c6458a0f0f527",
+                    "predicate": "content",
+                    "why": "need_reality_test",
+                    "depends_on": [
+                      "work_9440d427595c6458a0f0f527::content"
+                    ],
+                    "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+                  },
+                  "params": null,
+                  "condition_receipts": [
+                    null
+                  ],
+                  "probability": 0.5,
+                  "cost": 0.7531471805599452,
+                  "recalled_receipts": []
+                }
+              ],
+              "cost": 1.4962943611198907,
+              "missing_conditions": [
+                {
+                  "operation": "observe",
+                  "subject": "work_9440d427595c6458a0f0f527",
+                  "predicate": "line_count",
+                  "depends_on": []
+                }
+              ],
+              "epistemic_status": "possible_not_observed",
+              "goal": {
+                "operation": "observe",
+                "subject": "work_9440d427595c6458a0f0f527",
+                "predicate": "content",
+                "why": "need_reality_test",
+                "depends_on": [
+                  "work_9440d427595c6458a0f0f527::content"
+                ],
+                "concern_id": "inquiry_a232af91aebeb22b95d4a246"
+              }
+            }
+          ],
+          "method_rehearsal": [
+            {
+              "spec": {
+                "id": "file-content",
+                "tool": "read_file",
+                "kind": "file",
+                "operation": "observe",
+                "predicate": "content",
+                "params": {
+                  "path": {
+                    "entity": "path"
+                  }
+                },
+                "result_field": "content",
+                "absence_field": "exists",
+                "cost": 1.0
+              },
+              "hypothesis": {
+                "probability": 0.7368421052631579,
+                "requires_observation": true
+              },
+              "recalled_receipts": [
+                "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b",
+                "kernel_action_5abb2f040acc403eacd283019c254771"
+              ]
+            }
+          ],
+          "prospective_steps": [
+            {
+              "tool": "read_file",
+              "params": {
+                "path": "G:\\Temp\\psyche-continuity-bx24mk2k\\run\\workspace\\concern-4dffdc37d7cc26afdb9cbebf.json"
+              },
+              "predicate": "content"
+            }
+          ]
+        }
+      },
+      {
+        "handled": true,
+        "action": "judge_satisfied",
+        "need_id": "preparation_3c03e146ac44184b1053ba61",
+        "model_calls": 0
+      },
+      {
+        "handled": true,
+        "action": "inquiry_contact",
+        "tool": "read_file",
+        "resource": "resource_9a43e9e56806d2d97e077eab",
+        "receipt_id": "kernel_action_d693c0ce330f471aab77e914121915ff",
+        "success": true,
+        "gain": 1.0,
+        "new_observations": 1,
+        "discovered_resources": [],
+        "question": "Where can I find another independent observation about 植物?",
+        "model_calls": 0
+      }
+    ],
+    "after_repair": {
+      "operation": "observe",
+      "subject": "resource_9a43e9e56806d2d97e077eab",
+      "predicate": "content",
+      "depends_on": [],
+      "preverbal": {
+        "actuator_id": "360be80a22262dd6ef27e60e",
+        "kind": "read",
+        "topic": "object_f986371bdea49ec514058687",
+        "person": null,
+        "axis": 1,
+        "count": 1,
+        "feedback_basis": "referent_understanding_v1",
+        "experience_ids": [
+          "360be80a22262dd6ef27e60e"
+        ],
+        "experience_trace_ids": [],
+        "sensed": [
+          0.0,
+          0.5,
+          0.35,
+          0.5,
+          1.0
+        ],
+        "cue": [
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "need_id": "inquiry_a232af91aebeb22b95d4a246",
+        "session": "sess_qq_10000_20000",
+        "frame_version": 2,
+        "concern_id": "inquiry_a232af91aebeb22b95d4a246",
+        "concern_revision": null,
+        "reciprocated": 0,
+        "declined": 0,
+        "concern_reciprocated": 7,
+        "concern_declined": 12,
+        "source_ids": [
+          "persona_fixture",
+          "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+        ],
+        "investment": {
+          "actuator_id": "360be80a22262dd6ef27e60e",
+          "predicted_change": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "investment": 0.05975625000000001,
+          "recalled": [],
+          "familiarity": 0.0,
+          "process": "persistent_concern_v1",
+          "activation": [
+            0.0,
+            0.27749999999999997,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_ids": [
+            "persona_fixture",
+            "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+          ],
+          "selected_plan": {
+            "steps": [
+              {
+                "id": "360be80a22262dd6ef27e60e",
+                "change": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "sources": [
+                  "persona_fixture"
+                ],
+                "basis": "affordance_hypothesis",
+                "context": {},
+                "familiarity": 0.0,
+                "effect_reliability": 1.0,
+                "effect_receipts": [],
+                "assumed_context_source": null,
+                "assumed_facts": {},
+                "requires": {},
+                "effort_cost": 0.019918750000000002,
+                "effects": {}
+              }
+            ],
+            "investment": 0.05975625000000001,
+            "epistemic_status": "possible_not_observed"
+          },
+          "replay": {
+            "concern": {
+              "awake": true,
+              "activation": [
+                0.0,
+                0.27749999999999997,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "facts": {},
+              "planning_horizon": 3,
+              "anticipated_contexts": [],
+              "exploration_rate": 0.08,
+              "source_ids": [
+                "persona_fixture",
+                "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+              ],
+              "frontier": []
+            },
+            "actions": [
+              {
+                "id": "62be0ed9d5fd05aba413eb6e",
+                "effort_cost": 0.019918750000000002,
+                "experience_ids": [
+                  "62be0ed9d5fd05aba413eb6e"
+                ],
+                "experience_trace_ids": [
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline0",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline1",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline2",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline3",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline4",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline5",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline6",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline7",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline8",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline9",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline10",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline11",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair0",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair1",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair2",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair3",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair4",
+                  "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair5"
+                ],
+                "source_id": "persona_fixture"
+              },
+              {
+                "id": "360be80a22262dd6ef27e60e",
+                "effort_cost": 0.019918750000000002,
+                "experience_ids": [
+                  "360be80a22262dd6ef27e60e"
+                ],
+                "experience_trace_ids": [],
+                "source_id": "persona_fixture"
+              }
+            ],
+            "frame": {
+              "cue": [
+                0.5,
+                0.0,
+                0.875,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "sensed": [
+                0.0,
+                0.5,
+                0.35,
+                0.5,
+                1.0
+              ],
+              "available": [
+                "62be0ed9d5fd05aba413eb6e",
+                "360be80a22262dd6ef27e60e"
+              ]
+            },
+            "sequence": 22
+          },
+          "epistemic_status": "operational_prediction_not_human_feeling"
+        },
+        "tension": [
+          1.0,
+          0.5,
+          0.65,
+          0.5,
+          0.0
+        ],
+        "history_sequence": 22,
+        "owner": "kernel",
+        "alternatives": [
+          {
+            "need_id": "fresh-sharing-opportunity",
+            "topic": "object_f986371bdea49ec514058687",
+            "person": "sess_qq_10000_20000",
+            "kind": "share",
+            "subject": null,
+            "operation": "consider_contact",
+            "cue": [
+              0.5,
+              0.0,
+              0.875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sensed": [
+              0.0,
+              0.5,
+              0.35,
+              0.5,
+              1.0
+            ],
+            "candidates": [
+              {
+                "actuator_id": "62be0ed9d5fd05aba413eb6e",
+                "predicted_change": [
+                  0.0,
+                  0.0,
+                  0.029225576865486366,
+                  0.00021217655130120663,
+                  0.0
+                ],
+                "investment": 0.004813362285420909,
+                "recalled": [
+                  {
+                    "receipt_id": "fixture-platform"
+                  },
+                  {
+                    "receipt_id": "positive"
+                  },
+                  {
+                    "receipt_id": "decline0"
+                  },
+                  {
+                    "receipt_id": "decline1"
+                  },
+                  {
+                    "receipt_id": "decline2"
+                  },
+                  {
+                    "receipt_id": "decline3"
+                  },
+                  {
+                    "receipt_id": "decline4"
+                  },
+                  {
+                    "receipt_id": "decline5"
+                  },
+                  {
+                    "receipt_id": "decline6"
+                  },
+                  {
+                    "receipt_id": "decline7"
+                  },
+                  {
+                    "receipt_id": "decline8"
+                  },
+                  {
+                    "receipt_id": "decline9"
+                  },
+                  {
+                    "receipt_id": "decline10"
+                  },
+                  {
+                    "receipt_id": "decline11"
+                  },
+                  {
+                    "receipt_id": "repair0"
+                  },
+                  {
+                    "receipt_id": "repair1"
+                  },
+                  {
+                    "receipt_id": "repair2"
+                  },
+                  {
+                    "receipt_id": "repair3"
+                  },
+                  {
+                    "receipt_id": "repair4"
+                  },
+                  {
+                    "receipt_id": "repair5"
+                  }
+                ],
+                "familiarity": 12.1553121908583,
+                "process": "persistent_concern_v1",
+                "activation": [
+                  0.0,
+                  0.27749999999999997,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "source_ids": [
+                  "persona_fixture",
+                  "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                ],
+                "selected_plan": {
+                  "steps": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "change": [
+                        0.0,
+                        0.0,
+                        0.029225576865486366,
+                        0.00021217655130120663,
+                        0.0
+                      ],
+                      "sources": [
+                        "fixture-platform",
+                        "positive",
+                        "decline0",
+                        "decline1",
+                        "decline2",
+                        "decline3",
+                        "decline4",
+                        "decline5",
+                        "decline6",
+                        "decline7",
+                        "decline8",
+                        "decline9",
+                        "decline10",
+                        "decline11",
+                        "repair0",
+                        "repair1",
+                        "repair2",
+                        "repair3",
+                        "repair4",
+                        "repair5"
+                      ],
+                      "basis": "observed_outcomes",
+                      "context": {},
+                      "familiarity": 12.1553121908583,
+                      "effect_reliability": 1.0,
+                      "effect_receipts": [],
+                      "assumed_context_source": null,
+                      "assumed_facts": {},
+                      "requires": {},
+                      "effort_cost": 0.019918750000000002,
+                      "effects": {}
+                    }
+                  ],
+                  "investment": 0.004813362285420909,
+                  "epistemic_status": "possible_not_observed"
+                },
+                "replay": {
+                  "concern": {
+                    "awake": true,
+                    "activation": [
+                      0.0,
+                      0.27749999999999997,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "facts": {},
+                    "planning_horizon": 3,
+                    "anticipated_contexts": [],
+                    "exploration_rate": 0.08,
+                    "source_ids": [
+                      "persona_fixture",
+                      "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                    ],
+                    "frontier": []
+                  },
+                  "actions": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "effort_cost": 0.019918750000000002,
+                      "experience_ids": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ],
+                      "experience_trace_ids": [
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline0",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline1",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline2",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline3",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline4",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline5",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline6",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline8",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline9",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline10",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline11",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair0",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair1",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair2",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair3",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair4",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair5"
+                      ],
+                      "source_id": "persona_fixture"
+                    },
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "effort_cost": 0.019918750000000002,
+                      "experience_ids": [
+                        "360be80a22262dd6ef27e60e"
+                      ],
+                      "experience_trace_ids": [],
+                      "source_id": "persona_fixture"
+                    }
+                  ],
+                  "frame": {
+                    "cue": [
+                      0.5,
+                      0.0,
+                      0.875,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "sensed": [
+                      0.0,
+                      0.5,
+                      0.35,
+                      0.5,
+                      1.0
+                    ],
+                    "available": [
+                      "62be0ed9d5fd05aba413eb6e",
+                      "360be80a22262dd6ef27e60e"
+                    ]
+                  },
+                  "sequence": 22
+                },
+                "epistemic_status": "operational_prediction_not_human_feeling"
+              }
+            ],
+            "decision": "primary_act"
+          },
+          {
+            "need_id": "inquiry_a232af91aebeb22b95d4a246",
+            "topic": "object_f986371bdea49ec514058687",
+            "person": null,
+            "kind": "read",
+            "subject": "resource_9a43e9e56806d2d97e077eab",
+            "operation": "observe",
+            "cue": [
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sensed": [
+              0.0,
+              0.5,
+              0.35,
+              0.5,
+              1.0
+            ],
+            "candidates": [
+              {
+                "actuator_id": "360be80a22262dd6ef27e60e",
+                "predicted_change": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "investment": 0.05975625000000001,
+                "recalled": [],
+                "familiarity": 0.0,
+                "process": "persistent_concern_v1",
+                "activation": [
+                  0.0,
+                  0.27749999999999997,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "source_ids": [
+                  "persona_fixture",
+                  "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                ],
+                "selected_plan": {
+                  "steps": [
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "change": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "sources": [
+                        "persona_fixture"
+                      ],
+                      "basis": "affordance_hypothesis",
+                      "context": {},
+                      "familiarity": 0.0,
+                      "effect_reliability": 1.0,
+                      "effect_receipts": [],
+                      "assumed_context_source": null,
+                      "assumed_facts": {},
+                      "requires": {},
+                      "effort_cost": 0.019918750000000002,
+                      "effects": {}
+                    }
+                  ],
+                  "investment": 0.05975625000000001,
+                  "epistemic_status": "possible_not_observed"
+                },
+                "replay": {
+                  "concern": {
+                    "awake": true,
+                    "activation": [
+                      0.0,
+                      0.27749999999999997,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "facts": {},
+                    "planning_horizon": 3,
+                    "anticipated_contexts": [],
+                    "exploration_rate": 0.08,
+                    "source_ids": [
+                      "persona_fixture",
+                      "kernel_action_4f1c3ad6b9054d86a3a2186911fe4c7b"
+                    ],
+                    "frontier": []
+                  },
+                  "actions": [
+                    {
+                      "id": "62be0ed9d5fd05aba413eb6e",
+                      "effort_cost": 0.019918750000000002,
+                      "experience_ids": [
+                        "62be0ed9d5fd05aba413eb6e"
+                      ],
+                      "experience_trace_ids": [
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:positive",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline0",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline1",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline2",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline3",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline4",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline5",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline6",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline7",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline8",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline9",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline10",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:decline11",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair0",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair1",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair2",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair3",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair4",
+                        "trace_investment_e5089a5d11234a9f87adfd83010fe4b7:peer:repair5"
+                      ],
+                      "source_id": "persona_fixture"
+                    },
+                    {
+                      "id": "360be80a22262dd6ef27e60e",
+                      "effort_cost": 0.019918750000000002,
+                      "experience_ids": [
+                        "360be80a22262dd6ef27e60e"
+                      ],
+                      "experience_trace_ids": [],
+                      "source_id": "persona_fixture"
+                    }
+                  ],
+                  "frame": {
+                    "cue": [
+                      0.5,
+                      0.0,
+                      0.875,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "sensed": [
+                      0.0,
+                      0.5,
+                      0.35,
+                      0.5,
+                      1.0
+                    ],
+                    "available": [
+                      "62be0ed9d5fd05aba413eb6e",
+                      "360be80a22262dd6ef27e60e"
+                    ]
+                  },
+                  "sequence": 22
+                },
+                "epistemic_status": "operational_prediction_not_human_feeling"
+              }
+            ],
+            "decision": "primary_act"
+          }
+        ]
+      }
+    },
+    "before_repair_score": -0.0336403491748659,
+    "repair_score": 0.004813362285420909,
+    "counterfactual": "withholding_later_experiences_restores_contact",
+    "transport_and_semantics": "explicit_fixtures",
+    "model_calls": 0
+  }
+}

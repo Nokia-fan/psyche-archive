@@ -1,0 +1,54 @@
+{
+  "title": "The Golden Key",
+  "tale_number": 200,
+  "translator": "Margaret Hunt",
+  "edition_year": 1884,
+  "edition_page": 359,
+  "source_url": "https://en.wikisource.org/wiki/Page:Grimm%27s_household_tales%2C_volume_2_%281884%29.djvu/373",
+  "scope": "first English sentence",
+  "entry_point": "LocalCognitiveKernel.ingest",
+  "intake_only": true,
+  "run": "isolated default Subject, no cognition ticks",
+  "configurations_checked": [
+    {
+      "filename": "psyche_config.json",
+      "run_mode": "mock",
+      "ego_model": "gpt-4o-mini",
+      "remote_calls_enabled": null,
+      "openai_key_configured": false,
+      "gemini_key_configured": false
+    },
+    {
+      "filename": "psyche_live_config.json",
+      "run_mode": "openai",
+      "ego_model": "deepseek-flash",
+      "remote_calls_enabled": false,
+      "openai_key_configured": true,
+      "gemini_key_configured": false
+    }
+  ],
+  "isolated_model_call_status": {
+    "enabled": false,
+    "reason": "user_paused",
+    "resume": "explicit_enable"
+  },
+  "result": {
+    "status": "model_paused",
+    "model_calls": 0
+  },
+  "replay_result": {
+    "status": "model_paused",
+    "model_calls": 0
+  },
+  "observed": {
+    "rows": 1,
+    "unmodified_source_text": true,
+    "origin": "document",
+    "speaker": null,
+    "world": "fiction",
+    "graph_present": false,
+    "call_id": null,
+    "logged_model_calls": 0,
+    "logged_symbolization_calls": 0
+  }
+}

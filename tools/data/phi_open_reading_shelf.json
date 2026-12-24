@@ -1,0 +1,1892 @@
+{
+  "title": "公开材料书架",
+  "translator": "Codex，从公开来源摘取、转译并逐条锚定",
+  "cards": [
+    {
+      "id": "geo1",
+      "batch": 1,
+      "topic": "地图投影",
+      "title": "地球怎样画在平面上",
+      "source_title": "Map projections",
+      "url": "https://www.usgs.gov/publications/map-projections",
+      "units": [
+        {
+          "subject": "地图投影",
+          "predicate": "把",
+          "object": "全部或部分地球表面映到平面上",
+          "text": "地图投影把全部或部分地球表面映到平面上。"
+        },
+        {
+          "subject": "从球面到平面的投影",
+          "predicate": "会引入",
+          "object": "某些几何失真",
+          "text": "从球面到平面的投影会引入某些几何失真。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "把",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "地图投影",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "全部或部分地球表面映到平面上",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "会引入",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "从球面到平面的投影",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "某些几何失真",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "地图投影把全部或部分地球表面映到平面上。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "从球面到平面的投影会引入某些几何失真。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "d0062cf98344c278753210ac8ae4f783d32e2829136f9b813201475b70ddcb4e"
+    },
+    {
+      "id": "music-string-1",
+      "batch": 1,
+      "topic": "音乐声学",
+      "title": "弦长、张力与音高",
+      "source_title": "UNSW Music Acoustics — Strings, standing waves and harmonics",
+      "url": "https://phys.unsw.edu.au/jw/strings.html",
+      "units": [
+        {
+          "subject": "张力和线密度固定的理想弦",
+          "predicate": "会因自由振动弦段缩短而提高",
+          "object": "基频",
+          "text": "张力和线密度固定的理想弦会因自由振动弦段缩短而提高基频。"
+        },
+        {
+          "subject": "自由振动弦长和线密度固定的理想弦",
+          "predicate": "会因张力增大而提高",
+          "object": "基频",
+          "text": "自由振动弦长和线密度固定的理想弦会因张力增大而提高基频。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "会因自由振动弦段缩短而提高",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "张力和线密度固定的理想弦",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "基频",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "会因张力增大而提高",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "自由振动弦长和线密度固定的理想弦",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "张力和线密度固定的理想弦会因自由振动弦段缩短而提高基频。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "自由振动弦长和线密度固定的理想弦会因张力增大而提高基频。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n3"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "e5c1637c7b05db9c637520bf4a1545b33195f4d47f6cbd20ebfbefa14d8ee141"
+    },
+    {
+      "id": "nature-moon-light",
+      "batch": 1,
+      "topic": "天文学",
+      "title": "月光从哪里来",
+      "source_title": "NASA Science — Moonlight",
+      "url": "https://science.nasa.gov/moon/moonlight/",
+      "units": [
+        {
+          "subject": "月面",
+          "predicate": "反射",
+          "object": "照到它表面的太阳光",
+          "text": "月面反射照到它表面的太阳光。"
+        },
+        {
+          "subject": "月球反射回太空的阳光",
+          "predicate": "约占",
+          "object": "入射太阳光的十分之一",
+          "text": "月球反射回太空的阳光约占入射太阳光的十分之一。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "反射",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "月面",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "照到它表面的太阳光",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "约占",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "月球反射回太空的阳光",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "入射太阳光的十分之一",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "月面反射照到它表面的太阳光。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "月球反射回太空的阳光约占入射太阳光的十分之一。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "a04cc68899ed075b3700b16878bb66dc5e748a34a2dbe86ac68ed1513b0a3a7f"
+    },
+    {
+      "id": "nature-seed-needs",
+      "batch": 1,
+      "topic": "植物",
+      "title": "种子萌发的条件",
+      "source_title": "NC State Extension — Seed and Seed Quality",
+      "url": "https://content.ces.ncsu.edu/seed-and-seed-quality",
+      "units": [
+        {
+          "subject": "种子萌发",
+          "predicate": "需要",
+          "object": "适量水分、合适的温度和充足的氧气",
+          "text": "种子萌发需要适量水分、合适的温度和充足的氧气。"
+        },
+        {
+          "subject": "有些休眠的种子",
+          "predicate": "需要",
+          "object": "一段低温才能解除休眠",
+          "text": "有些休眠的种子需要一段低温才能解除休眠。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "需要",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "种子萌发",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "适量水分、合适的温度和充足的氧气",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "有些休眠的种子",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "一段低温才能解除休眠",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "种子萌发需要适量水分、合适的温度和充足的氧气。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "有些休眠的种子需要一段低温才能解除休眠。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n4",
+              "target": "n5"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "947dd8f17b3a9d7ef0f9f831eba2d5a80d35ebf2045caa58b37d638eed87df2a"
+    },
+    {
+      "id": "printmaking-1",
+      "batch": 1,
+      "topic": "印刷与版画",
+      "title": "木刻的凸面怎样印出图形",
+      "source_title": "The Metropolitan Museum of Art — Woodcut",
+      "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut",
+      "units": [
+        {
+          "subject": "木刻版上保留下来的凸面",
+          "predicate": "承载",
+          "object": "转印到纸上的油墨",
+          "text": "木刻版上保留下来的凸面承载转印到纸上的油墨。"
+        },
+        {
+          "subject": "木版直接转印在纸上的图形",
+          "predicate": "呈现",
+          "object": "原版图形的镜像",
+          "text": "木版直接转印在纸上的图形呈现原版图形的镜像。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "承载",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "木刻版上保留下来的凸面",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "转印到纸上的油墨",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "呈现",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "木版直接转印在纸上的图形",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "原版图形的镜像",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "木刻版上保留下来的凸面承载转印到纸上的油墨。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "木版直接转印在纸上的图形呈现原版图形的镜像。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "ce78437283f581b26932b9e352170176454e6991029a5c3a2e8b5ebb40282862"
+    },
+    {
+      "id": "time1",
+      "batch": 1,
+      "topic": "时间计量",
+      "title": "怎样数出一秒",
+      "source_title": "Timekeeping and clocks FAQs",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "units": [
+        {
+          "subject": "石英钟",
+          "predicate": "利用",
+          "object": "晶体在电路里的周期振动",
+          "text": "石英钟利用晶体在电路里的周期振动。"
+        },
+        {
+          "subject": "资料示例中的石英钟",
+          "predicate": "采用",
+          "object": "32768赫兹的晶振",
+          "text": "资料示例中的石英钟采用32768赫兹的晶振。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "利用",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "石英钟",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "晶体在电路里的周期振动",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "采用",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "资料示例中的石英钟",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "32768赫兹的晶振",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "石英钟利用晶体在电路里的周期振动。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "资料示例中的石英钟采用32768赫兹的晶振。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "077d3093f2a077cb6280de7128e1a0e12e20b3787b7aaccaf9542839c6b19298"
+    },
+    {
+      "id": "geo2",
+      "batch": 2,
+      "topic": "地图投影",
+      "title": "直线航向与陆地面积",
+      "source_title": "How are different map projections used?",
+      "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+      "units": [
+        {
+          "subject": "常规墨卡托投影",
+          "predicate": "把",
+          "object": "等航向线画成直线",
+          "text": "常规墨卡托投影把等航向线画成直线。"
+        },
+        {
+          "subject": "常规墨卡托世界地图",
+          "predicate": "夸大",
+          "object": "接近极区的面积",
+          "text": "常规墨卡托世界地图夸大接近极区的面积。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "把",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "常规墨卡托投影",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "等航向线画成直线",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "夸大",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "常规墨卡托世界地图",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "接近极区的面积",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "常规墨卡托投影把等航向线画成直线。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "常规墨卡托世界地图夸大接近极区的面积。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "bc9c8e951efde85ff1431c81a04cbc81d36d5d0a264bcef2fd1912b19cd12af9"
+    },
+    {
+      "id": "music-string-2",
+      "batch": 2,
+      "topic": "音乐声学",
+      "title": "驻波如何排出谐波",
+      "source_title": "UNSW Music Acoustics — Strings, standing waves and harmonics",
+      "url": "https://phys.unsw.edu.au/jw/strings.html",
+      "units": [
+        {
+          "subject": "两端固定的均匀理想弦的基频振动模式的波长",
+          "predicate": "等于",
+          "object": "振动弦长的两倍",
+          "text": "两端固定的均匀理想弦的基频振动模式的波长等于振动弦长的两倍。"
+        },
+        {
+          "subject": "两端固定、均匀且完全柔软的理想弦上第 n 个振动模式的频率",
+          "predicate": "等于",
+          "object": "基频的 n 倍",
+          "text": "两端固定、均匀且完全柔软的理想弦上第 n 个振动模式的频率等于基频的 n 倍。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "等于",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "两端固定的均匀理想弦的基频振动模式的波长",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "振动弦长的两倍",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "两端固定、均匀且完全柔软的理想弦上第 n 个振动模式的频率",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "基频的 n 倍",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "两端固定的均匀理想弦的基频振动模式的波长等于振动弦长的两倍。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "两端固定、均匀且完全柔软的理想弦上第 n 个振动模式的频率等于基频的 n 倍。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n4",
+              "target": "n5"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "1db4b569dc97dbcdb598925f7ced319a606bd19c13bbe1ee40084ec9934d88c6"
+    },
+    {
+      "id": "nature-moon-phases",
+      "batch": 2,
+      "topic": "天文学",
+      "title": "月相为什么变化",
+      "source_title": "NASA Science — Moon Phases",
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "units": [
+        {
+          "subject": "月球绕地球运行",
+          "predicate": "会改变",
+          "object": "地球观察者能看到的月面受光比例",
+          "text": "月球绕地球运行会改变地球观察者能看到的月面受光比例。"
+        },
+        {
+          "subject": "月相",
+          "predicate": "大约每29.5天完成",
+          "object": "一个周期",
+          "text": "月相大约每29.5天完成一个周期。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "会改变",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "月球绕地球运行",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "地球观察者能看到的月面受光比例",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "大约每29.5天完成",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "月相",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "一个周期",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "月球绕地球运行会改变地球观察者能看到的月面受光比例。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "月相大约每29.5天完成一个周期。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "67e0a47044841ed98fc41d4398104a1e9f320bde90a89eeba15d4398e526e428"
+    },
+    {
+      "id": "nature-seed-uptake",
+      "batch": 2,
+      "topic": "植物",
+      "title": "萌发过程中种子怎样吸水",
+      "source_title": "UF/IFAS — Germination",
+      "url": "https://propg.ifas.ufl.edu/04-seeds/03-germination/04-seedsgermination-germination.html",
+      "units": [
+        {
+          "subject": "萌发初期的种子",
+          "predicate": "会迅速吸收",
+          "object": "水分",
+          "text": "萌发初期的种子会迅速吸收水分。"
+        },
+        {
+          "subject": "种子萌发后期的再次吸水",
+          "predicate": "推动",
+          "object": "胚根从种子中伸出",
+          "text": "种子萌发后期的再次吸水推动胚根从种子中伸出。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "会迅速吸收",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "萌发初期的种子",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "水分",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "推动",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "种子萌发后期的再次吸水",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "胚根从种子中伸出",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "萌发初期的种子会迅速吸收水分。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "种子萌发后期的再次吸水推动胚根从种子中伸出。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "b96d326cea3ea1cd771e2e10c11bf1234468ee9b2d2bde32db0039eaa15a214a"
+    },
+    {
+      "id": "printmaking-2",
+      "batch": 2,
+      "topic": "印刷与版画",
+      "title": "雕版凹槽怎样把墨交给纸",
+      "source_title": "The Metropolitan Museum of Art — Engraving",
+      "url": "https://www.metmuseum.org/fr/perspectives/materials-and-techniques-printmaking-engraving",
+      "units": [
+        {
+          "subject": "擦去金属雕版版面多余油墨后的凹槽",
+          "predicate": "保留",
+          "object": "用于印线的油墨",
+          "text": "擦去金属雕版版面多余油墨后的凹槽保留用于印线的油墨。"
+        },
+        {
+          "subject": "滚筒印刷机在凹版印刷时施加的压力",
+          "predicate": "使",
+          "object": "湿润的纸进入金属雕版的刻线",
+          "text": "滚筒印刷机在凹版印刷时施加的压力使湿润的纸进入金属雕版的刻线。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "保留",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "擦去金属雕版版面多余油墨后的凹槽",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "用于印线的油墨",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "使",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "滚筒印刷机在凹版印刷时施加的压力",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "湿润的纸进入金属雕版的刻线",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "擦去金属雕版版面多余油墨后的凹槽保留用于印线的油墨。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "滚筒印刷机在凹版印刷时施加的压力使湿润的纸进入金属雕版的刻线。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "3770c7b54c1b8e79933c65437e8db175d4aac1a0d171964539a58b346efe22cc"
+    },
+    {
+      "id": "time2",
+      "batch": 2,
+      "topic": "时间计量",
+      "title": "从振动到表针",
+      "source_title": "Timekeeping and clocks FAQs",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "units": [
+        {
+          "subject": "资料示例中的石英钟",
+          "predicate": "经32768分频可产生",
+          "object": "每秒一次的计时脉冲",
+          "text": "如果资料示例中的石英钟采用32768赫兹的晶振，那么资料示例中的石英钟经32768分频可产生每秒一次的计时脉冲。",
+          "condition": {
+            "subject": "资料示例中的石英钟",
+            "predicate": "采用",
+            "object": "32768赫兹的晶振",
+            "text": "资料示例中的石英钟采用32768赫兹的晶振。"
+          }
+        },
+        {
+          "subject": "每秒一次的计时脉冲",
+          "predicate": "推动",
+          "object": "秒数递增",
+          "text": "每秒一次的计时脉冲推动秒数递增。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "如果",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "采用",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "资料示例中的石英钟",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "32768赫兹的晶振",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "经32768分频可产生",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "每秒一次的计时脉冲",
+            "occurrence": 0
+          },
+          {
+            "id": "n7",
+            "kind": "concept",
+            "quote": "推动",
+            "occurrence": 0
+          },
+          {
+            "id": "n8",
+            "kind": "concept",
+            "quote": "秒数递增",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "如果资料示例中的石英钟采用32768赫兹的晶振，那么资料示例中的石英钟经32768分频可产生每秒一次的计时脉冲。",
+            "act": "tell",
+            "form": "regularity",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {},
+            "links": {
+              "condition": [
+                "p1a"
+              ],
+              "consequence": [
+                "p1b"
+              ]
+            }
+          },
+          {
+            "id": "p1a",
+            "quote": "资料示例中的石英钟采用32768赫兹的晶振",
+            "act": "embedded",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n2",
+            "roles": {
+              "agent": "n3",
+              "target": "n4"
+            },
+            "links": {}
+          },
+          {
+            "id": "p1b",
+            "quote": "资料示例中的石英钟经32768分频可产生每秒一次的计时脉冲",
+            "act": "embedded",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n5",
+            "roles": {
+              "agent": "n3",
+              "target": "n6"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "每秒一次的计时脉冲推动秒数递增。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n7",
+            "roles": {
+              "agent": "n6",
+              "target": "n8"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "f6c00ba0a85cfcc3d1ee868d1179eb36c1977e4d70afa1454f9fc0ae18358233"
+    },
+    {
+      "id": "geo3",
+      "batch": 3,
+      "topic": "地图投影",
+      "title": "等距地图量哪段路",
+      "source_title": "How are different map projections used?",
+      "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+      "units": [
+        {
+          "subject": "等距投影",
+          "predicate": "只沿特定线保留",
+          "object": "真实距离",
+          "text": "等距投影只沿特定线保留真实距离。"
+        },
+        {
+          "subject": "以单点为中心的方位等距投影",
+          "predicate": "保留",
+          "object": "中心到其他点的距离",
+          "text": "以单点为中心的方位等距投影保留中心到其他点的距离。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "只沿特定线保留",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "等距投影",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "真实距离",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "保留",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "以单点为中心的方位等距投影",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "中心到其他点的距离",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "等距投影只沿特定线保留真实距离。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "以单点为中心的方位等距投影保留中心到其他点的距离。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "e31a9fce33fdbe68248aa8d4c661ab23b188e1fd482e1a6224e4851db626fc47"
+    },
+    {
+      "id": "music-string-3",
+      "batch": 3,
+      "topic": "音乐声学",
+      "title": "钢琴为什么拉宽八度",
+      "source_title": "UNSW Music Acoustics — Acoustics FAQ",
+      "url": "https://newt.phys.unsw.edu.au/jw/musFAQ.html",
+      "units": [
+        {
+          "subject": "受击钢琴弦的第二共振频率",
+          "predicate": "通常因弦的弯曲刚度而略高于",
+          "object": "该弦基频的两倍",
+          "text": "受击钢琴弦的第二共振频率通常因弦的弯曲刚度而略高于该弦基频的两倍。"
+        },
+        {
+          "subject": "为减弱八度拍音的钢琴调律",
+          "predicate": "通常对齐",
+          "object": "高音的基频与低八度音的第二分音频率",
+          "text": "为减弱八度拍音的钢琴调律通常对齐高音的基频与低八度音的第二分音频率。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "通常因弦的弯曲刚度而略高于",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "受击钢琴弦的第二共振频率",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "该弦基频的两倍",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "通常对齐",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "为减弱八度拍音的钢琴调律",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "高音的基频与低八度音的第二分音频率",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "受击钢琴弦的第二共振频率通常因弦的弯曲刚度而略高于该弦基频的两倍。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "为减弱八度拍音的钢琴调律通常对齐高音的基频与低八度音的第二分音频率。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "557201bc75e5b2e16f1095aa5670090ca60c320885ae258f2609b217cbfac124"
+    },
+    {
+      "id": "nature-moon-eclipse",
+      "batch": 3,
+      "topic": "天文学",
+      "title": "月全食时的橙红色月面",
+      "source_title": "NASA Earth Observatory — By the Warm Light of the Moon",
+      "url": "https://science.nasa.gov/earth/earth-observatory/by-the-warm-light-of-the-moon-154814/",
+      "units": [
+        {
+          "subject": "2025年9月7日的月全食",
+          "predicate": "使",
+          "object": "满月短暂呈现橙红色",
+          "text": "2025年9月7日的月全食使满月短暂呈现橙红色。"
+        },
+        {
+          "subject": "月全食时穿过地球大气的部分红光和橙光",
+          "predicate": "仍能照到",
+          "object": "月面",
+          "text": "月全食时穿过地球大气的部分红光和橙光仍能照到月面。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "使",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "2025年9月7日的月全食",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "满月短暂呈现橙红色",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "仍能照到",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "月全食时穿过地球大气的部分红光和橙光",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "月面",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "2025年9月7日的月全食使满月短暂呈现橙红色。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "月全食时穿过地球大气的部分红光和橙光仍能照到月面。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "378f49dfe88e1973c89ec641e47e7372cc915c7c5ff51dcdad5e3e0ff078941e"
+    },
+    {
+      "id": "nature-seed-light",
+      "batch": 3,
+      "topic": "植物",
+      "title": "种子对光照的不同要求",
+      "source_title": "University of Minnesota Extension — Starting seeds indoors",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "units": [
+        {
+          "subject": "有些种子",
+          "predicate": "需要",
+          "object": "光照才能萌发",
+          "text": "有些种子需要光照才能萌发。"
+        },
+        {
+          "subject": "另一些种子",
+          "predicate": "需要",
+          "object": "黑暗条件才能萌发",
+          "text": "另一些种子需要黑暗条件才能萌发。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "需要",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "有些种子",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "光照才能萌发",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "另一些种子",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "黑暗条件才能萌发",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "有些种子需要光照才能萌发。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "另一些种子需要黑暗条件才能萌发。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n4",
+              "target": "n5"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "160490caca860f21a42d675bbc6faf61a9a715831a310ef43d9935b151dea845"
+    },
+    {
+      "id": "printmaking-3",
+      "batch": 3,
+      "topic": "印刷与版画",
+      "title": "平整石版靠什么分开图文与留白",
+      "source_title": "The Metropolitan Museum of Art — Lithograph",
+      "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-lithograph",
+      "units": [
+        {
+          "subject": "传统石版印刷滚涂的油性墨",
+          "predicate": "附着在",
+          "object": "处理过的石版上带油脂的图像区域",
+          "text": "传统石版印刷滚涂的油性墨附着在处理过的石版上带油脂的图像区域。"
+        },
+        {
+          "subject": "传统石版上经处理并润湿的空白区域",
+          "predicate": "排斥",
+          "object": "滚筒施加的油性墨",
+          "text": "传统石版上经处理并润湿的空白区域排斥滚筒施加的油性墨。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "附着在",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "传统石版印刷滚涂的油性墨",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "处理过的石版上带油脂的图像区域",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "排斥",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "传统石版上经处理并润湿的空白区域",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "滚筒施加的油性墨",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "传统石版印刷滚涂的油性墨附着在处理过的石版上带油脂的图像区域。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "传统石版上经处理并润湿的空白区域排斥滚筒施加的油性墨。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "8eeb3efdcbae98f137f931ccd01e001a8f665edf2834da281256a672ff58b7e9"
+    },
+    {
+      "id": "time3",
+      "batch": 3,
+      "topic": "时间计量",
+      "title": "秒的原子基准",
+      "source_title": "SI Units – Time",
+      "url": "https://www.nist.gov/pml/owm/si-units-time",
+      "units": [
+        {
+          "subject": "国际单位制中秒的定义",
+          "predicate": "采用",
+          "object": "铯133原子未受扰动的基态超精细跃迁频率",
+          "text": "国际单位制中秒的定义采用铯133原子未受扰动的基态超精细跃迁频率。"
+        },
+        {
+          "subject": "这个跃迁频率以赫兹为单位的数值",
+          "predicate": "被固定为",
+          "object": "9192631770",
+          "text": "这个跃迁频率以赫兹为单位的数值被固定为9192631770。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "采用",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "国际单位制中秒的定义",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "铯133原子未受扰动的基态超精细跃迁频率",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "被固定为",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "这个跃迁频率以赫兹为单位的数值",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "9192631770",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "国际单位制中秒的定义采用铯133原子未受扰动的基态超精细跃迁频率。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "这个跃迁频率以赫兹为单位的数值被固定为9192631770。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "e42ee4666133648f2693874c45178027184c791f3fca30be15ff1adea6243e96"
+    },
+    {
+      "id": "tactile-braille-cell",
+      "batch": 4,
+      "topic": "触觉阅读",
+      "title": "指尖怎样读六点盲文",
+      "source_title": "Library of Congress NLS — About Braille",
+      "url": "https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/",
+      "units": [
+        {
+          "subject": "六点盲文的一个方格",
+          "predicate": "容纳",
+          "object": "两列三行点位",
+          "text": "六点盲文的一个方格容纳两列三行点位。"
+        },
+        {
+          "subject": "盲文读者",
+          "predicate": "用指尖辨认",
+          "object": "凸点的排列",
+          "text": "盲文读者用指尖辨认凸点的排列。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "容纳",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "六点盲文的一个方格",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "两列三行点位",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "用指尖辨认",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "盲文读者",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "凸点的排列",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "六点盲文的一个方格容纳两列三行点位。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "盲文读者用指尖辨认凸点的排列。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "ab85fdb07467e3e4c4ff6291ccd5399c8666165d5dd151d435af6485f81a7fa4"
+    },
+    {
+      "id": "nature-moon-rotation",
+      "batch": 4,
+      "topic": "天文学",
+      "title": "月球为何总以近似同一面朝向地球",
+      "source_title": "NASA Science — Top Moon Questions",
+      "url": "https://science.nasa.gov/moon/top-moon-questions/",
+      "units": [
+        {
+          "subject": "月球自转一周的时间",
+          "predicate": "等于",
+          "object": "它绕地球公转一周的时间",
+          "text": "月球自转一周的时间等于它绕地球公转一周的时间。"
+        },
+        {
+          "subject": "月球背面",
+          "predicate": "也会受到",
+          "object": "太阳照射",
+          "text": "月球背面也会受到太阳照射。"
+        }
+      ],
+      "packet": {
+        "nodes": [
+          {
+            "id": "n1",
+            "kind": "concept",
+            "quote": "等于",
+            "occurrence": 0
+          },
+          {
+            "id": "n2",
+            "kind": "concept",
+            "quote": "月球自转一周的时间",
+            "occurrence": 0
+          },
+          {
+            "id": "n3",
+            "kind": "concept",
+            "quote": "它绕地球公转一周的时间",
+            "occurrence": 0
+          },
+          {
+            "id": "n4",
+            "kind": "concept",
+            "quote": "也会受到",
+            "occurrence": 0
+          },
+          {
+            "id": "n5",
+            "kind": "concept",
+            "quote": "月球背面",
+            "occurrence": 0
+          },
+          {
+            "id": "n6",
+            "kind": "concept",
+            "quote": "太阳照射",
+            "occurrence": 0
+          }
+        ],
+        "units": [
+          {
+            "id": "p1",
+            "quote": "月球自转一周的时间等于它绕地球公转一周的时间。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n1",
+            "roles": {
+              "agent": "n2",
+              "target": "n3"
+            },
+            "links": {}
+          },
+          {
+            "id": "p2",
+            "quote": "月球背面也会受到太阳照射。",
+            "act": "tell",
+            "form": "relation",
+            "mode": "plain",
+            "polarity": "positive",
+            "predicate": "n4",
+            "roles": {
+              "agent": "n5",
+              "target": "n6"
+            },
+            "links": {}
+          }
+        ]
+      },
+      "translation_sha256": "a88222b230c5bc82f26ce9d41e39f40ba645a88909dede86e018a5fe06246f94"
+    }
+  ]
+}

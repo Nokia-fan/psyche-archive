@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "text": "如果甲灯亮着，乙灯就会亮着。",
+      "source": "web_48ef7369bf904143aaada0e0f3e3978a",
+      "status": "pending",
+      "error": "remote_error:URLError(SSLEOFError)"
+    }
+  ],
+  "immediate_messages": [
+    0
+  ],
+  "messages": [],
+  "state": {
+    "terms": {},
+    "memories": {},
+    "questions": {},
+    "expressions": {},
+    "assessments": {}
+  },
+  "worker_errors": 0,
+  "calls": [
+    {
+      "source_id": "web_48ef7369bf904143aaada0e0f3e3978a",
+      "output_text": "",
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

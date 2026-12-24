@@ -1,0 +1,1524 @@
+{
+  "method": {
+    "one_hour_source": "runtime_data\\autonomy-hour-20261125-reading\\instance\\db\\psyche_history.db",
+    "short_reflection_archive": "runtime_data\\autonomy-reflection-20261125-03\\reading\\instance\\db\\psyche_history.db",
+    "execution": "SQLite backup using a mode=ro source connection, ordinary worker turns, then close/reopen the same isolated copy.",
+    "legacy_identity": "The original contact records lack preference_object. After new reflection the persisted key is the resource ID derived from its verified file path, with the exact excerpt as provenance. This does not establish preference for the topic category or a cross-path content identity.",
+    "historical_limit": "The 1-hour control did not record preferences. This probe applies current code to a copy; an archive with old reflections already recorded is a separate no-backfill comparison.",
+    "revisit_control": "Equal-family file entries for the same retained question are exact copies. The harness explicitly maps each new local path to the verified original file ID and places the preferred item away from the tie-break winner. Comparison runs the normal inquiry and the standard kernel advance executes real local IO. Four isolated clones differ in entry order, exclusion of the object preference ledger, or exchange of the strong and neutral objects across fixed paths."
+  },
+  "checks": {
+    "source_database_and_WAL_hashes_unchanged": true,
+    "archived_reflection_copy_has_same_initial_reading_state_and_receipts": true,
+    "original_receipts_match_exact_file_and_excerpt": true,
+    "new_reflections_store_only_verified_excerpts": true,
+    "same_excerpt_different_file_without_gain_and_general_topic_do_not_inherit_preference": true,
+    "restart_keeps_same_preference_ledger_and_reflection_rows": true,
+    "already_formed_old_reflections_do_not_automatically_backfill": true,
+    "recalling_and_restarting_alone_add_no_actions_messages_inbound_or_models": true,
+    "controlled_revisit_candidates_have_same_base_investment": true,
+    "preference_choice_survives_insertion_order_and_follows_physical_reentry": true,
+    "normal_kernel_executes_predicted_revisit_and_reads_exact_source_copy": true
+  },
+  "offline_attempts": {},
+  "source_hashes": {
+    "one_hour": {
+      "database": "5f957a63e6175485c5f4746c54bf39c4c5ae0b133990baf57c6c49c819f74dd4",
+      "wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "reflection_archive": {
+      "database": "2b6c573fef95f99e83f80823262816a28ba50ad3b8732d3b8f2862d592c89f4f",
+      "wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "cases": [
+    {
+      "resource_id": "resource_96a13b246eec0a1911ac1d33",
+      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\0-old.txt",
+      "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+      "historical_preference_object": null,
+      "receipt_status": "success",
+      "receipt_paths_agree": true,
+      "disk_text_matches_receipt": true,
+      "receipt_text": "植物叶片利用光能。",
+      "new_observations": [
+        "2d7056c47b114e13dac6a344"
+      ],
+      "measured_information_gain": 1.0,
+      "reflection": {
+        "id": "affect_reflection_f0954683d1bb76c8e7228078",
+        "formed_at": 1795592459.99112,
+        "kind": "reading_recollection",
+        "thought": {
+          "topic": "植物",
+          "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+          "resource_id": "resource_96a13b246eec0a1911ac1d33",
+          "interpretation": "question_still_open_after_reading"
+        },
+        "concern_id": "attention_f3ed064cf9d7408a05c51abc",
+        "source_ids": [],
+        "evidence_refs": [
+          "inquiry_a232af91aebeb22b95d4a246",
+          "kernel_action_cc44a073ae344398b7829c71193ff9ba"
+        ],
+        "person": "peer_6a1770f2c80e6bef9622cb9e",
+        "impulse": {
+          "pleasure": 0.018461561041971067,
+          "discomfort": 0.0,
+          "arousal": 0.07692317100821278
+        },
+        "habituation": 0.9999946998771634,
+        "epistemic_status": "internal_appraisal",
+        "object_appraisal": {
+          "object_id": "resource_96a13b246eec0a1911ac1d33",
+          "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+          "recorded": true
+        }
+      },
+      "preference": {
+        "direct": 0.018461561041971067,
+        "indirect": 0.0,
+        "value": 0.018461561041971067,
+        "direct_channels": {
+          "pleasure": 0.018461561041971067,
+          "discomfort": 0.0
+        },
+        "indirect_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "known": true,
+        "evidence": {
+          "direct": [
+            {
+              "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+              "pleasure": 0.018461561041971067,
+              "discomfort": 0.0,
+              "source_id": "affect_reflection_f0954683d1bb76c8e7228078",
+              "context": {
+                "kind": "reading_recollection",
+                "resource_id": "resource_96a13b246eec0a1911ac1d33",
+                "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\0-old.txt",
+                "excerpts": [
+                  "植物叶片利用光能。"
+                ]
+              },
+              "sequence": 2,
+              "weight": 1.0
+            }
+          ],
+          "indirect": {},
+          "revoked_associations": []
+        }
+      }
+    },
+    {
+      "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+      "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+      "historical_preference_object": null,
+      "receipt_status": "success",
+      "receipt_paths_agree": true,
+      "disk_text_matches_receipt": true,
+      "receipt_text": "植物根部吸收水分。",
+      "new_observations": [
+        "9d09f9613f85fc3de60cfcb4"
+      ],
+      "measured_information_gain": 1.0,
+      "reflection": {
+        "id": "affect_reflection_f3aeafb01db3fe427283cd33",
+        "formed_at": 1795592459.9773564,
+        "kind": "reading_recollection",
+        "thought": {
+          "topic": "植物",
+          "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+          "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+          "interpretation": "question_still_open_after_reading"
+        },
+        "concern_id": "attention_f3ed064cf9d7408a05c51abc",
+        "source_ids": [],
+        "evidence_refs": [
+          "inquiry_a232af91aebeb22b95d4a246",
+          "kernel_action_7547bd4e4df148cc9513dc2c5cb09115"
+        ],
+        "person": "peer_6a1770f2c80e6bef9622cb9e",
+        "impulse": {
+          "pleasure": 0.024,
+          "discomfort": 0.0,
+          "arousal": 0.1
+        },
+        "habituation": 0,
+        "epistemic_status": "internal_appraisal",
+        "object_appraisal": {
+          "object_id": "resource_2fdab4a5a72349d2758bfffd",
+          "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+          "recorded": true
+        }
+      },
+      "preference": {
+        "direct": 0.024,
+        "indirect": 0.0,
+        "value": 0.024,
+        "direct_channels": {
+          "pleasure": 0.024,
+          "discomfort": 0.0
+        },
+        "indirect_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "known": true,
+        "evidence": {
+          "direct": [
+            {
+              "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+              "pleasure": 0.024,
+              "discomfort": 0.0,
+              "source_id": "affect_reflection_f3aeafb01db3fe427283cd33",
+              "context": {
+                "kind": "reading_recollection",
+                "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+                "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+                "excerpts": [
+                  "植物根部吸收水分。"
+                ]
+              },
+              "sequence": 1,
+              "weight": 1.0
+            }
+          ],
+          "indirect": {},
+          "revoked_associations": []
+        }
+      }
+    },
+    {
+      "resource_id": "resource_5dbab3e955f48ea041e76631",
+      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-new.txt",
+      "receipt_id": "kernel_action_b690242545b24c709c534cb07bd868a2",
+      "historical_preference_object": null,
+      "receipt_status": "success",
+      "receipt_paths_agree": true,
+      "disk_text_matches_receipt": true,
+      "receipt_text": "植物根部吸收水分。",
+      "new_observations": [],
+      "measured_information_gain": 0.0,
+      "reflection": null,
+      "preference": {
+        "direct": 0.0,
+        "indirect": 0.0,
+        "value": 0.0,
+        "direct_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "indirect_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "known": false,
+        "evidence": {
+          "direct": [],
+          "indirect": {},
+          "revoked_associations": []
+        }
+      }
+    }
+  ],
+  "topic_appraisal": {
+    "direct": 0.0,
+    "indirect": 0.0,
+    "value": 0.0,
+    "direct_channels": {
+      "pleasure": 0.0,
+      "discomfort": 0.0
+    },
+    "indirect_channels": {
+      "pleasure": 0.0,
+      "discomfort": 0.0
+    },
+    "known": false,
+    "evidence": {
+      "direct": [],
+      "indirect": {},
+      "revoked_associations": []
+    }
+  },
+  "archive_without_backfill": [
+    {
+      "resource_id": "resource_96a13b246eec0a1911ac1d33",
+      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\0-old.txt",
+      "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+      "historical_preference_object": null,
+      "receipt_status": "success",
+      "receipt_paths_agree": true,
+      "disk_text_matches_receipt": true,
+      "receipt_text": "植物叶片利用光能。",
+      "new_observations": [
+        "2d7056c47b114e13dac6a344"
+      ],
+      "measured_information_gain": 1.0,
+      "reflection": {
+        "id": "affect_reflection_f0954683d1bb76c8e7228078",
+        "formed_at": 1795573395.2600732,
+        "kind": "reading_recollection",
+        "thought": {
+          "topic": "植物",
+          "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+          "interpretation": "question_still_open_after_reading"
+        },
+        "concern_id": "attention_f3ed064cf9d7408a05c51abc",
+        "source_ids": [],
+        "evidence_refs": [
+          "inquiry_a232af91aebeb22b95d4a246",
+          "kernel_action_cc44a073ae344398b7829c71193ff9ba"
+        ],
+        "person": "peer_6a1770f2c80e6bef9622cb9e",
+        "impulse": {
+          "pleasure": 0.018463631194576235,
+          "discomfort": 0.0,
+          "arousal": 0.07693179664406766
+        },
+        "habituation": 0.9995088447264366,
+        "epistemic_status": "internal_appraisal"
+      },
+      "preference": {
+        "direct": 0.0,
+        "indirect": 0.0,
+        "value": 0.0,
+        "direct_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "indirect_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "known": false,
+        "evidence": {
+          "direct": [],
+          "indirect": {},
+          "revoked_associations": []
+        }
+      }
+    },
+    {
+      "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+      "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+      "historical_preference_object": null,
+      "receipt_status": "success",
+      "receipt_paths_agree": true,
+      "disk_text_matches_receipt": true,
+      "receipt_text": "植物根部吸收水分。",
+      "new_observations": [
+        "9d09f9613f85fc3de60cfcb4"
+      ],
+      "measured_information_gain": 1.0,
+      "reflection": {
+        "id": "affect_reflection_f3aeafb01db3fe427283cd33",
+        "formed_at": 1795573393.9843028,
+        "kind": "reading_recollection",
+        "thought": {
+          "topic": "植物",
+          "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+          "interpretation": "question_still_open_after_reading"
+        },
+        "concern_id": "attention_f3ed064cf9d7408a05c51abc",
+        "source_ids": [],
+        "evidence_refs": [
+          "inquiry_a232af91aebeb22b95d4a246",
+          "kernel_action_7547bd4e4df148cc9513dc2c5cb09115"
+        ],
+        "person": "peer_6a1770f2c80e6bef9622cb9e",
+        "impulse": {
+          "pleasure": 0.024,
+          "discomfort": 0.0,
+          "arousal": 0.1
+        },
+        "habituation": 0,
+        "epistemic_status": "internal_appraisal"
+      },
+      "preference": {
+        "direct": 0.0,
+        "indirect": 0.0,
+        "value": 0.0,
+        "direct_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "indirect_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "known": false,
+        "evidence": {
+          "direct": [],
+          "indirect": {},
+          "revoked_associations": []
+        }
+      }
+    },
+    {
+      "resource_id": "resource_5dbab3e955f48ea041e76631",
+      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-new.txt",
+      "receipt_id": "kernel_action_b690242545b24c709c534cb07bd868a2",
+      "historical_preference_object": null,
+      "receipt_status": "success",
+      "receipt_paths_agree": true,
+      "disk_text_matches_receipt": true,
+      "receipt_text": "植物根部吸收水分。",
+      "new_observations": [],
+      "measured_information_gain": 0.0,
+      "reflection": null,
+      "preference": {
+        "direct": 0.0,
+        "indirect": 0.0,
+        "value": 0.0,
+        "direct_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "indirect_channels": {
+          "pleasure": 0.0,
+          "discomfort": 0.0
+        },
+        "known": false,
+        "evidence": {
+          "direct": [],
+          "indirect": {},
+          "revoked_associations": []
+        }
+      }
+    }
+  ],
+  "controlled_revisit": {
+    "remembered": {
+      "question": "Which other source could help me understand 植物?",
+      "topic_id": "object_f986371bdea49ec514058687",
+      "catalog": {
+        "resource_646dcde44c15c0cca2a43e31": {
+          "file": "revisit-2.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+          "original": "1-old.txt",
+          "object_id": "resource_2fdab4a5a72349d2758bfffd",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        },
+        "resource_c955ecf3abcae8dea7f4c817": {
+          "file": "revisit-1.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-1.txt",
+          "original": "0-old.txt",
+          "object_id": "resource_96a13b246eec0a1911ac1d33",
+          "receipt_text": "植物叶片利用光能。",
+          "original_file_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee",
+          "copy_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee"
+        },
+        "resource_f0309bdf84f669ed3ea59e74": {
+          "file": "revisit-0.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+          "original": "1-new.txt",
+          "object_id": "resource_5dbab3e955f48ea041e76631",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        }
+      },
+      "comparison": {
+        "operation": "observe",
+        "subject": "resource_646dcde44c15c0cca2a43e31",
+        "predicate": "content",
+        "depends_on": [],
+        "selected": {
+          "resource": "resource_646dcde44c15c0cca2a43e31",
+          "expected_gain": 0.5,
+          "investment": 0.5583999999999999,
+          "experience_receipts": [],
+          "new_perspective": 0,
+          "association_sources": [],
+          "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+          "object_appraisal": {
+            "direct": 0.024,
+            "indirect": 0.0,
+            "value": 0.024,
+            "direct_channels": {
+              "pleasure": 0.024,
+              "discomfort": 0.0
+            },
+            "indirect_channels": {
+              "pleasure": 0.0,
+              "discomfort": 0.0
+            },
+            "known": true,
+            "evidence": {
+              "direct": [
+                {
+                  "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+                  "pleasure": 0.024,
+                  "discomfort": 0.0,
+                  "source_id": "affect_reflection_f3aeafb01db3fe427283cd33",
+                  "context": {
+                    "kind": "reading_recollection",
+                    "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+                    "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+                    "excerpts": [
+                      "植物根部吸收水分。"
+                    ]
+                  },
+                  "sequence": 1,
+                  "weight": 1.0
+                }
+              ],
+              "indirect": {},
+              "revoked_associations": []
+            }
+          },
+          "object_investment": 0.0084
+        },
+        "candidates": [
+          {
+            "resource": "resource_646dcde44c15c0cca2a43e31",
+            "expected_gain": 0.5,
+            "investment": 0.5583999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+            "object_appraisal": {
+              "direct": 0.024,
+              "indirect": 0.0,
+              "value": 0.024,
+              "direct_channels": {
+                "pleasure": 0.024,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": true,
+              "evidence": {
+                "direct": [
+                  {
+                    "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+                    "pleasure": 0.024,
+                    "discomfort": 0.0,
+                    "source_id": "affect_reflection_f3aeafb01db3fe427283cd33",
+                    "context": {
+                      "kind": "reading_recollection",
+                      "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+                      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+                      "excerpts": [
+                        "植物根部吸收水分。"
+                      ]
+                    },
+                    "sequence": 1,
+                    "weight": 1.0
+                  }
+                ],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0084
+          },
+          {
+            "resource": "resource_c955ecf3abcae8dea7f4c817",
+            "expected_gain": 0.5,
+            "investment": 0.5564615463646898,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_96a13b246eec0a1911ac1d33",
+            "object_appraisal": {
+              "direct": 0.018461561041971067,
+              "indirect": 0.0,
+              "value": 0.018461561041971067,
+              "direct_channels": {
+                "pleasure": 0.018461561041971067,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": true,
+              "evidence": {
+                "direct": [
+                  {
+                    "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+                    "pleasure": 0.018461561041971067,
+                    "discomfort": 0.0,
+                    "source_id": "affect_reflection_f0954683d1bb76c8e7228078",
+                    "context": {
+                      "kind": "reading_recollection",
+                      "resource_id": "resource_96a13b246eec0a1911ac1d33",
+                      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\0-old.txt",
+                      "excerpts": [
+                        "植物叶片利用光能。"
+                      ]
+                    },
+                    "sequence": 2,
+                    "weight": 1.0
+                  }
+                ],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.006461546364689873
+          },
+          {
+            "resource": "resource_f0309bdf84f669ed3ea59e74",
+            "expected_gain": 0.5,
+            "investment": 0.5499999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_5dbab3e955f48ea041e76631",
+            "object_appraisal": {
+              "direct": 0.0,
+              "indirect": 0.0,
+              "value": 0.0,
+              "direct_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": false,
+              "evidence": {
+                "direct": [],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0
+          }
+        ],
+        "why": "Which other source could help me understand 植物?"
+      },
+      "selected": {
+        "file": "revisit-2.txt",
+        "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+        "original": "1-old.txt",
+        "object_id": "resource_2fdab4a5a72349d2758bfffd",
+        "receipt_text": "植物根部吸收水分。",
+        "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+        "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+      },
+      "actual": {
+        "handled": true,
+        "action": "inquiry_contact",
+        "tool": "read_file",
+        "resource": "resource_646dcde44c15c0cca2a43e31",
+        "receipt_id": "kernel_action_76ba895c8fd848c9b3446cde7357e6df",
+        "success": true,
+        "gain": 0.0,
+        "new_observations": 0,
+        "discovered_resources": [],
+        "question": "Which other source could help me understand 植物?",
+        "model_calls": 0,
+        "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+        "object_revisit": false
+      },
+      "actual_receipt": {
+        "params": {
+          "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt"
+        },
+        "result": {
+          "action_id": "kernel_action_76ba895c8fd848c9b3446cde7357e6df",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 3.55,
+          "result": {
+            "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+            "content": "植物根部吸收水分。",
+            "size_chars": 9,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        }
+      },
+      "steps": [
+        {
+          "action": "inquiry_contact",
+          "reason": null,
+          "handled": true
+        }
+      ],
+      "counts_after_read": {
+        "model_calls": 0,
+        "actions": 4,
+        "messages": 1,
+        "inbound_events": 0
+      }
+    },
+    "reversed_insertion": {
+      "question": "Which other source could help me understand 植物?",
+      "topic_id": "object_f986371bdea49ec514058687",
+      "catalog": {
+        "resource_f0309bdf84f669ed3ea59e74": {
+          "file": "revisit-0.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+          "original": "1-new.txt",
+          "object_id": "resource_5dbab3e955f48ea041e76631",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        },
+        "resource_c955ecf3abcae8dea7f4c817": {
+          "file": "revisit-1.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-1.txt",
+          "original": "0-old.txt",
+          "object_id": "resource_96a13b246eec0a1911ac1d33",
+          "receipt_text": "植物叶片利用光能。",
+          "original_file_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee",
+          "copy_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee"
+        },
+        "resource_646dcde44c15c0cca2a43e31": {
+          "file": "revisit-2.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+          "original": "1-old.txt",
+          "object_id": "resource_2fdab4a5a72349d2758bfffd",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        }
+      },
+      "comparison": {
+        "operation": "observe",
+        "subject": "resource_646dcde44c15c0cca2a43e31",
+        "predicate": "content",
+        "depends_on": [],
+        "selected": {
+          "resource": "resource_646dcde44c15c0cca2a43e31",
+          "expected_gain": 0.5,
+          "investment": 0.5583999999999999,
+          "experience_receipts": [],
+          "new_perspective": 0,
+          "association_sources": [],
+          "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+          "object_appraisal": {
+            "direct": 0.024,
+            "indirect": 0.0,
+            "value": 0.024,
+            "direct_channels": {
+              "pleasure": 0.024,
+              "discomfort": 0.0
+            },
+            "indirect_channels": {
+              "pleasure": 0.0,
+              "discomfort": 0.0
+            },
+            "known": true,
+            "evidence": {
+              "direct": [
+                {
+                  "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+                  "pleasure": 0.024,
+                  "discomfort": 0.0,
+                  "source_id": "affect_reflection_f3aeafb01db3fe427283cd33",
+                  "context": {
+                    "kind": "reading_recollection",
+                    "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+                    "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+                    "excerpts": [
+                      "植物根部吸收水分。"
+                    ]
+                  },
+                  "sequence": 1,
+                  "weight": 1.0
+                }
+              ],
+              "indirect": {},
+              "revoked_associations": []
+            }
+          },
+          "object_investment": 0.0084
+        },
+        "candidates": [
+          {
+            "resource": "resource_f0309bdf84f669ed3ea59e74",
+            "expected_gain": 0.5,
+            "investment": 0.5499999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_5dbab3e955f48ea041e76631",
+            "object_appraisal": {
+              "direct": 0.0,
+              "indirect": 0.0,
+              "value": 0.0,
+              "direct_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": false,
+              "evidence": {
+                "direct": [],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0
+          },
+          {
+            "resource": "resource_c955ecf3abcae8dea7f4c817",
+            "expected_gain": 0.5,
+            "investment": 0.5564615463646898,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_96a13b246eec0a1911ac1d33",
+            "object_appraisal": {
+              "direct": 0.018461561041971067,
+              "indirect": 0.0,
+              "value": 0.018461561041971067,
+              "direct_channels": {
+                "pleasure": 0.018461561041971067,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": true,
+              "evidence": {
+                "direct": [
+                  {
+                    "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+                    "pleasure": 0.018461561041971067,
+                    "discomfort": 0.0,
+                    "source_id": "affect_reflection_f0954683d1bb76c8e7228078",
+                    "context": {
+                      "kind": "reading_recollection",
+                      "resource_id": "resource_96a13b246eec0a1911ac1d33",
+                      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\0-old.txt",
+                      "excerpts": [
+                        "植物叶片利用光能。"
+                      ]
+                    },
+                    "sequence": 2,
+                    "weight": 1.0
+                  }
+                ],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.006461546364689873
+          },
+          {
+            "resource": "resource_646dcde44c15c0cca2a43e31",
+            "expected_gain": 0.5,
+            "investment": 0.5583999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+            "object_appraisal": {
+              "direct": 0.024,
+              "indirect": 0.0,
+              "value": 0.024,
+              "direct_channels": {
+                "pleasure": 0.024,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": true,
+              "evidence": {
+                "direct": [
+                  {
+                    "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+                    "pleasure": 0.024,
+                    "discomfort": 0.0,
+                    "source_id": "affect_reflection_f3aeafb01db3fe427283cd33",
+                    "context": {
+                      "kind": "reading_recollection",
+                      "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+                      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+                      "excerpts": [
+                        "植物根部吸收水分。"
+                      ]
+                    },
+                    "sequence": 1,
+                    "weight": 1.0
+                  }
+                ],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0084
+          }
+        ],
+        "why": "Which other source could help me understand 植物?"
+      },
+      "selected": {
+        "file": "revisit-2.txt",
+        "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+        "original": "1-old.txt",
+        "object_id": "resource_2fdab4a5a72349d2758bfffd",
+        "receipt_text": "植物根部吸收水分。",
+        "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+        "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+      },
+      "actual": {
+        "handled": true,
+        "action": "inquiry_contact",
+        "tool": "read_file",
+        "resource": "resource_646dcde44c15c0cca2a43e31",
+        "receipt_id": "kernel_action_bda885369c614b9787e8542e98b9be16",
+        "success": true,
+        "gain": 0.0,
+        "new_observations": 0,
+        "discovered_resources": [],
+        "question": "Which other source could help me understand 植物?",
+        "model_calls": 0,
+        "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+        "object_revisit": false
+      },
+      "actual_receipt": {
+        "params": {
+          "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt"
+        },
+        "result": {
+          "action_id": "kernel_action_bda885369c614b9787e8542e98b9be16",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 3.03,
+          "result": {
+            "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+            "content": "植物根部吸收水分。",
+            "size_chars": 9,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        }
+      },
+      "steps": [
+        {
+          "action": "inquiry_contact",
+          "reason": null,
+          "handled": true
+        }
+      ],
+      "counts_after_read": {
+        "model_calls": 0,
+        "actions": 4,
+        "messages": 1,
+        "inbound_events": 0
+      }
+    },
+    "without_preference": {
+      "question": "Which other source could help me understand 植物?",
+      "topic_id": "object_f986371bdea49ec514058687",
+      "catalog": {
+        "resource_646dcde44c15c0cca2a43e31": {
+          "file": "revisit-2.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+          "original": "1-old.txt",
+          "object_id": "resource_2fdab4a5a72349d2758bfffd",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        },
+        "resource_c955ecf3abcae8dea7f4c817": {
+          "file": "revisit-1.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-1.txt",
+          "original": "0-old.txt",
+          "object_id": "resource_96a13b246eec0a1911ac1d33",
+          "receipt_text": "植物叶片利用光能。",
+          "original_file_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee",
+          "copy_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee"
+        },
+        "resource_f0309bdf84f669ed3ea59e74": {
+          "file": "revisit-0.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+          "original": "1-new.txt",
+          "object_id": "resource_5dbab3e955f48ea041e76631",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        }
+      },
+      "comparison": {
+        "operation": "observe",
+        "subject": "resource_f0309bdf84f669ed3ea59e74",
+        "predicate": "content",
+        "depends_on": [],
+        "selected": {
+          "resource": "resource_f0309bdf84f669ed3ea59e74",
+          "expected_gain": 0.5,
+          "investment": 0.5499999999999999,
+          "experience_receipts": [],
+          "new_perspective": 0,
+          "association_sources": [],
+          "preference_object": "resource_5dbab3e955f48ea041e76631",
+          "object_appraisal": {
+            "direct": 0.0,
+            "indirect": 0.0,
+            "value": 0.0,
+            "direct_channels": {
+              "pleasure": 0.0,
+              "discomfort": 0.0
+            },
+            "indirect_channels": {
+              "pleasure": 0.0,
+              "discomfort": 0.0
+            },
+            "known": false,
+            "evidence": {
+              "direct": [],
+              "indirect": {},
+              "revoked_associations": []
+            }
+          },
+          "object_investment": 0.0
+        },
+        "candidates": [
+          {
+            "resource": "resource_646dcde44c15c0cca2a43e31",
+            "expected_gain": 0.5,
+            "investment": 0.5499999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+            "object_appraisal": {
+              "direct": 0.0,
+              "indirect": 0.0,
+              "value": 0.0,
+              "direct_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": false,
+              "evidence": {
+                "direct": [],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0
+          },
+          {
+            "resource": "resource_c955ecf3abcae8dea7f4c817",
+            "expected_gain": 0.5,
+            "investment": 0.5499999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_96a13b246eec0a1911ac1d33",
+            "object_appraisal": {
+              "direct": 0.0,
+              "indirect": 0.0,
+              "value": 0.0,
+              "direct_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": false,
+              "evidence": {
+                "direct": [],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0
+          },
+          {
+            "resource": "resource_f0309bdf84f669ed3ea59e74",
+            "expected_gain": 0.5,
+            "investment": 0.5499999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_5dbab3e955f48ea041e76631",
+            "object_appraisal": {
+              "direct": 0.0,
+              "indirect": 0.0,
+              "value": 0.0,
+              "direct_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": false,
+              "evidence": {
+                "direct": [],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0
+          }
+        ],
+        "why": "Which other source could help me understand 植物?"
+      },
+      "selected": {
+        "file": "revisit-0.txt",
+        "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+        "original": "1-new.txt",
+        "object_id": "resource_5dbab3e955f48ea041e76631",
+        "receipt_text": "植物根部吸收水分。",
+        "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+        "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+      },
+      "actual": {
+        "handled": true,
+        "action": "inquiry_contact",
+        "tool": "read_file",
+        "resource": "resource_f0309bdf84f669ed3ea59e74",
+        "receipt_id": "kernel_action_a18cd398943a442db2b4e4da047fd626",
+        "success": true,
+        "gain": 0.0,
+        "new_observations": 0,
+        "discovered_resources": [],
+        "question": "Which other source could help me understand 植物?",
+        "model_calls": 0,
+        "preference_object": "resource_5dbab3e955f48ea041e76631",
+        "object_revisit": false
+      },
+      "actual_receipt": {
+        "params": {
+          "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt"
+        },
+        "result": {
+          "action_id": "kernel_action_a18cd398943a442db2b4e4da047fd626",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 9.61,
+          "result": {
+            "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+            "content": "植物根部吸收水分。",
+            "size_chars": 9,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        }
+      },
+      "steps": [
+        {
+          "action": "inquiry_contact",
+          "reason": null,
+          "handled": true
+        }
+      ],
+      "counts_after_read": {
+        "model_calls": 0,
+        "actions": 4,
+        "messages": 1,
+        "inbound_events": 0
+      }
+    },
+    "exchanged_entries": {
+      "question": "Which other source could help me understand 植物?",
+      "topic_id": "object_f986371bdea49ec514058687",
+      "catalog": {
+        "resource_646dcde44c15c0cca2a43e31": {
+          "file": "revisit-2.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-2.txt",
+          "original": "1-new.txt",
+          "object_id": "resource_5dbab3e955f48ea041e76631",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        },
+        "resource_c955ecf3abcae8dea7f4c817": {
+          "file": "revisit-1.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-1.txt",
+          "original": "0-old.txt",
+          "object_id": "resource_96a13b246eec0a1911ac1d33",
+          "receipt_text": "植物叶片利用光能。",
+          "original_file_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee",
+          "copy_sha256": "2d7056c47b114e13dac6a344ddec226c02f6edc46d77b8e65c48a9fe483189ee"
+        },
+        "resource_f0309bdf84f669ed3ea59e74": {
+          "file": "revisit-0.txt",
+          "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+          "original": "1-old.txt",
+          "object_id": "resource_2fdab4a5a72349d2758bfffd",
+          "receipt_text": "植物根部吸收水分。",
+          "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+          "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+        }
+      },
+      "comparison": {
+        "operation": "observe",
+        "subject": "resource_f0309bdf84f669ed3ea59e74",
+        "predicate": "content",
+        "depends_on": [],
+        "selected": {
+          "resource": "resource_f0309bdf84f669ed3ea59e74",
+          "expected_gain": 0.5,
+          "investment": 0.5583999999999999,
+          "experience_receipts": [],
+          "new_perspective": 0,
+          "association_sources": [],
+          "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+          "object_appraisal": {
+            "direct": 0.024,
+            "indirect": 0.0,
+            "value": 0.024,
+            "direct_channels": {
+              "pleasure": 0.024,
+              "discomfort": 0.0
+            },
+            "indirect_channels": {
+              "pleasure": 0.0,
+              "discomfort": 0.0
+            },
+            "known": true,
+            "evidence": {
+              "direct": [
+                {
+                  "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+                  "pleasure": 0.024,
+                  "discomfort": 0.0,
+                  "source_id": "affect_reflection_f3aeafb01db3fe427283cd33",
+                  "context": {
+                    "kind": "reading_recollection",
+                    "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+                    "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+                    "excerpts": [
+                      "植物根部吸收水分。"
+                    ]
+                  },
+                  "sequence": 1,
+                  "weight": 1.0
+                }
+              ],
+              "indirect": {},
+              "revoked_associations": []
+            }
+          },
+          "object_investment": 0.0084
+        },
+        "candidates": [
+          {
+            "resource": "resource_646dcde44c15c0cca2a43e31",
+            "expected_gain": 0.5,
+            "investment": 0.5499999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_5dbab3e955f48ea041e76631",
+            "object_appraisal": {
+              "direct": 0.0,
+              "indirect": 0.0,
+              "value": 0.0,
+              "direct_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": false,
+              "evidence": {
+                "direct": [],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0
+          },
+          {
+            "resource": "resource_c955ecf3abcae8dea7f4c817",
+            "expected_gain": 0.5,
+            "investment": 0.5564615463646898,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_96a13b246eec0a1911ac1d33",
+            "object_appraisal": {
+              "direct": 0.018461561041971067,
+              "indirect": 0.0,
+              "value": 0.018461561041971067,
+              "direct_channels": {
+                "pleasure": 0.018461561041971067,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": true,
+              "evidence": {
+                "direct": [
+                  {
+                    "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+                    "pleasure": 0.018461561041971067,
+                    "discomfort": 0.0,
+                    "source_id": "affect_reflection_f0954683d1bb76c8e7228078",
+                    "context": {
+                      "kind": "reading_recollection",
+                      "resource_id": "resource_96a13b246eec0a1911ac1d33",
+                      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\0-old.txt",
+                      "excerpts": [
+                        "植物叶片利用光能。"
+                      ]
+                    },
+                    "sequence": 2,
+                    "weight": 1.0
+                  }
+                ],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.006461546364689873
+          },
+          {
+            "resource": "resource_f0309bdf84f669ed3ea59e74",
+            "expected_gain": 0.5,
+            "investment": 0.5583999999999999,
+            "experience_receipts": [],
+            "new_perspective": 0,
+            "association_sources": [],
+            "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+            "object_appraisal": {
+              "direct": 0.024,
+              "indirect": 0.0,
+              "value": 0.024,
+              "direct_channels": {
+                "pleasure": 0.024,
+                "discomfort": 0.0
+              },
+              "indirect_channels": {
+                "pleasure": 0.0,
+                "discomfort": 0.0
+              },
+              "known": true,
+              "evidence": {
+                "direct": [
+                  {
+                    "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+                    "pleasure": 0.024,
+                    "discomfort": 0.0,
+                    "source_id": "affect_reflection_f3aeafb01db3fe427283cd33",
+                    "context": {
+                      "kind": "reading_recollection",
+                      "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+                      "path": "G:\\本我，自我，超我\\runtime_data\\unattended-concerns-20261119-release\\reading-0\\seed\\subject\\workspace\\1-old.txt",
+                      "excerpts": [
+                        "植物根部吸收水分。"
+                      ]
+                    },
+                    "sequence": 1,
+                    "weight": 1.0
+                  }
+                ],
+                "indirect": {},
+                "revoked_associations": []
+              }
+            },
+            "object_investment": 0.0084
+          }
+        ],
+        "why": "Which other source could help me understand 植物?"
+      },
+      "selected": {
+        "file": "revisit-0.txt",
+        "physical_path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+        "original": "1-old.txt",
+        "object_id": "resource_2fdab4a5a72349d2758bfffd",
+        "receipt_text": "植物根部吸收水分。",
+        "original_file_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d",
+        "copy_sha256": "9d09f9613f85fc3de60cfcb4d6cecae5ecb53448c46c3b344fe71f847644266d"
+      },
+      "actual": {
+        "handled": true,
+        "action": "inquiry_contact",
+        "tool": "read_file",
+        "resource": "resource_f0309bdf84f669ed3ea59e74",
+        "receipt_id": "kernel_action_1d6ebea9f4c6498c80f5368ebe243713",
+        "success": true,
+        "gain": 0.0,
+        "new_observations": 0,
+        "discovered_resources": [],
+        "question": "Which other source could help me understand 植物?",
+        "model_calls": 0,
+        "preference_object": "resource_2fdab4a5a72349d2758bfffd",
+        "object_revisit": false
+      },
+      "actual_receipt": {
+        "params": {
+          "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt"
+        },
+        "result": {
+          "action_id": "kernel_action_1d6ebea9f4c6498c80f5368ebe243713",
+          "tool": "read_file",
+          "status": "success",
+          "success": true,
+          "duration_ms": 9.66,
+          "result": {
+            "path": "G:\\Temp\\historical-reading-taste-k_dgdvqb\\active-choice\\workspace\\revisit-0.txt",
+            "content": "植物根部吸收水分。",
+            "size_chars": 9,
+            "truncated": false,
+            "status": "success"
+          },
+          "cached": false
+        }
+      },
+      "steps": [
+        {
+          "action": "inquiry_contact",
+          "reason": null,
+          "handled": true
+        }
+      ],
+      "counts_after_read": {
+        "model_calls": 0,
+        "actions": 4,
+        "messages": 1,
+        "inbound_events": 0
+      }
+    }
+  },
+  "worker_turns": {
+    "fresh_from_hour": [
+      {
+        "handled": true,
+        "action": "reflect_affect",
+        "reflection": {
+          "id": "affect_reflection_f3aeafb01db3fe427283cd33",
+          "formed_at": 1795592459.9773564,
+          "kind": "reading_recollection",
+          "thought": {
+            "topic": "植物",
+            "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+            "resource_id": "resource_2fdab4a5a72349d2758bfffd",
+            "interpretation": "question_still_open_after_reading"
+          },
+          "concern_id": "attention_f3ed064cf9d7408a05c51abc",
+          "source_ids": [],
+          "evidence_refs": [
+            "inquiry_a232af91aebeb22b95d4a246",
+            "kernel_action_7547bd4e4df148cc9513dc2c5cb09115"
+          ],
+          "person": "peer_6a1770f2c80e6bef9622cb9e",
+          "impulse": {
+            "pleasure": 0.024,
+            "discomfort": 0.0,
+            "arousal": 0.1
+          },
+          "habituation": 0,
+          "epistemic_status": "internal_appraisal",
+          "object_appraisal": {
+            "object_id": "resource_2fdab4a5a72349d2758bfffd",
+            "receipt_id": "kernel_action_7547bd4e4df148cc9513dc2c5cb09115",
+            "recorded": true
+          }
+        }
+      },
+      {
+        "handled": true,
+        "action": "reflect_affect",
+        "reflection": {
+          "id": "affect_reflection_f0954683d1bb76c8e7228078",
+          "formed_at": 1795592459.99112,
+          "kind": "reading_recollection",
+          "thought": {
+            "topic": "植物",
+            "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+            "resource_id": "resource_96a13b246eec0a1911ac1d33",
+            "interpretation": "question_still_open_after_reading"
+          },
+          "concern_id": "attention_f3ed064cf9d7408a05c51abc",
+          "source_ids": [],
+          "evidence_refs": [
+            "inquiry_a232af91aebeb22b95d4a246",
+            "kernel_action_cc44a073ae344398b7829c71193ff9ba"
+          ],
+          "person": "peer_6a1770f2c80e6bef9622cb9e",
+          "impulse": {
+            "pleasure": 0.018461561041971067,
+            "discomfort": 0.0,
+            "arousal": 0.07692317100821278
+          },
+          "habituation": 0.9999946998771634,
+          "epistemic_status": "internal_appraisal",
+          "object_appraisal": {
+            "object_id": "resource_96a13b246eec0a1911ac1d33",
+            "receipt_id": "kernel_action_cc44a073ae344398b7829c71193ff9ba",
+            "recorded": true
+          }
+        }
+      },
+      {
+        "handled": false,
+        "reason": "local_symbolization_waiting_for_model"
+      }
+    ],
+    "reopened": [
+      {
+        "handled": false,
+        "reason": "local_symbolization_waiting_for_model"
+      }
+    ],
+    "existing_archive": [
+      {
+        "handled": false,
+        "reason": "local_symbolization_waiting_for_model"
+      }
+    ]
+  },
+  "counts": {
+    "one_hour_source": {
+      "model_calls": 0,
+      "actions": 3,
+      "messages": 1,
+      "inbound_events": 0
+    },
+    "fresh_from_hour": {
+      "model_calls": 0,
+      "actions": 3,
+      "messages": 1,
+      "inbound_events": 0
+    },
+    "reopened": {
+      "model_calls": 0,
+      "actions": 3,
+      "messages": 1,
+      "inbound_events": 0
+    },
+    "existing_archive": {
+      "model_calls": 0,
+      "actions": 3,
+      "messages": 1,
+      "inbound_events": 0
+    }
+  }
+}

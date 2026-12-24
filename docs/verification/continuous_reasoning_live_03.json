@@ -1,0 +1,160 @@
+{
+  "materials": [
+    {
+      "text": "如果甲灯亮着，乙灯就会亮着。",
+      "source": "web_109499bb88004009ab4eeb419dc35034",
+      "status": "integrated",
+      "error": null
+    },
+    {
+      "text": "甲灯亮着。",
+      "source": "web_486a333c4cf64074bb3ca68e1eb73863",
+      "status": "integrated",
+      "error": null
+    }
+  ],
+  "immediate_messages": [
+    0,
+    0
+  ],
+  "messages": [
+    {
+      "message_id": "reasoned_019a5d6df206a3059166092804d578be",
+      "content": "根据已记录的说法和条件，可以推出「乙灯就会亮着」。"
+    }
+  ],
+  "state": {
+    "terms": {
+      "term_33df551d23c555252f80b0d39057ec77": {
+        "kind": "object",
+        "label": "甲灯",
+        "world": "unspecified",
+        "source": "web_109499bb88004009ab4eeb419dc35034"
+      },
+      "term_a4d38efc132bcd271e858eb8599efaec": {
+        "kind": "object",
+        "label": "乙灯",
+        "world": "unspecified",
+        "source": "web_109499bb88004009ab4eeb419dc35034"
+      },
+      "term_6b28e0d295becb94d52d3094a1eb8efc": {
+        "kind": "concept",
+        "label": "亮着",
+        "world": "unspecified",
+        "source": "web_109499bb88004009ab4eeb419dc35034"
+      },
+      "term_31352ddd5e33e0e8aaa2c3e54532b9da": {
+        "kind": "concept",
+        "label": "如果",
+        "world": "unspecified",
+        "source": "web_109499bb88004009ab4eeb419dc35034"
+      }
+    },
+    "memories": {
+      "96a961b0e910e553251b1c7bcd05458b": {
+        "body": [
+          "+e9792af54eda9cc9efa23197b05d4b53"
+        ],
+        "head": "+3d2a36927c1c07fc0a05c5f2b01f557e",
+        "cues": [
+          "term_33df551d23c555252f80b0d39057ec77",
+          "term_a4d38efc132bcd271e858eb8599efaec"
+        ],
+        "term_refs": [
+          "term_33df551d23c555252f80b0d39057ec77",
+          "term_6b28e0d295becb94d52d3094a1eb8efc",
+          "term_a4d38efc132bcd271e858eb8599efaec"
+        ],
+        "quote": "乙灯就会亮着",
+        "world": "unspecified",
+        "sources": [
+          "web_109499bb88004009ab4eeb419dc35034"
+        ],
+        "traces": [
+          [
+            1795091074.4498332,
+            1.0
+          ],
+          [
+            1795091091.2258976,
+            0.125
+          ],
+          [
+            1795091098.346368,
+            0.15
+          ]
+        ]
+      },
+      "f26eb66583f2208d8fda83bda9175b08": {
+        "body": [],
+        "head": "+e9792af54eda9cc9efa23197b05d4b53",
+        "cues": [
+          "term_33df551d23c555252f80b0d39057ec77"
+        ],
+        "term_refs": [
+          "term_33df551d23c555252f80b0d39057ec77",
+          "term_6b28e0d295becb94d52d3094a1eb8efc"
+        ],
+        "quote": "甲灯亮着。",
+        "world": "unspecified",
+        "sources": [
+          "web_486a333c4cf64074bb3ca68e1eb73863"
+        ],
+        "traces": [
+          [
+            1795091091.2258976,
+            1.0
+          ],
+          [
+            1795091098.346368,
+            0.15
+          ]
+        ]
+      }
+    },
+    "questions": {},
+    "inquiries": {
+      "+3d2a36927c1c07fc0a05c5f2b01f557e": {
+        "origin": "web_109499bb88004009ab4eeb419dc35034",
+        "status": "supported",
+        "proof": [
+          "96a961b0e910e553251b1c7bcd05458b",
+          "f26eb66583f2208d8fda83bda9175b08"
+        ]
+      }
+    },
+    "expressions": {
+      "+3d2a36927c1c07fc0a05c5f2b01f557e": {
+        "message_id": "reasoned_019a5d6df206a3059166092804d578be",
+        "head": "+3d2a36927c1c07fc0a05c5f2b01f557e",
+        "proof": [
+          "96a961b0e910e553251b1c7bcd05458b",
+          "f26eb66583f2208d8fda83bda9175b08"
+        ],
+        "sources": [
+          "web_109499bb88004009ab4eeb419dc35034",
+          "web_486a333c4cf64074bb3ca68e1eb73863"
+        ],
+        "quote": "乙灯就会亮着",
+        "inferred": true,
+        "asked": false
+      }
+    },
+    "assessments": {}
+  },
+  "worker_errors": 0,
+  "calls": [
+    {
+      "source_id": "web_109499bb88004009ab4eeb419dc35034",
+      "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"甲灯\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"乙灯\"},{\"id\":\"n3\",\"kind\":\"concept\",\"quote\":\"亮着\",\"occurrence\":0},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"如果\"}],\"units\":[{\"id\":\"p1\",\"act\":\"embedded\",\"form\":\"state\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"甲灯亮着\",\"predicate\":\"n3\",\"roles\":{\"patient\":\"n1\"},\"links\":{}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"state\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"乙灯就会亮着\",\"predicate\":\"n3\",\"roles\":{\"patient\":\"n2\"},\"links\":{}},{\"id\":\"p3\",\"act\":\"tell\",\"form\":\"regularity\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"如果甲灯亮着，乙灯就会亮着。\",\"predicate\":\"n4\",\"roles\":{},\"links\":{\"condition\":[\"p1\"],\"consequence\":[\"p2\"]}}]}",
+      "prompt_tokens": 936,
+      "completion_tokens": 1986
+    },
+    {
+      "source_id": "web_486a333c4cf64074bb3ca68e1eb73863",
+      "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"甲灯\",\"ref\":\"term_33df551d23c555252f80b0d39057ec77\"},{\"id\":\"n2\",\"kind\":\"concept\",\"quote\":\"亮着\",\"ref\":\"term_6b28e0d295becb94d52d3094a1eb8efc\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"state\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"甲灯亮着。\",\"predicate\":\"n2\",\"roles\":{\"patient\":\"n1\"},\"links\":{}}]}",
+      "prompt_tokens": 1151,
+      "completion_tokens": 329
+    }
+  ]
+}

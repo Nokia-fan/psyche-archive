@@ -1,0 +1,31 @@
+{
+  "materials": [
+    {
+      "text": "如果甲灯亮着，乙灯就会亮着。",
+      "source": "web_fc64c1a84bfc424491b72d7b1922e7b7",
+      "status": "pending",
+      "error": "ambiguous intake quote"
+    }
+  ],
+  "immediate_messages": [
+    0
+  ],
+  "messages": [],
+  "state": {
+    "terms": {},
+    "memories": {},
+    "questions": {},
+    "inquiries": {},
+    "expressions": {},
+    "assessments": {}
+  },
+  "worker_errors": 0,
+  "calls": [
+    {
+      "source_id": "web_fc64c1a84bfc424491b72d7b1922e7b7",
+      "output_text": "{\"nodes\":[{\"id\":\"n1\",\"kind\":\"object\",\"quote\":\"甲灯\"},{\"id\":\"n2\",\"kind\":\"object\",\"quote\":\"乙灯\"},{\"id\":\"n3\",\"kind\":\"concept\",\"quote\":\"亮着\"},{\"id\":\"n4\",\"kind\":\"concept\",\"quote\":\"就会\"}],\"units\":[{\"id\":\"p1\",\"act\":\"tell\",\"form\":\"regularity\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"如果甲灯亮着，乙灯就会亮着。\",\"predicate\":\"n4\",\"roles\":{},\"links\":{\"condition\":[\"p2\"],\"consequence\":[\"p3\"]}},{\"id\":\"p2\",\"act\":\"embedded\",\"form\":\"state\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"甲灯亮着\",\"predicate\":\"n3\",\"roles\":{\"patient\":\"n1\"},\"links\":{}},{\"id\":\"p3\",\"act\":\"embedded\",\"form\":\"state\",\"mode\":\"plain\",\"polarity\":\"positive\",\"quote\":\"乙灯就会亮着\",\"predicate\":\"n3\",\"roles\":{\"patient\":\"n2\"},\"links\":{}}]}",
+      "prompt_tokens": 936,
+      "completion_tokens": 3150
+    }
+  ]
+}

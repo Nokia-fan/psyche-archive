@@ -1,0 +1,48 @@
+{
+  "validated_at": "2026-11-11T00:26:41.656246+08:00",
+  "scope": "Documentation structural checks only; no implementation or product tests performed",
+  "markdown_files": [
+    {
+      "path": "ACCEPTANCE.md",
+      "lines": 233,
+      "characters": 6448,
+      "sha256": "7681d127de6fbcbe838fd5737d5af642c19c560f8d5ed29e7de1b65d43623858"
+    },
+    {
+      "path": "DELIVERY.md",
+      "lines": 118,
+      "characters": 3251,
+      "sha256": "a57704be2b4671536cf4ff3b3bf361312a3e52bcafabeb72ac019e8e172aa89c"
+    },
+    {
+      "path": "IMPLEMENTATION.md",
+      "lines": 357,
+      "characters": 15938,
+      "sha256": "3e50a2c129f37975b6ccf8f00ae693500f5f7bf77ca9582b79ac9ddb3543d83e"
+    },
+    {
+      "path": "INTERFACES.md",
+      "lines": 105,
+      "characters": 5247,
+      "sha256": "8e8dee7560a654cad7d480b89be9553a5dd1940182d3484c35b52e26ec248973"
+    },
+    {
+      "path": "README.md",
+      "lines": 34,
+      "characters": 1514,
+      "sha256": "864cc07651480bcb909459488264fae46b2600acc8dc4233c012840035ba40ef"
+    }
+  ],
+  "total_characters": 32398,
+  "case_count": 42,
+  "stage_count": 8,
+  "parsed_code_blocks": 2,
+  "broken_links": [],
+  "source_drift_since_baseline": [
+    "config.py",
+    "psyche/qzone_adapter.py",
+    "tests/test_psyche_autonomous_wandering_spec.py"
+  ],
+  "product_acceptance": "NOT_RUN",
+  "known_drift_note": "Concurrent config, Qzone adapter and test changes recorded in README. No product re-test for those changes; original tested snapshots retained."
+}

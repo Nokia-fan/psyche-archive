@@ -1,0 +1,1176 @@
+{
+  "model_sha256": "6ff2c3c219b3a791ba62cefdbd8426a75b8aced2d6ccef95541b8df471edf081",
+  "encoder_code_sha256": "f030775a0e82194d34fe2d00b0142eb2421cac2f3f9018a56289c35b38e8dff3",
+  "encoder_revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "encoder_weights_sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+  "training_sha256": "d6bdf42340fbcd71fa9f381429741d293d195147a676fe99fcbb1837a2864579",
+  "previously_revealed": {
+    "article_genre_holdout_final": {
+      "source_sha256": "53c79f43c9a000b2b29b1053f25258a751f359518c9d7a70a9c6ea02757b43d9",
+      "metrics": {
+        "fairy_tale": {
+          "n": 22,
+          "correct": 22,
+          "confusion": {
+            "yes": {
+              "yes": 7,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 13,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "popular_science": {
+          "n": 22,
+          "correct": 18,
+          "confusion": {
+            "yes": {
+              "yes": 7,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 10,
+              "unknown": 3
+            },
+            "unknown": {
+              "yes": 1,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 2,
+          "correct": 2
+        }
+      },
+      "rows": [
+        {
+          "id": "f01",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f02",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "f03",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "f04",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f05",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f06",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f07",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f08",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f09",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f10",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f11",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f12",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f13",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f14",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f15",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f16",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f17",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f18",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f19",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "f20",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "f21",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "unknown"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "f22",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          }
+        }
+      ]
+    },
+    "article_genre_holdout_development": {
+      "source_sha256": "53c79f43c9a000b2b29b1053f25258a751f359518c9d7a70a9c6ea02757b43d9",
+      "metrics": {
+        "fairy_tale": {
+          "n": 12,
+          "correct": 11,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "popular_science": {
+          "n": 12,
+          "correct": 11,
+          "confusion": {
+            "yes": {
+              "yes": 4,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 6,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "d01",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "d02",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "d03",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "d04",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "d05",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "d06",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "d07",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "d08",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "d09",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "d10",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "d11",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "d12",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "unknown"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          }
+        }
+      ]
+    },
+    "article_genre_confirmation_final": {
+      "source_sha256": "78999e3671947debb7db590553182527b1a12ed45d199b73f97b0588dfc41646",
+      "metrics": {
+        "fairy_tale": {
+          "n": 24,
+          "correct": 24,
+          "confusion": {
+            "yes": {
+              "yes": 9,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 11,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 4
+            }
+          }
+        },
+        "popular_science": {
+          "n": 24,
+          "correct": 20,
+          "confusion": {
+            "yes": {
+              "yes": 10,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 9,
+              "unknown": 2
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 1
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 4
+        }
+      },
+      "rows": [
+        {
+          "id": "confirmation-01",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-02",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-03",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-04",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "confirmation-05",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "confirmation-06",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-07",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-08",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-09",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-10",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-11",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-12",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-13",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-14",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "confirmation-15",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-16",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-17",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-18",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-19",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-20",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-21",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-22",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "confirmation-23",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "unknown"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "confirmation-24",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "yes"
+          }
+        }
+      ]
+    },
+    "article_genre_replication_final": {
+      "source_sha256": "d8edb590c074ae7bc1b286debee2c3ee1a5b86843f18ab95c31424c2933fcefc",
+      "metrics": {
+        "fairy_tale": {
+          "n": 20,
+          "correct": 20,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 10,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 2
+            }
+          }
+        },
+        "popular_science": {
+          "n": 20,
+          "correct": 19,
+          "confusion": {
+            "yes": {
+              "yes": 8,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 11,
+              "unknown": 1
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 4,
+          "correct": 4
+        }
+      },
+      "rows": [
+        {
+          "id": "R01",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R02",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R03",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "unknown"
+          }
+        },
+        {
+          "id": "R04",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R05",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R06",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R07",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R08",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R09",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R10",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R11",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R12",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R13",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R14",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R15",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R16",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R17",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R18",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "R19",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "R20",
+          "expected": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "unknown",
+            "popular_science": "no"
+          }
+        }
+      ]
+    },
+    "article_genre_paired_final": {
+      "source_sha256": "4d6dad1ea73d1ba17e6b553c5c848d88870f55b7a3faab044ae5cf966769cfc3",
+      "metrics": {
+        "fairy_tale": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "popular_science": {
+          "n": 4,
+          "correct": 4,
+          "confusion": {
+            "yes": {
+              "yes": 2,
+              "no": 0,
+              "unknown": 0
+            },
+            "no": {
+              "yes": 0,
+              "no": 2,
+              "unknown": 0
+            },
+            "unknown": {
+              "yes": 0,
+              "no": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "both_positive": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "p01",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "p02",
+          "expected": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "no",
+            "popular_science": "yes"
+          }
+        },
+        {
+          "id": "p03",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "no"
+          }
+        },
+        {
+          "id": "p04",
+          "expected": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          },
+          "actual": {
+            "fairy_tale": "yes",
+            "popular_science": "yes"
+          }
+        }
+      ]
+    }
+  }
+}

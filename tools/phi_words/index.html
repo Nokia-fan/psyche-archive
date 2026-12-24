@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Φ 选词对话</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/board.css">
+  <script defer src="/board.js"></script>
+</head>
+<body>
+  <header>
+    <h1><img src="/mark.svg" width="39" height="39" alt="Φ">选词对话</h1>
+    <div class="connection"><span id="online" role="status">正在连接</span>
+      <button id="refresh" title="刷新作品和连接状态">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L20 7m0-5v5h-5"/></svg>
+        刷新
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="composer" aria-label="选词组句">
+      <div class="modebar">
+        <div id="mode" role="group" aria-label="句式">
+          <button data-mode="ask" aria-pressed="true">问她</button>
+          <button data-mode="tell" aria-pressed="false">告诉她</button>
+        </div>
+        <button id="reset" class="plain">重选</button>
+      </div>
+      <div class="sentence" id="sentence" aria-label="点击句子里的词可以替换">
+        <button data-slot="left"><small>主语</small><strong>谁</strong></button>
+        <button data-slot="verb"><small>关系</small><strong>写了</strong></button>
+        <button data-slot="right"><small>对象</small><strong>乐句</strong></button>
+        <span id="suffix">？</span>
+      </div>
+      <div class="picker">
+        <div class="pickhead"><h2 id="picktitle">选一个词</h2>
+          <button id="negative" aria-pressed="false" hidden>改成否定</button>
+        </div>
+        <div id="groups" role="group" aria-label="词组"></div>
+        <div id="options" aria-labelledby="picktitle"></div>
+      </div>
+      <div class="dispatch">
+        <div><p id="preview" aria-live="polite"></p><p id="hint"></p></div>
+        <button id="send" disabled>发送 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 9-18 9 4-9zM7 12h14"/></svg></button>
+      </div>
+      <div id="problem" role="alert" hidden></div>
+    </section>
+    <aside>
+      <section id="music" aria-label="当前乐句" hidden>
+        <div class="musichead">
+          <div><p id="pieceWhen"></p><h2>原句与变奏</h2></div>
+          <button id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l13 8-13 8z"/></svg><span>试听</span></button>
+        </div>
+        <div id="score"></div>
+        <div class="caption"><span>原句</span><span>变奏</span></div>
+      </section>
+      <section class="dialogue">
+        <div class="talkhead"><h2>对话</h2><span>本机直连</span></div>
+        <div id="turns" role="log" aria-label="对话记录" aria-live="polite"></div>
+        <div id="starter" hidden>
+          <p>选一句试试，点发送才会交给 Φ。</p>
+          <div id="starters"></div>
+        </div>
+      </section>
+    </aside>
+  </main>
+  <footer>
+    <span>选词在本机完成，不调用语言模型。</span>
+    <details><summary>发送后会怎样？</summary>
+      <p>“我”指你，“你”指 Φ。她回答时，两个称呼会换过来。提问只传问题，提到作品会让她注意到这段乐句。陈述会作为你说过的内容进入她的记忆。</p>
+      <p>只有 Φ 给出了回答，才会显示她的话。她可能没有足够的记录，也可能还没表达。陈述只有收件状态。这里显示选词台最近的 64 次发送，重启选词台会清空这份列表，内核的记忆仍会保留。</p>
+    </details>
+  </footer>
+</body>
+</html>

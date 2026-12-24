@@ -1,0 +1,48 @@
+{
+  "receipts": [
+    {
+      "source": "edd00742-b364-4a36-9ddb-13a08927cd93",
+      "material": "你感觉怎么样",
+      "status": "queued",
+      "ack_ms": 31.0
+    },
+    {
+      "source": "586fd514-e927-4ef2-a294-6cd221fd39aa",
+      "material": "说出你的想法",
+      "status": "queued",
+      "ack_ms": 0.0
+    }
+  ],
+  "http_offline_seconds": 28.59,
+  "expressions": [
+    {
+      "text": "我目前还不确定。",
+      "id": "msg_native_2aac2757be2bd04866fdb033",
+      "source": "edd00742-b364-4a36-9ddb-13a08927cd93",
+      "created_at": 1795597080.6939507,
+      "stance": "unknown"
+    },
+    {
+      "text": "此刻我把注意转回了我们这段交流。",
+      "id": "msg_native_c3708f0ec7589c770023e327",
+      "source": "586fd514-e927-4ef2-a294-6cd221fd39aa",
+      "created_at": 1795597097.7444775,
+      "stance": "supported"
+    }
+  ],
+  "expressions_stored_while_http_offline": true,
+  "kernel_pid_unchanged": true,
+  "retained_trace_events": 662,
+  "trace_example": {
+    "source_id": "edd00742-b364-4a36-9ddb-13a08927cd93",
+    "function": "psyche.information_intake.compile_graph",
+    "label": "校验输入语义图",
+    "terms": [
+      "你感觉怎么样",
+      "感觉"
+    ],
+    "phase": "call",
+    "timestamp": 1795597076.865157,
+    "seq": 4
+  }
+}
