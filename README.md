@@ -76,18 +76,30 @@
 
 ## 快速上手（隔离测试与选词对话）
 
-建议在 Python 3.12+ 虚拟环境中运行，**不要直接把真实私钥或生产配置放入仓库**。
+### 1. 先验证选词和回答转译
+
+在仓库根目录运行以下命令。只需 Python 标准库，无需模型、账号、网络或已有会话。
+
+```bash
+python3 -B -m unittest discover -s tests -p 'test_phi_words_offline.py' -v
+```
+
+三项测试使用内置词表，检查提问是否夹带答案、否定陈述和人称如何转换，以及无效选词能否被拒绝。它们不启动认知内核或 HTTP 面板。
+
+原有的 `tests/test_phi_words.py` 还会启动隔离内核、临时数据库和回环 HTTP 服务。它依赖本归档未包含的 `psyche_acceptance` 包，包括 `primary_environment`、`paid_trial` 和 `checker`。仅安装 NumPy 和 Pydantic 无法运行这组集成测试。已有完整验收环境的开发者仍可运行原命令。
+
+```bash
+python3 -B -m unittest discover -s tests -p 'test_phi_words.py' -v
+```
+
+### 准备后续示例的环境
+
+建议使用 Python 3.12+ 虚拟环境。请保留本地示例配置，不要把真实密钥或生产配置放入仓库。
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install numpy "pydantic>=2,<3"
-```
-
-### 1. 运行选词对话的隔离测试（零 LLM、零网络）
-
-```bash
-python3 -B -m unittest discover -s tests -p 'test_phi_words.py' -v
 ```
 
 ### 2. 运行核心 CLI 帮助与离线模式
