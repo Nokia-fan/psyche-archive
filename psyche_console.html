@@ -512,6 +512,9 @@
     /* ========================================================================= */
     /* TAB 2: 全透明实时认知日志                                                 */
     /* ========================================================================= */
+    @media (max-width: 600px) {
+      body:has(#tab-logs.active) .brand-title span { display: none; }
+    }
     .logs-layout {
       display: flex;
       flex-direction: column;
@@ -533,6 +536,18 @@
       display: flex;
       gap: 4px;
       overflow-x: auto;
+    }
+    .logs-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    #logsExportView[hidden] { display: none; }
+    #logsStatus {
+      color: var(--c-cyan);
+      font-size: 12px;
+      min-width: 10em;
     }
     .pill-filter {
       padding: 4px 10px;
@@ -570,6 +585,8 @@
       transition: border 0.15s;
       cursor: pointer;
     }
+    .log-card summary { list-style: none; }
+    .log-card summary::-webkit-details-marker { display: none; }
     .log-card:hover {
       border-color: #3b82f6;
     }
@@ -596,8 +613,8 @@
     .badge-system { background: rgba(255, 255, 255, 0.08); color: #e2e8f0; border: 1px solid rgba(255, 255, 255, 0.15); }
 
     .log-time { color: var(--text-faint); font-size: 11px; }
-    .log-title { font-weight: 700; color: var(--text-main); flex: 1; }
-    .log-summary { font-size: 12px; color: var(--text-muted); line-height: 1.4; word-break: break-all; }
+    .log-title { overflow-wrap: anywhere; font-weight: 700; color: var(--text-main); flex: 1; }
+    .log-summary { margin-top: 6px; font-size: 12px; color: var(--text-muted); line-height: 1.4; word-break: break-all; }
     .log-detail-json {
       background: #0b0d13;
       border: 1px solid #1e2433;
@@ -610,7 +627,7 @@
       display: none;
       margin-top: 6px;
     }
-    .log-card.expanded .log-detail-json { display: block; }
+    .log-card[open] .log-detail-json { display: block; }
 
     /* ========================================================================= */
     /* TAB 3: 人格卡工坊 (JSON)                                                  */
@@ -1018,13 +1035,18 @@
             <button class="pill-filter" onclick="filterLogs('system')">⚙️ 系统 (System)</button>
           </div>
 
-          <div style="display:flex; align-items:center; gap:8px;">
-            <input type="text" class="form-control form-control-sm" id="logSearchInput" placeholder="搜索日志..." style="width:160px;" oninput="applyLogFilter()">
+          <div class="logs-actions">
+            <input type="text" class="form-control form-control-sm" id="logSearchInput" aria-label="搜索日志" placeholder="搜索日志..." style="width:160px;" oninput="applyLogFilter()">
             <label style="display:inline-flex; align-items:center; gap:4px; font-size:11.5px; color:var(--text-muted); cursor:pointer;">
               <input type="checkbox" id="autoScrollLogsCheck" checked> 自动滚动
             </label>
-            <button class="btn btn-secondary btn-sm" onclick="exportLogsJson()">📥 导出</button>
-            <button class="btn btn-danger btn-sm" onclick="clearLiveLogs()">🗑️ 清空</button>
+            <button class="btn btn-secondary btn-sm" id="logsPause" aria-controls="logsStream"
+                    onclick="toggleLogsPause()">暂停显示</button>
+            <span id="logsStatus" role="status">实时显示</span>
+            <button class="btn btn-secondary btn-sm" onclick="exportLogsJson()" title="导出当前实时列表的全部记录，最多 800 条">导出实时日志</button>
+            <button class="btn btn-secondary btn-sm" id="logsExportView" hidden
+                    onclick="exportLogsJson(true)" title="仅导出暂停时符合当前筛选的记录">导出当前快照</button>
+            <button class="btn btn-danger btn-sm" id="logsClear" onclick="clearLiveLogs()">🗑️ 清空</button>
           </div>
         </div>
 
@@ -1431,7 +1453,13 @@
     let currentTab = 'tab-chat';
     let systemState = null;
     let systemConfig = null;
+    const maxLiveLogs = 800;
+    const seenLogIds = new Map();
     let liveLogs = [];
+    let pausedLogs = null;
+    let unreadLogs = 0;
+    let logsGeneration = 0;
+    const expandedLogs = new WeakSet();
     let lastLogTimestamp = 0;
     let currentLogFilter = 'all';
     let personalityArchives = [];
@@ -1811,19 +1839,51 @@
     // =========================================================================
     // 全透明实时日志
     // =========================================================================
+    function updateLogsStatus() {
+      document.getElementById('logsPause').textContent = pausedLogs ? '继续显示' : '暂停显示';
+      document.getElementById('logsExportView').hidden = !pausedLogs;
+      document.getElementById('logsStatus').textContent = pausedLogs
+        ? `已暂停 · 新增 ${unreadLogs} 条` : '实时显示';
+    }
+
+    function toggleLogsPause() {
+      // 每批日志都替换数组，暂停时可直接保留当前版本。
+      pausedLogs = pausedLogs ? null : liveLogs;
+      unreadLogs = 0;
+      updateLogsStatus();
+      if (!pausedLogs) renderLogs();
+    }
+
     function startLiveLogsPolling() {
       setInterval(async () => {
+        const generation = logsGeneration;
         try {
           const res = await fetch(`/api/logs?since=${lastLogTimestamp}&limit=100`);
           if (!res.ok) return;
           const data = await res.json();
-          if (data.logs && data.logs.length > 0) {
-            data.logs.forEach(l => {
-              liveLogs.push(l);
-              lastLogTimestamp = Math.max(lastLogTimestamp, l.timestamp);
-            });
-            if (liveLogs.length > 800) liveLogs = liveLogs.slice(-800);
-            document.getElementById('logsCounter').textContent = liveLogs.length;
+          if (generation !== logsGeneration || !Array.isArray(data.logs)) return;
+          if (!data.logs.length) return;
+          // 并发轮询可能乱序返回。按 ID 合并，时间相同的记录保持到达顺序。
+          const oldest = liveLogs.length === maxLiveLogs ? liveLogs[0].timestamp : -Infinity;
+          const fresh = data.logs.filter(l => {
+            if (!l.id || !Number.isFinite(l.timestamp) || l.timestamp < oldest || seenLogIds.has(l.id)) return false;
+            seenLogIds.set(l.id, l.timestamp);
+            return true;
+          });
+          if (!fresh.length) return;
+          liveLogs = liveLogs.concat(fresh).sort((a, b) => a.timestamp - b.timestamp).slice(-maxLiveLogs);
+          // 淘汰边界上可能有多条同时间戳日志，等边界推进后再释放这些 ID。
+          if (seenLogIds.size > maxLiveLogs) {
+            for (const [id, timestamp] of seenLogIds) {
+              if (timestamp < liveLogs[0].timestamp) seenLogIds.delete(id);
+            }
+          }
+          lastLogTimestamp = liveLogs[liveLogs.length - 1].timestamp;
+          document.getElementById('logsCounter').textContent = liveLogs.length;
+          if (pausedLogs) {
+            unreadLogs += fresh.length;
+            updateLogsStatus();
+          } else {
             renderLogs();
           }
         } catch (e) {}
@@ -1842,18 +1902,22 @@
       renderLogs();
     }
 
-    function renderLogs() {
-      const container = document.getElementById('logsStream');
+    function visibleLogs() {
       const searchKey = (document.getElementById('logSearchInput').value || '').toLowerCase();
 
-      const filtered = liveLogs.filter(l => {
+      return (pausedLogs ?? liveLogs).filter(l => {
         if (currentLogFilter !== 'all' && l.category !== currentLogFilter) return false;
         if (searchKey && !l.title.toLowerCase().includes(searchKey) && !l.summary.toLowerCase().includes(searchKey)) {
           return false;
         }
         return true;
       });
+    }
 
+    function renderLogs() {
+      const container = document.getElementById('logsStream');
+      const filtered = visibleLogs();
+      document.getElementById('logsExportView').disabled = !filtered.length;
       if (filtered.length === 0) {
         container.innerHTML = '<div style="color:var(--text-faint); font-size:12px; text-align:center; padding:40px;">暂无匹配日志条目</div>';
         return;
@@ -1863,39 +1927,67 @@
         const badgeClass = `badge-${l.category || 'system'}`;
         const detailStr = escapeHtml(JSON.stringify(l.details || {}, null, 2));
         return `
-          <div class="log-card" onclick="this.classList.toggle('expanded')">
-            <div class="log-card-header">
-              <span class="log-time">${l.time_str || ''}</span>
-              <span class="log-badge ${badgeClass}">${l.category}</span>
-              <span class="log-title">${escapeHtml(l.title)}</span>
-            </div>
-            <div class="log-summary">${escapeHtml(l.summary)}</div>
+          <details class="log-card" ${expandedLogs.has(l) ? 'open' : ''}>
+            <summary>
+              <div class="log-card-header">
+                <span class="log-time">${l.time_str || ''}</span>
+                <span class="log-badge ${badgeClass}">${l.category}</span>
+                <span class="log-title">${escapeHtml(l.title)}</span>
+              </div>
+              <div class="log-summary">${escapeHtml(l.summary)}</div>
+            </summary>
             <pre class="log-detail-json">${detailStr}</pre>
-          </div>
+          </details>
         `;
       }).join('');
 
-      if (document.getElementById('autoScrollLogsCheck').checked) {
+      container.querySelectorAll('.log-card').forEach((card, i) => {
+        card.ontoggle = () => {
+          if (card.open) expandedLogs.add(filtered[i]);
+          else expandedLogs.delete(filtered[i]);
+        };
+      });
+      if (!pausedLogs && document.getElementById('autoScrollLogsCheck').checked) {
         container.scrollTop = container.scrollHeight;
       }
     }
 
     async function clearLiveLogs() {
-      if (!confirm("确定清空当前实时日志吗？")) return;
-      await fetch('/api/logs/clear', { method: 'POST' });
-      liveLogs = [];
-      lastLogTimestamp = 0;
-      document.getElementById('logsCounter').textContent = '0';
-      renderLogs();
-      showToast("实时日志已清空");
+      const warning = pausedLogs
+        ? "确定清空全部实时日志和当前快照吗？暂停后新增的记录也会被清空。"
+        : "确定清空全部实时日志吗？未显示的记录也会被清空。";
+      if (!confirm(warning)) return;
+      const button = document.getElementById('logsClear');
+      button.disabled = true;
+      try {
+        const res = await fetch('/api/logs/clear', { method: 'POST' });
+        if (!res.ok || (await res.json()).status !== 'success') throw new Error('清空实时日志失败');
+        logsGeneration++;
+        seenLogIds.clear();
+        liveLogs = [];
+        if (pausedLogs) pausedLogs = liveLogs;
+        unreadLogs = 0;
+        lastLogTimestamp = 0;
+        document.getElementById('logsCounter').textContent = '0';
+        updateLogsStatus();
+        renderLogs();
+        showToast("实时日志已清空");
+      } catch (e) {
+        showToast("清空实时日志失败", "error");
+      } finally {
+        button.disabled = false;
+      }
     }
 
-    function exportLogsJson() {
-      const blob = new Blob([JSON.stringify(liveLogs, null, 2)], { type: 'application/json' });
+    function exportLogsJson(snapshot = false) {
+      if (snapshot && !pausedLogs) return;
+      const rows = snapshot ? visibleLogs() : liveLogs;
+      const blob = new Blob([JSON.stringify(rows, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `psyche_logs_${new Date().toISOString().slice(0,10)}.json`;
+      const prefix = snapshot ? 'psyche_logs_snapshot' : 'psyche_logs';
+      a.download = `${prefix}_${new Date().toISOString().slice(0,10)}.json`;
       a.click();
       URL.revokeObjectURL(url);
     }
